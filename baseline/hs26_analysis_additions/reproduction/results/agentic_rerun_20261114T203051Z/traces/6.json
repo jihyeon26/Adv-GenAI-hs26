@@ -1,0 +1,202 @@
+{
+  "qid": "6",
+  "query": "what is e-sling?",
+  "profile": {
+    "lang": "en",
+    "query_type": "definition",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "e-sling"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 965,
+      "lang": "en",
+      "query_type": "definition",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "e-sling"
+      ],
+      "initial_mode": "dense"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 990,
+      "mode": "dense",
+      "query": "what is e-sling?",
+      "n_chunks": 8,
+      "top_ids": [
+        "38d7f75ae71c0dbbc3df13f370d03aca0e60c967_fixed_1",
+        "29f4d4ff016915bc6b73fd90fd1598afc7577545_fixed_2",
+        "fb0fd7784854091f072037b1352feb30034722d8_fixed_1",
+        "fb0fd7784854091f072037b1352feb30034722d8_fixed_0",
+        "ddc62119b68f50256edef1caa6237c2d4476a1a9_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 1002,
+      "signals": {
+        "sufficiency": 0.4512,
+        "chunk_agreement": 0.7039,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 1002,
+      "action": "generate",
+      "reason": "sufficiency 0.45 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 3087,
+      "draft_answer": "The provided chunks do not contain any information about \"e-sling.\" They discuss e-bike offerings at ETH Zurich, wearable muscle technology, and other innovations, but nothing about e-sling.",
+      "citations": [],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 3087,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 3941,
+      "rewritten_query": "e-sling electronic sling suspension system bridge cable-stayed bridge",
+      "old_mode": "dense",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 4849,
+      "mode": "voting",
+      "query": "e-sling electronic sling suspension system bridge cable-stayed bridge",
+      "n_chunks": 8,
+      "top_ids": [
+        "ddc62119b68f50256edef1caa6237c2d4476a1a9_fixed_0",
+        "dd2542bbb2c8e74b16332a45c666d4e2a771c43e_fixed_2",
+        "7723b4cecca5264c7c9d1e922d9ae0117e51bba0_fixed_0",
+        "a06b0caf79b695669a9760d81b2018e251852937_fixed_0",
+        "0972816db0a25725424c7708ecaa5a23df24971b_fixed_4"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 4861,
+      "signals": {
+        "sufficiency": 0.3925,
+        "chunk_agreement": 0.5665,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 4861,
+      "action": "switch_mode_and_retrieve",
+      "reason": "sufficiency 0.39 < 0.40; mode 'voting' tried; recovering with a new mode + rewrite",
+      "retries_left": 1
+    },
+    {
+      "step": "recover",
+      "t_ms": 5537,
+      "rewritten_query": "what is e-sling electronic sling software system",
+      "old_mode": "voting",
+      "new_mode": "graphrag",
+      "retries_left": 0
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 6020,
+      "mode": "graphrag",
+      "query": "what is e-sling electronic sling software system",
+      "n_chunks": 8,
+      "top_ids": [
+        "71f43b2799c66b1a26d88445ab852a6888f5fe1d_fixed_3",
+        "e934b65e6e62db1e22bac0cf16c933537210c052_fixed_0",
+        "e8cfa85e215aced29f0bdfa97057d8944964b805_fixed_2",
+        "480c497a508eedaea85dd8cd7a396c7863ef6c09_fixed_2",
+        "9ebdcee79af879804fccd0bdf2ed757f6f91451c_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 6031,
+      "signals": {
+        "sufficiency": 0.4437,
+        "chunk_agreement": 0.6412,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 6031,
+      "action": "generate",
+      "reason": "sufficiency 0.44 ≥ 0.40 → generate",
+      "retries_left": 0
+    },
+    {
+      "step": "generate",
+      "t_ms": 7804,
+      "draft_answer": "The provided chunks contain no information about an \"e-sling\" electronic sling software system.",
+      "citations": [],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 7804,
+      "action": "abstain",
+      "reason": "generator found no supporting evidence → abstain",
+      "retries_left": 0
+    },
+    {
+      "step": "final",
+      "t_ms": 7804,
+      "action": "abstain",
+      "answer": null,
+      "abstain_reason": "generator found no supporting evidence → abstain",
+      "confidence": 0.0,
+      "mode_used": "graphrag",
+      "signals": {
+        "sufficiency": 0.4437,
+        "chunk_agreement": 0.6412,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    }
+  ],
+  "final": {
+    "action": "abstain",
+    "answer": null,
+    "abstain_reason": "generator found no supporting evidence → abstain",
+    "confidence": 0.0,
+    "mode_used": "graphrag",
+    "signals": {
+      "sufficiency": 0.4437,
+      "chunk_agreement": 0.6412,
+      "grounding": 0.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.0
+    }
+  }
+}

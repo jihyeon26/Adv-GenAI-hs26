@@ -1,0 +1,151 @@
+{
+  "qid": "22",
+  "query": "who inveszgated the catastrophic events in tibet in 2016, and what was found?",
+  "profile": {
+    "lang": "en",
+    "query_type": "multihop",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "tibet",
+      "2016",
+      "catastrophic events"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1020,
+      "lang": "en",
+      "query_type": "multihop",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "tibet",
+        "2016",
+        "catastrophic events"
+      ],
+      "initial_mode": "graphrag"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 1114,
+      "mode": "graphrag",
+      "query": "who inveszgated the catastrophic events in tibet in 2016, and what was found?",
+      "n_chunks": 8,
+      "top_ids": [
+        "427f8138ce59336a36ac17d17dc8c8a9b4c26043_fixed_4",
+        "427f8138ce59336a36ac17d17dc8c8a9b4c26043_fixed_2",
+        "427f8138ce59336a36ac17d17dc8c8a9b4c26043_fixed_0",
+        "427f8138ce59336a36ac17d17dc8c8a9b4c26043_fixed_3",
+        "1cb915a13ba633f943231ed9c81495cd368466eb_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 1126,
+      "signals": {
+        "sufficiency": 0.7124,
+        "chunk_agreement": 0.7823,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 1126,
+      "action": "generate",
+      "reason": "sufficiency 0.71 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 8851,
+      "draft_answer": "The catastrophic double glacier collapse in Tibet in 2016 was investigated by an international team of researchers from ETH Zurich (the Earth Observation and Remote Sensing Group and the Laboratory of Hydraulics, Hydrology and Glaciology, VAW), the WSL Institute for Snow and Avalanche Research SLF, and the GAPHAZ commission (Glacier and Permafrost Hazards in Mountains). They analyzed numerous satellite images and used the SLF-developed RAMMS simulation software to reconstruct the ice avalanche. Their analysis of the first collapse (17 July) revealed a fracture line on the neighboring 'southern twin' glacier nearly identical to that of the 'northern twin', indicating a second collapse was imminent. They modeled the risk, produced a hazard map, and relayed the warning via GAPHAZ to Chinese scientists and local authorities; the second collapse occurred on 22 September 2016 as predicted. The findings suggest that geological and topographical factors, meteorological conditions, and most likely recent climate changes all played a role. The rapid satellite-based analysis was considered a milestone for early warning systems.",
+      "citations": [
+        "427f8138ce59336a36ac17d17dc8c8a9b4c26043_fixed_0",
+        "427f8138ce59336a36ac17d17dc8c8a9b4c26043_fixed_2",
+        "427f8138ce59336a36ac17d17dc8c8a9b4c26043_fixed_3",
+        "427f8138ce59336a36ac17d17dc8c8a9b4c26043_fixed_4"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 8851,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 12818,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "All claims in the draft—the investigating team (ETH Earth Observation and Remote Sensing Group, VAW, SLF, GAPHAZ), use of satellite images and RAMMS, the fracture-line finding, hazard map, warning via GAPHAZ, second collapse on 22 September 2016, contributing factors, and milestone for early warning—are supported by the evidence chunks.",
+      "signals": {
+        "sufficiency": 0.7124,
+        "chunk_agreement": 0.7823,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.885
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 12818,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 12818,
+      "action": "answer",
+      "answer": "The catastrophic double glacier collapse in Tibet in 2016 was investigated by an international team of researchers from ETH Zurich (the Earth Observation and Remote Sensing Group and the Laboratory of Hydraulics, Hydrology and Glaciology, VAW), the WSL Institute for Snow and Avalanche Research SLF, and the GAPHAZ commission (Glacier and Permafrost Hazards in Mountains). They analyzed numerous satellite images and used the SLF-developed RAMMS simulation software to reconstruct the ice avalanche. Their analysis of the first collapse (17 July) revealed a fracture line on the neighboring 'southern twin' glacier nearly identical to that of the 'northern twin', indicating a second collapse was imminent. They modeled the risk, produced a hazard map, and relayed the warning via GAPHAZ to Chinese scientists and local authorities; the second collapse occurred on 22 September 2016 as predicted. The findings suggest that geological and topographical factors, meteorological conditions, and most likely recent climate changes all played a role. The rapid satellite-based analysis was considered a milestone for early warning systems.",
+      "citations": [
+        "427f8138ce59336a36ac17d17dc8c8a9b4c26043_fixed_0",
+        "427f8138ce59336a36ac17d17dc8c8a9b4c26043_fixed_2",
+        "427f8138ce59336a36ac17d17dc8c8a9b4c26043_fixed_3",
+        "427f8138ce59336a36ac17d17dc8c8a9b4c26043_fixed_4"
+      ],
+      "confidence": 0.885,
+      "conflict_flag": false,
+      "mode_used": "graphrag",
+      "signals": {
+        "sufficiency": 0.7124,
+        "chunk_agreement": 0.7823,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.885
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "The catastrophic double glacier collapse in Tibet in 2016 was investigated by an international team of researchers from ETH Zurich (the Earth Observation and Remote Sensing Group and the Laboratory of Hydraulics, Hydrology and Glaciology, VAW), the WSL Institute for Snow and Avalanche Research SLF, and the GAPHAZ commission (Glacier and Permafrost Hazards in Mountains). They analyzed numerous satellite images and used the SLF-developed RAMMS simulation software to reconstruct the ice avalanche. Their analysis of the first collapse (17 July) revealed a fracture line on the neighboring 'southern twin' glacier nearly identical to that of the 'northern twin', indicating a second collapse was imminent. They modeled the risk, produced a hazard map, and relayed the warning via GAPHAZ to Chinese scientists and local authorities; the second collapse occurred on 22 September 2016 as predicted. The findings suggest that geological and topographical factors, meteorological conditions, and most likely recent climate changes all played a role. The rapid satellite-based analysis was considered a milestone for early warning systems.",
+    "citations": [
+      "427f8138ce59336a36ac17d17dc8c8a9b4c26043_fixed_0",
+      "427f8138ce59336a36ac17d17dc8c8a9b4c26043_fixed_2",
+      "427f8138ce59336a36ac17d17dc8c8a9b4c26043_fixed_3",
+      "427f8138ce59336a36ac17d17dc8c8a9b4c26043_fixed_4"
+    ],
+    "confidence": 0.885,
+    "conflict_flag": false,
+    "mode_used": "graphrag",
+    "signals": {
+      "sufficiency": 0.7124,
+      "chunk_agreement": 0.7823,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.885
+    }
+  }
+}

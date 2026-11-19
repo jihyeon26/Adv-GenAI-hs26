@@ -1,0 +1,202 @@
+{
+  "qid": "19",
+  "query": "for how many years has eth done research on quantum compuzng?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "eth",
+      "quantum computing",
+      "research"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1124,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "eth",
+        "quantum computing",
+        "research"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 1458,
+      "mode": "bm25",
+      "query": "for how many years has eth done research on quantum compuzng?",
+      "n_chunks": 8,
+      "top_ids": [
+        "1330de058828affc7c9bfe922d16a1cd2384fada_fixed_3",
+        "a42f93c7e864bd9c8b75924c53b0abce6fe2fe4d_fixed_1",
+        "e07ec359f3fad9f6f7eade8ff23bb4f7365dd446_fixed_0",
+        "4e25a3936325cf386f1cf628278d829f3f978894_fixed_3",
+        "8a46d4438c5cf6f50d06b031ffc1dfc6da72ce8f_fixed_5"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 1471,
+      "signals": {
+        "sufficiency": 0.646,
+        "chunk_agreement": 0.5747,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 1471,
+      "action": "generate",
+      "reason": "sufficiency 0.65 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 3510,
+      "draft_answer": "The provided chunks do not state the number of years ETH Zurich has been doing research on quantum computing.",
+      "citations": [
+        "e07ec359f3fad9f6f7eade8ff23bb4f7365dd446_fixed_0"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 3510,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 4337,
+      "rewritten_query": "history of quantum computing research at ETH Zurich timeline duration years",
+      "old_mode": "bm25",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 4990,
+      "mode": "voting",
+      "query": "history of quantum computing research at ETH Zurich timeline duration years",
+      "n_chunks": 8,
+      "top_ids": [
+        "be56bd2d0d93808aa887a0f7d02e695716b8327a_fixed_0",
+        "e07ec359f3fad9f6f7eade8ff23bb4f7365dd446_fixed_0",
+        "ede695ab03381bf8b9aa35f708143fc2376aa78d_fixed_5",
+        "578ef2f0de2fa87a88edf9ed7a7c3428b830c0fc_fixed_1",
+        "4f96f542fbf531822b80751202c2a2b5cde91d2b_fixed_3"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 5002,
+      "signals": {
+        "sufficiency": 0.8079,
+        "chunk_agreement": 0.7067,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 5002,
+      "action": "generate",
+      "reason": "sufficiency 0.81 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 10610,
+      "draft_answer": "The evidence provides only limited information about the timeline of quantum computing research at ETH Zurich. Specific points mentioned: ETH Zurich launched a master's programme in Quantum Engineering in 2019, being the first university to do so (similar programmes later appeared in Lausanne and Geneva). The ETH Quantum Center exists with Andreas Wallraff as founding director, encompassing over 700 scientists from 34 research groups across six departments and the Paul Scherrer Institute, though no founding year is given in the chunks. The chunks do not provide a full chronological timeline or specify the total duration in years of quantum computing research at ETH Zurich.",
+      "citations": [
+        "578ef2f0de2fa87a88edf9ed7a7c3428b830c0fc_fixed_1",
+        "e07ec359f3fad9f6f7eade8ff23bb4f7365dd446_fixed_0"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 10610,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 1
+    },
+    {
+      "step": "verify",
+      "t_ms": 14615,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The draft's claims about the 2019 launch of the Quantum Engineering master's programme, ETH being first with similar programmes later in Lausanne and Geneva, and the Quantum Center details (Wallraff as founding director, 700+ scientists, 34 groups, six departments plus PSI) are all directly supported by the evidence chunks. The draft also correctly notes the absence of a full timeline.",
+      "signals": {
+        "sufficiency": 0.8079,
+        "chunk_agreement": 0.7067,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.9232
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 14615,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 1
+    },
+    {
+      "step": "final",
+      "t_ms": 14615,
+      "action": "answer",
+      "answer": "The evidence provides only limited information about the timeline of quantum computing research at ETH Zurich. Specific points mentioned: ETH Zurich launched a master's programme in Quantum Engineering in 2019, being the first university to do so (similar programmes later appeared in Lausanne and Geneva). The ETH Quantum Center exists with Andreas Wallraff as founding director, encompassing over 700 scientists from 34 research groups across six departments and the Paul Scherrer Institute, though no founding year is given in the chunks. The chunks do not provide a full chronological timeline or specify the total duration in years of quantum computing research at ETH Zurich.",
+      "citations": [
+        "578ef2f0de2fa87a88edf9ed7a7c3428b830c0fc_fixed_1",
+        "e07ec359f3fad9f6f7eade8ff23bb4f7365dd446_fixed_0"
+      ],
+      "confidence": 0.9232,
+      "conflict_flag": false,
+      "mode_used": "voting",
+      "signals": {
+        "sufficiency": 0.8079,
+        "chunk_agreement": 0.7067,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.9232
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "The evidence provides only limited information about the timeline of quantum computing research at ETH Zurich. Specific points mentioned: ETH Zurich launched a master's programme in Quantum Engineering in 2019, being the first university to do so (similar programmes later appeared in Lausanne and Geneva). The ETH Quantum Center exists with Andreas Wallraff as founding director, encompassing over 700 scientists from 34 research groups across six departments and the Paul Scherrer Institute, though no founding year is given in the chunks. The chunks do not provide a full chronological timeline or specify the total duration in years of quantum computing research at ETH Zurich.",
+    "citations": [
+      "578ef2f0de2fa87a88edf9ed7a7c3428b830c0fc_fixed_1",
+      "e07ec359f3fad9f6f7eade8ff23bb4f7365dd446_fixed_0"
+    ],
+    "confidence": 0.9232,
+    "conflict_flag": false,
+    "mode_used": "voting",
+    "signals": {
+      "sufficiency": 0.8079,
+      "chunk_agreement": 0.7067,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.9232
+    }
+  }
+}

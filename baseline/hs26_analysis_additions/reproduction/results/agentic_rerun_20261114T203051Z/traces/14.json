@@ -1,0 +1,96 @@
+{
+  "qid": "14",
+  "query": "who is working on methods for targeted cancer treatment, and what do they use?",
+  "profile": {
+    "lang": "en",
+    "query_type": "multihop",
+    "ambiguity_flag": true,
+    "ambiguity_reason": "Query is open-ended about which researchers/groups are included and what counts as 'targeted cancer treatment methods'; unbounded set of potential answers without specificity criteria.",
+    "entities": [
+      "cancer treatment",
+      "targeted therapy",
+      "methods"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1542,
+      "lang": "en",
+      "query_type": "multihop",
+      "ambiguity_flag": true,
+      "ambiguity_reason": "Query is open-ended about which researchers/groups are included and what counts as 'targeted cancer treatment methods'; unbounded set of potential answers without specificity criteria.",
+      "entities": [
+        "cancer treatment",
+        "targeted therapy",
+        "methods"
+      ],
+      "initial_mode": "graphrag"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 1773,
+      "mode": "graphrag",
+      "query": "who is working on methods for targeted cancer treatment, and what do they use?",
+      "n_chunks": 8,
+      "top_ids": [
+        "12250dfe21b0dbd30759f2ece18bb80e9efb907f_fixed_0",
+        "58640c9ccace006dacda525947af0c2370e0ece3_fixed_0",
+        "8a36b2887f6be70b7683b1eea19d0359e5bc9f26_fixed_0",
+        "5796489606737f9f3cbce45fefe2028fae5ae374_fixed_1",
+        "5a0b64cc8309cfa07148f70c313d56c2979d35dc_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 1785,
+      "signals": {
+        "sufficiency": 0.4877,
+        "chunk_agreement": 0.6832,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 1,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 1785,
+      "action": "clarify",
+      "reason": "ambiguity flag set (Query is open-ended about which researchers/groups are included and what counts as 'targeted cancer treatment methods'; unbounded set of potential answers without specificity criteria.); evidence not strong (sufficiency 0.49 < 0.65) → clarify instead of answering",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 2717,
+      "action": "clarify",
+      "answer": null,
+      "clarifying_question": "What field or department at ETH Zurich are you interested in? (For example: biomedical engineering, chemistry, biology, or a specific institute?)",
+      "confidence": 0.0,
+      "mode_used": "graphrag",
+      "signals": {
+        "sufficiency": 0.4877,
+        "chunk_agreement": 0.6832,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 1,
+        "confidence": 0.0
+      }
+    }
+  ],
+  "final": {
+    "action": "clarify",
+    "answer": null,
+    "clarifying_question": "What field or department at ETH Zurich are you interested in? (For example: biomedical engineering, chemistry, biology, or a specific institute?)",
+    "confidence": 0.0,
+    "mode_used": "graphrag",
+    "signals": {
+      "sufficiency": 0.4877,
+      "chunk_agreement": 0.6832,
+      "grounding": 0.0,
+      "contradiction": 0.0,
+      "ambiguity": 1,
+      "confidence": 0.0
+    }
+  }
+}

@@ -6,6 +6,7 @@ trustworthy agentic RAG system, starting from the FS26 reference system.
 | Path | Content |
 |---|---|
 | `baseline/` | Reference system as provided (code, notebooks, results) |
+| `baseline/hs26_analysis_additions/` | HS26 analysis code and results ([README](baseline/hs26_analysis_additions/README.md)) |
 
 ## Setup
 

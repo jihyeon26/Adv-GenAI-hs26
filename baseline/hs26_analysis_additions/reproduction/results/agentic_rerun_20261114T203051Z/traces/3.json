@@ -1,0 +1,149 @@
+{
+  "qid": "3",
+  "query": "who at eth received erc grants?",
+  "profile": {
+    "lang": "en",
+    "query_type": "list",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "eth",
+      "erc grants"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1108,
+      "lang": "en",
+      "query_type": "list",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "eth",
+        "erc grants"
+      ],
+      "initial_mode": "voting"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 2246,
+      "mode": "voting",
+      "query": "who at eth received erc grants?",
+      "n_chunks": 8,
+      "top_ids": [
+        "79a60fae262aedeb274d9f7b7ff3667fb7408123_fixed_1",
+        "ed0534de840e4c5ae5d00dd32841df0f3aea131f_fixed_0",
+        "e60a80e1e9d52567c185028e26c1f6f41f99a7ae_fixed_0",
+        "e9d5daa8b1b8dd46b2e1d67aeff5f19d732bfcac_fixed_0",
+        "327dfd590409db9eb6c600a5e3b71792d37d8075_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 2257,
+      "signals": {
+        "sufficiency": 0.6489,
+        "chunk_agreement": 0.7123,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 2257,
+      "action": "generate",
+      "reason": "sufficiency 0.65 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 8455,
+      "draft_answer": "Based on the chunks, the following ETH researchers are mentioned as recipients of ERC grants: Professor Niklas Beisert (Institute for Theoretical Physics), who works on quantum field theories, and Professor Sonia Seneviratne (Institute for Atmospheric and Climate Science), whose ERC project investigates soil moisture and vegetation in relation to heat waves and droughts. The chunks also refer more generally to ERC Advanced Grants going to ETH researchers in fields such as physics, material sciences, earth sciences, and biosystems, and mention two additional ETH recipients (including one working on European integration/'bordering theory'), but do not name all of them.",
+      "citations": [
+        "79a60fae262aedeb274d9f7b7ff3667fb7408123_fixed_1",
+        "ed0534de840e4c5ae5d00dd32841df0f3aea131f_fixed_0",
+        "e9d5daa8b1b8dd46b2e1d67aeff5f19d732bfcac_fixed_0",
+        "327dfd590409db9eb6c600a5e3b71792d37d8075_fixed_0"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 8455,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 12299,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The draft's named recipients (Beisert and Seneviratne) are directly supported by chunk e9d5daa8, and the general references to ERC Advanced Grants in physics, material sciences, earth sciences, and biosystems, as well as the 'bordering theory'/European integration project, are supported by the other chunks.",
+      "signals": {
+        "sufficiency": 0.6489,
+        "chunk_agreement": 0.7123,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8596
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 12299,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 12299,
+      "action": "answer",
+      "answer": "Based on the chunks, the following ETH researchers are mentioned as recipients of ERC grants: Professor Niklas Beisert (Institute for Theoretical Physics), who works on quantum field theories, and Professor Sonia Seneviratne (Institute for Atmospheric and Climate Science), whose ERC project investigates soil moisture and vegetation in relation to heat waves and droughts. The chunks also refer more generally to ERC Advanced Grants going to ETH researchers in fields such as physics, material sciences, earth sciences, and biosystems, and mention two additional ETH recipients (including one working on European integration/'bordering theory'), but do not name all of them.",
+      "citations": [
+        "79a60fae262aedeb274d9f7b7ff3667fb7408123_fixed_1",
+        "ed0534de840e4c5ae5d00dd32841df0f3aea131f_fixed_0",
+        "e9d5daa8b1b8dd46b2e1d67aeff5f19d732bfcac_fixed_0",
+        "327dfd590409db9eb6c600a5e3b71792d37d8075_fixed_0"
+      ],
+      "confidence": 0.8596,
+      "conflict_flag": false,
+      "mode_used": "voting",
+      "signals": {
+        "sufficiency": 0.6489,
+        "chunk_agreement": 0.7123,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8596
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "Based on the chunks, the following ETH researchers are mentioned as recipients of ERC grants: Professor Niklas Beisert (Institute for Theoretical Physics), who works on quantum field theories, and Professor Sonia Seneviratne (Institute for Atmospheric and Climate Science), whose ERC project investigates soil moisture and vegetation in relation to heat waves and droughts. The chunks also refer more generally to ERC Advanced Grants going to ETH researchers in fields such as physics, material sciences, earth sciences, and biosystems, and mention two additional ETH recipients (including one working on European integration/'bordering theory'), but do not name all of them.",
+    "citations": [
+      "79a60fae262aedeb274d9f7b7ff3667fb7408123_fixed_1",
+      "ed0534de840e4c5ae5d00dd32841df0f3aea131f_fixed_0",
+      "e9d5daa8b1b8dd46b2e1d67aeff5f19d732bfcac_fixed_0",
+      "327dfd590409db9eb6c600a5e3b71792d37d8075_fixed_0"
+    ],
+    "confidence": 0.8596,
+    "conflict_flag": false,
+    "mode_used": "voting",
+    "signals": {
+      "sufficiency": 0.6489,
+      "chunk_agreement": 0.7123,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.8596
+    }
+  }
+}

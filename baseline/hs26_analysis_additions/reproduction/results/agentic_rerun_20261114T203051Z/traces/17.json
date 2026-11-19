@@ -1,0 +1,218 @@
+{
+  "qid": "17",
+  "query": "how do birds learn new songs?",
+  "profile": {
+    "lang": "en",
+    "query_type": "definition",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "birds",
+      "song learning"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1015,
+      "lang": "en",
+      "query_type": "definition",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "birds",
+        "song learning"
+      ],
+      "initial_mode": "dense"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 1039,
+      "mode": "dense",
+      "query": "how do birds learn new songs?",
+      "n_chunks": 8,
+      "top_ids": [
+        "afef12ad3f6321c43b65d045e2b1273cd1303ed9_fixed_1",
+        "afc38527715aff1eaca43b90f960ade1e6e97af7_fixed_3",
+        "be0be6dd86e21c2651c802ddcef675fa2e6fd016_fixed_1",
+        "4994285b5962eed7b155e2d826a19e07f7c7d574_fixed_2",
+        "eb58dd38003c08e04a1173d25652c9153832e0f7_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 1050,
+      "signals": {
+        "sufficiency": 0.4471,
+        "chunk_agreement": 0.6166,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 1050,
+      "action": "generate",
+      "reason": "sufficiency 0.45 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 2808,
+      "draft_answer": "The provided chunks do not contain information about how birds learn new songs.",
+      "citations": [],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 2808,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 3576,
+      "rewritten_query": "bird song learning acquisition vocalization development innate genetic environmental factors",
+      "old_mode": "dense",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 4071,
+      "mode": "voting",
+      "query": "bird song learning acquisition vocalization development innate genetic environmental factors",
+      "n_chunks": 8,
+      "top_ids": [
+        "afef12ad3f6321c43b65d045e2b1273cd1303ed9_fixed_1",
+        "1afe6e1de8c417b8ea5406f8d9b529ebf22966ef_fixed_0",
+        "4994285b5962eed7b155e2d826a19e07f7c7d574_fixed_2",
+        "4994285b5962eed7b155e2d826a19e07f7c7d574_fixed_1",
+        "1afe6e1de8c417b8ea5406f8d9b529ebf22966ef_fixed_2"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 4081,
+      "signals": {
+        "sufficiency": 0.4329,
+        "chunk_agreement": 0.5953,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 4081,
+      "action": "generate",
+      "reason": "sufficiency 0.43 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 6997,
+      "draft_answer": "The provided chunks do not contain information about bird song learning, vocalization development, or the innate/genetic/environmental factors involved. The chunks cover unrelated topics: AI listening to machine sounds, bird flu outbreaks, and embryonic development in roe deer.",
+      "citations": [],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 6997,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 1
+    },
+    {
+      "step": "recover",
+      "t_ms": 7963,
+      "rewritten_query": "avian song learning acquisition vocal behavior birds how do birds learn singing",
+      "old_mode": "voting",
+      "new_mode": "graphrag",
+      "retries_left": 0
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 8050,
+      "mode": "graphrag",
+      "query": "avian song learning acquisition vocal behavior birds how do birds learn singing",
+      "n_chunks": 8,
+      "top_ids": [
+        "75db583ba630008c9bfcf375129f92758f8702f1_fixed_1",
+        "75db583ba630008c9bfcf375129f92758f8702f1_fixed_0",
+        "1afe6e1de8c417b8ea5406f8d9b529ebf22966ef_fixed_2",
+        "3446a6c448603906cb0abcdef14329d7c12d1f3a_fixed_3",
+        "1afe6e1de8c417b8ea5406f8d9b529ebf22966ef_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 8061,
+      "signals": {
+        "sufficiency": 0.6005,
+        "chunk_agreement": 0.6388,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 8061,
+      "action": "generate",
+      "reason": "sufficiency 0.60 ≥ 0.40 → generate",
+      "retries_left": 0
+    },
+    {
+      "step": "generate",
+      "t_ms": 11138,
+      "draft_answer": "The provided chunks do not contain information about how birds learn to sing or about avian song learning acquisition. The chunks cover automated animal behaviour analysis (mice and primates), bird flu outbreaks, and a piece on time perception—none address vocal learning in birds.",
+      "citations": [],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 11138,
+      "action": "abstain",
+      "reason": "generator found no supporting evidence → abstain",
+      "retries_left": 0
+    },
+    {
+      "step": "final",
+      "t_ms": 11138,
+      "action": "abstain",
+      "answer": null,
+      "abstain_reason": "generator found no supporting evidence → abstain",
+      "confidence": 0.0,
+      "mode_used": "graphrag",
+      "signals": {
+        "sufficiency": 0.6005,
+        "chunk_agreement": 0.6388,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    }
+  ],
+  "final": {
+    "action": "abstain",
+    "answer": null,
+    "abstain_reason": "generator found no supporting evidence → abstain",
+    "confidence": 0.0,
+    "mode_used": "graphrag",
+    "signals": {
+      "sufficiency": 0.6005,
+      "chunk_agreement": 0.6388,
+      "grounding": 0.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.0
+    }
+  }
+}

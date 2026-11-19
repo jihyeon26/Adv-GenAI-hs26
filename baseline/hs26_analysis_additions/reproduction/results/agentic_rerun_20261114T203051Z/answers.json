@@ -1,0 +1,227 @@
+{
+  "1": {
+    "question": "who was president of eth in 2003?",
+    "action": "abstain",
+    "answer": null,
+    "clarifying_question": null,
+    "confidence": 0.0,
+    "mode_used": "graphrag",
+    "latency_s": 63.03
+  },
+  "2": {
+    "question": "who were the rectors of eth between 2017 and 2022?",
+    "action": "answer",
+    "answer": "Based on the chunks: Sarah Springman was Rector of ETH Zurich until the end of January 2022, and Günther Dissertori was nominated as the new Rector (to be appointed by the ETH Board after Joël Mesot put his name forward). The chunks do not specify who was Rector in 2017 or confirm the exact start dates of their terms covering the full 2017–2022 period.",
+    "clarifying_question": null,
+    "confidence": 0.8937,
+    "mode_used": "voting",
+    "latency_s": 8.26
+  },
+  "3": {
+    "question": "who at eth received erc grants?",
+    "action": "answer",
+    "answer": "Based on the chunks, the following ETH researchers are mentioned as recipients of ERC grants: Professor Niklas Beisert (Institute for Theoretical Physics), who works on quantum field theories, and Professor Sonia Seneviratne (Institute for Atmospheric and Climate Science), whose ERC project investigates soil moisture and vegetation in relation to heat waves and droughts. The chunks also refer more generally to ERC Advanced Grants going to ETH researchers in fields such as physics, material sciences, earth sciences, and biosystems, and mention two additional ETH recipients (including one working on European integration/'bordering theory'), but do not name all of them.",
+    "clarifying_question": null,
+    "confidence": 0.8596,
+    "mode_used": "voting",
+    "latency_s": 12.3
+  },
+  "4": {
+    "question": "when did the insight get to mars?",
+    "action": "answer",
+    "answer": "The InSight stationary lander safely landed on the Martian surface in November 2018.",
+    "clarifying_question": null,
+    "confidence": 0.939,
+    "mode_used": "voting",
+    "latency_s": 9.37
+  },
+  "5": {
+    "question": "what did prof. schubert say about flying?",
+    "action": "clarify",
+    "answer": null,
+    "clarifying_question": "What is Prof. Schubert's first name or field of study? (This will help me find the correct professor at ETH Zurich and locate relevant statements about flying.)",
+    "confidence": 0.0,
+    "mode_used": "bm25",
+    "latency_s": 2.68
+  },
+  "6": {
+    "question": "what is e-sling?",
+    "action": "abstain",
+    "answer": null,
+    "clarifying_question": null,
+    "confidence": 0.0,
+    "mode_used": "graphrag",
+    "latency_s": 7.8
+  },
+  "7": {
+    "question": "who are famous eth alumni?",
+    "action": "answer",
+    "answer": "Based on the chunks: Albert Einstein is mentioned as a famous ETH alumnus (he was a student and professor at ETH Zurich and received the Nobel Prize in Physics). Jeannine Pilloud is another notable alumna — she graduated from ETH Zurich in architecture, became head of passenger transport at SBB, and was elected president of the ETH Alumni Association in 2023. Athlete alumnae Julie Derron (triathlon) and Annina Fahr (athletics) are mentioned as having competed on the Swiss Olympic team in 2024. The chunks do not provide a broader list of famous ETH alumni beyond these names.",
+    "clarifying_question": null,
+    "confidence": 0.9216,
+    "mode_used": "voting",
+    "latency_s": 10.73
+  },
+  "8": {
+    "question": "who at eth currently works on research regarding climate change?",
+    "action": "answer",
+    "answer": "Based on the chunks, the following ETH Zurich researchers work on climate change–related topics: Anthony Patt, Professor of Human Environment Systems at the Institute for Environmental Decisions (D-USYS), whose research addresses climate change policy, adaptation to climate change, and energy systems; Reto Knutti, climate physicist and sustainability delegate for ETH Zurich; and Moritz Drupp, Associate Professor of Sustainability Economics (D-MTEC), who works on sustainable management of natural resources and ecosystems. The chunks do not provide a comprehensive list of all ETH researchers currently working on climate change.",
+    "clarifying_question": null,
+    "confidence": 0.9048,
+    "mode_used": "voting",
+    "latency_s": 11.11
+  },
+  "9": {
+    "question": "how do alpine plants respond to climate change?",
+    "action": "answer",
+    "answer": "According to the chunks, alpine plants respond to climate change in several ways. As the climate warms, lowland plants migrate upward into alpine and subalpine zones. These lowland species tend to be bigger and grow faster, giving them a competitive edge and threatening to displace smaller alpine species by literally overshadowing them. This could lead to changes in the species composition of alpine and subalpine plant communities. In a transplant experiment where alpine plants from 2,000 m were moved down to 1,400 m (simulating future climate), some species like Alchemilla (lady's mantle) coped well with the warmer climate, while other alpine plants lost the competition for resources against species better adapted to warm temperatures. However, the upward conquest by lowland plants is slower than expected, partly due to resistance from existing vegetation and the plants' poor dispersal abilities — some rely on wind, others on animals (e.g., cows carrying germinable seeds in their gut) to spread their seeds. The evidence does not detail physiological responses (e.g., phenology, genetic adaptation) beyond these competitive and migration dynamics.",
+    "clarifying_question": null,
+    "confidence": 0.9545,
+    "mode_used": "dense",
+    "latency_s": 11.21
+  },
+  "10": {
+    "question": "how would you make ferzlizer without carbon emissions?",
+    "action": "clarify",
+    "answer": null,
+    "clarifying_question": "Are you asking about a specific type of fertilizer (e.g., nitrogen-based, phosphate-based), or do you want general methods for low-carbon fertilizer production?",
+    "confidence": 0.0,
+    "mode_used": "confidence",
+    "latency_s": 20.17
+  },
+  "11": {
+    "question": "what research is eth famous for?",
+    "action": "answer",
+    "answer": "Based on the chunks, ETH Zurich is noted for research in several areas: planetary science (participating in the InSight mission measuring the anatomy of Mars using seismic data), glaciology (calculating glacier volumes in High Mountain Asia), climate/ocean science (measuring the oceanic sink for man-made CO2), biomedical research (personalised treatment methods for pancreatic cancer with the Roche Institute of Human Biology), and the Graphene EU flagship project. ETH is also historically associated with famous alumnus Albert Einstein. The chunks do not provide a comprehensive overview of all research areas ETH is famous for.",
+    "clarifying_question": null,
+    "confidence": 0.919,
+    "mode_used": "confidence",
+    "latency_s": 12.05
+  },
+  "12": {
+    "question": "how much of eth’s electricity consumpzon is due to compuzng? how did that develop over the years?",
+    "action": "answer",
+    "answer": "The provided chunks do not give specific figures or a historical timeline of electricity consumption by ETH Zurich's computing infrastructure or data centers. However, some partial information is available: ETH Zurich is building a new Hönggerberg computing centre (HRZ) to meet 'steadily rising demand' for computing capacity, consolidating several existing computing centres on the Hönggerberg campus. Additionally, in response to potential energy shortages, ETH established a technical expert group under the Vice President for Infrastructure to draft measures, focusing on risks to teaching and research facilities. ETH has also set electricity savings targets and has pre-purchased significant portions of its electricity for 2024 (67%) and 2025 (39%), expecting costs to stabilize at 2023 levels. The chunks do not provide historical consumption data or quantitative trends over time specifically for computing/data center energy usage.",
+    "clarifying_question": null,
+    "confidence": 0.8795,
+    "mode_used": "confidence",
+    "latency_s": 24.43
+  },
+  "13": {
+    "question": "what are pseudocereals and who does research on them?",
+    "action": "answer",
+    "answer": "ETH Zurich researchers have highlighted pseudocereals — buckwheat, quinoa and amaranth — as a way to diversify diets beyond the dominant crops of wheat, rice and potatoes. According to ETH news articles, these three are the most important pseudocereals, and all can be grown in Switzerland: quinoa and amaranth originate from South America, while buckwheat comes from Asia and was historically widespread in Europe until 20th-century cereal breeding pushed it aside. Although buckwheat's seed yield is about half that of major cereals, it has nutritional potential to supplement staple calorie crops. Pseudocereals are presented as plants that can be cultivated like cereals and produce storable grains with similar product properties, but are not related to cereals and therefore are affected by a different spectrum of pests — offering agronomic diversification benefits. The provided chunks do not detail specific ETH Zurich breeding programs or laboratory research projects on these crops.",
+    "clarifying_question": null,
+    "confidence": 0.887,
+    "mode_used": "voting",
+    "latency_s": 17.98
+  },
+  "14": {
+    "question": "who is working on methods for targeted cancer treatment, and what do they use?",
+    "action": "clarify",
+    "answer": null,
+    "clarifying_question": "What field or department at ETH Zurich are you interested in? (For example: biomedical engineering, chemistry, biology, or a specific institute?)",
+    "confidence": 0.0,
+    "mode_used": "graphrag",
+    "latency_s": 2.72
+  },
+  "15": {
+    "question": "how is eth research inveszgazng methods to avoid diarrhea?",
+    "action": "answer",
+    "answer": "ETH research is investigating several methods to prevent diarrhoea: (1) Working with Michael Zimmermann's human nutrition group, Christophe Lacroix's team is looking for safer forms of iron supplementation for women and children in Africa, since iron supplements can increase diarrhoea risk in areas with diarrhoeal pathogens, and exploring probiotic bacterial strains to boost intestinal health during iron treatment. (2) Researching a bacterial strain with potential to prevent or alleviate Clostridium difficile infections, a diarrhoeal pathogen especially dangerous for the elderly. (3) Developing a method to prevent Salmonella infections in animals by feeding them special bacteria instead of antibiotics. (4) Using oral vaccines made from killed Salmonella and E. coli bacteria in livestock, which triggers IgA-driven clumping of pathogens — this prevents the bacteria from exchanging plasmids (including antibiotic resistance genes) and reduces disease incidence.",
+    "clarifying_question": null,
+    "confidence": 0.7944,
+    "mode_used": "voting",
+    "latency_s": 13.05
+  },
+  "16": {
+    "question": "what is eth plus?",
+    "action": "answer",
+    "answer": "ETH+ is an ETH Zurich initiative launched by the Executive Board as an ETH-wide tender, based on the conviction that the ETH community itself best knows where the greatest potential lies. It encourages bottom-up collaboration across subject boundaries: by May 2018, 68 idea sketches had been submitted, involving all 16 academic departments, administrative units, the student association (VSETH), and the scientific staff association (AVETH). Funding comes from ETH reserves, contributions from the involved professorships and departments, the Executive Board, and third-party resources. Nine initiatives are being implemented (e.g., an ETH Centre for the Fundamentals of Data Science led by Peter Bühlmann), and a second call for idea sketches was planned for October. The chunks do not give a formal one-line definition beyond this.",
+    "clarifying_question": null,
+    "confidence": 0.922,
+    "mode_used": "dense",
+    "latency_s": 9.91
+  },
+  "17": {
+    "question": "how do birds learn new songs?",
+    "action": "abstain",
+    "answer": null,
+    "clarifying_question": null,
+    "confidence": 0.0,
+    "mode_used": "graphrag",
+    "latency_s": 11.14
+  },
+  "18": {
+    "question": "what conneczons does eth have to hong kong?",
+    "action": "abstain",
+    "answer": null,
+    "clarifying_question": null,
+    "confidence": 0.0,
+    "mode_used": "confidence",
+    "latency_s": 16.66
+  },
+  "19": {
+    "question": "for how many years has eth done research on quantum compuzng?",
+    "action": "answer",
+    "answer": "The evidence provides only limited information about the timeline of quantum computing research at ETH Zurich. Specific points mentioned: ETH Zurich launched a master's programme in Quantum Engineering in 2019, being the first university to do so (similar programmes later appeared in Lausanne and Geneva). The ETH Quantum Center exists with Andreas Wallraff as founding director, encompassing over 700 scientists from 34 research groups across six departments and the Paul Scherrer Institute, though no founding year is given in the chunks. The chunks do not provide a full chronological timeline or specify the total duration in years of quantum computing research at ETH Zurich.",
+    "clarifying_question": null,
+    "confidence": 0.9232,
+    "mode_used": "voting",
+    "latency_s": 14.62
+  },
+  "20": {
+    "question": "what are the current projections for the student numbers at eth?",
+    "action": "answer",
+    "answer": "The provided chunks do not contain specific numerical forecasts or projections of future student enrollment at ETH Zurich. However, some relevant context is available: ETH Zurich reached a record high of 19,815 students in 2016, with ongoing growth noted. Rising student numbers were cited as a financial challenge in 2023, and ETH is considering measures to restrict student numbers, such as imposing limits on student places, as a response to financial pressures and a proposed 1.2% annual budget growth rate under the ERI dispatch. No explicit forecast figures for future enrollment are given in the chunks.",
+    "clarifying_question": null,
+    "confidence": 0.9018,
+    "mode_used": "voting",
+    "latency_s": 14.92
+  },
+  "21": {
+    "question": "why should i study at eth?",
+    "action": "answer",
+    "answer": "Based on the chunks, reasons to study at ETH include: ETH graduates are highly in-demand, challenging the stereotype that they need extensive settling-in before becoming specialists; ETH provides a solid theoretical foundation, being unique in Switzerland in this regard; it covers a broad range of subjects, with popular programmes in mechanical engineering, computer science, architecture, physics, mathematics, health sciences and technology, and environmental sciences; it has an international network; it offers advice centres for virtually any situation during your studies, supporting personal development; and it also offers vocational training in 15 different trades alongside degree programmes. The chunks do not give a comprehensive marketing-style list of reasons, so other aspects (e.g., research opportunities, rankings, campus life) are not covered here.",
+    "clarifying_question": null,
+    "confidence": 0.9313,
+    "mode_used": "confidence",
+    "latency_s": 10.31
+  },
+  "22": {
+    "question": "who inveszgated the catastrophic events in tibet in 2016, and what was found?",
+    "action": "answer",
+    "answer": "The catastrophic double glacier collapse in Tibet in 2016 was investigated by an international team of researchers from ETH Zurich (the Earth Observation and Remote Sensing Group and the Laboratory of Hydraulics, Hydrology and Glaciology, VAW), the WSL Institute for Snow and Avalanche Research SLF, and the GAPHAZ commission (Glacier and Permafrost Hazards in Mountains). They analyzed numerous satellite images and used the SLF-developed RAMMS simulation software to reconstruct the ice avalanche. Their analysis of the first collapse (17 July) revealed a fracture line on the neighboring 'southern twin' glacier nearly identical to that of the 'northern twin', indicating a second collapse was imminent. They modeled the risk, produced a hazard map, and relayed the warning via GAPHAZ to Chinese scientists and local authorities; the second collapse occurred on 22 September 2016 as predicted. The findings suggest that geological and topographical factors, meteorological conditions, and most likely recent climate changes all played a role. The rapid satellite-based analysis was considered a milestone for early warning systems.",
+    "clarifying_question": null,
+    "confidence": 0.885,
+    "mode_used": "graphrag",
+    "latency_s": 12.82
+  },
+  "23": {
+    "question": "why should eth receive any additional funding?",
+    "action": "answer",
+    "answer": "The chunks do not directly argue why ETH Zurich should receive additional funding. However, they provide related justifications: ETH Zurich holds leading positions in research fields such as physics, material sciences, earth sciences, and biosystems, and its strategy breaks new ground in medical research [ed0534de840e4c5ae5d00dd32841df0f3aea131f_fixed_0]. Staying in the top league of science requires financial means, and ETH has demonstrated strong competitive performance — receiving five ERC Advanced Grants, nine ERC Starting Grants, and four ERC Consolidator Grants (about CHF 43 million), leading or co-leading five of ten NCCR projects, and raising 40% of all competitive funding won by Swiss researchers, with Switzerland overall recovering 150% of its EU contribution [455c5e6fa03aaf70b745bcec98f92048a0fdd3d1_fixed_0]. ETH must remain sufficiently attractive to stay ahead of European competition and continue appointing outstanding professors [ed0534de840e4c5ae5d00dd32841df0f3aea131f_fixed_0]. ETH also promotes interdisciplinary innovation through ETH+ grants of up to CHF 3 million [8cfe466a5fd2a16093c7710e8bfa3c5fa7fa2bab_fixed_2], and six ETH professors received SNSF Advanced Grants, reflecting established research excellence [3142def7abef8a9d8d2176c45056d8fc980361c1_fixed_0]. The evidence does not explicitly frame these as an argument for additional funding beyond noting that financial means are essential to remain competitive.",
+    "clarifying_question": null,
+    "confidence": 0.9054,
+    "mode_used": "voting",
+    "latency_s": 22.09
+  },
+  "24": {
+    "question": "anybody at eth doing anything for people with disabilizes?",
+    "action": "answer",
+    "answer": "Yes. ETH Zurich runs a \"Barrier-Free ETH\" programme with 14 subprojects across construction/building usage, organisation and culture, and technology/communication/teaching, aimed at improving access to buildings and services for people with disabilities or special needs (students, staff, researchers, visitors). Concrete measures include: expanded accessible public tours (with icons indicating wheelchair accessibility, suitability for visually impaired visitors, and availability of sign-language interpreters), a special \"Joining with Wood\" tour designed for people with visual impairments, regular documented inspection rounds since October 2021 to remove movable obstacles (blocked ramps, corridors, locked fire doors), and the development of a holistic diversity strategy from 2022 managed by ETH Diversity. Leadership (the Vice President of HR and Resources) frames this as a social duty, while noting challenges with historical/heritage-protected buildings.",
+    "clarifying_question": null,
+    "confidence": 0.9072,
+    "mode_used": "voting",
+    "latency_s": 11.52
+  },
+  "25": {
+    "question": "does eth organize any competitions?",
+    "action": "answer",
+    "answer": "Yes, ETH organizes competitions. For example, ETH runs a betting challenge on its Point platform tied to the European Football Championship, open to all members of the ETH community (as individuals or teams), with prizes such as restaurant gift certificates.",
+    "clarifying_question": null,
+    "confidence": 0.8571,
+    "mode_used": "voting",
+    "latency_s": 6.65
+  }
+}

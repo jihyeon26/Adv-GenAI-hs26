@@ -1,0 +1,260 @@
+{
+  "qid": "12",
+  "query": "how much of eth’s electricity consumpzon is due to compuzng? how did that develop over the years?",
+  "profile": {
+    "lang": "en",
+    "query_type": "multihop",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "eth",
+      "electricity consumption",
+      "computing"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 998,
+      "lang": "en",
+      "query_type": "multihop",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "eth",
+        "electricity consumption",
+        "computing"
+      ],
+      "initial_mode": "graphrag"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 1231,
+      "mode": "graphrag",
+      "query": "how much of eth’s electricity consumpzon is due to compuzng? how did that develop over the years?",
+      "n_chunks": 8,
+      "top_ids": [
+        "e0208a4e236e44a275bb2b1cc1a5a46334725725_fixed_3",
+        "7680bb1ba2bec947b8e8321ab4383831374e6df2_fixed_3",
+        "ef3609691af27edc223715419b5b4dd763a843ed_fixed_3",
+        "241c910e9692645fcbfc295610ef9e92b88a4b99_fixed_0",
+        "241c910e9692645fcbfc295610ef9e92b88a4b99_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 1243,
+      "signals": {
+        "sufficiency": 0.6222,
+        "chunk_agreement": 0.7885,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 1243,
+      "action": "generate",
+      "reason": "sufficiency 0.62 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 3084,
+      "draft_answer": "The provided chunks do not contain information about what share of ETH's electricity consumption is due to computing or how that has developed over the years.",
+      "citations": [],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 3084,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 3989,
+      "rewritten_query": "energy consumption computing infrastructure ETH Zurich historical trends electricity usage data centers servers development years",
+      "old_mode": "graphrag",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 5428,
+      "mode": "voting",
+      "query": "energy consumption computing infrastructure ETH Zurich historical trends electricity usage data centers servers development years",
+      "n_chunks": 8,
+      "top_ids": [
+        "849593c4a13a310f269cebdfd86ffb291ab1efef_fixed_1",
+        "241c910e9692645fcbfc295610ef9e92b88a4b99_fixed_0",
+        "fff61bd0ed1f7de5df824e5939fa4f0c286c1ecf_fixed_2",
+        "7666fb3bac7365cb76fc3bc40f35019a3c2f2a2e_fixed_2",
+        "0972816db0a25725424c7708ecaa5a23df24971b_fixed_4"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 5440,
+      "signals": {
+        "sufficiency": 0.5339,
+        "chunk_agreement": 0.595,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 5440,
+      "action": "generate",
+      "reason": "sufficiency 0.53 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 9851,
+      "draft_answer": "The provided chunks do not contain historical trends or data on electricity usage, data centers, or server energy consumption at ETH Zurich. The only somewhat related chunk mentions that in early summer (2022), ETH Zurich's Vice President for Infrastructure Ulrich Weidmann convened technical experts to draft measures in case of an energy shortage, focusing on risks to operations at technical facilities and equipment for teaching and research, with Dario D'Ercole heading Building Technology and Energy. No figures, historical trends, or specifics about computing infrastructure/data centres are given.",
+      "citations": [
+        "241c910e9692645fcbfc295610ef9e92b88a4b99_fixed_0"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 9851,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 1
+    },
+    {
+      "step": "recover",
+      "t_ms": 10744,
+      "rewritten_query": "electricity consumption computing infrastructure ETH Zurich data center energy usage trends historical development over time",
+      "old_mode": "voting",
+      "new_mode": "confidence",
+      "retries_left": 0
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 11423,
+      "mode": "confidence",
+      "query": "electricity consumption computing infrastructure ETH Zurich data center energy usage trends historical development over time",
+      "n_chunks": 8,
+      "top_ids": [
+        "2e90226c334b9623aa8052462bdf0c2c9b1eb9d2_fixed_0",
+        "241c910e9692645fcbfc295610ef9e92b88a4b99_fixed_0",
+        "849593c4a13a310f269cebdfd86ffb291ab1efef_fixed_1",
+        "2803c3bf47001db7c3f9af3aabc26ca6d619843e_fixed_1",
+        "3d506aac78b2447a36f5778b37216af92a3a5047_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 11436,
+      "signals": {
+        "sufficiency": 0.6987,
+        "chunk_agreement": 0.708,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 11436,
+      "action": "generate",
+      "reason": "sufficiency 0.70 ≥ 0.40 → generate",
+      "retries_left": 0
+    },
+    {
+      "step": "generate",
+      "t_ms": 20589,
+      "draft_answer": "The provided chunks do not give specific figures or a historical timeline of electricity consumption by ETH Zurich's computing infrastructure or data centers. However, some partial information is available: ETH Zurich is building a new Hönggerberg computing centre (HRZ) to meet 'steadily rising demand' for computing capacity, consolidating several existing computing centres on the Hönggerberg campus. Additionally, in response to potential energy shortages, ETH established a technical expert group under the Vice President for Infrastructure to draft measures, focusing on risks to teaching and research facilities. ETH has also set electricity savings targets and has pre-purchased significant portions of its electricity for 2024 (67%) and 2025 (39%), expecting costs to stabilize at 2023 levels. The chunks do not provide historical consumption data or quantitative trends over time specifically for computing/data center energy usage.",
+      "citations": [
+        "2e90226c334b9623aa8052462bdf0c2c9b1eb9d2_fixed_0",
+        "241c910e9692645fcbfc295610ef9e92b88a4b99_fixed_0",
+        "3d506aac78b2447a36f5778b37216af92a3a5047_fixed_1"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 20589,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 0
+    },
+    {
+      "step": "verify",
+      "t_ms": 24428,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The draft's claims are all supported by the evidence chunks: the new HRZ building and rising demand, the expert group under the VP for Infrastructure, electricity pre-purchases for 2024/2025, and cost stabilization expectations. The draft also correctly notes the absence of historical quantitative data.",
+      "signals": {
+        "sufficiency": 0.6987,
+        "chunk_agreement": 0.708,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8795
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 24428,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 0
+    },
+    {
+      "step": "final",
+      "t_ms": 24428,
+      "action": "answer",
+      "answer": "The provided chunks do not give specific figures or a historical timeline of electricity consumption by ETH Zurich's computing infrastructure or data centers. However, some partial information is available: ETH Zurich is building a new Hönggerberg computing centre (HRZ) to meet 'steadily rising demand' for computing capacity, consolidating several existing computing centres on the Hönggerberg campus. Additionally, in response to potential energy shortages, ETH established a technical expert group under the Vice President for Infrastructure to draft measures, focusing on risks to teaching and research facilities. ETH has also set electricity savings targets and has pre-purchased significant portions of its electricity for 2024 (67%) and 2025 (39%), expecting costs to stabilize at 2023 levels. The chunks do not provide historical consumption data or quantitative trends over time specifically for computing/data center energy usage.",
+      "citations": [
+        "2e90226c334b9623aa8052462bdf0c2c9b1eb9d2_fixed_0",
+        "241c910e9692645fcbfc295610ef9e92b88a4b99_fixed_0",
+        "3d506aac78b2447a36f5778b37216af92a3a5047_fixed_1"
+      ],
+      "confidence": 0.8795,
+      "conflict_flag": false,
+      "mode_used": "confidence",
+      "signals": {
+        "sufficiency": 0.6987,
+        "chunk_agreement": 0.708,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8795
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "The provided chunks do not give specific figures or a historical timeline of electricity consumption by ETH Zurich's computing infrastructure or data centers. However, some partial information is available: ETH Zurich is building a new Hönggerberg computing centre (HRZ) to meet 'steadily rising demand' for computing capacity, consolidating several existing computing centres on the Hönggerberg campus. Additionally, in response to potential energy shortages, ETH established a technical expert group under the Vice President for Infrastructure to draft measures, focusing on risks to teaching and research facilities. ETH has also set electricity savings targets and has pre-purchased significant portions of its electricity for 2024 (67%) and 2025 (39%), expecting costs to stabilize at 2023 levels. The chunks do not provide historical consumption data or quantitative trends over time specifically for computing/data center energy usage.",
+    "citations": [
+      "2e90226c334b9623aa8052462bdf0c2c9b1eb9d2_fixed_0",
+      "241c910e9692645fcbfc295610ef9e92b88a4b99_fixed_0",
+      "3d506aac78b2447a36f5778b37216af92a3a5047_fixed_1"
+    ],
+    "confidence": 0.8795,
+    "conflict_flag": false,
+    "mode_used": "confidence",
+    "signals": {
+      "sufficiency": 0.6987,
+      "chunk_agreement": 0.708,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.8795
+    }
+  }
+}

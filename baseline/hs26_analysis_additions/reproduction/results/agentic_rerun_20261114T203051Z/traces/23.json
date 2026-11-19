@@ -1,0 +1,209 @@
+{
+  "qid": "23",
+  "query": "why should eth receive any additional funding?",
+  "profile": {
+    "lang": "en",
+    "query_type": "opinion",
+    "ambiguity_flag": true,
+    "ambiguity_reason": "The query asks for a subjective justification with no defined criteria for what constitutes valid reasons for additional funding.",
+    "entities": [
+      "eth",
+      "funding"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1334,
+      "lang": "en",
+      "query_type": "opinion",
+      "ambiguity_flag": true,
+      "ambiguity_reason": "The query asks for a subjective justification with no defined criteria for what constitutes valid reasons for additional funding.",
+      "entities": [
+        "eth",
+        "funding"
+      ],
+      "initial_mode": "confidence"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 1707,
+      "mode": "confidence",
+      "query": "why should eth receive any additional funding?",
+      "n_chunks": 8,
+      "top_ids": [
+        "36fec229a515a2a353dd740b38d7d1daa5248c47_fixed_1",
+        "8cfe466a5fd2a16093c7710e8bfa3c5fa7fa2bab_fixed_2",
+        "cff3f1e6e849e197c69ce1c30db51c6f9cd8e36d_fixed_4",
+        "cff3f1e6e849e197c69ce1c30db51c6f9cd8e36d_fixed_3",
+        "36fec229a515a2a353dd740b38d7d1daa5248c47_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 1719,
+      "signals": {
+        "sufficiency": 0.8342,
+        "chunk_agreement": 0.7613,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 1,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 1719,
+      "action": "generate",
+      "reason": "sufficiency 0.83 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 7812,
+      "draft_answer": "The provided chunks do not directly argue why ETH should receive additional funding. They mention that ETH is using its accrued reserves plus contributions from professorships, departments, the Executive Board, and third-party resources to finance ETH+ interdisciplinary initiatives, and that ETH+ grants (up to 3 million CHF) support interdisciplinary projects involving researchers from multiple departments. The chunks also note uncertainty about future federal funding due to the coronavirus crisis and the need to slow ETH's growth, since a new full professorship requires over 23 years of commitment and tens of millions of francs. However, no explicit justification for additional funding is given in these chunks.",
+      "citations": [
+        "36fec229a515a2a353dd740b38d7d1daa5248c47_fixed_1",
+        "8cfe466a5fd2a16093c7710e8bfa3c5fa7fa2bab_fixed_2",
+        "cff3f1e6e849e197c69ce1c30db51c6f9cd8e36d_fixed_4",
+        "cff3f1e6e849e197c69ce1c30db51c6f9cd8e36d_fixed_3"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 7812,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 8673,
+      "rewritten_query": "why should ETH Zurich receive additional funding benefits arguments justification support",
+      "old_mode": "confidence",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 9093,
+      "mode": "voting",
+      "query": "why should ETH Zurich receive additional funding benefits arguments justification support",
+      "n_chunks": 8,
+      "top_ids": [
+        "b8be690b903b982525f0f63f4594b1e7014df09a_fixed_1",
+        "ed0534de840e4c5ae5d00dd32841df0f3aea131f_fixed_0",
+        "455c5e6fa03aaf70b745bcec98f92048a0fdd3d1_fixed_0",
+        "8cfe466a5fd2a16093c7710e8bfa3c5fa7fa2bab_fixed_2",
+        "3142def7abef8a9d8d2176c45056d8fc980361c1_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 9105,
+      "signals": {
+        "sufficiency": 0.8136,
+        "chunk_agreement": 0.7617,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 1,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 9105,
+      "action": "generate",
+      "reason": "sufficiency 0.81 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 18830,
+      "draft_answer": "The chunks do not directly argue why ETH Zurich should receive additional funding. However, they provide related justifications: ETH Zurich holds leading positions in research fields such as physics, material sciences, earth sciences, and biosystems, and its strategy breaks new ground in medical research [ed0534de840e4c5ae5d00dd32841df0f3aea131f_fixed_0]. Staying in the top league of science requires financial means, and ETH has demonstrated strong competitive performance — receiving five ERC Advanced Grants, nine ERC Starting Grants, and four ERC Consolidator Grants (about CHF 43 million), leading or co-leading five of ten NCCR projects, and raising 40% of all competitive funding won by Swiss researchers, with Switzerland overall recovering 150% of its EU contribution [455c5e6fa03aaf70b745bcec98f92048a0fdd3d1_fixed_0]. ETH must remain sufficiently attractive to stay ahead of European competition and continue appointing outstanding professors [ed0534de840e4c5ae5d00dd32841df0f3aea131f_fixed_0]. ETH also promotes interdisciplinary innovation through ETH+ grants of up to CHF 3 million [8cfe466a5fd2a16093c7710e8bfa3c5fa7fa2bab_fixed_2], and six ETH professors received SNSF Advanced Grants, reflecting established research excellence [3142def7abef8a9d8d2176c45056d8fc980361c1_fixed_0]. The evidence does not explicitly frame these as an argument for additional funding beyond noting that financial means are essential to remain competitive.",
+      "citations": [
+        "ed0534de840e4c5ae5d00dd32841df0f3aea131f_fixed_0",
+        "455c5e6fa03aaf70b745bcec98f92048a0fdd3d1_fixed_0",
+        "8cfe466a5fd2a16093c7710e8bfa3c5fa7fa2bab_fixed_2",
+        "3142def7abef8a9d8d2176c45056d8fc980361c1_fixed_0"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 18830,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 1
+    },
+    {
+      "step": "verify",
+      "t_ms": 22085,
+      "grounded": true,
+      "grounding_score": 0.95,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "All claims in the draft are supported by the evidence chunks, including the ERC grants figures, NCCR involvement, 40%/150% funding statistics, ETH+ grants details, SNSF Advanced Grants, and the statements about ETH's leading research fields and need to remain attractive.",
+      "signals": {
+        "sufficiency": 0.8136,
+        "chunk_agreement": 0.7617,
+        "grounding": 0.95,
+        "contradiction": 0.0,
+        "ambiguity": 1,
+        "confidence": 0.9054
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 22085,
+      "action": "answer",
+      "reason": "grounded (score 0.95) → answer",
+      "retries_left": 1
+    },
+    {
+      "step": "final",
+      "t_ms": 22085,
+      "action": "answer",
+      "answer": "The chunks do not directly argue why ETH Zurich should receive additional funding. However, they provide related justifications: ETH Zurich holds leading positions in research fields such as physics, material sciences, earth sciences, and biosystems, and its strategy breaks new ground in medical research [ed0534de840e4c5ae5d00dd32841df0f3aea131f_fixed_0]. Staying in the top league of science requires financial means, and ETH has demonstrated strong competitive performance — receiving five ERC Advanced Grants, nine ERC Starting Grants, and four ERC Consolidator Grants (about CHF 43 million), leading or co-leading five of ten NCCR projects, and raising 40% of all competitive funding won by Swiss researchers, with Switzerland overall recovering 150% of its EU contribution [455c5e6fa03aaf70b745bcec98f92048a0fdd3d1_fixed_0]. ETH must remain sufficiently attractive to stay ahead of European competition and continue appointing outstanding professors [ed0534de840e4c5ae5d00dd32841df0f3aea131f_fixed_0]. ETH also promotes interdisciplinary innovation through ETH+ grants of up to CHF 3 million [8cfe466a5fd2a16093c7710e8bfa3c5fa7fa2bab_fixed_2], and six ETH professors received SNSF Advanced Grants, reflecting established research excellence [3142def7abef8a9d8d2176c45056d8fc980361c1_fixed_0]. The evidence does not explicitly frame these as an argument for additional funding beyond noting that financial means are essential to remain competitive.",
+      "citations": [
+        "ed0534de840e4c5ae5d00dd32841df0f3aea131f_fixed_0",
+        "455c5e6fa03aaf70b745bcec98f92048a0fdd3d1_fixed_0",
+        "8cfe466a5fd2a16093c7710e8bfa3c5fa7fa2bab_fixed_2",
+        "3142def7abef8a9d8d2176c45056d8fc980361c1_fixed_0"
+      ],
+      "confidence": 0.9054,
+      "conflict_flag": false,
+      "mode_used": "voting",
+      "signals": {
+        "sufficiency": 0.8136,
+        "chunk_agreement": 0.7617,
+        "grounding": 0.95,
+        "contradiction": 0.0,
+        "ambiguity": 1,
+        "confidence": 0.9054
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "The chunks do not directly argue why ETH Zurich should receive additional funding. However, they provide related justifications: ETH Zurich holds leading positions in research fields such as physics, material sciences, earth sciences, and biosystems, and its strategy breaks new ground in medical research [ed0534de840e4c5ae5d00dd32841df0f3aea131f_fixed_0]. Staying in the top league of science requires financial means, and ETH has demonstrated strong competitive performance — receiving five ERC Advanced Grants, nine ERC Starting Grants, and four ERC Consolidator Grants (about CHF 43 million), leading or co-leading five of ten NCCR projects, and raising 40% of all competitive funding won by Swiss researchers, with Switzerland overall recovering 150% of its EU contribution [455c5e6fa03aaf70b745bcec98f92048a0fdd3d1_fixed_0]. ETH must remain sufficiently attractive to stay ahead of European competition and continue appointing outstanding professors [ed0534de840e4c5ae5d00dd32841df0f3aea131f_fixed_0]. ETH also promotes interdisciplinary innovation through ETH+ grants of up to CHF 3 million [8cfe466a5fd2a16093c7710e8bfa3c5fa7fa2bab_fixed_2], and six ETH professors received SNSF Advanced Grants, reflecting established research excellence [3142def7abef8a9d8d2176c45056d8fc980361c1_fixed_0]. The evidence does not explicitly frame these as an argument for additional funding beyond noting that financial means are essential to remain competitive.",
+    "citations": [
+      "ed0534de840e4c5ae5d00dd32841df0f3aea131f_fixed_0",
+      "455c5e6fa03aaf70b745bcec98f92048a0fdd3d1_fixed_0",
+      "8cfe466a5fd2a16093c7710e8bfa3c5fa7fa2bab_fixed_2",
+      "3142def7abef8a9d8d2176c45056d8fc980361c1_fixed_0"
+    ],
+    "confidence": 0.9054,
+    "conflict_flag": false,
+    "mode_used": "voting",
+    "signals": {
+      "sufficiency": 0.8136,
+      "chunk_agreement": 0.7617,
+      "grounding": 0.95,
+      "contradiction": 0.0,
+      "ambiguity": 1,
+      "confidence": 0.9054
+    }
+  }
+}

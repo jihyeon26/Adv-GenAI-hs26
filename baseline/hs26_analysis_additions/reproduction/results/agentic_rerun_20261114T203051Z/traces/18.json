@@ -1,0 +1,230 @@
+{
+  "qid": "18",
+  "query": "what conneczons does eth have to hong kong?",
+  "profile": {
+    "lang": "en",
+    "query_type": "list",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "eth",
+      "hong kong"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1011,
+      "lang": "en",
+      "query_type": "list",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "eth",
+        "hong kong"
+      ],
+      "initial_mode": "voting"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 1342,
+      "mode": "voting",
+      "query": "what conneczons does eth have to hong kong?",
+      "n_chunks": 8,
+      "top_ids": [
+        "050c5e55e2b9852bf0aacaf31f1d2c5388330cce_fixed_2",
+        "59d58e17c96fa033a70cf88e3be6de41f9ff6696_fixed_2",
+        "3ea87b4ba49860bfd122a78dc1a176fdd88b931e_fixed_2",
+        "e07ec359f3fad9f6f7eade8ff23bb4f7365dd446_fixed_1",
+        "3ea87b4ba49860bfd122a78dc1a176fdd88b931e_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 1352,
+      "signals": {
+        "sufficiency": 0.6318,
+        "chunk_agreement": 0.7166,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 1352,
+      "action": "generate",
+      "reason": "sufficiency 0.63 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 4527,
+      "draft_answer": "The provided chunks do not mention any connections between ETH Zurich and Hong Kong. They describe ETH's connections to Singapore (the Singapore-ETH Centre founded in 2010), a planned branch in Heilbronn, and relations with the Republic of Korea, but Hong Kong is not referenced.",
+      "citations": [
+        "3ea87b4ba49860bfd122a78dc1a176fdd88b931e_fixed_0",
+        "3ea87b4ba49860bfd122a78dc1a176fdd88b931e_fixed_2",
+        "e07ec359f3fad9f6f7eade8ff23bb4f7365dd446_fixed_1"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 4527,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 5395,
+      "rewritten_query": "ETH Zurich connections Hong Kong partnerships collaborations research ties international",
+      "old_mode": "voting",
+      "new_mode": "graphrag",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 5464,
+      "mode": "graphrag",
+      "query": "ETH Zurich connections Hong Kong partnerships collaborations research ties international",
+      "n_chunks": 8,
+      "top_ids": [
+        "a0ac91a09880d0c195b6e2081060dd29be1548e5_fixed_1",
+        "3a8b84ca5324d355c3811d27f029514a4d264200_fixed_1",
+        "fe974c8e3962883630d1ef68fdf19f3c83bae1b4_fixed_0",
+        "3ea87b4ba49860bfd122a78dc1a176fdd88b931e_fixed_0",
+        "e07ec359f3fad9f6f7eade8ff23bb4f7365dd446_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 5476,
+      "signals": {
+        "sufficiency": 0.6806,
+        "chunk_agreement": 0.754,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 5476,
+      "action": "generate",
+      "reason": "sufficiency 0.68 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 11498,
+      "draft_answer": "The provided chunks do not contain information specifically about ETH Zurich's connections, partnerships, or collaborations with Hong Kong. The chunks describe ETH Zurich's international ties with other regions and countries, including South Africa (Stellenbosch University and the South African Cochrane Centre), Singapore (the Singapore-ETH Centre founded in 2010 with Singapore's National Research Foundation), the Republic of Korea (collaboration with Seoul National University, KAIST, and the Korean Energy Agency), and Europe (Horizon Europe funding programmes), but none mention Hong Kong.",
+      "citations": [
+        "a0ac91a09880d0c195b6e2081060dd29be1548e5_fixed_1",
+        "3ea87b4ba49860bfd122a78dc1a176fdd88b931e_fixed_0",
+        "e07ec359f3fad9f6f7eade8ff23bb4f7365dd446_fixed_1",
+        "3a8b84ca5324d355c3811d27f029514a4d264200_fixed_1"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 11498,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 1
+    },
+    {
+      "step": "recover",
+      "t_ms": 12356,
+      "rewritten_query": "what connections does ETH Zurich have to Hong Kong universities research collaborations partnerships",
+      "old_mode": "graphrag",
+      "new_mode": "confidence",
+      "retries_left": 0
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 12960,
+      "mode": "confidence",
+      "query": "what connections does ETH Zurich have to Hong Kong universities research collaborations partnerships",
+      "n_chunks": 8,
+      "top_ids": [
+        "3a8b84ca5324d355c3811d27f029514a4d264200_fixed_1",
+        "10f7aa62419fff49a5d2f359d930b16bf5946b64_fixed_1",
+        "e07ec359f3fad9f6f7eade8ff23bb4f7365dd446_fixed_1",
+        "1fc569145f048c159aecb76b56c577b1e5a8a201_fixed_2",
+        "8cfe466a5fd2a16093c7710e8bfa3c5fa7fa2bab_fixed_2"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 12973,
+      "signals": {
+        "sufficiency": 0.7032,
+        "chunk_agreement": 0.7696,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 12973,
+      "action": "generate",
+      "reason": "sufficiency 0.70 ≥ 0.40 → generate",
+      "retries_left": 0
+    },
+    {
+      "step": "generate",
+      "t_ms": 16661,
+      "draft_answer": "The provided chunks do not mention any specific connections, research collaborations, or partnerships between ETH Zurich and universities in Hong Kong. The chunks discuss ETH Zurich's cooperation with the Republic of Korea (e.g., Seoul National University, KAIST), its Leading House Asia mandate for fostering scientific cooperation with Asia broadly, and its involvement in Horizon Europe — but Hong Kong universities are not specifically referenced.",
+      "citations": [
+        "10f7aa62419fff49a5d2f359d930b16bf5946b64_fixed_1",
+        "e07ec359f3fad9f6f7eade8ff23bb4f7365dd446_fixed_1"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 16661,
+      "action": "abstain",
+      "reason": "generator found no supporting evidence → abstain",
+      "retries_left": 0
+    },
+    {
+      "step": "final",
+      "t_ms": 16662,
+      "action": "abstain",
+      "answer": null,
+      "abstain_reason": "generator found no supporting evidence → abstain",
+      "confidence": 0.0,
+      "mode_used": "confidence",
+      "signals": {
+        "sufficiency": 0.7032,
+        "chunk_agreement": 0.7696,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    }
+  ],
+  "final": {
+    "action": "abstain",
+    "answer": null,
+    "abstain_reason": "generator found no supporting evidence → abstain",
+    "confidence": 0.0,
+    "mode_used": "confidence",
+    "signals": {
+      "sufficiency": 0.7032,
+      "chunk_agreement": 0.7696,
+      "grounding": 0.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.0
+    }
+  }
+}

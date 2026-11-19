@@ -1,0 +1,201 @@
+{
+  "qid": "13",
+  "query": "what are pseudocereals and who does research on them?",
+  "profile": {
+    "lang": "en",
+    "query_type": "multihop",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "pseudocereals",
+      "research"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 978,
+      "lang": "en",
+      "query_type": "multihop",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "pseudocereals",
+        "research"
+      ],
+      "initial_mode": "graphrag"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 1364,
+      "mode": "graphrag",
+      "query": "what are pseudocereals and who does research on them?",
+      "n_chunks": 8,
+      "top_ids": [
+        "d60c9d77aba832f44f7e2fef27568b9a674446cf_fixed_1",
+        "fe4535bd4aa0a064eeea92c65361d5f084cbc627_fixed_1",
+        "bded914d85595563321874b37793c1b28fcbb018_fixed_1",
+        "7f9dfcdad9934d0dd7a07f3651d490b7dc13071b_fixed_6",
+        "bfdc452979b70db71f980eba7abef31c72afde3f_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 1376,
+      "signals": {
+        "sufficiency": 0.608,
+        "chunk_agreement": 0.6369,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 1376,
+      "action": "generate",
+      "reason": "sufficiency 0.61 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 2864,
+      "draft_answer": "The provided chunks do not define what pseudocereals are, nor do they identify researchers working on them.",
+      "citations": [],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 2864,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 3805,
+      "rewritten_query": "pseudocereals OR pseudo-cereals OR pseudocereal crops (quinoa OR amaranth OR buckwheat) research ETH Zurich",
+      "old_mode": "graphrag",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 4747,
+      "mode": "voting",
+      "query": "pseudocereals OR pseudo-cereals OR pseudocereal crops (quinoa OR amaranth OR buckwheat) research ETH Zurich",
+      "n_chunks": 8,
+      "top_ids": [
+        "233856c75f67cd73167fb583a78741c5c3d887e2_fixed_1",
+        "233856c75f67cd73167fb583a78741c5c3d887e2_fixed_0",
+        "fc70e14f148c69067afc104b4109779b140fbebc_fixed_1",
+        "d8c824c527ac848cad8ef5b3329db5fcaa869be4_fixed_2",
+        "ce1bec33736b980265070ba22ad2c464023b0d03_fixed_2"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 4758,
+      "signals": {
+        "sufficiency": 0.7674,
+        "chunk_agreement": 0.6294,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 4758,
+      "action": "generate",
+      "reason": "sufficiency 0.77 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 13559,
+      "draft_answer": "ETH Zurich researchers have highlighted pseudocereals — buckwheat, quinoa and amaranth — as a way to diversify diets beyond the dominant crops of wheat, rice and potatoes. According to ETH news articles, these three are the most important pseudocereals, and all can be grown in Switzerland: quinoa and amaranth originate from South America, while buckwheat comes from Asia and was historically widespread in Europe until 20th-century cereal breeding pushed it aside. Although buckwheat's seed yield is about half that of major cereals, it has nutritional potential to supplement staple calorie crops. Pseudocereals are presented as plants that can be cultivated like cereals and produce storable grains with similar product properties, but are not related to cereals and therefore are affected by a different spectrum of pests — offering agronomic diversification benefits. The provided chunks do not detail specific ETH Zurich breeding programs or laboratory research projects on these crops.",
+      "citations": [
+        "233856c75f67cd73167fb583a78741c5c3d887e2_fixed_1",
+        "233856c75f67cd73167fb583a78741c5c3d887e2_fixed_0",
+        "fc70e14f148c69067afc104b4109779b140fbebc_fixed_1"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 13559,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 1
+    },
+    {
+      "step": "verify",
+      "t_ms": 17984,
+      "grounded": true,
+      "grounding_score": 0.95,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The draft's claims about pseudocereals (buckwheat, quinoa, amaranth), their origins, Swiss cultivation, buckwheat's history and yield, and the agronomic description (storable grains, different pest spectrum) are all supported by the ETH news chunks. The disclaimer about no specific breeding programs is accurate given the chunks.",
+      "signals": {
+        "sufficiency": 0.7674,
+        "chunk_agreement": 0.6294,
+        "grounding": 0.95,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.887
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 17984,
+      "action": "answer",
+      "reason": "grounded (score 0.95) → answer",
+      "retries_left": 1
+    },
+    {
+      "step": "final",
+      "t_ms": 17984,
+      "action": "answer",
+      "answer": "ETH Zurich researchers have highlighted pseudocereals — buckwheat, quinoa and amaranth — as a way to diversify diets beyond the dominant crops of wheat, rice and potatoes. According to ETH news articles, these three are the most important pseudocereals, and all can be grown in Switzerland: quinoa and amaranth originate from South America, while buckwheat comes from Asia and was historically widespread in Europe until 20th-century cereal breeding pushed it aside. Although buckwheat's seed yield is about half that of major cereals, it has nutritional potential to supplement staple calorie crops. Pseudocereals are presented as plants that can be cultivated like cereals and produce storable grains with similar product properties, but are not related to cereals and therefore are affected by a different spectrum of pests — offering agronomic diversification benefits. The provided chunks do not detail specific ETH Zurich breeding programs or laboratory research projects on these crops.",
+      "citations": [
+        "233856c75f67cd73167fb583a78741c5c3d887e2_fixed_1",
+        "233856c75f67cd73167fb583a78741c5c3d887e2_fixed_0",
+        "fc70e14f148c69067afc104b4109779b140fbebc_fixed_1"
+      ],
+      "confidence": 0.887,
+      "conflict_flag": false,
+      "mode_used": "voting",
+      "signals": {
+        "sufficiency": 0.7674,
+        "chunk_agreement": 0.6294,
+        "grounding": 0.95,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.887
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "ETH Zurich researchers have highlighted pseudocereals — buckwheat, quinoa and amaranth — as a way to diversify diets beyond the dominant crops of wheat, rice and potatoes. According to ETH news articles, these three are the most important pseudocereals, and all can be grown in Switzerland: quinoa and amaranth originate from South America, while buckwheat comes from Asia and was historically widespread in Europe until 20th-century cereal breeding pushed it aside. Although buckwheat's seed yield is about half that of major cereals, it has nutritional potential to supplement staple calorie crops. Pseudocereals are presented as plants that can be cultivated like cereals and produce storable grains with similar product properties, but are not related to cereals and therefore are affected by a different spectrum of pests — offering agronomic diversification benefits. The provided chunks do not detail specific ETH Zurich breeding programs or laboratory research projects on these crops.",
+    "citations": [
+      "233856c75f67cd73167fb583a78741c5c3d887e2_fixed_1",
+      "233856c75f67cd73167fb583a78741c5c3d887e2_fixed_0",
+      "fc70e14f148c69067afc104b4109779b140fbebc_fixed_1"
+    ],
+    "confidence": 0.887,
+    "conflict_flag": false,
+    "mode_used": "voting",
+    "signals": {
+      "sufficiency": 0.7674,
+      "chunk_agreement": 0.6294,
+      "grounding": 0.95,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.887
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "ablation": "full",
+  "n_questions": 25,
+  "action_counts": {
+    "abstain": 4,
+    "answer": 18,
+    "clarify": 3
+  },
+  "latency_avg_s": 14.3,
+  "latency_max_s": 63.03,
+  "models": {
+    "generation": "claude-opus-4-7",
+    "verifier": "claude-opus-4-7",
+    "utility": "claude-haiku-4-5"
+  },
+  "llm_usage": {
+    "calls": 97,
+    "input_tokens": 123911,
+    "output_tokens": 14023,
+    "est_cost_usd": 0.8458
+  }
+}

@@ -7,8 +7,12 @@ from the repository root, e.g.
 
 ```text
 hs26_analysis_additions/
+├── raw_corpus.py                   # plain text of the raw HKNews articles, regex search
 ├── reproduction/
 │   └── results/                    # reruns of the reference system on the original indexes (14 Nov 2026)
+├── index_coverage/
+│   ├── measure_index_coverage.py   # raw articles vs. the shared chunk index
+│   └── results/
 ├── trace_audit/
 │   ├── resolve_traces.py           # chunk IDs in the decision traces → chunk text and qrels label
 │   └── results/{b0,rerun_20261114}/Q*.md  # one file per question: reference run, 14 Nov rerun

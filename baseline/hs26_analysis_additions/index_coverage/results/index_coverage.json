@@ -1,0 +1,289 @@
+{
+  "summary": {
+    "raw_articles": 4390,
+    "absent_from_index": 1467,
+    "present": 2923,
+    "coverage_median": 0.765,
+    "coverage_mean": 0.677,
+    "present_below_50pct": 570,
+    "present_below_25pct": 380,
+    "by_collection": {
+      "de_internal": {
+        "total": 947,
+        "present": 534,
+        "absent": 413
+      },
+      "de_news_events": {
+        "total": 1341,
+        "present": 831,
+        "absent": 510
+      },
+      "en_internal": {
+        "total": 789,
+        "present": 405,
+        "absent": 384
+      },
+      "en_news_events": {
+        "total": 1313,
+        "present": 1153,
+        "absent": 160
+      }
+    },
+    "index_chunks": 7531,
+    "index_doc_ids": 2791,
+    "before_first_heading_median": 0.0,
+    "after_first_heading_median": 0.975,
+    "articles_split_at_heading": 2779,
+    "absent_by_collection_year": {
+      "de_internal": {
+        "2013": "10/18",
+        "2014": "50/89",
+        "2015": "77/103",
+        "2016": "63/93",
+        "2017": "5/5",
+        "2018": "40/76",
+        "2019": "48/74",
+        "2020": "45/110",
+        "2021": "23/119",
+        "2022": "31/120",
+        "2023": "16/70",
+        "2024": "5/70"
+      },
+      "de_news_events": {
+        "2013": "5/67",
+        "2014": "0/120",
+        "2015": "0/120",
+        "2016": "23/120",
+        "2017": "0/120",
+        "2018": "96/120",
+        "2019": "100/120",
+        "2020": "110/120",
+        "2021": "117/120",
+        "2022": "50/120",
+        "2023": "8/120",
+        "2024": "1/74"
+      },
+      "en_internal": {
+        "2013": "10/17",
+        "2014": "49/87",
+        "2015": "73/96",
+        "2016": "63/89",
+        "2017": "19/28",
+        "2018": "29/55",
+        "2019": "45/70",
+        "2020": "39/88",
+        "2021": "17/89",
+        "2022": "30/110",
+        "2023": "10/40",
+        "2024": "0/20"
+      },
+      "en_news_events": {
+        "2013": "1/49",
+        "2014": "15/120",
+        "2015": "78/120",
+        "2016": "48/120",
+        "2017": "0/120",
+        "2018": "1/120",
+        "2019": "1/120",
+        "2020": "0/120",
+        "2021": "1/120",
+        "2022": "7/120",
+        "2023": "8/110",
+        "2024": "0/74"
+      }
+    }
+  },
+  "absent_examples": [
+    "de_internal/2013/10/21-bis-27-oktober-open-access-week-2013-an-der-eth-zuerich.html",
+    "de_internal/2013/10/leistungspraemien-2013.html",
+    "de_internal/2013/10/publica-senkt-per-1-januar-2015-den-technischen-zinssatz.html",
+    "de_internal/2013/10/revision-personalgesetzgebung-per-1-juli-2013.html",
+    "de_internal/2013/11/open-accessund-und-neue-publikationsformen.html",
+    "de_internal/2013/11/venture-2014-geschaeftsidee-noch-bis-1-dezember-anmelden.html",
+    "de_internal/2013/12/eth-app-verbesserter-auftritt.html",
+    "de_internal/2013/12/eth-bibliothek-auch-sonntags-geoeffnet.html",
+    "de_internal/2013/12/eth-zuerich-eine-kluge-Wahl-f%C3%BCr-Wissenschaft-und-Familie.html",
+    "de_internal/2013/12/pc-herunterfahrenabschalten.html",
+    "de_internal/2014/01/mehr-orientierung.html",
+    "de_internal/2014/01/mendeley-literaturverwaltung.html",
+    "de_internal/2014/01/swiss-life-sciences-2014-experten-gesucht.html",
+    "de_internal/2014/01/web-of-science-alles-neu-macht-der--januar-.html",
+    "de_internal/2014/02/citavi-literaturverwaltung.html"
+  ],
+  "lowest_coverage": [
+    {
+      "path": "de_internal/2014/07/retrospektive-eth-zurich-met-new-york.html",
+      "coverage": 0.0,
+      "before_heading": 0.0,
+      "after_heading": 0.0
+    },
+    {
+      "path": "de_internal/2018/02/valentinstag.html",
+      "coverage": 0.0,
+      "before_heading": 0.0,
+      "after_heading": 0.0
+    },
+    {
+      "path": "de_internal/2020/01/bauliche-entwicklung-der-eth-zuerich.html",
+      "coverage": 0.0,
+      "before_heading": 0.0,
+      "after_heading": 0.0
+    },
+    {
+      "path": "de_internal/2020/12/townhall-zum-jahresabschluss.html",
+      "coverage": 0.0,
+      "before_heading": 0.0,
+      "after_heading": 0.25
+    },
+    {
+      "path": "de_internal/2021/06/townhall-rethink.html",
+      "coverage": 0.0,
+      "before_heading": 0.0,
+      "after_heading": 0.0
+    },
+    {
+      "path": "de_internal/2021/09/townhall-zur-zertifikatspflicht.html",
+      "coverage": 0.0,
+      "before_heading": 0.0,
+      "after_heading": 0.25
+    },
+    {
+      "path": "de_internal/2022/04/neue-faqs-zum-thema-return-to-the-office-future-of-work.html",
+      "coverage": 0.0,
+      "before_heading": 0.0,
+      "after_heading": 0.0
+    },
+    {
+      "path": "de_internal/2022/05/How-to-go-Open-Access.html",
+      "coverage": 0.0,
+      "before_heading": 0.0,
+      "after_heading": 0.0
+    },
+    {
+      "path": "de_internal/2022/05/vielfalt-wertschaetzen-mit-dem-eth-diversity-award-2022.html",
+      "coverage": 0.0,
+      "before_heading": 0.0,
+      "after_heading": 0.0
+    },
+    {
+      "path": "de_news_events/2015/07/der-blog-macht-pause.html",
+      "coverage": 0.0,
+      "before_heading": 0.0,
+      "after_heading": null
+    },
+    {
+      "path": "de_news_events/2018/01/global-university-leaders-forum.html",
+      "coverage": 0.0,
+      "before_heading": 0.0,
+      "after_heading": 0.0
+    },
+    {
+      "path": "de_news_events/2018/01/wef-2018.html",
+      "coverage": 0.0
+    },
+    {
+      "path": "de_news_events/2018/02/pharmabiome.html",
+      "coverage": 0.0,
+      "before_heading": 0.0,
+      "after_heading": 0.0
+    },
+    {
+      "path": "de_news_events/2018/02/wattenhofer-alphazero.html",
+      "coverage": 0.0,
+      "before_heading": 0.0,
+      "after_heading": 0.0
+    },
+    {
+      "path": "de_news_events/2018/03/interview-vayena.html",
+      "coverage": 0.0,
+      "before_heading": 0.0,
+      "after_heading": 0.0
+    },
+    {
+      "path": "de_news_events/2018/03/spark-award-2018.html",
+      "coverage": 0.0,
+      "before_heading": 0.0,
+      "after_heading": 0.0
+    },
+    {
+      "path": "de_news_events/2018/03/spatial-timber-assemblies.html",
+      "coverage": 0.0,
+      "before_heading": 0.0,
+      "after_heading": 0.0
+    },
+    {
+      "path": "de_news_events/2018/04/ernst-hafen-midata.html",
+      "coverage": 0.0,
+      "before_heading": 0.0,
+      "after_heading": 0.0
+    },
+    {
+      "path": "de_news_events/2018/04/meet-the-talent.html",
+      "coverage": 0.0
+    },
+    {
+      "path": "de_news_events/2018/05/de-vigier.html",
+      "coverage": 0.0,
+      "before_heading": 0.0,
+      "after_heading": 0.0
+    },
+    {
+      "path": "de_news_events/2018/06/Grote-Fortschritt-Digitalisierung.html",
+      "coverage": 0.0,
+      "before_heading": 0.0,
+      "after_heading": 0.0
+    },
+    {
+      "path": "de_news_events/2018/06/challenge-the-best-in-data-science.html",
+      "coverage": 0.0
+    },
+    {
+      "path": "de_news_events/2018/07/peakboil.html",
+      "coverage": 0.0,
+      "before_heading": 0.0,
+      "after_heading": 0.0
+    },
+    {
+      "path": "de_news_events/2018/08/blog-wattenhofer-api.html",
+      "coverage": 0.0,
+      "before_heading": 0.0,
+      "after_heading": 0.0
+    },
+    {
+      "path": "de_news_events/2018/10/blog-siegwart-mooresches-gesetz.html",
+      "coverage": 0.0,
+      "before_heading": 0.0,
+      "after_heading": 0.0
+    },
+    {
+      "path": "de_news_events/2018/11/blog-kosten-fliegen-renate-schubert.html",
+      "coverage": 0.0,
+      "before_heading": 0.0,
+      "after_heading": 0.0
+    },
+    {
+      "path": "de_news_events/2018/11/realmaster.html",
+      "coverage": 0.0,
+      "before_heading": 0.0,
+      "after_heading": 0.0
+    },
+    {
+      "path": "de_news_events/2018/12/anymal.html",
+      "coverage": 0.0,
+      "before_heading": 0.0,
+      "after_heading": 0.0
+    },
+    {
+      "path": "de_news_events/2018/12/herbert-bay.html",
+      "coverage": 0.0,
+      "before_heading": 0.0,
+      "after_heading": 0.0
+    },
+    {
+      "path": "de_news_events/2018/12/highlights-guzzella.html",
+      "coverage": 0.0,
+      "before_heading": 0.0,
+      "after_heading": 0.0
+    }
+  ]
+}

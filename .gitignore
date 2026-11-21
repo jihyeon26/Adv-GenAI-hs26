@@ -4,6 +4,7 @@ baseline/Baseline/storage/
 baseline/Baseline/data/
 baseline/Baseline/data_cleaned/
 *.zip
+.cache/
 
 # Secrets
 .env

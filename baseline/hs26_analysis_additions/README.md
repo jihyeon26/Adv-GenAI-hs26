@@ -13,6 +13,9 @@ hs26_analysis_additions/
 ├── index_coverage/
 │   ├── measure_index_coverage.py   # raw articles vs. the shared chunk index
 │   └── results/
+├── benchmark_audit/
+│   ├── audit_gold_evidence.py      # gold-answer facts in the index / raw corpus, qrels on topic (no LLM)
+│   └── results/                    # gold_evidence_review.md: manual check of the "not in corpus" cases
 ├── trace_audit/
 │   ├── resolve_traces.py           # chunk IDs in the decision traces → chunk text and qrels label
 │   └── results/{b0,rerun_20261114}/Q*.md  # one file per question: reference run, 14 Nov rerun

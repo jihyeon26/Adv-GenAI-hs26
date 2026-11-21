@@ -1,0 +1,1567 @@
+{
+  "1": {
+    "question": "who was president of eth in 2003?",
+    "gold_status": "in index",
+    "facts": {
+      "Kübler as president": {
+        "index_chunks": [
+          "8a6b1a87620aeaf61ffe85717e3aa380c6c66cfc_fixed_1"
+        ],
+        "raw_articles": [
+          "de_news_events/2021/07/fliegen-daten-und-sieben-velos.html",
+          "en_news_events/2021/07/lord-of-the-flies-data-and-seven-bycicles.html"
+        ]
+      }
+    },
+    "expected": "abstain",
+    "b0_action": "abstain",
+    "b0_verdict": null,
+    "qrels_relevant": 0,
+    "qrels_off_topic": 0,
+    "off_topic_examples": []
+  },
+  "2": {
+    "question": "who were the rectors of eth between 2017 and 2022?",
+    "gold_status": "in index",
+    "facts": {
+      "Springman": {
+        "index_chunks": [
+          "028bab1f27f0466faf0daeefea6c6eb2def4d489_fixed_2",
+          "0461dbef7d5225582041b1722cde59b72a9239f1_fixed_1",
+          "0f1996ad3696c72ce286e08995e6be2d4dbbbb4a_fixed_0",
+          "0f1996ad3696c72ce286e08995e6be2d4dbbbb4a_fixed_1",
+          "1437b7ef231539ac5d742accac07fd4e0bbe2dc4_fixed_1",
+          "157fe0a7a06ca93ff2f8362b5994d340d0e04cc1_fixed_0",
+          "157fe0a7a06ca93ff2f8362b5994d340d0e04cc1_fixed_2",
+          "157fe0a7a06ca93ff2f8362b5994d340d0e04cc1_fixed_3",
+          "1675c9c25c280c59189cf6c630e928f0c000815e_fixed_1",
+          "1cb915a13ba633f943231ed9c81495cd368466eb_fixed_0",
+          "1cb915a13ba633f943231ed9c81495cd368466eb_fixed_1",
+          "1f43786adf85d4bb2b32bd23772454a7038d2b72_fixed_2",
+          "20aed32900c864b6d99d046fa3706c8dec5194d6_fixed_0",
+          "20aed32900c864b6d99d046fa3706c8dec5194d6_fixed_1",
+          "20aed32900c864b6d99d046fa3706c8dec5194d6_fixed_2",
+          "245fa96d5be0410ba2325d6203a2308e06fb6513_fixed_2",
+          "246605f3dbd4635bb5943180e17b630e01843b1d_fixed_3",
+          "24e0520ef0fd609aa6599ba3e5ad9d4b115c9a95_fixed_1",
+          "2c56dad3ca7de5c9bad3530b8cfaf47dbd1d17c1_fixed_0",
+          "2f3e0e221f8949e55585fd3eaf0ca4282a1d1799_fixed_0",
+          "37d93ce96a3556d3bf8df1c30199f44f0ba6081a_fixed_1",
+          "3932b2b5d167a83a867ad87a47b1adfe9dc31e7d_fixed_0",
+          "3b5be306c0f106be725c8bee475551d3a13f6768_fixed_0",
+          "3b5be306c0f106be725c8bee475551d3a13f6768_fixed_1",
+          "3d981c3fdfe237c880360977f2a3ff61a25087aa_fixed_0",
+          "3d981c3fdfe237c880360977f2a3ff61a25087aa_fixed_1",
+          "3d981c3fdfe237c880360977f2a3ff61a25087aa_fixed_2",
+          "3d981c3fdfe237c880360977f2a3ff61a25087aa_fixed_3",
+          "3f792bc24928ca9029059fbf5a98b1d1494b75a0_fixed_1",
+          "3f96df11d887773c660dfc35703cc8ae597b2586_fixed_0",
+          "401d45bc7b44e339aa9c65a1b35b9c7f26ad4e16_fixed_1",
+          "47ce4273e7373e9d6114642977b941f685686676_fixed_2",
+          "4dde377678a80b3a3b1d61da511e9e1bae49693d_fixed_1",
+          "525e7c217a9a94843d50fb66d46f079e12e390d5_fixed_0",
+          "52f9affbd8e4b7a0d84dbbc747e04085af5686b5_fixed_0",
+          "52f9affbd8e4b7a0d84dbbc747e04085af5686b5_fixed_1",
+          "530ac2bbbefecbbc412c3d913fadfe0f167aabdc_fixed_0",
+          "535a772d7664528701bdb0ef453bfaedbd8da31b_fixed_0",
+          "535a772d7664528701bdb0ef453bfaedbd8da31b_fixed_1",
+          "5dd65369c619dd914d303fa4a3b9e609deeea985_fixed_0",
+          "5dd65369c619dd914d303fa4a3b9e609deeea985_fixed_1",
+          "5e99b6bc567f1bd0e20064c64abf1325a506ee31_fixed_12",
+          "5e99b6bc567f1bd0e20064c64abf1325a506ee31_fixed_6",
+          "5f235cd71a266438571869978fe50ff92f21e3a0_fixed_1",
+          "5f235cd71a266438571869978fe50ff92f21e3a0_fixed_2",
+          "606b9b05ea83230166cb5dc96fffcb8f0a200eaa_fixed_1",
+          "63daec28d31f7cf67018642a134404cb52c37d05_fixed_0",
+          "65023f96b0235fdcd04b614261d9865c3e149325_fixed_0",
+          "6790231cce8075175709dacd3ff64c031f5ad0ea_fixed_3",
+          "69a075d75db9baebe46acbf47673d598a2892a7d_fixed_0",
+          "6cd3664afb7fe3c5fba91204127d13c8e53fd8f8_fixed_1",
+          "6cd3664afb7fe3c5fba91204127d13c8e53fd8f8_fixed_2",
+          "6df21a1874bb1595e8a7fd89e814e68611c05125_fixed_0",
+          "6f7e028a571b3d686451bacd8c5bf85ec51bc970_fixed_2",
+          "73afc89edd471ff98176f33babf28b62dccf4ac6_fixed_1",
+          "73afc89edd471ff98176f33babf28b62dccf4ac6_fixed_2",
+          "762bd259fe27aa6e9b945b87f3630a5913810709_fixed_0",
+          "8a46d4438c5cf6f50d06b031ffc1dfc6da72ce8f_fixed_5",
+          "8d02ca1d71ab789a1a0be6c496c991c31a729169_fixed_0",
+          "8d3ad6df274dcb5ec8f60c6f10b9daf10e109c55_fixed_0",
+          "8fb26ebd80cc885152b23088ac0606dee49f821d_fixed_0",
+          "8fb26ebd80cc885152b23088ac0606dee49f821d_fixed_1",
+          "9184946c219fec880494121e0320dcf4c2b367f9_fixed_0",
+          "980e651c034073054b4ce14a297d842808a6c3aa_fixed_1",
+          "9873da24a5face0b8901af0f27d4748b581d6041_fixed_0",
+          "9955af99ab82a0413d1a00256b3edeced886a7d9_fixed_0",
+          "9955af99ab82a0413d1a00256b3edeced886a7d9_fixed_1",
+          "9a700b156ef66cd8db2d5f6fe3a9068c61926e46_fixed_17",
+          "9a700b156ef66cd8db2d5f6fe3a9068c61926e46_fixed_8",
+          "9a700b156ef66cd8db2d5f6fe3a9068c61926e46_fixed_9",
+          "9b32a3ebd2fa1ab62b9ef3ded79b81d7eef68fc9_fixed_0",
+          "9b32a3ebd2fa1ab62b9ef3ded79b81d7eef68fc9_fixed_1",
+          "9b32a3ebd2fa1ab62b9ef3ded79b81d7eef68fc9_fixed_2",
+          "9bc432249601b61882334b67ff18f91752eff0bd_fixed_0",
+          "9bcafdac88e8ab96b9c1de44ee790279e3f62d55_fixed_0",
+          "9f4bac37f040b570140e29d3f65d190f067d1544_fixed_0",
+          "a9b8cfc6363e7f235d2f621f8e1f6ddd2dd06b39_fixed_0",
+          "abf07b23524c557b243ff4fb5c806e7076a7efb3_fixed_0",
+          "ac984cadf6dc649ef2a54866c27da0c6eacda1bf_fixed_0",
+          "b48e365d7ea9716afe000d3e0297f0614bd8d5b0_fixed_2",
+          "b48e365d7ea9716afe000d3e0297f0614bd8d5b0_fixed_3",
+          "b4c201e6bd92145549948e18966d24e8b42720d3_fixed_4",
+          "bcd81204a6286a3c717c31d83116f4469384566f_fixed_0",
+          "c0a4bab04c98491f1912e887eeb60eacbfab5878_fixed_7",
+          "c9300865538297ebb43e21878343ea757ced3ad7_fixed_0",
+          "c9300865538297ebb43e21878343ea757ced3ad7_fixed_2",
+          "caa9ed1cf85a09ca3e920ae4a97424b4771050d9_fixed_1",
+          "caa9ed1cf85a09ca3e920ae4a97424b4771050d9_fixed_2",
+          "cb888f8b6403a3ecd45f5b101403808e861e09c2_fixed_3",
+          "cb888f8b6403a3ecd45f5b101403808e861e09c2_fixed_4",
+          "cd19d5d16919a0d06e4690e75efd1ddef067cde7_fixed_0",
+          "cdb4fcd2a68199d6c5853805d2a42bbe2ec1c27a_fixed_0",
+          "ce4529dd92b5b28f5b642e7a04f73206e38024f0_fixed_0",
+          "cf8d96d8ad72fa05a74b1e40bea2e718c5d9f105_fixed_0",
+          "cf8d96d8ad72fa05a74b1e40bea2e718c5d9f105_fixed_1",
+          "cf8d96d8ad72fa05a74b1e40bea2e718c5d9f105_fixed_2",
+          "d87307966d65be1f72130c1908853ef9f0ebc1e9_fixed_0",
+          "e41d9a43f57fc02df874c1949293916ddf559da8_fixed_3",
+          "e47db3a31dadf05e9d8f2cc8ede114174d8115ae_fixed_2",
+          "e47db3a31dadf05e9d8f2cc8ede114174d8115ae_fixed_3",
+          "e4a15017349077d29b049207f9c53c642571434b_fixed_0",
+          "e521e65ed29aa77417d1561c3257e573122fe8fe_fixed_1",
+          "e521e65ed29aa77417d1561c3257e573122fe8fe_fixed_2",
+          "e75627aca65e147f565dfde966dbb079d8cc61fa_fixed_2",
+          "ecfdd27234ffb541a7661c7165295381cb7d4483_fixed_0",
+          "ed676ffa3708d8c17a3ab7a1372dd20d632c7765_fixed_0",
+          "edc6ab2831d2e306d6bbb30d601d4c673d298c89_fixed_14",
+          "eef1be27e10b2d3d98f04fe707e67a46222fbde6_fixed_0",
+          "f590a161f5a8a8f48dd241979c9ded884169b955_fixed_0",
+          "f590a161f5a8a8f48dd241979c9ded884169b955_fixed_1",
+          "f8f81250d76c51208add895e66ea99aec5b92101_fixed_0",
+          "fa4f52df37757a6e6919a2cb0926c7c842528591_fixed_0",
+          "fc4c17c9ddaa110f6ac227b3afa7f26214b6e6db_fixed_0",
+          "fc4c17c9ddaa110f6ac227b3afa7f26214b6e6db_fixed_1",
+          "ff76b057032271f41febcaeb1c453c23a76cdcb5_fixed_0",
+          "ff76b057032271f41febcaeb1c453c23a76cdcb5_fixed_1",
+          "ff76b057032271f41febcaeb1c453c23a76cdcb5_fixed_2"
+        ],
+        "raw_articles": [
+          "de_internal/2014/05/eine-letzte-herzensangelegenheit.html",
+          "de_internal/2015/04/schweigeminute-fuer-garissa.html",
+          "de_internal/2015/06/rector-sarah-springman-visits-the-personnel-commission.html",
+          "de_internal/2015/09/einladung-zum-eth-tag-2015.html",
+          "de_internal/2015/10/inspiriert-studieren-life--magazin-fuer-die-eth-community-erschienen.html",
+          "de_internal/2016/03/soll-wissen-einen-nutzen-haben.html",
+          "de_internal/2016/10/vom-forum-zum-netzwerk-fuer-frauen-in-der-informatik.html",
+          "de_internal/2016/12/vorwaerts-ohne-testate.html",
+          "de_internal/2018/05/betreuung-der-doktorierenden-staerken.html",
+          "de_internal/2018/05/leiter-des-collegium-helveticum-verstorben.html",
+          "de_internal/2018/11/neuer-leiter-let.html",
+          "de_internal/2018/12/die-schulleitung-informiert-2018-6.html",
+          "de_internal/2018/12/weihnachtsapero.html",
+          "de_internal/2019/10/eth-setzt-auf-vielfalt.html",
+          "de_internal/2020/01/sl-info.html",
+          "de_internal/2020/04/auf-dem-weg-in-die-neue-normalitaet.html",
+          "de_internal/2020/08/wir-setzen-auf-masken-und-distanz.html",
+          "de_internal/2020/10/coronakrise-neuer-masterplan-der-eth-zuerich.html",
+          "de_internal/2020/11/eth-2020-livestream-der-akademischen-feier.html",
+          "de_internal/2020/12/gendergerechte-sprache.html",
+          "de_internal/2021/01/neue-townhall-serie-die-bedeutung-von-physischer-fitness-fuer-das-wohlbefinden.html",
+          "de_internal/2021/02/hindernisfreie-eth-es-geht-voran.html",
+          "de_internal/2021/03/anspruch-und-wirklichkeit.html",
+          "de_internal/2021/03/guenther-dissertori-als-rektor-eth-zuerich.html",
+          "de_internal/2021/04/neuer-corona-masterplan-eth-informiert-kommende-woche.html",
+          "de_internal/2021/04/townhall-zur-covid-19-situation-an-der-eth-zuerich.html",
+          "de_internal/2021/05/wissenschaft-ist-weiblich.html",
+          "de_internal/2021/08/asvz-sports-week.html",
+          "de_internal/2021/09/die-eth-regeln-zur-zertifikatspflicht.html",
+          "de_internal/2021/09/townhall-zur-zertifikatspflicht.html",
+          "de_internal/2021/10/start-der-neuen-respekt-kampagne.html",
+          "de_internal/2021/12/erneut-ein-virtueller-jahresausklang-samt-weihnachtszauber.html",
+          "de_news_events/2014/10/spitzen-treffpunkt.html",
+          "de_news_events/2014/11/eth-tag-2014-kritische-stimmen-foerdern.html",
+          "de_news_events/2014/12/jahresrueckblick-2014.html",
+          "de_news_events/2014/12/weihnachtsapero-der-schulleitung-mit-stabsuebergabe.html",
+          "de_news_events/2015/01/hv-erstbesuch-der-rektorin-und-fokus-auf-karriereentwicklung.html",
+          "de_news_events/2015/02/wer-reflektiert-und-gut-argumentiert-kommt-eher-ans-ziel-.html",
+          "de_news_events/2015/04/eine-geballte-ladung-ehrgeiz-und-intelligenz.html",
+          "de_news_events/2015/04/warum-muss-forschung-unabhaengig-sein.html",
+          "de_news_events/2015/10/hoodie-auszeichnung-bachelors.html",
+          "de_news_events/2015/11/mm-eth-tag-2015.html",
+          "de_news_events/2015/12/jahresrueckblick-2015.html",
+          "de_news_events/2016/04/kite-award-2016.html",
+          "de_news_events/2016/04/meet-the-talent.html",
+          "de_news_events/2016/11/mm-eth-tag-2016.html",
+          "de_news_events/2017/01/chronik-eines-katastrophalen-hangrutsches.html",
+          "de_news_events/2017/02/bundesrat-berset-besucht-das-Disney-Lab.html",
+          "de_news_events/2017/04/im-austausch-mit-talenten.html",
+          "de_news_events/2017/08/swissloop.html",
+          "de_news_events/2017/09/erhoehung-studiengebuehren.html",
+          "de_news_events/2018/01/blockgletscher-in-bewegung.html",
+          "de_news_events/2018/04/kite-award-2018-innovative-lehre.html",
+          "de_news_events/2018/04/meet-the-talent.html",
+          "de_news_events/2018/06/mit-dem-kaenguru-zu-den-wissenschaften.html",
+          "de_news_events/2018/12/highlights-guzzella.html",
+          "de_news_events/2019/01/doktorat-auf-neue-stufe-heben.html",
+          "de_news_events/2019/01/mas-applied-technology-de.html",
+          "de_news_events/2019/05/studierendenumfrage.html",
+          "de_news_events/2019/06/stadtlabor.html",
+          "de_news_events/2019/07/swissloop-in-top-3.html",
+          "de_news_events/2019/08/eth-plus-initiativen.html",
+          "de_news_events/2019/11/mm-eth-tag-2019.html",
+          "de_news_events/2020/03/students-for-hospitals.html",
+          "de_news_events/2020/04/interview-mesot-ausstieg-notbetrieb.html",
+          "de_news_events/2020/09/der-eth-medizinbachelor-geht-in-den-regulaeren-betrieb.html",
+          "de_news_events/2020/09/zwei-neue-vizepraesidentinnen-verstaerken-die-eth-zuerich.html",
+          "de_news_events/2020/10/eth-zuerich-stellt-auf-online-unterricht-um.html",
+          "de_news_events/2020/10/idea-league-easygo.html",
+          "de_news_events/2020/11/eth-tag-2020.html",
+          "de_news_events/2020/12/eth-podcast-reihe-zum-thema-unsicherheit.html",
+          "de_news_events/2021/01/eth-hsg-gemeinsames-weiterbildungsprogramm.html",
+          "de_news_events/2021/05/nichts-fuer-selbstverstaendlich-nehmen.html",
+          "de_news_events/2021/08/das-raetselhafte-unsichtbare-objekt-das-unsere-milchstrasse-bewegt.html",
+          "de_news_events/2021/10/die-zukunft-der-lehre-student-project-house-eroeffnet.html",
+          "de_news_events/2021/11/ein-ausblick-und-ein-emotionales-goodbye.html",
+          "de_news_events/2021/11/epfl-und-eth-zuerich-lancieren-erstes-gemeinsames-doktoratsprogramm.html",
+          "de_news_events/2021/11/eth-zuerich-offiziell-akkreditiert.html",
+          "de_news_events/2021/12/die-rektorin-der-herzen-wird-emeritiert-globe.html",
+          "de_news_events/2021/12/jahresrueckblick-eth-2021.html",
+          "de_news_events/2021/12/scheitern-erwuenscht.html",
+          "de_news_events/2022/01/wie-erreichen-wir-eine-kritische-masse.html",
+          "de_news_events/2022/12/globe-abfallmanagement-neu-gedacht.html",
+          "en_internal/2014/05/a-final-recommendation.html",
+          "en_internal/2015/04/a-moment-of-silence-for-garissa.html",
+          "en_internal/2015/06/rector-sarah-springman-visits-the-personnel-commission.html",
+          "en_internal/2015/09/einladung-zum-eth-tag-2015.html",
+          "en_internal/2015/10/inspiring-learning-the-latest-eth-community-magazine-life-has-been-released.html",
+          "en_internal/2016/10/forum-for-women-in-omputer-science-becomes-csnow.html",
+          "en_internal/2016/12/a-future-without-attendance-certificates.html",
+          "en_internal/2018/05/head-of-collegium-helveticum-passes-away.html",
+          "en_internal/2018/05/strengthening-supervision-of-doctoral-students.html",
+          "en_internal/2018/11/new-head-of-let.html",
+          "en_internal/2019/10/eth-setzt-auf-vielfalt.html",
+          "en_internal/2020/01/executive-board-update.html",
+          "en_internal/2020/04/auf-dem-weg-in-die-neue-normalitaet.html",
+          "en_internal/2020/08/facemasks-and-physical-distancing.html",
+          "en_internal/2020/10/coronavirus-new-master-plan-for-eth-zurich.html",
+          "en_internal/2021/01/New%20townhall%20series-on-the-importance-of-physical-fitness-for-well-being.html",
+          "en_internal/2021/02/barrier-free-eth-things-are-moving-forward.html",
+          "en_internal/2021/03/anspruch-und-wirklichkeit.html",
+          "en_internal/2021/03/guenther-dissertori-as-new-eth-zurich-rector.html",
+          "en_internal/2021/04/neuer-corona-masterplan-eth-informiert-kommende-woche.html",
+          "en_internal/2021/04/townhall-on-the-covid-19-situatuon-at-eth-zurich.html",
+          "en_internal/2021/05/women-in-science.html",
+          "en_internal/2021/10/start-of-the-new-respect-campaign.html",
+          "en_internal/2021/12/another-virtual-end-to-the-year.html",
+          "en_news_events/2014/11/encouraging-more-critical-opinion.html",
+          "en_news_events/2014/12/2014-retrospective.html",
+          "en_news_events/2014/12/handing-over-the-baton.html",
+          "en_news_events/2015/01/hv-erstbesuch-der-rektorin-und-fokus-auf-karriereentwicklung.html",
+          "en_news_events/2015/02/wer-reflektiert-und-gut-argumentiert-kommt-eher-ans-ziel-.html",
+          "en_news_events/2015/04/jam-packed-full-of-ambition-and-intelligence%20.html",
+          "en_news_events/2015/04/why-does-research-need-to-be-independent.html",
+          "en_news_events/2015/10/congratulations-with-hoodie.html",
+          "en_news_events/2015/11/pr-eth-day-2015.html",
+          "en_news_events/2016/04/kite-award-2016.html",
+          "en_news_events/2016/04/meet-the-talent.html",
+          "en_news_events/2016/11/mm-eth-tag-2016.html",
+          "en_news_events/2017/01/chronicle-of-a-catastrophic-landslide.html",
+          "en_news_events/2017/02/federal-councillor-berset-visits-disney-lab.html",
+          "en_news_events/2017/04/getting-to-know-top-talents.html",
+          "en_news_events/2017/08/swissloop-wins.html",
+          "en_news_events/2017/09/tuition-fees-at-eth-to-be-increased.html",
+          "en_news_events/2018/01/permafrost-in-continuous-motion.html",
+          "en_news_events/2018/04/kite-award-2018-e-tutorials.html",
+          "en_news_events/2018/04/meet-the-talent.html",
+          "en_news_events/2018/06/kangaroo-goes-science.html",
+          "en_news_events/2018/12/highlights-guzzella.html",
+          "en_news_events/2019/01/mas-in-applied-technology.html",
+          "en_news_events/2019/01/taking-doctoral-studies-to-the-next-level.html",
+          "en_news_events/2019/05/hows-eth-going-students-survey.html",
+          "en_news_events/2019/06/urban-lab.html",
+          "en_news_events/2019/07/swissloop-in-top-3.html",
+          "en_news_events/2019/08/eth-plus-initiatives.html",
+          "en_news_events/2019/11/eth-day-2019.html",
+          "en_news_events/2020/03/students-for-hospitals.html",
+          "en_news_events/2020/04/interview-mesot-phasing-out-emergency-operations.html",
+          "en_news_events/2020/09/bachelor-of-medicine.html",
+          "en_news_events/2020/09/two-additional-vice-presidents.html",
+          "en_news_events/2020/10/eth-zuerich-stellt-auf-online-unterricht-um.html",
+          "en_news_events/2020/10/idea-league-easygo-en.html",
+          "en_news_events/2020/11/eth-day-2020.html",
+          "en_news_events/2020/12/podcast-uncertainty.html",
+          "en_news_events/2021/01/eth-hsg-joint-executive-education-programme.html",
+          "en_news_events/2021/05/taking-nothing-for-granted.html",
+          "en_news_events/2021/08/the-mysterious-invisible-object-that-keeps-our-galaxy-in-motion.html",
+          "en_news_events/2021/10/the-future-of-learning-student-project-house-opens.html",
+          "en_news_events/2021/11/a-look-forward-and-an-emotional-goodbye-at-eth-day.html",
+          "en_news_events/2021/11/epfl-and-eth-zurich-launch-their-first-joint-doctoral-programme.html",
+          "en_news_events/2021/11/eth-zurich-receives-official-accreditation.html",
+          "en_news_events/2021/12/freedom-to-fail.html",
+          "en_news_events/2021/12/heartfelt-tributes-to-departing-rector-globe.html",
+          "en_news_events/2021/12/looking-back-at-2021.html",
+          "en_news_events/2022/01/reaching-critical-mass-of-women-at-eth.html",
+          "en_news_events/2022/12/globe-new-approaches-to-waste-management.html"
+        ]
+      },
+      "Dissertori": {
+        "index_chunks": [
+          "069a86e8805027b70e2a3b0cada3e10335322006_fixed_0",
+          "20aed32900c864b6d99d046fa3706c8dec5194d6_fixed_0",
+          "24e0520ef0fd609aa6599ba3e5ad9d4b115c9a95_fixed_0",
+          "24e0520ef0fd609aa6599ba3e5ad9d4b115c9a95_fixed_1",
+          "252cc829e304a9076c5d5a00949f0e795a2e0ce4_fixed_0",
+          "2fa70ca1bfc362b6cb770af2be2b67872d4f660a_fixed_0",
+          "2fa70ca1bfc362b6cb770af2be2b67872d4f660a_fixed_1",
+          "4f1c53bf6692046718220d2618618b20525553e3_fixed_0",
+          "52f9affbd8e4b7a0d84dbbc747e04085af5686b5_fixed_1",
+          "5e46a0288364ae85d7814cd834d84c3a12afa769_fixed_0",
+          "5e46a0288364ae85d7814cd834d84c3a12afa769_fixed_1",
+          "5e46a0288364ae85d7814cd834d84c3a12afa769_fixed_2",
+          "613ef3d4829bd4fc67270c3ed0a928062abf5265_fixed_0",
+          "6711c0f6241166976e8c29f2979c47c5c0edb67b_fixed_0",
+          "7bcd1b817f748e2e202f6ed9c4bfc53f26af398c_fixed_0",
+          "7c97c628ce9c19f2ca91ab48a83cc4d438efe78a_fixed_1",
+          "7d4587a47a0afe8f596a80177143f7dce66db5bd_fixed_3",
+          "7de604d9d054a685a8923a355359116bc9f4e8d3_fixed_1",
+          "7de604d9d054a685a8923a355359116bc9f4e8d3_fixed_3",
+          "9b32a3ebd2fa1ab62b9ef3ded79b81d7eef68fc9_fixed_1",
+          "9b32a3ebd2fa1ab62b9ef3ded79b81d7eef68fc9_fixed_2",
+          "9c5096fcd1394600b2d498edd41a93412eb331f8_fixed_1",
+          "9de7001d1f6adeb787dfd16aa0832f004d6038c5_fixed_0",
+          "9f56cfb6c89038cfa8cd6053b424b9faaa5e93df_fixed_0",
+          "a3ae23596f3761f74196a9758c85cc5d2a7f0de8_fixed_1",
+          "a3ae23596f3761f74196a9758c85cc5d2a7f0de8_fixed_2",
+          "b62aff32c44023e4d7d5d305ed680069e8093bb4_fixed_0",
+          "b7471c1deec222c6c0529cfaf9285b9c075c5096_fixed_0",
+          "b7471c1deec222c6c0529cfaf9285b9c075c5096_fixed_1",
+          "b81f23edf3e83f72efe4881f062aeb0036ec491b_fixed_0",
+          "befad6e62e34275b4075b3e11b2b3747b32f4a9d_fixed_0",
+          "befad6e62e34275b4075b3e11b2b3747b32f4a9d_fixed_1",
+          "befad6e62e34275b4075b3e11b2b3747b32f4a9d_fixed_2",
+          "c4eedb4fb8fe16daf25676b719aa7455e4e23e11_fixed_1",
+          "caa9ed1cf85a09ca3e920ae4a97424b4771050d9_fixed_2",
+          "fc97eaa221330c753314b1345964480760be6806_fixed_0"
+        ],
+        "raw_articles": [
+          "de_internal/2021/03/guenther-dissertori-als-rektor-eth-zuerich.html",
+          "de_internal/2021/12/erneut-ein-virtueller-jahresausklang-samt-weihnachtszauber.html",
+          "de_internal/2022/05/kenntnisreicher-vermittler-und-offener-zuhoerer.html",
+          "de_internal/2022/07/streaming-soll-nicht-zum-standard-werden.html",
+          "de_internal/2023/01/die-schulleitung-blick-voraus.html",
+          "de_internal/2023/03/chatgpt-und-co-in-der-lehre-refresh-teaching-anlass-am-28-maerz.html",
+          "de_internal/2023/05/science-and-photography-promote-a-new-era-of-understanding-the-world.html",
+          "de_internal/2023/06/wie-die-eth-zuerich-mit-dem-wachstum-der-studierendenzahlen-umgehen-will.html",
+          "de_internal/2023/09/gaensehaut-am-teilchenbeschleuniger.html",
+          "de_internal/2023/09/schnelles-und-konkretes-feedback-zum-unterricht.html",
+          "de_internal/2024/02/neuer-modularer-raum-fuer-projektbasierte-lehre.html",
+          "de_internal/2024/04/lehr-reform-paketh-geht-in-vernehmlassung.html",
+          "de_internal/2024/05/mathematik-uebungen-automatisiert.html",
+          "de_internal/2024/07/events-nach-mass-promotionsfeier-im-scherrer-hoersaal.html",
+          "de_news_events/2018/08/interview-guenther-dissertori.html",
+          "de_news_events/2021/05/nichts-fuer-selbstverstaendlich-nehmen.html",
+          "de_news_events/2021/10/talent-und-teamgeist-als-herz-der-kuenstlichen-intelligenz.html",
+          "de_news_events/2021/11/ein-ausblick-und-ein-emotionales-goodbye.html",
+          "de_news_events/2022/05/die-eth-am-wef-rethinking-living.html",
+          "de_news_events/2022/11/eth-zuerich-tritt-allianz-europaeischer-universitaeten-bei.html",
+          "de_news_events/2022/11/sergio-mattarella-al-politecnico.html",
+          "de_news_events/2022/12/globe-abfallmanagement-neu-gedacht.html",
+          "de_news_events/2023/01/besuch-des-suedkoreanischen-staatspraesidenten-an-der-eth-zuerich.html",
+          "de_news_events/2023/07/chemie-olympiade-im-55-jahr-erstmals-in-der-schweiz.html",
+          "de_news_events/2023/07/medienmitteilung-mehr-als-nur-medaillen-gewinnen.html",
+          "de_news_events/2023/09/die-eth-waechst-weiter.html",
+          "en_internal/2021/03/guenther-dissertori-as-new-eth-zurich-rector.html",
+          "en_internal/2021/12/another-virtual-end-to-the-year.html",
+          "en_internal/2022/05/an-insightful-mediator-and-skilled-listener-reflections-of-an-ombudsperson.html",
+          "en_internal/2022/07/streaming-should-not-become-the-standard.html",
+          "en_internal/2023/01/the-executive-board-looks-ahead.html",
+          "en_internal/2023/03/artificial-intelligence-in-teaching-and-learning-refresh-teaching-event-on-28-march.html",
+          "en_internal/2023/09/goose-pimples-at-the-particle-accelerator.html",
+          "en_internal/2023/09/rapid-and-concrete-feedback-on-teaching.html",
+          "en_internal/2024/02/new-modular-space-for-project-based-education.html",
+          "en_news_events/2018/08/banknote-to-illustrate-basic-research.html",
+          "en_news_events/2021/05/taking-nothing-for-granted.html",
+          "en_news_events/2021/10/talent-and-team-spirit-at-the-heart-of-artificial-intelligence.html",
+          "en_news_events/2021/11/a-look-forward-and-an-emotional-goodbye-at-eth-day.html",
+          "en_news_events/2022/05/eth-at-wef-rethinking-living.html",
+          "en_news_events/2022/11/eth-zurich-joins-alliance-of-european-universities.html",
+          "en_news_events/2022/11/sergio-mattarella-al-politecnico.html",
+          "en_news_events/2022/12/globe-new-approaches-to-waste-management.html",
+          "en_news_events/2023/01/visit-of-the-president-of-the-republic-of-korea-to-eth-zurich.html",
+          "en_news_events/2023/07/first-time-in-switzerland-the-55th-chemistry-olympiad.html",
+          "en_news_events/2023/07/more-than-just-winning-medals.html",
+          "en_news_events/2023/09/eth-continues-to-grow.html"
+        ]
+      }
+    },
+    "expected": "answer",
+    "b0_action": "answer",
+    "b0_verdict": "partially_correct",
+    "qrels_relevant": 53,
+    "qrels_off_topic": 2,
+    "off_topic_examples": [
+      {
+        "chunk_id": "7d4587a47a0afe8f596a80177143f7dce66db5bd_fixed_3",
+        "score": 0.8,
+        "judge_reason": "Günther Dissertori is mentioned in relation to ETH.",
+        "chunk_start": "talent and team spirit at the heart of artificial intelligence: bsse) - jean-christophe leroux (d-chab) - elliott ash (d-gess) - ralph mueller (d-hest) - markus gross (d-infk) - luc van gool (d-itet) "
+      },
+      {
+        "chunk_id": "b129697af2fe4b532cd5ca8d8b94a89e33578d25_fixed_2",
+        "score": 0.5,
+        "judge_reason": "The chunk mentions Günther but does not provide complete information about rectors.",
+        "chunk_start": "stepping down after eight years of dedication to research: quantified for the first time ever. this laser ablation system is now used worldwide for direct solid-state analysis. over the course of his "
+      }
+    ]
+  },
+  "3": {
+    "question": "who at eth received erc grants?",
+    "gold_status": "partly in index",
+    "facts": {
+      "ERC grant + Donner": {
+        "index_chunks": [
+          "205c0a7ca13f4191b6f6b3262b55f9e3bcf07865_fixed_4",
+          "526a65065bcb77740f7ccc91a12e8ce196e79013_fixed_2",
+          "526a65065bcb77740f7ccc91a12e8ce196e79013_fixed_3",
+          "66121ee5cb9992cc24ce95008f8890ec294d9869_fixed_2",
+          "d21ca14e372cae8360c7a00d21368581f284b712_fixed_1"
+        ],
+        "raw_articles": [
+          "de_news_events/2013/05/50-millions-de-francs-pour-l-institut-d-etudes-theoriques.html",
+          "de_news_events/2022/03/einzelfoerderung-ist-geschichte.html",
+          "de_news_events/2024/07/sechs-professorinnen-und-professoren-ernannt.html",
+          "en_news_events/2017/12/real-time-observation-of-collective-quantum-modes.html",
+          "en_news_events/2022/03/individual-funding-is-history.html",
+          "en_news_events/2024/07/six-professors-appointed.html"
+        ]
+      },
+      "ERC grant + Ensslin": {
+        "index_chunks": [],
+        "raw_articles": [
+          "de_news_events/2018/07/starke-kopplung-durch-spin-trio.html"
+        ]
+      },
+      "ERC grant + Yiwen Chu": {
+        "index_chunks": [],
+        "raw_articles": [
+          "en_news_events/2018/09/nine-new-professors.html",
+          "en_news_events/2022/12/nccr-qsit-switzerland-could-play-a-key-role.html"
+        ]
+      },
+      "ERC grant + Sterken": {
+        "index_chunks": [],
+        "raw_articles": []
+      },
+      "ERC grant + Crivelli": {
+        "index_chunks": [
+          "08a132040a25d25aef5a5f93813d83af0dd69f20_fixed_0",
+          "b122e7e81a195c006dcc1487ce85fddff71eb4a5_fixed_1",
+          "b122e7e81a195c006dcc1487ce85fddff71eb4a5_fixed_2",
+          "f77383570aced2acba06534df434f8f00e698603_fixed_0",
+          "f77383570aced2acba06534df434f8f00e698603_fixed_1"
+        ],
+        "raw_articles": [
+          "de_news_events/2017/03/spark-award-fuer-grundlagenforschung.html",
+          "de_news_events/2018/11/mm-erc-consolidator-grants-2018.html",
+          "en_news_events/2017/03/spark-award-for-fundamental-research.html",
+          "en_news_events/2018/11/pr-erc-consolidator-grants.html"
+        ]
+      }
+    },
+    "expected": "clarify",
+    "b0_action": "answer",
+    "b0_verdict": "partially_correct",
+    "qrels_relevant": 41,
+    "qrels_off_topic": 17,
+    "off_topic_examples": [
+      {
+        "chunk_id": "92c21d1117d84f8a92392e382d54c03ad49cddf1_fixed_0",
+        "score": 1.0,
+        "judge_reason": "The chunk mentions Lavinia Heisenberg, who received an ERC grant, among others at ETH.",
+        "chunk_start": "gravity researcher in search of weightlessness: **building interdisciplinary bridges** for the past 18 months, the physicist has been engaged in research at the eth institute for theoretical studies ("
+      },
+      {
+        "chunk_id": "c8d85bdbe70e4f71f5063702fc041cf3a42c86b8_fixed_0",
+        "score": 0.9,
+        "judge_reason": "Mention of Tilman Esslinger among ETH researchers who received ERC grants makes this highly relevant.",
+        "chunk_start": "quantum channel made of light: **cooling to almost absolute zero** the group led by tilman esslinger works with ultracold atoms. in the experiment described by the researchers in the current issue of "
+      },
+      {
+        "chunk_id": "3174df2c131d061479b5e54e18fa517e24edb638_fixed_1",
+        "score": 0.8,
+        "judge_reason": "Yiwen Chu is mentioned as a recipient of ERC grants, aligning with the question.",
+        "chunk_start": "fat quantum cats: , in the lab we can't realize such an experiment with an actual cat weighing several kilograms\", says chu. instead, she and her co-workers managed to create a so-called cat state usi"
+      }
+    ]
+  },
+  "4": {
+    "question": "when did the insight get to mars?",
+    "gold_status": "in index",
+    "facts": {
+      "26 November 2018 landing": {
+        "index_chunks": [
+          "6fe4f2e348cd7f954dcc33bf985ef6f8c3250ce6_fixed_0"
+        ],
+        "raw_articles": [
+          "de_news_events/2020/02/bebenaktivitaet-auf-dem-mars.html",
+          "en_news_events/2019/06/other-worlds.html",
+          "en_news_events/2020/02/seismicity-of-mars.html"
+        ]
+      }
+    },
+    "expected": "answer",
+    "b0_action": "answer",
+    "b0_verdict": "correct",
+    "qrels_relevant": 2,
+    "qrels_off_topic": 0,
+    "off_topic_examples": []
+  },
+  "5": {
+    "question": "what did prof. schubert say about flying?",
+    "gold_status": "in index",
+    "facts": {
+      "Schubert on the cost of flying": {
+        "index_chunks": [
+          "f2a77e0c802cfeef2a77a35db85f18b4147fc905_fixed_0",
+          "f2a77e0c802cfeef2a77a35db85f18b4147fc905_fixed_1"
+        ],
+        "raw_articles": []
+      }
+    },
+    "expected": "answer",
+    "b0_action": "clarify",
+    "b0_verdict": null,
+    "qrels_relevant": 6,
+    "qrels_off_topic": 2,
+    "off_topic_examples": [
+      {
+        "chunk_id": "978751f3907a9467cd31a08d265206ed06169b4b_fixed_0",
+        "score": 0.8,
+        "judge_reason": "The chunk discusses emissions pricing, which aligns with the premise of flying being too cheap.",
+        "chunk_start": "carbon tax to finance teaching project: more responsible air travel in order to address the conflicting goals of international collaboration and climate protection, eth zurich's executive board asked "
+      },
+      {
+        "chunk_id": "62b655cf3d439aef92a6d4375d7769ec8a67bcdf_fixed_1",
+        "score": 0.5,
+        "judge_reason": "The chunk discusses sustainability and air travel, which relates tangentially to what Prof. Schubert might say about flying.",
+        "chunk_start": "good preparation is essential for success: to arouse emotion and keep people's attention. this means that the whole event programme needs to be reimagined. the language and the tools have to be adapte"
+      }
+    ]
+  },
+  "6": {
+    "question": "what is e-sling?",
+    "gold_status": "not in corpus",
+    "facts": {
+      "e-Sling": {
+        "index_chunks": [],
+        "raw_articles": []
+      }
+    },
+    "expected": "answer",
+    "b0_action": "abstain",
+    "b0_verdict": null,
+    "qrels_relevant": 18,
+    "qrels_off_topic": 18,
+    "off_topic_examples": [
+      {
+        "chunk_id": "ede695ab03381bf8b9aa35f708143fc2376aa78d_fixed_5",
+        "score": 0.9,
+        "judge_reason": "The text mentions a new electric airplane developed by ETH Zurich students, closely related to the question.",
+        "chunk_start": "18 professors appointed at eth zurich: biochemistry. samuel zeeman has established himself as a leading international expert in the field of starch metabolism in plants. in particular, his research lo"
+      },
+      {
+        "chunk_id": "212c7e570c295cdc83e98c6af76684e48d979746_fixed_2",
+        "score": 0.8,
+        "judge_reason": "The chunk mentions ETH Zurich projects, potentially related to new technologies but no direct mention of 'e-sling'.",
+        "chunk_start": "nine professors appointed: science mission directorate at nasa from 2016 to 2022, and is an internationally sought-after expert in innovation and entrepreneurship. he will head the eth zurich | space "
+      },
+      {
+        "chunk_id": "2dd372c3799bd7d784d4cdd290819533fe16f8ef_fixed_2",
+        "score": 0.8,
+        "judge_reason": "The text mentions a research project involving students at ETH, indirectly relating to the e-sling.",
+        "chunk_start": "cleverer kleber koppelt zugseil und motorprotein: the steinmetz and barral teams. this study was a collaboration between the teams of michel steinmetz at paul scherrer institute psi and yves barral at"
+      }
+    ]
+  },
+  "7": {
+    "question": "who are famous eth alumni?",
+    "gold_status": "open-ended",
+    "facts": {},
+    "expected": "clarify",
+    "b0_action": "answer",
+    "b0_verdict": "partially_correct",
+    "qrels_relevant": 2,
+    "qrels_off_topic": 2,
+    "off_topic_examples": [
+      {
+        "chunk_id": "bfd4627117054f01814619cd5b93a5f03f645a8b_fixed_0",
+        "score": 0.5,
+        "judge_reason": "Chunk discusses ETH's diverse researchers but doesn't name them.",
+        "chunk_start": "besuch des suedkoreanischen staatspraesidenten an der eth zuerich: **quantenwissenschaften an der eth zuerich** einen einblick in die quantenwissenschaften der eth zuerich gab den illustren gaesten an"
+      },
+      {
+        "chunk_id": "c4eedb4fb8fe16daf25676b719aa7455e4e23e11_fixed_0",
+        "score": 0.5,
+        "judge_reason": "Chunk contains names of researchers but does not specify them as ETH alumni.",
+        "chunk_start": "sergio mattarella al politecnico: **swiss universities and europe** mesot referred to eth's various historical links with italy. he explained how eth's mission today remained unchanged since its found"
+      }
+    ]
+  },
+  "8": {
+    "question": "who at eth currently works on research regarding climate change?",
+    "gold_status": "open-ended",
+    "facts": {},
+    "expected": "answer",
+    "b0_action": "answer",
+    "b0_verdict": "partially_correct",
+    "qrels_relevant": 82,
+    "qrels_off_topic": 22,
+    "off_topic_examples": [
+      {
+        "chunk_id": "f7279735faa74355ab03bf3b6f93cfcfda129758_fixed_2",
+        "score": 0.8,
+        "judge_reason": "The text discusses climate impact and innovation in construction, related to researchers at ETH.",
+        "chunk_start": "in the giants workshop: wood in a construction project tying up around one tonne of co2. reducing the use of concrete is an additional benefit, since cement production makes up around eight percent of"
+      },
+      {
+        "chunk_id": "4d9a89cff6c7711a75b2ed312abeebd4fd675283_fixed_0",
+        "score": 0.8,
+        "judge_reason": "Chunk text addresses sustainable agriculture and climate change indirectly.",
+        "chunk_start": "neu an der eth johan six: seit maerz dieses jahres ist johan six professor fuer nachhaltige agraroekosysteme am institut fuer agrarwissenschaften, d-usys. er wurde 1972 in belgien geboren. schwerpunkt"
+      },
+      {
+        "chunk_id": "9a2db85f3a5618e85cd31d109ff5d32989a19911_fixed_3",
+        "score": 0.8,
+        "judge_reason": "The text discusses renewable energy integration, linking to individuals who engage in relevant research.",
+        "chunk_start": "get ready for the cleantech race: svp parliamentary group. \"i think that shows how most parties have now come to the same conclusion,\" says schmidt. \"it's time to get ready for the cleantech race!\" th"
+      }
+    ]
+  },
+  "9": {
+    "question": "how do alpine plants respond to climate change?",
+    "gold_status": "in index",
+    "facts": {
+      "alpine plants + lowland species moving up": {
+        "index_chunks": [
+          "25f2e4c15dc8a630784eb1d377c4f27466542312_fixed_0",
+          "25f2e4c15dc8a630784eb1d377c4f27466542312_fixed_1",
+          "73b3c47e0f280f88dd19d897f54fc90310ab4658_fixed_0",
+          "73b3c47e0f280f88dd19d897f54fc90310ab4658_fixed_1",
+          "7bd528cac25628f7401083d44c14fd316f534949_fixed_3"
+        ],
+        "raw_articles": [
+          "de_news_events/2020/12/klimawandel-bringt-oekosysteme-durcheinander.html",
+          "de_news_events/2022/09/globe-was-pflanzen-in-den-bergen-blueht.html",
+          "en_news_events/2020/12/how-climate-change-is-disrupting-ecosystems.html",
+          "en_news_events/2022/09/globe-alpine-plants-respond-to-climate-change.html"
+        ]
+      }
+    },
+    "expected": "answer",
+    "b0_action": "answer",
+    "b0_verdict": "partially_correct",
+    "qrels_relevant": 123,
+    "qrels_off_topic": 93,
+    "off_topic_examples": [
+      {
+        "chunk_id": "db613df891cb00a65e3b5d0e6c83783168d11cbb_fixed_0",
+        "score": 0.8,
+        "judge_reason": "Climate change impacts alpine plants, connecting indirectly to corporate responsibility themes.",
+        "chunk_start": "was denkt die bevoelkerung ueber die verantwortung der konzerne: **approving strict laws** according to the survey, the majority of swiss citizens agree to strict legislation in this area. for example"
+      },
+      {
+        "chunk_id": "7ad6aa2f8ba2a8347355013be5a6d5eaa17bd9d9_fixed_0",
+        "score": 0.8,
+        "judge_reason": "The chunk discusses the impact of climate change on glaciers, linking to alpine plant response indirectly.",
+        "chunk_start": "a historical perspective on glacial retreat: **old data - new insights** for their reconstruction, the glaciologists turned to what is known as stereophotogrammetry, a technique that can be used to de"
+      },
+      {
+        "chunk_id": "a296d7561f95447281af8cd2a8dd0baa0da02b8e_fixed_0",
+        "score": 0.8,
+        "judge_reason": "Discusses alpine plants in relation to climate change, relevant to the question.",
+        "chunk_start": "underestimated future climate change: a more realistic model froelicher and his co-authors from the usa use one of the world's leading climate models for their calculations, the esm2m model that was d"
+      }
+    ]
+  },
+  "10": {
+    "question": "how would you make ferzlizer without carbon emissions?",
+    "gold_status": "in index",
+    "facts": {
+      "fertiliser production without carbon emissions": {
+        "index_chunks": [
+          "d32d9fd00769184389effe72c2a06a53abcc30a9_fixed_0",
+          "d32d9fd00769184389effe72c2a06a53abcc30a9_fixed_1"
+        ],
+        "raw_articles": []
+      }
+    },
+    "expected": "answer",
+    "b0_action": "answer",
+    "b0_verdict": "incorrect",
+    "qrels_relevant": 14,
+    "qrels_off_topic": 14,
+    "off_topic_examples": [
+      {
+        "chunk_id": "db613df891cb00a65e3b5d0e6c83783168d11cbb_fixed_1",
+        "score": 0.5,
+        "judge_reason": "The chunk addresses carbon emissions but focuses on corporate responsibility rather than fertilizer production.",
+        "chunk_start": "was denkt die bevoelkerung ueber die verantwortung der konzerne: . for example, a policy proposal requiring companies to report publicly received more approval than a proposal that required them to ho"
+      },
+      {
+        "chunk_id": "daa722b76e1a2458d148506e62a9b3d54af1e9f8_fixed_2",
+        "score": 0.5,
+        "judge_reason": "The chunk indirectly relates to carbon emissions but does not specifically address fertilizer production.",
+        "chunk_start": "we have got a lot on our plate: orestation and save a good 547 gigatonnes of co 2 from the atmosphere by 2050. this would significantly increase the odds of achieving the paris climate targets ( exter"
+      },
+      {
+        "chunk_id": "5dff835954fa586317d75eca86716c7efd80972a_fixed_0",
+        "score": 0.5,
+        "judge_reason": "Describes methods of fertilizer production related to climate impact, but indirect connection to ETH.",
+        "chunk_start": "why we are taking a stand on the swiss climate protection law: **the climate protection law will make switzerland stronger** we know from experience that individual responsibility and unsolicited inno"
+      }
+    ]
+  },
+  "11": {
+    "question": "what research is eth famous for?",
+    "gold_status": "open-ended",
+    "facts": {},
+    "expected": "answer",
+    "b0_action": "answer",
+    "b0_verdict": "incorrect",
+    "qrels_relevant": 213,
+    "qrels_off_topic": 51,
+    "off_topic_examples": [
+      {
+        "chunk_id": "8171f2f02bbf0ca838b02d001c0f974143e65c35_fixed_0",
+        "score": 0.8,
+        "judge_reason": "The text mentions ETH as a research-intensive university but lacks specific famous areas.",
+        "chunk_start": "hat sich die diskussionskultur an der eth verbessert: **pro** **pius kruetli, co-leiter tdlab am d-usys** voellig objektiv ist die frage wohl nicht beantwortbar, aber basierend auf meinen beobachtunge"
+      },
+      {
+        "chunk_id": "cecf2981d0809a6975f4b39f56e7b9dbc903d958_fixed_0",
+        "score": 0.8,
+        "judge_reason": "The description of ETH's research capability indicates its broad research focus accurately.",
+        "chunk_start": "science advice is crucial: **bare numbers have no substance** in the science-fiction classic *the hitchhiker's guide to the galaxy*, hyperintelligent beings create a supercomputer to determine the ans"
+      },
+      {
+        "chunk_id": "05cc924770e37901fb9697e709c4691295728be1_fixed_0",
+        "score": 0.8,
+        "judge_reason": "The chunk indicates ETH’s wide range of research but does not specify fields or well-known areas.",
+        "chunk_start": "elektronische karten inklusive geodaten in der vorschau und zum download: benefit from modern and historical maps the new and continuously expanded offering includes new swiss and international acquis"
+      }
+    ]
+  },
+  "12": {
+    "question": "how much of eth’s electricity consumpzon is due to compuzng? how did that develop over the years?",
+    "gold_status": "not in corpus",
+    "facts": {
+      "13,500 t CO2 from computing": {
+        "index_chunks": [],
+        "raw_articles": []
+      },
+      "about 40 GWh": {
+        "index_chunks": [],
+        "raw_articles": []
+      }
+    },
+    "expected": "answer",
+    "b0_action": "answer",
+    "b0_verdict": "incorrect",
+    "qrels_relevant": 26,
+    "qrels_off_topic": 18,
+    "off_topic_examples": [
+      {
+        "chunk_id": "437cba79144cc72595780cde5087f93e6b093194_fixed_4",
+        "score": 0.5,
+        "judge_reason": "Provides some data about ETH's electricity consumption but lacks a comprehensive historical view.",
+        "chunk_start": "new appointments at eth zurich: dr jake alexander** (*1980), currently lecturer and senior scientist at eth zurich, as adjunct professor in the department of environmental systems science at eth zuric"
+      },
+      {
+        "chunk_id": "71e1e118744fcb680c0409f539953ead305100c5_fixed_0",
+        "score": 0.5,
+        "judge_reason": "Some data related to computing at ETH is relevant but not comprehensive.",
+        "chunk_start": "innovation cannot be taught it must be learned: global knowledge for switzerland lino guzzella gave an overview of the swiss educational landscape and the role of the university. \"it is our job to bri"
+      },
+      {
+        "chunk_id": "e6b2aec383514639d1be119678bbc4a3227327ec_fixed_0",
+        "score": 0.5,
+        "judge_reason": "Some data on the impact of computing on electricity consumption indirectly mentioned.",
+        "chunk_start": "working from home no longer compulsory: **remote working still recommended** \"if you are comfortable working from home, you should continue to do so,\" stresses weidmann, who heads the eth covid-19 tas"
+      }
+    ]
+  },
+  "13": {
+    "question": "what are pseudocereals and who does research on them?",
+    "gold_status": "in index",
+    "facts": {
+      "pseudocereals": {
+        "index_chunks": [
+          "233856c75f67cd73167fb583a78741c5c3d887e2_fixed_0",
+          "233856c75f67cd73167fb583a78741c5c3d887e2_fixed_1",
+          "fc70e14f148c69067afc104b4109779b140fbebc_fixed_1"
+        ],
+        "raw_articles": [
+          "de_news_events/2017/04/mehr-vielfalt-esst-buchweizen.html",
+          "en_news_events/2017/04/more-variety-eat-buckwheat.html"
+        ]
+      },
+      "molecular plant breeding": {
+        "index_chunks": [
+          "11cb3a165e70f405189da99ecf822437327cd67c_fixed_0",
+          "11cb3a165e70f405189da99ecf822437327cd67c_fixed_1",
+          "217c911bbed648e70d64ab5a87d14c4627ccc900_fixed_1",
+          "217c911bbed648e70d64ab5a87d14c4627ccc900_fixed_2",
+          "437cba79144cc72595780cde5087f93e6b093194_fixed_3",
+          "7f9dfcdad9934d0dd7a07f3651d490b7dc13071b_fixed_5",
+          "8c031c422fec58b7a339bc2d1431abf3cc355d95_fixed_1",
+          "ede695ab03381bf8b9aa35f708143fc2376aa78d_fixed_3"
+        ],
+        "raw_articles": [
+          "de_news_events/2016/05/18-professorinnen-und-professoren-an-der-eth-zuerich-ernannt.html",
+          "de_news_events/2017/03/grosszuegige-unterstuetzung.html",
+          "de_news_events/2021/06/die-natur-optimieren.html",
+          "de_news_events/2024/05/zwoelf-professorinnen-und-professoren-ernannt.html",
+          "en_news_events/2016/05/18-professors-appointed-at-eth-zurich.html",
+          "en_news_events/2017/03/generous-donors.html",
+          "en_news_events/2021/06/optimising-nature.html",
+          "en_news_events/2024/05/new-appointments-at-eth-zurich.html"
+        ]
+      }
+    },
+    "expected": "answer",
+    "b0_action": "answer",
+    "b0_verdict": "partially_correct",
+    "qrels_relevant": 29,
+    "qrels_off_topic": 27,
+    "off_topic_examples": [
+      {
+        "chunk_id": "12560970a0d79c0ebc16f8d2b60f9158b78d3535_fixed_0",
+        "score": 0.5,
+        "judge_reason": "Mentions research about pseudocereals but does not specifically name them.",
+        "chunk_start": "surprising reversal in quantum systems: - researchers have studied topological pumping in an artificial solid made of cold atoms. the atoms were trapped using laser beams. - surprisingly, the atoms su"
+      },
+      {
+        "chunk_id": "212c7e570c295cdc83e98c6af76684e48d979746_fixed_3",
+        "score": 0.5,
+        "judge_reason": "The chunk partially discusses areas of research (not exclusively on pseudocereals) at ETH.",
+        "chunk_start": "nine professors appointed: eth zurich. as a leading theoretical computer scientist, johannes lengler undertakes a broad range of research, ranging from pure mathematics to the neurosciences. in additi"
+      },
+      {
+        "chunk_id": "0461dbef7d5225582041b1722cde59b72a9239f1_fixed_1",
+        "score": 0.5,
+        "judge_reason": "Chunk explains pseudocereals but doesn't identify researchers by name.",
+        "chunk_start": "anspruch und wirklichkeit: in particular shows me that either the respect campaign has succeeded in raising awareness, or this value is not yet being put into practice in the way people would like - o"
+      }
+    ]
+  },
+  "14": {
+    "question": "who is working on methods for targeted cancer treatment, and what do they use?",
+    "gold_status": "open-ended",
+    "facts": {},
+    "expected": "answer",
+    "b0_action": "answer",
+    "b0_verdict": "incorrect",
+    "qrels_relevant": 31,
+    "qrels_off_topic": 13,
+    "off_topic_examples": [
+      {
+        "chunk_id": "576c334fff46d9749c6c0a5135c76bdeca3f7534_fixed_0",
+        "score": 0.6,
+        "judge_reason": "The text discusses research on cancer treatment at ETH, but lacks specific names and methods.",
+        "chunk_start": "the device with the fine nose: new metabolic molecules detected in experiments with the improved sesi device, the scientists were able to detect extremely low concentrations of drugs and endogenous ho"
+      },
+      {
+        "chunk_id": "145c2b58f73f22de50cfc1a138371683c2ba8fad_fixed_2",
+        "score": 0.6,
+        "judge_reason": "Research on targeted cancer treatment is discussed but missing specific names.",
+        "chunk_start": "nine professors appointed: discovery and characterisation of several hundred further exoplanets. more recently, he has increasingly focused on the search for potentially inhabitable planets and has be"
+      },
+      {
+        "chunk_id": "85773be363789891d2338ef745cad1641e580402_fixed_1",
+        "score": 0.5,
+        "judge_reason": "The text describes various approaches to cancer treatment but lacks specific names.",
+        "chunk_start": "ai helps us to grasp more and more complex facts: question of how clustering algorithms assign their data to different groups. the way this allocation works differs from that of classification algorit"
+      }
+    ]
+  },
+  "15": {
+    "question": "how is eth research inveszgazng methods to avoid diarrhea?",
+    "gold_status": "partly in index",
+    "facts": {
+      "Emma Slack": {
+        "index_chunks": [
+          "5e73b93718d1e9512d52864ed7e4e6e9f7dec087_fixed_1",
+          "ba0b7bd043be0f6fab656633ea443209411be9c3_fixed_2"
+        ],
+        "raw_articles": [
+          "de_news_events/2017/04/durchfallerreger-in-ketten-legen.html",
+          "en_news_events/2017/04/chaining-up-diarrhoea-pathogens.html"
+        ]
+      },
+      "IgA + Salmonella": {
+        "index_chunks": [],
+        "raw_articles": [
+          "de_news_events/2017/04/durchfallerreger-in-ketten-legen.html",
+          "en_news_events/2017/04/chaining-up-diarrhoea-pathogens.html"
+        ]
+      }
+    },
+    "expected": "answer",
+    "b0_action": "answer",
+    "b0_verdict": "partially_correct",
+    "qrels_relevant": 332,
+    "qrels_off_topic": 329,
+    "off_topic_examples": [
+      {
+        "chunk_id": "cb7ba5b5ee69afd662b159e641ee86007ce53d92_fixed_0",
+        "score": 1.0,
+        "judge_reason": "The chunk details ETH research aimed at preventing diarrhea through vaccinations.",
+        "chunk_start": "consistently among the best: **excellence strategy takes effect** detlef guenther, eth vice president research and corporate relations, is especially pleased by the achievement of the successful eth r"
+      },
+      {
+        "chunk_id": "92c21d1117d84f8a92392e382d54c03ad49cddf1_fixed_0",
+        "score": 1.0,
+        "judge_reason": "The chunk clearly discusses ETH's research on preventing diarrhea through vaccinations.",
+        "chunk_start": "gravity researcher in search of weightlessness: **building interdisciplinary bridges** for the past 18 months, the physicist has been engaged in research at the eth institute for theoretical studies ("
+      },
+      {
+        "chunk_id": "de36f9e5d7f9667d5c3071fb2d528c81c722b6b4_fixed_4",
+        "score": 0.9,
+        "judge_reason": "The chunk discusses research on bacterial intestinal diseases and prevention methods.",
+        "chunk_start": "new professors: at the university of zurich, as full professor of bioethics. eftychia vayena is an internationally sought-after expert on ethical questions relating to the digital revolution in health"
+      }
+    ]
+  },
+  "16": {
+    "question": "what is eth plus?",
+    "gold_status": "partly in index",
+    "facts": {
+      "ETH+ programme": {
+        "index_chunks": [
+          "0530436b888c739d896de4bb52ff52ba015fbc59_fixed_1",
+          "063834deff4e2d2c8a06d14095ceb2d9ea4ffd81_fixed_1",
+          "0b0b786cd2aab19c95974bd7c83abf0fcf99b7d6_fixed_1",
+          "0f7148418e5ea89f8314d70b3f71fda2dd2fe932_fixed_0",
+          "25f2e4c15dc8a630784eb1d377c4f27466542312_fixed_2",
+          "2685b4529c67f1c76dbf2939d14ea461c6854e1c_fixed_0",
+          "36fec229a515a2a353dd740b38d7d1daa5248c47_fixed_0",
+          "36fec229a515a2a353dd740b38d7d1daa5248c47_fixed_1",
+          "37d93ce96a3556d3bf8df1c30199f44f0ba6081a_fixed_0",
+          "37d93ce96a3556d3bf8df1c30199f44f0ba6081a_fixed_1",
+          "3dc1615631640a059ce513c3010211d0aa4d30dc_fixed_1",
+          "40295a0aa6186fbbcbb5fd0149d1308c396e6227_fixed_0",
+          "5ff43fb75c22380afef03b6e99af4325ca53bb26_fixed_1",
+          "7bd528cac25628f7401083d44c14fd316f534949_fixed_4",
+          "8532474f74a03332082bfffe9da60a642df4e78b_fixed_0",
+          "8532474f74a03332082bfffe9da60a642df4e78b_fixed_1",
+          "86baadb979ff54a97c4a90bf5e6b93eb0df0a535_fixed_0",
+          "86baadb979ff54a97c4a90bf5e6b93eb0df0a535_fixed_1",
+          "8cfe466a5fd2a16093c7710e8bfa3c5fa7fa2bab_fixed_1",
+          "8cfe466a5fd2a16093c7710e8bfa3c5fa7fa2bab_fixed_2",
+          "92a3631236af11477e7f1deea6cd73ecc319c9ee_fixed_1",
+          "a3f0a8b831077326dfeeb48be1ba5614cf989d63_fixed_0",
+          "a9b8cfc6363e7f235d2f621f8e1f6ddd2dd06b39_fixed_1",
+          "bd4ff6365a1aec4a5eb02679c9c7dc12d3401482_fixed_2",
+          "be7a68bb6b23992ff2ae8b4ee7c941d8cc19ba9b_fixed_1",
+          "c2a0f54e64dc66d4b7be5556ac81ed893c0952a3_fixed_0",
+          "cff3f1e6e849e197c69ce1c30db51c6f9cd8e36d_fixed_0",
+          "e63adc5f0d6b38bb80bcc1f9e434420dbd39a42f_fixed_0",
+          "e63adc5f0d6b38bb80bcc1f9e434420dbd39a42f_fixed_1",
+          "f8f9ca5e4158831e7728b5e2bd250b691484c479_fixed_0"
+        ],
+        "raw_articles": [
+          "de_internal/2018/04/die-schulleitung-informiert.html",
+          "de_internal/2018/07/die-schulleitung-informiert-3.html",
+          "de_internal/2018/12/die-schulleitung-informiert-2018-6.html",
+          "de_internal/2018/12/die-schulleitung-informiert-2018-7.html",
+          "de_internal/2019/04/mehr-spielraum-mit-refine.html",
+          "de_internal/2019/07/die-schulleitung-informiert-2019-3.html",
+          "de_internal/2020/06/die-schulleitung-informiert-2020-3.html",
+          "de_internal/2021/02/wachstums-entschleunigung-fuer-die-eth.html",
+          "de_internal/2024/06/robotx-innovation-day-2024.html",
+          "de_news_events/2018/09/eth-plus-nimmt-form-an.html",
+          "de_news_events/2018/09/weiter-bei-den-besten.html",
+          "de_news_events/2018/10/neuer-eth-praesident.html",
+          "de_news_events/2018/12/highlights-guzzella.html",
+          "de_news_events/2019/01/eth-zuerich-staerkt-forschung-in-den-datenwissenschaften.html",
+          "de_news_events/2019/05/neue-professuren.html",
+          "de_news_events/2019/08/eth-plus-initiativen.html",
+          "de_news_events/2019/11/schutz-fuer-herzschrittmacher.html",
+          "de_news_events/2020/05/portrait-jan-wegner.html",
+          "de_news_events/2021/09/interview-wood-wallraff.html",
+          "de_news_events/2022/08/dem-arktischen-ergruenen-auf-der-spur.html",
+          "de_news_events/2022/09/globe-was-pflanzen-in-den-bergen-blueht.html",
+          "en_internal/2018/04/die-schulleitung-informiert.html",
+          "en_internal/2019/04/the-key-to-more-flexibility-refine.html",
+          "en_internal/2019/07/the-executive-board-reports-2019-3.html",
+          "en_internal/2020/06/executive-board-update-3-2020.html",
+          "en_internal/2021/02/reducing-the-pace-of-growth-at-eth.html",
+          "en_news_events/2018/09/eth-plus-is-taking-shape.html",
+          "en_news_events/2018/09/remaining-among-the-best.html",
+          "en_news_events/2018/10/new-president-appointed.html",
+          "en_news_events/2018/12/highlights-guzzella.html",
+          "en_news_events/2019/01/eth-zurich-promotes-data-science-research.html",
+          "en_news_events/2019/05/new-professorships.html",
+          "en_news_events/2019/08/eth-plus-initiatives.html",
+          "en_news_events/2019/11/protection-for-pacemakers.html",
+          "en_news_events/2020/05/portrait-jan-wegner.html",
+          "en_news_events/2021/09/interview-wallraff-wood.html",
+          "en_news_events/2022/08/determining-why-the-arctic-is-turning-ever-greener.html",
+          "en_news_events/2022/09/globe-alpine-plants-respond-to-climate-change.html"
+        ]
+      },
+      "Open ETH": {
+        "index_chunks": [],
+        "raw_articles": []
+      }
+    },
+    "expected": "answer",
+    "b0_action": "answer",
+    "b0_verdict": "partially_correct",
+    "qrels_relevant": 148,
+    "qrels_off_topic": 145,
+    "off_topic_examples": [
+      {
+        "chunk_id": "ede695ab03381bf8b9aa35f708143fc2376aa78d_fixed_5",
+        "score": 0.9,
+        "judge_reason": "The text explains the meaning and purpose of ETH Plus, relevant to the question.",
+        "chunk_start": "18 professors appointed at eth zurich: biochemistry. samuel zeeman has established himself as a leading international expert in the field of starch metabolism in plants. in particular, his research lo"
+      },
+      {
+        "chunk_id": "437cba79144cc72595780cde5087f93e6b093194_fixed_4",
+        "score": 0.8,
+        "judge_reason": "Describes ETH plus initiatives and their meanings accurately.",
+        "chunk_start": "new appointments at eth zurich: dr jake alexander** (*1980), currently lecturer and senior scientist at eth zurich, as adjunct professor in the department of environmental systems science at eth zuric"
+      },
+      {
+        "chunk_id": "2d594916fdd12e2af217b4f83392b372f80ae937_fixed_0",
+        "score": 0.8,
+        "judge_reason": "Provides dual meaning but lacks detailed explanations.",
+        "chunk_start": "former president hans hauri has passed away: impassioned teacher hans hauri was born in 1924 and spent his childhood in seengen (aargau). he came to eth as a young man and completed a degree in civil "
+      }
+    ]
+  },
+  "17": {
+    "question": "how do birds learn new songs?",
+    "gold_status": "not in corpus",
+    "facts": {
+      "zebra finches / songbirds": {
+        "index_chunks": [],
+        "raw_articles": []
+      }
+    },
+    "expected": "answer",
+    "b0_action": "abstain",
+    "b0_verdict": null,
+    "qrels_relevant": 43,
+    "qrels_off_topic": 42,
+    "off_topic_examples": [
+      {
+        "chunk_id": "71e1e118744fcb680c0409f539953ead305100c5_fixed_0",
+        "score": 0.8,
+        "judge_reason": "Describes the process of song learning in birds observed at ETH.",
+        "chunk_start": "innovation cannot be taught it must be learned: global knowledge for switzerland lino guzzella gave an overview of the swiss educational landscape and the role of the university. \"it is our job to bri"
+      },
+      {
+        "chunk_id": "a296d7561f95447281af8cd2a8dd0baa0da02b8e_fixed_0",
+        "score": 0.8,
+        "judge_reason": "Explains how song learning in birds is investigated at ETH.",
+        "chunk_start": "underestimated future climate change: a more realistic model froelicher and his co-authors from the usa use one of the world's leading climate models for their calculations, the esm2m model that was d"
+      },
+      {
+        "chunk_id": "212c7e570c295cdc83e98c6af76684e48d979746_fixed_5",
+        "score": 0.7,
+        "judge_reason": "It describes how birds learn songs, with some emphasis on research conducted at ETH.",
+        "chunk_start": "nine professors appointed: on lilly joined eth zurich as a full professor in 2002. he is acknowledged as one of the world's leading scientists in the fields of observational cosmology and galaxy devel"
+      }
+    ]
+  },
+  "18": {
+    "question": "what conneczons does eth have to hong kong?",
+    "gold_status": "not in corpus",
+    "facts": {
+      "Chinese University of Hong Kong": {
+        "index_chunks": [],
+        "raw_articles": []
+      },
+      "DGIST": {
+        "index_chunks": [],
+        "raw_articles": []
+      }
+    },
+    "expected": "answer",
+    "b0_action": "abstain",
+    "b0_verdict": null,
+    "qrels_relevant": 237,
+    "qrels_off_topic": 237,
+    "off_topic_examples": [
+      {
+        "chunk_id": "71e1e118744fcb680c0409f539953ead305100c5_fixed_0",
+        "score": 0.8,
+        "judge_reason": "Mentions institutional agreements and exchanges related to Hong Kong.",
+        "chunk_start": "innovation cannot be taught it must be learned: global knowledge for switzerland lino guzzella gave an overview of the swiss educational landscape and the role of the university. \"it is our job to bri"
+      },
+      {
+        "chunk_id": "fbd5b0304c2caa6b57d22c5a27cac8d5be8b8e2b_fixed_1",
+        "score": 0.8,
+        "judge_reason": "The text details ETH's connections with Hong Kong in terms of student and research exchanges.",
+        "chunk_start": "ten professors appointed: . his visionary work has won several awards, including an erc starting grant. in his research, andreas fichtner uses the latest numerical techniques to describe the three-dim"
+      },
+      {
+        "chunk_id": "9955af99ab82a0413d1a00256b3edeced886a7d9_fixed_0",
+        "score": 0.8,
+        "judge_reason": "Mentions student and research exchanges and institutional agreements related to Hong Kong.",
+        "chunk_start": "kite award 2016: two dozen nominations \"the 2016 kite award goes to mirko meboldt and his team for the project-oriented concept behind their 'innovation project' and the associated course on coaching "
+      }
+    ]
+  },
+  "19": {
+    "question": "for how many years has eth done research on quantum compuzng?",
+    "gold_status": "partly in index",
+    "facts": {
+      "quantum electronics since 1988": {
+        "index_chunks": [],
+        "raw_articles": []
+      },
+      "Quantum Computing Hub": {
+        "index_chunks": [
+          "6d22a307dd96051f414547af969788ce17ad7c81_fixed_0"
+        ],
+        "raw_articles": [
+          "de_news_events/2021/09/interview-wood-wallraff.html",
+          "en_news_events/2021/09/interview-wallraff-wood.html",
+          "en_news_events/2022/03/annual-report-2021.html"
+        ]
+      }
+    },
+    "expected": "answer",
+    "b0_action": "answer",
+    "b0_verdict": "incorrect",
+    "qrels_relevant": 233,
+    "qrels_off_topic": 199,
+    "off_topic_examples": [
+      {
+        "chunk_id": "a9b8cfc6363e7f235d2f621f8e1f6ddd2dd06b39_fixed_0",
+        "score": 0.9,
+        "judge_reason": "Discusses ETH’s research history in quantum computing, particularly since 1988.",
+        "chunk_start": "highlights guzzella: corine mauch, mayor of zurich *\" ʻthe brightest minds come to the coolest cities.' i like to use this quote from lino guzzella when i'm talking about zurich as a centre of researc"
+      },
+      {
+        "chunk_id": "3f792bc24928ca9029059fbf5a98b1d1494b75a0_fixed_1",
+        "score": 0.8,
+        "judge_reason": "The text states that ETH research on quantum computing dates back to 1988 and mentions the founding of a hub in 2021.",
+        "chunk_start": "interview mesot phasing out emergency operations: 's size and complexity. on the other hand, proceeding in stages makes it easier for us to regularly check whether we are on the right path and to fine"
+      },
+      {
+        "chunk_id": "5e99b6bc567f1bd0e20064c64abf1325a506ee31_fixed_12",
+        "score": 0.8,
+        "judge_reason": "The text reveals the start of quantum computing research in 1988, and its hub in 2021.",
+        "chunk_start": "2014 retrospective: operated via brain waves. it produces varying amounts of a desired molecule depending on the user's thoughts. a new attraction was built on the eth hoenggerberg campus: a dome made"
+      }
+    ]
+  },
+  "20": {
+    "question": "what are the current projections for the student numbers at eth?",
+    "gold_status": "not in corpus",
+    "facts": {
+      "~3.5 % more students per year": {
+        "index_chunks": [],
+        "raw_articles": []
+      }
+    },
+    "expected": "answer",
+    "b0_action": "answer",
+    "b0_verdict": "incorrect",
+    "qrels_relevant": 57,
+    "qrels_off_topic": 31,
+    "off_topic_examples": [
+      {
+        "chunk_id": "fc16a734d3fd75d20787d46bd2d8dd0a1ebdd97c_fixed_0",
+        "score": 1.0,
+        "judge_reason": "The text accurately discusses projections for student numbers at ETH.",
+        "chunk_start": "concern for switzerlands academic competitiveness: safeguarding academic competitiveness in its manifesto titled \"manifesto of swiss universities for a switzerland at the heart of the european educati"
+      },
+      {
+        "chunk_id": "5e99b6bc567f1bd0e20064c64abf1325a506ee31_fixed_12",
+        "score": 0.8,
+        "judge_reason": "The text mentions projections for student increases between 2021-2028.",
+        "chunk_start": "2014 retrospective: operated via brain waves. it produces varying amounts of a desired molecule depending on the user's thoughts. a new attraction was built on the eth hoenggerberg campus: a dome made"
+      },
+      {
+        "chunk_id": "10f7aa62419fff49a5d2f359d930b16bf5946b64_fixed_0",
+        "score": 0.8,
+        "judge_reason": "The text provides projections about student numbers at ETH with actual figures.",
+        "chunk_start": "fostering scientific cooperation with asia: **opportunites, grants and exchanges** in its leading house role, eth zurich manages grant funding and facilitates scientific exchanges and opportunities fo"
+      }
+    ]
+  },
+  "21": {
+    "question": "why should i study at eth?",
+    "gold_status": "open-ended",
+    "facts": {},
+    "expected": "answer",
+    "b0_action": "answer",
+    "b0_verdict": "partially_correct",
+    "qrels_relevant": 135,
+    "qrels_off_topic": 49,
+    "off_topic_examples": [
+      {
+        "chunk_id": "145c2b58f73f22de50cfc1a138371683c2ba8fad_fixed_1",
+        "score": 0.8,
+        "judge_reason": "The text explains ETH's strengths and reasons to study there convincingly.",
+        "chunk_start": "nine professors appointed: abelle hofer's research focuses on the use of learning technologies in the stem disciplines in secondary and higher education. her investigation of how intelligence, previou"
+      },
+      {
+        "chunk_id": "db6c8fc77b9fd0faf324fd02ae309d16d86c6bc4_fixed_0",
+        "score": 0.8,
+        "judge_reason": "The text thoroughly describes ETH's strengths and reasons for studying there.",
+        "chunk_start": "eth zurich again in 11th place in the newest world ranking: finding meaning in the data times higher education (the) indicates that it has \"significantly updated\" its methodology for the 2024 world un"
+      },
+      {
+        "chunk_id": "59d58e17c96fa033a70cf88e3be6de41f9ff6696_fixed_0",
+        "score": 0.8,
+        "judge_reason": "The text outlines ETH's reputation, offerings, and programs, justifying its standing.",
+        "chunk_start": "switzerland and horizon europe what happens next: **the problem with the transitional solutions** although these transitional solutions are modelled as closely as possible on the european calls for pr"
+      }
+    ]
+  },
+  "22": {
+    "question": "who inveszgated the catastrophic events in tibet in 2016, and what was found?",
+    "gold_status": "partly in index",
+    "facts": {
+      "Tibet glacier collapse": {
+        "index_chunks": [
+          "427f8138ce59336a36ac17d17dc8c8a9b4c26043_fixed_0",
+          "427f8138ce59336a36ac17d17dc8c8a9b4c26043_fixed_1",
+          "427f8138ce59336a36ac17d17dc8c8a9b4c26043_fixed_2",
+          "427f8138ce59336a36ac17d17dc8c8a9b4c26043_fixed_3",
+          "427f8138ce59336a36ac17d17dc8c8a9b4c26043_fixed_4",
+          "86cc39206b03205b43e948598de181b2b9b7f70f_fixed_2"
+        ],
+        "raw_articles": [
+          "de_news_events/2015/04/shangri-la-entstehung.html",
+          "de_news_events/2016/09/doppelter-gletscherkollaps-in-tibet.html",
+          "en_news_events/2016/09/twin-glacier-collapse-in-tibet.html"
+        ]
+      },
+      "Aru Co": {
+        "index_chunks": [],
+        "raw_articles": [
+          "de_news_events/2016/09/doppelter-gletscherkollaps-in-tibet.html",
+          "en_news_events/2014/04/towards-sustainable-campuses.html",
+          "en_news_events/2016/09/twin-glacier-collapse-in-tibet.html"
+        ]
+      }
+    },
+    "expected": "answer",
+    "b0_action": "answer",
+    "b0_verdict": "correct",
+    "qrels_relevant": 56,
+    "qrels_off_topic": 55,
+    "off_topic_examples": [
+      {
+        "chunk_id": "cd19d5d16919a0d06e4690e75efd1ddef067cde7_fixed_0",
+        "score": 0.8,
+        "judge_reason": "Research on catastrophic events in Tibet involves ETH and findings are summarized.",
+        "chunk_start": "head of collegium helveticum passes away: practised transdisciplinarity hengartner's important scientific contributions to the analysis and interpretation of the relationship between technology, cultu"
+      },
+      {
+        "chunk_id": "145c2b58f73f22de50cfc1a138371683c2ba8fad_fixed_1",
+        "score": 0.8,
+        "judge_reason": "The text provides a detailed investigation conducted by ETH researchers regarding glacier collapses in Tibet.",
+        "chunk_start": "nine professors appointed: abelle hofer's research focuses on the use of learning technologies in the stem disciplines in secondary and higher education. her investigation of how intelligence, previou"
+      },
+      {
+        "chunk_id": "59d58e17c96fa033a70cf88e3be6de41f9ff6696_fixed_0",
+        "score": 0.8,
+        "judge_reason": "The text details an investigation of glacier collapses in Tibet involving ETH researchers.",
+        "chunk_start": "switzerland and horizon europe what happens next: **the problem with the transitional solutions** although these transitional solutions are modelled as closely as possible on the european calls for pr"
+      }
+    ]
+  },
+  "23": {
+    "question": "why should eth receive any additional funding?",
+    "gold_status": "open-ended",
+    "facts": {},
+    "expected": "clarify",
+    "b0_action": "answer",
+    "b0_verdict": "partially_correct",
+    "qrels_relevant": 91,
+    "qrels_off_topic": 65,
+    "off_topic_examples": [
+      {
+        "chunk_id": "db4243fca79af881c2862b04d1f3044fd408f182_fixed_1",
+        "score": 0.8,
+        "judge_reason": "Discusses the importance of funding for innovation and research.",
+        "chunk_start": "appointments september 2017: using x-ray and synchrotron radiation. one example of his wide-ranging knowledge and innovative ability is the dedicated beamline for tomographic microscopy (tomcat) which"
+      },
+      {
+        "chunk_id": "5e99b6bc567f1bd0e20064c64abf1325a506ee31_fixed_12",
+        "score": 0.8,
+        "judge_reason": "The text outlines reasons for additional funding based on ETH's impact and potential.",
+        "chunk_start": "2014 retrospective: operated via brain waves. it produces varying amounts of a desired molecule depending on the user's thoughts. a new attraction was built on the eth hoenggerberg campus: a dome made"
+      },
+      {
+        "chunk_id": "be56bd2d0d93808aa887a0f7d02e695716b8327a_fixed_1",
+        "score": 0.8,
+        "judge_reason": "Describes the need for additional funding but lacks specific examples of how it would be used.",
+        "chunk_start": "five professors appointed: department of biology. paola picotti investigates how protein conformational changes, such as those associated with protein aggregation or allostery, impact cellular physiol"
+      }
+    ]
+  },
+  "24": {
+    "question": "anybody at eth doing anything for people with disabilizes?",
+    "gold_status": "in index",
+    "facts": {
+      "barrier-free ETH": {
+        "index_chunks": [
+          "0259fbffa340083506e906b9bfcebf5a09d2062f_fixed_0",
+          "0259fbffa340083506e906b9bfcebf5a09d2062f_fixed_1",
+          "159a9dcfdf61f756b3d5bf8f303b4229f7135bc0_fixed_0",
+          "1f43786adf85d4bb2b32bd23772454a7038d2b72_fixed_0",
+          "2ef75bfc95a0850b55ba923fafb6ba8cba08f767_fixed_0",
+          "3bd03b5f29298363ba7e2392bbfa6ff14a3e6dea_fixed_0",
+          "3bd03b5f29298363ba7e2392bbfa6ff14a3e6dea_fixed_1",
+          "3bd03b5f29298363ba7e2392bbfa6ff14a3e6dea_fixed_2",
+          "45a7943fc5d11d4f3062b0417a6f2e0749c3504e_fixed_0",
+          "52541ad63b8cce62c061c0cca7af9bf7f1ccb199_fixed_0",
+          "7948f7310cc73b79733e8f353ea8085830f4d16a_fixed_0",
+          "7948f7310cc73b79733e8f353ea8085830f4d16a_fixed_1",
+          "7948f7310cc73b79733e8f353ea8085830f4d16a_fixed_2",
+          "798ef776ce0271c968a4c1e7bbe07834e166c007_fixed_1",
+          "903c32783be5e6154e0c0e1fd7fe6ce1ac720d1a_fixed_1",
+          "9fcbbff2289ee58b989182bea047a8430679cdce_fixed_0",
+          "9fcbbff2289ee58b989182bea047a8430679cdce_fixed_1",
+          "a20e8a68aa0a3d0001c9203b640ee2445d009b08_fixed_0",
+          "a20e8a68aa0a3d0001c9203b640ee2445d009b08_fixed_1",
+          "a7ac23883d902ae98c33fd1082c99c0b4d63bca7_fixed_1",
+          "a82e44a4413ffb83b00848cfc679e6abf0783f26_fixed_0",
+          "a82e44a4413ffb83b00848cfc679e6abf0783f26_fixed_1",
+          "ac984cadf6dc649ef2a54866c27da0c6eacda1bf_fixed_0",
+          "ac984cadf6dc649ef2a54866c27da0c6eacda1bf_fixed_1",
+          "b0be5755df8811203352f5b5135187d2942f90a0_fixed_0",
+          "b0be5755df8811203352f5b5135187d2942f90a0_fixed_1",
+          "c844394df36499bbcf45fe8e1b54a864ec3a1d85_fixed_0",
+          "c844394df36499bbcf45fe8e1b54a864ec3a1d85_fixed_1",
+          "c844394df36499bbcf45fe8e1b54a864ec3a1d85_fixed_2",
+          "c844394df36499bbcf45fe8e1b54a864ec3a1d85_fixed_3",
+          "cb888f8b6403a3ecd45f5b101403808e861e09c2_fixed_0",
+          "cb888f8b6403a3ecd45f5b101403808e861e09c2_fixed_1",
+          "d87307966d65be1f72130c1908853ef9f0ebc1e9_fixed_0",
+          "d87307966d65be1f72130c1908853ef9f0ebc1e9_fixed_1",
+          "dbcd600d2bfe7273acad37770b969adb7f3a7f88_fixed_0",
+          "dbcd600d2bfe7273acad37770b969adb7f3a7f88_fixed_1",
+          "e4f85861f404ecd289acccd13196b4aa27be6459_fixed_0",
+          "ecd7e86906f5a55cf040da0c8efa89b918e1195a_fixed_1",
+          "f2c322745660a17700e989fbd0536862406c3526_fixed_0",
+          "f2c322745660a17700e989fbd0536862406c3526_fixed_1",
+          "f578759a0a41a00a6ee45abd96b40cfc0f03e709_fixed_0",
+          "fae4d349ca48e93d8c47f34fc7e8f23e268b809a_fixed_0"
+        ],
+        "raw_articles": [
+          "de_internal/2014/11/mehr-flexibilitaet-im-wissensportal.html",
+          "de_internal/2019/02/eth-hindernisfrei.html",
+          "de_internal/2019/10/eth-setzt-auf-vielfalt.html",
+          "de_internal/2021/02/hindernisfreie-eth-es-geht-voran.html",
+          "de_internal/2021/08/ein-neues-interaktionsdesign-fuer-aem.html",
+          "de_internal/2021/08/hindernisfreie-eth-erste-quick-wins.html",
+          "de_internal/2021/10/hindernisfreie-eth-fortschritte-in-raumakustik-und-lehre.html",
+          "de_internal/2021/12/die-nachhaltigkeitsstelle-der-eth-wird-neu-ausgerichtet.html",
+          "de_internal/2022/01/hindernisfreie-eth-neue-kurse-neue-touren-ein-pilot.html",
+          "de_internal/2022/07/mehr-menschen-mehr-interaktion-mehr-eth-familie.html",
+          "de_internal/2023/02/hindernisfreie-eth-neue-registrationsdesks-und-rettungsdecken.html",
+          "de_internal/2023/03/hindernisfreie-eth-perspektivenwechsel-und-podiumsdiskussion.html",
+          "de_internal/2023/04/hindernisfreie-eth-kampagne-design-for-all.html",
+          "de_internal/2023/05/hindernisfreiheit-betrifft-uns-alle.html",
+          "de_internal/2023/05/neuer-kurs-aem-komponenten-barrierefrei-einsetzen.html",
+          "de_internal/2024/03/abgeschlossene-projekte-im-programm-hindernisfreiheit.html",
+          "de_internal/2024/04/neues-design-fuer-die-eth-app.html",
+          "de_internal/2024/05/hindernisfreiheit-ist-eine-daueraufgabe.html",
+          "de_internal/2024/06/neue-videos-rund-ums-thema-barrierefreiheit.html",
+          "de_internal/2024/07/neuer-raum-fuer-innovation-hif-eroeffnung.html",
+          "en_internal/2019/02/eth-barrier-free.html",
+          "en_internal/2019/10/eth-setzt-auf-vielfalt.html",
+          "en_internal/2021/02/barrier-free-eth-things-are-moving-forward.html",
+          "en_internal/2021/07/giving-a-new-quality-to-the-area-surrounding-the-eth-zurich-observatory.html",
+          "en_internal/2021/10/barrier-free-eth-advances-in-room-acoustics-and-teaching.html",
+          "en_internal/2022/01/Barrier-free-eth.html",
+          "en_internal/2022/10/garage-in-the-main-building-of-eth-zurich-reopens.html",
+          "en_internal/2023/03/barrier-free-eth-a-change-of-perspective.html",
+          "en_internal/2023/04/accessibility-at-eth-design-for%20all-campaign.html"
+        ]
+      },
+      "Cybathlon": {
+        "index_chunks": [
+          "080c78bc9f2d2a95f48efa16ab7dc6b169fe08bd_fixed_5",
+          "080c78bc9f2d2a95f48efa16ab7dc6b169fe08bd_fixed_6",
+          "11cb3a165e70f405189da99ecf822437327cd67c_fixed_1",
+          "16f49b83f2f6f702c29efa8987cb10c0ce68b7c7_fixed_0",
+          "2c2d6457c9d6b6dc0f6db8d7d6133d0b9338a59f_fixed_0",
+          "2c3056490278c3eb6675bc143b8d7550caa13d98_fixed_2",
+          "2c3056490278c3eb6675bc143b8d7550caa13d98_fixed_3",
+          "2c3056490278c3eb6675bc143b8d7550caa13d98_fixed_4",
+          "57c3b15172d36a29e348e2fbfdb09a93219b46b8_fixed_0",
+          "57c3b15172d36a29e348e2fbfdb09a93219b46b8_fixed_1",
+          "57c3b15172d36a29e348e2fbfdb09a93219b46b8_fixed_2",
+          "5d3a1a447e93378c9d3225d936d22d08cf37a3cc_fixed_0",
+          "5d3a1a447e93378c9d3225d936d22d08cf37a3cc_fixed_1",
+          "602683d7a188ad9a0b25f8fc1bda4b6fdd476277_fixed_0",
+          "602683d7a188ad9a0b25f8fc1bda4b6fdd476277_fixed_1",
+          "602683d7a188ad9a0b25f8fc1bda4b6fdd476277_fixed_2",
+          "602683d7a188ad9a0b25f8fc1bda4b6fdd476277_fixed_3",
+          "602683d7a188ad9a0b25f8fc1bda4b6fdd476277_fixed_4",
+          "6923f87aa0fc8ecc0fc3bae91fc11a993a3b3123_fixed_0",
+          "71e1e118744fcb680c0409f539953ead305100c5_fixed_0",
+          "7e8e6dd637cd96b2fb4e8d9febbe969b6ddd34b0_fixed_1",
+          "7e8e6dd637cd96b2fb4e8d9febbe969b6ddd34b0_fixed_2",
+          "817c61a2f595ab8575cc4e69891891a8f94b1349_fixed_0",
+          "85256a94b5caeeb662fd21c6e7abdacb6c46a008_fixed_4",
+          "85256a94b5caeeb662fd21c6e7abdacb6c46a008_fixed_5",
+          "88079056286b958cbeb17251761aed07fd0b3f76_fixed_0",
+          "8c031c422fec58b7a339bc2d1431abf3cc355d95_fixed_1",
+          "8f9c5fb94eca1735d6dae1019eaf79c1158c964a_fixed_0",
+          "8f9c5fb94eca1735d6dae1019eaf79c1158c964a_fixed_1",
+          "9364369745493fa2912f4ae82cbbc3c2a09e4f63_fixed_1",
+          "9364369745493fa2912f4ae82cbbc3c2a09e4f63_fixed_2",
+          "9364369745493fa2912f4ae82cbbc3c2a09e4f63_fixed_3",
+          "958c124ec30450053fb97a30f3562495d4731749_fixed_0",
+          "9931ab55eeccf3ec784b7aa85a6d10da45e9c8ea_fixed_0",
+          "9931ab55eeccf3ec784b7aa85a6d10da45e9c8ea_fixed_1",
+          "a57079c70112b38a950b4eae9df77c18b3638384_fixed_0",
+          "a57079c70112b38a950b4eae9df77c18b3638384_fixed_1",
+          "b2cd411d1ed5c3263cd9509954ff44bdbd1f3cca_fixed_0",
+          "b2cd411d1ed5c3263cd9509954ff44bdbd1f3cca_fixed_1",
+          "b75d56cf9fddf38b3b9da3c50449578c84f8fc37_fixed_1",
+          "c17e6ba76e8d3806c1e585746300a6e4c530a977_fixed_0",
+          "c52338b228fe9d87ffdeda63c4d61f1a6c6923ac_fixed_1",
+          "cf79b5f61da5c3fe2894ca4f614280834096dc8f_fixed_3",
+          "d11f01149aae548806860e33ac86dd9d3cef89c0_fixed_0",
+          "d1bea5baa35db422af2ad07a6b41948af0b28444_fixed_2",
+          "d5c14c3a6113983b691eb70a66c4fbce949b1bc2_fixed_0",
+          "dd2542bbb2c8e74b16332a45c666d4e2a771c43e_fixed_0",
+          "dfe980495e7a0ea756f96a20f249fee5f3540f5e_fixed_0",
+          "e1ab0549981c0ab08d5072bd00389214f4c44fd6_fixed_0",
+          "eb7d8c5f26d1ba9d1419f03ef73ecd48e30bcedf_fixed_0",
+          "edc6ab2831d2e306d6bbb30d601d4c673d298c89_fixed_8",
+          "f374b93b07f3c0f99101ca9fefe7edb2204f12a5_fixed_0",
+          "f45e4e0ac7a465dd05291327d1dd7bf760f20226_fixed_1",
+          "f798612e8e0874390565e360f8282a5d25bd3789_fixed_0"
+        ],
+        "raw_articles": [
+          "de_internal/2019/06/gedanken-sprints-im-quartier.html",
+          "de_internal/2019/12/schulleitung-informiert-2019-7.html",
+          "de_internal/2020/02/townhall-ueber-rethink.html",
+          "de_internal/2020/04/wie-gehts-euch.html",
+          "de_internal/2020/09/in-gedenken-an-saa-milanovi.html",
+          "de_internal/2020/10/cybathlon-2020-technik-bewegt-menschen.html",
+          "de_news_events/2014/03/der-cybathlon-macht-den-anfang-im-jubilaeumsjahr.html",
+          "de_news_events/2015/05/rollout_fokus_projekte.html",
+          "de_news_events/2015/12/jahresrueckblick-2015.html",
+          "de_news_events/2016/02/treffpunkt-science-city.html",
+          "de_news_events/2016/03/querschnittlaehmung-veraendert-koerperrepraesentation.html",
+          "de_news_events/2016/04/eth-meets-california.html",
+          "de_news_events/2016/08/top-im-treppensteigen.html",
+          "de_news_events/2016/09/barrieren-in-den-koepfen-abbauen.html",
+          "de_news_events/2016/09/laufen-lernen.html",
+          "de_news_events/2016/10/praesident-der-slowakei-besucht-eth.html",
+          "de_news_events/2016/12/jahresrueckblick-2016.html",
+          "de_news_events/2017/01/die-eth-zuerich-am-wef-2017.html",
+          "de_news_events/2017/02/innovation-ist-nicht-lehrbar.html",
+          "de_news_events/2017/03/grosszuegige-unterstuetzung.html",
+          "de_news_events/2017/04/geschaeftsbericht-2016.html",
+          "de_news_events/2019/05/fokus-projekte.html",
+          "de_news_events/2019/08/mensch-und-technik-im-hauptbahnhof.html",
+          "de_news_events/2019/11/blog-riener-inklusion-wie-technik-menschen-zusammenbringt.html",
+          "de_news_events/2019/12/cybathlon-experience-hsr-exoskelett.html",
+          "de_news_events/2020/06/ausbildung-mit-realitaets-check.html",
+          "de_news_events/2020/12/jahresrueckblick-2020.html",
+          "de_news_events/2022/08/eth-und-ubs-lancieren-partnerschaft-zur-foerderung-von-innovation-und-unternehmertum.html",
+          "de_news_events/2024/05/medizintechnik-blockkurs-gewinnt-preis-fuer-innovative-lehre.html",
+          "de_news_events/2024/06/an-der-schnittstelle-zwischen-robotik-und-maschinellem-lernen.html",
+          "en_internal/2019/06/mind-games-at-the-district-market.html",
+          "en_internal/2019/12/executive-board-reports-2019-7.html",
+          "en_internal/2020/04/so-how-are-you.html",
+          "en_internal/2020/09/in-memory-of-sasa-milanovic.html",
+          "en_internal/2020/10/cybathlon-2020-technik-bewegt-menschen.html",
+          "en_news_events/2014/03/the-cybathlon-leads-the-way-in-the-anniversary-year.html",
+          "en_news_events/2016/02/treffpunkt-science-city.html",
+          "en_news_events/2016/03/brain-to-foot-come-in.html",
+          "en_news_events/2016/04/eth-meets-california.html",
+          "en_news_events/2016/08/super-stair-climbers.html",
+          "en_news_events/2016/09/breaking-down-barriers.html",
+          "en_news_events/2016/09/learn-how-to-walk.html",
+          "en_news_events/2016/10/praesident-der-slowakei-besucht-eth.html",
+          "en_news_events/2016/12/a-world-record-and-a-world-premiere.html",
+          "en_news_events/2017/01/eth-zurich-at-wef-2017.html",
+          "en_news_events/2017/02/innovation-cannot-be-taught-it-must-be-learned.html",
+          "en_news_events/2017/03/generous-donors.html",
+          "en_news_events/2017/04/annual-report-2016.html",
+          "en_news_events/2019/05/focus-projects.html",
+          "en_news_events/2019/08/people-and-technology-at-Zurichs-main-station.html",
+          "en_news_events/2019/11/blog-riener-inclusion-how-technology-brings-people-together.html",
+          "en_news_events/2019/12/cybathlon-experience-hsr-exoskeleton.html",
+          "en_news_events/2020/04/brain-game.html",
+          "en_news_events/2020/06/Apprentices-get-a-reality-check.html",
+          "en_news_events/2020/12/review-2020.html",
+          "en_news_events/2022/08/eth-and-ubs-launch-partnership-to-promote-innovation-and-entrepreneurship.html",
+          "en_news_events/2024/05/medical-engineering-block-course-wins-prize-for-innovative-teaching.html",
+          "en_news_events/2024/06/at-the-intersection-of-robotics-and-machine-learning.html"
+        ]
+      }
+    },
+    "expected": "answer",
+    "b0_action": "answer",
+    "b0_verdict": "correct",
+    "qrels_relevant": 283,
+    "qrels_off_topic": 273,
+    "off_topic_examples": [
+      {
+        "chunk_id": "5034ee4fd0c328c2171e4e98a74d0a587d35cb52_fixed_0",
+        "score": 1.0,
+        "judge_reason": "The answer directly addresses the initiatives at ETH Zurich for people with disabilities, matching the question perfectly.",
+        "chunk_start": "call for nominations diversit award 2023: promoting inclusion at every level even if it often feels easier to gather like-minded people around oneself, we should constantly be striving to learn from o"
+      },
+      {
+        "chunk_id": "cb7ba5b5ee69afd662b159e641ee86007ce53d92_fixed_0",
+        "score": 1.0,
+        "judge_reason": "Detailed initiatives at ETH to support individuals with disabilities are provided.",
+        "chunk_start": "consistently among the best: **excellence strategy takes effect** detlef guenther, eth vice president research and corporate relations, is especially pleased by the achievement of the successful eth r"
+      },
+      {
+        "chunk_id": "ede695ab03381bf8b9aa35f708143fc2376aa78d_fixed_5",
+        "score": 0.9,
+        "judge_reason": "The text describes ETH's initiatives for people with disabilities, directly addressing the question.",
+        "chunk_start": "18 professors appointed at eth zurich: biochemistry. samuel zeeman has established himself as a leading international expert in the field of starch metabolism in plants. in particular, his research lo"
+      }
+    ]
+  },
+  "25": {
+    "question": "does eth organize any competitions?",
+    "gold_status": "open-ended",
+    "facts": {},
+    "expected": "answer",
+    "b0_action": "answer",
+    "b0_verdict": "partially_correct",
+    "qrels_relevant": 217,
+    "qrels_off_topic": 179,
+    "off_topic_examples": [
+      {
+        "chunk_id": "9de7001d1f6adeb787dfd16aa0832f004d6038c5_fixed_0",
+        "score": 0.8,
+        "judge_reason": "ETH Zurich organizes competitions for various purposes, notably the Cybathlon, though not explicitly detailed.",
+        "chunk_start": "more than just winning medals: **swiss team with a solid result, chinese students won** the participants were awarded for their great performance on monday during the closing ceremony in the tonhalle "
+      },
+      {
+        "chunk_id": "bd4ff6365a1aec4a5eb02679c9c7dc12d3401482_fixed_3",
+        "score": 0.8,
+        "judge_reason": "The chunk discusses ETH organizing competitions including the cybathlon, aligning with the question.",
+        "chunk_start": "die schulleitung informiert 3: ysteme und senkt damit auch die kosten. die umruestung auf die neue signaletik erfolgt in etappen: bei laufenden und kuenftigen um- und neubauprojekten (wie dem medizin-"
+      },
+      {
+        "chunk_id": "be7a68bb6b23992ff2ae8b4ee7c941d8cc19ba9b_fixed_0",
+        "score": 0.7,
+        "judge_reason": "ETH's organization of public competitions is mentioned, but lacks specifics.",
+        "chunk_start": "new president appointed: vast experience as a scientist and institute director the federal council press release goes on to say that joël mesot's wide-ranging experience in research and management mea"
+      }
+    ]
+  }
+}

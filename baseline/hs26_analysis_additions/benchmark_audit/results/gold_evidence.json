@@ -885,7 +885,7 @@
   },
   "15": {
     "question": "how is eth research inveszgazng methods to avoid diarrhea?",
-    "gold_status": "partly in index",
+    "gold_status": "in index",
     "facts": {
       "Emma Slack": {
         "index_chunks": [
@@ -897,8 +897,13 @@
           "en_news_events/2017/04/chaining-up-diarrhoea-pathogens.html"
         ]
       },
-      "IgA + Salmonella": {
-        "index_chunks": [],
+      "IgA antibodies clump the bacteria": {
+        "index_chunks": [
+          "5e73b93718d1e9512d52864ed7e4e6e9f7dec087_fixed_0",
+          "5e73b93718d1e9512d52864ed7e4e6e9f7dec087_fixed_1",
+          "ba0b7bd043be0f6fab656633ea443209411be9c3_fixed_0",
+          "ba0b7bd043be0f6fab656633ea443209411be9c3_fixed_3"
+        ],
         "raw_articles": [
           "de_news_events/2017/04/durchfallerreger-in-ketten-legen.html",
           "en_news_events/2017/04/chaining-up-diarrhoea-pathogens.html"
@@ -933,7 +938,7 @@
   },
   "16": {
     "question": "what is eth plus?",
-    "gold_status": "partly in index",
+    "gold_status": "in index",
     "facts": {
       "ETH+ programme": {
         "index_chunks": [
@@ -1010,8 +1015,15 @@
         ]
       },
       "Open ETH": {
-        "index_chunks": [],
-        "raw_articles": []
+        "index_chunks": [
+          "0b0b786cd2aab19c95974bd7c83abf0fcf99b7d6_fixed_1",
+          "92a3631236af11477e7f1deea6cd73ecc319c9ee_fixed_0",
+          "92a3631236af11477e7f1deea6cd73ecc319c9ee_fixed_1"
+        ],
+        "raw_articles": [
+          "de_internal/2020/06/die-schulleitung-informiert-2020-3.html",
+          "en_internal/2020/06/executive-board-update-3-2020.html"
+        ]
       }
     },
     "expected": "answer",

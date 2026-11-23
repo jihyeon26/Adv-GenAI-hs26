@@ -18,8 +18,8 @@ Facts found by regular expression in the shared index and in the raw articles. q
 | 12 | not in corpus | 13,500 t CO2 from computing: 0/0; about 40 GWh: 0/0 | answer | answer | incorrect | 26 | 18 |
 | 13 | in index | pseudocereals: 2/2; molecular plant breeding: 6/8 | answer | answer | partially_correct | 29 | 27 |
 | 14 | open-ended | – | answer | answer | incorrect | 31 | 13 |
-| 15 | partly in index | Emma Slack: 2/2; IgA + Salmonella: 0/2 | answer | answer | partially_correct | 332 | 329 |
-| 16 | partly in index | ETH+ programme: 24/38; Open ETH: 0/0 | answer | answer | partially_correct | 148 | 145 |
+| 15 | in index | Emma Slack: 2/2; IgA antibodies clump the bacteria: 2/2 | answer | answer | partially_correct | 332 | 329 |
+| 16 | in index | ETH+ programme: 24/38; Open ETH: 2/2 | answer | answer | partially_correct | 148 | 145 |
 | 17 | not in corpus | zebra finches / songbirds: 0/0 | answer | abstain | – | 43 | 42 |
 | 18 | not in corpus | Chinese University of Hong Kong: 0/0; DGIST: 0/0 | answer | abstain | – | 237 | 237 |
 | 19 | partly in index | quantum electronics since 1988: 0/0; Quantum Computing Hub: 1/3 | answer | answer | incorrect | 233 | 199 |

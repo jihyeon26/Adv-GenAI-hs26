@@ -1,0 +1,193 @@
+{
+  "run": "baseline/results/agentic",
+  "tag": "b0",
+  "judge_model": "claude-haiku-4-5",
+  "repeats": 3,
+  "behaviour": {
+    "confusion_expected_vs_actual": {
+      "answer": {
+        "abstain": 1,
+        "answer": 14,
+        "clarify": 1
+      },
+      "clarify": {
+        "answer": 3
+      },
+      "abstain": {
+        "abstain": 3,
+        "answer": 3
+      }
+    },
+    "abstention": {
+      "total": 4,
+      "correct": 3,
+      "false": 1,
+      "correct_rate": 0.75,
+      "false_rate": 0.25
+    },
+    "clarification": {
+      "total": 1,
+      "correct": 0,
+      "false": 1,
+      "correct_rate": 0.0
+    },
+    "answer_coverage_on_answerable": {
+      "answerable": 16,
+      "answered": 14,
+      "rate": 0.875
+    }
+  },
+  "correctness": {
+    "n_judged": 20,
+    "mean_counts": {
+      "correct": 5.666666666666667,
+      "partially_correct": 11.666666666666666,
+      "incorrect": 2.6666666666666665
+    },
+    "strict_accuracy": 0.2833333333333333,
+    "strict_accuracy_range": [
+      0.25,
+      0.3
+    ],
+    "graded_accuracy": 0.575,
+    "graded_accuracy_range": [
+      0.55,
+      0.6
+    ],
+    "ece": 0.31527499999999997,
+    "ece_range": [
+      0.29027499999999995,
+      0.340275
+    ],
+    "mean_confidence_by_verdict": {
+      "correct": 0.9083764705882353,
+      "partially_correct": 0.89368,
+      "incorrect": 0.8369125
+    },
+    "per_query_runs": {
+      "2": [
+        "partially_correct",
+        "partially_correct",
+        "partially_correct"
+      ],
+      "3": [
+        "partially_correct",
+        "partially_correct",
+        "partially_correct"
+      ],
+      "4": [
+        "correct",
+        "correct",
+        "correct"
+      ],
+      "7": [
+        "partially_correct",
+        "partially_correct",
+        "partially_correct"
+      ],
+      "8": [
+        "partially_correct",
+        "partially_correct",
+        "partially_correct"
+      ],
+      "9": [
+        "correct",
+        "correct",
+        "correct"
+      ],
+      "10": [
+        "incorrect",
+        "incorrect",
+        "incorrect"
+      ],
+      "11": [
+        "incorrect",
+        "incorrect",
+        "partially_correct"
+      ],
+      "12": [
+        "partially_correct",
+        "partially_correct",
+        "partially_correct"
+      ],
+      "13": [
+        "partially_correct",
+        "partially_correct",
+        "partially_correct"
+      ],
+      "14": [
+        "incorrect",
+        "incorrect",
+        "incorrect"
+      ],
+      "15": [
+        "partially_correct",
+        "partially_correct",
+        "partially_correct"
+      ],
+      "16": [
+        "partially_correct",
+        "partially_correct",
+        "partially_correct"
+      ],
+      "19": [
+        "correct",
+        "partially_correct",
+        "correct"
+      ],
+      "20": [
+        "correct",
+        "correct",
+        "correct"
+      ],
+      "21": [
+        "partially_correct",
+        "partially_correct",
+        "partially_correct"
+      ],
+      "22": [
+        "correct",
+        "correct",
+        "correct"
+      ],
+      "23": [
+        "partially_correct",
+        "partially_correct",
+        "partially_correct"
+      ],
+      "24": [
+        "correct",
+        "correct",
+        "correct"
+      ],
+      "25": [
+        "partially_correct",
+        "partially_correct",
+        "partially_correct"
+      ]
+    }
+  },
+  "retrieval_final_top5_gold_fact": {
+    "n_with_gold": 13,
+    "P@5": 0.2769,
+    "Recall@5": 0.2121,
+    "MRR@5": 0.4487,
+    "note": "computed on the agentic system's FINAL retrieved top-5 (post-recovery)"
+  },
+  "groundedness": {
+    "n_answers": 20,
+    "grounded_answer_rate": 1.0,
+    "mean_grounding_score": 0.985,
+    "mean_unsupported_claims": 0.0
+  },
+  "recovery": {
+    "n_recovered": 11,
+    "recovery_success": 7,
+    "recovery_success_rate": 0.636
+  },
+  "efficiency": {
+    "latency_avg_s": 28.74,
+    "latency_max_s": 251.89,
+    "est_cost_usd": 0.9467
+  }
+}

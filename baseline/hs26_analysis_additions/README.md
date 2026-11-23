@@ -15,6 +15,8 @@ hs26_analysis_additions/
 │   └── results/
 ├── benchmark_audit/
 │   ├── audit_gold_evidence.py      # gold-answer facts in the index / raw corpus, qrels on topic (no LLM)
+│   ├── labels_corpus.json          # corrected starting benchmark: the baseline for later comparisons
+│   ├── evaluate_corrected.py       # evaluate a run on the corrected benchmark (reference judge, 3 gradings)
 │   └── results/                    # gold_evidence_review.md: manual check of the "not in corpus" cases
 ├── trace_audit/
 │   ├── resolve_traces.py           # chunk IDs in the decision traces → chunk text and qrels label

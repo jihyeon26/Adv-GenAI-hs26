@@ -1,6 +1,6 @@
 """Plain text of the raw HKNews articles (``data/HKNews/``).
 
-    python baseline/hs26_analysis_additions/raw_corpus.py "Kübler|Kuebler" --context 200
+    python trustworthy_rag/raw_corpus.py "Kübler|Kuebler" --context 200
 
 The first call extracts the text of every article into ``.cache/hknews_text.jsonl``;
 later calls read the cache. Run as a script, it prints the articles matching a
@@ -14,7 +14,7 @@ import re
 import sys
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[1]
 CORPUS = ROOT / "data" / "HKNews"
 CACHE = ROOT / ".cache" / "hknews_text.jsonl"
 

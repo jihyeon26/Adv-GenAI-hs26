@@ -1,6 +1,6 @@
 """Resolve the chunk IDs in decision traces to chunk text and relevance labels.
 
-    python baseline/hs26_analysis_additions/trace_audit/resolve_traces.py \
+    python trustworthy_rag/trace_audit/resolve_traces.py \
         [--traces baseline/results/agentic/traces] [--label b0] [--qids 1 3 4 5 14 20]
 
 The reference traces store only chunk IDs (top-5 per retrieval step and the
@@ -19,7 +19,7 @@ import pickle
 import sys
 
 _HERE = pathlib.Path(__file__).resolve().parent
-_SRC = _HERE.parents[1] / "src"
+_SRC = _HERE.parents[1] / "baseline" / "src"
 if str(_SRC) not in sys.path:
     sys.path.insert(0, str(_SRC))
 

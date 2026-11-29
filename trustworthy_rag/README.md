@@ -1,12 +1,12 @@
-# HS26 Analysis Additions
+# Evaluating and improving the trustworthy agentic RAG system (HS26)
 
-Code and results added in HS26 on top of the reference system. The scripts
-import the reference code from `baseline/src/` without modifying it and are run
-from the repository root, e.g.
-`python baseline/hs26_analysis_additions/bm25_defects/measure_bm25_defects.py`.
+Code and results added in HS26, kept apart from the reference system in
+`../baseline/`, which is left unchanged. The scripts import the reference code
+from `baseline/src/` and are run from the repository root, e.g.
+`python trustworthy_rag/bm25_defects/measure_bm25_defects.py`.
 
 ```text
-hs26_analysis_additions/
+trustworthy_rag/
 ├── raw_corpus.py                   # plain text of the raw HKNews articles, regex search
 ├── reproduction/
 │   └── results/                    # reruns of the reference system on the original indexes (14 Nov 2026)

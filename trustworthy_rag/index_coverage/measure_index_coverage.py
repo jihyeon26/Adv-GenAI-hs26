@@ -1,6 +1,6 @@
 """How much of the raw HKNews corpus is in the shared chunk index?
 
-    python baseline/hs26_analysis_additions/index_coverage/measure_index_coverage.py
+    python trustworthy_rag/index_coverage/measure_index_coverage.py
 
 Compares every raw article (text extracted from ``data/HKNews`` by
 ``../raw_corpus.py``) with the chunks of the shared index (``docs_fixed_norm.pkl``,
@@ -31,7 +31,7 @@ import sys
 from collections import Counter, defaultdict
 
 _HERE = pathlib.Path(__file__).resolve().parent
-REPO = _HERE.parents[2]
+REPO = _HERE.parents[1]
 _SRC = REPO / "baseline" / "src"
 sys.path.insert(0, str(_SRC))
 sys.path.insert(0, str(_HERE.parent))

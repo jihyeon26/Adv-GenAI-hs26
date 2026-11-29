@@ -1,6 +1,6 @@
 """Reranking headroom of the original baseline, from committed outputs only.
 
-    python baseline/hs26_analysis_additions/reranking/analyze_rerank_headroom.py
+    python trustworthy_rag/reranking/analyze_rerank_headroom.py
 
 Uses the previous team's committed top-100 runs (results/baseline/run_*.json)
 and the original qrels (Baseline/benchmark/score/fixed_size, relevance >= 0.5,
@@ -21,7 +21,7 @@ import sys
 from collections import defaultdict
 
 _HERE = pathlib.Path(__file__).resolve().parent
-_SRC = _HERE.parents[1] / "src"
+_SRC = _HERE.parents[1] / "baseline" / "src"
 if str(_SRC) not in sys.path:
     sys.path.insert(0, str(_SRC))
 

@@ -1,6 +1,6 @@
 """Is each starting-benchmark gold answer actually in the corpus, and are its qrels on topic?
 
-    python baseline/hs26_analysis_additions/benchmark_audit/audit_gold_evidence.py
+    python trustworthy_rag/benchmark_audit/audit_gold_evidence.py
 
 For each of the 25 questions, the distinctive facts of the gold answer are
 searched (regular expressions, after the same normalisation for both sides:
@@ -29,7 +29,7 @@ import re
 import sys
 
 _HERE = pathlib.Path(__file__).resolve().parent
-REPO = _HERE.parents[2]
+REPO = _HERE.parents[1]
 sys.path.insert(0, str(REPO / "baseline" / "src"))
 sys.path.insert(0, str(_HERE.parent))
 

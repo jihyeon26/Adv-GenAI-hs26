@@ -1,6 +1,6 @@
 """Measure the two BM25 defects of the reference system on the original index.
 
-    python baseline/hs26_analysis_additions/bm25_defects/measure_bm25_defects.py [--no-translate]
+    python trustworthy_rag/bm25_defects/measure_bm25_defects.py [--no-translate]
 
 Defect 1 (query not normalised): the index holds lowercased, punctuation-free,
 Snowball-stemmed text, but ``BilingualBM25.search`` passes the raw query, and
@@ -26,7 +26,7 @@ from functools import lru_cache
 from typing import Dict, List, Tuple
 
 _HERE = pathlib.Path(__file__).resolve().parent
-_SRC = _HERE.parents[1] / "src"
+_SRC = _HERE.parents[1] / "baseline" / "src"
 if str(_SRC) not in sys.path:
     sys.path.insert(0, str(_SRC))
 

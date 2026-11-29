@@ -1,7 +1,7 @@
 """Evaluate an agentic run on the corrected starting benchmark (the comparison baseline).
 
-    python baseline/hs26_analysis_additions/benchmark_audit/evaluate_corrected.py               # B0
-    python baseline/hs26_analysis_additions/benchmark_audit/evaluate_corrected.py --run DIR --tag NAME
+    python trustworthy_rag/benchmark_audit/evaluate_corrected.py               # B0
+    python trustworthy_rag/benchmark_audit/evaluate_corrected.py --run DIR --tag NAME
 
 The corrected benchmark (``labels_corpus.json``) keeps the 25 questions and changes
 only what the audit showed to be wrong: the expected action of Q1, Q6, Q12, Q17,
@@ -32,7 +32,7 @@ import statistics
 import sys
 
 _HERE = pathlib.Path(__file__).resolve().parent
-_SRC = _HERE.parents[1] / "src"
+_SRC = _HERE.parents[1] / "baseline" / "src"
 sys.path.insert(0, str(_SRC))
 sys.path.insert(0, str(_SRC / "scripts"))
 
@@ -92,7 +92,7 @@ def main() -> int:
     summary = json.loads((run_dir / "run_summary.json").read_text())
 
     res = {
-        "run": str(run_dir.relative_to(_HERE.parents[2])) if run_dir.is_relative_to(_HERE.parents[2]) else str(run_dir),
+        "run": str(run_dir.relative_to(_HERE.parents[1])) if run_dir.is_relative_to(_HERE.parents[1]) else str(run_dir),
         "tag": args.tag, "judge_model": config.AGENT_MODEL_UTILITY, "repeats": args.repeats,
         "behaviour": behaviour_metrics(traces, labels),
         "correctness": {

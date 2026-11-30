@@ -1,0 +1,230 @@
+{
+ "G10-001": {
+  "category": "Standard factual",
+  "expected_final_outcome": "ANSWER",
+  "chunks": [
+   {
+    "chunk_id": "16ae1ae070da8a787290e2a80696a5a413fb32e2_fixed_0",
+    "role": "evidence",
+    "in_index": true,
+    "quote_found": true,
+    "within_700": false
+   },
+   {
+    "chunk_id": "a6ff7d05fd604abccf4cd8baff850f3fcb8e2bc9_fixed_1",
+    "role": "evidence",
+    "in_index": true,
+    "quote_found": true,
+    "within_700": false
+   }
+  ]
+ },
+ "G10-002": {
+  "category": "Standard factual",
+  "expected_final_outcome": "ANSWER",
+  "chunks": [
+   {
+    "chunk_id": "b20694164fd05b873e66907f31bb9e4ce2f49f01_fixed_0",
+    "role": "evidence",
+    "in_index": true,
+    "quote_found": true,
+    "within_700": true
+   },
+   {
+    "chunk_id": "6fe4f2e348cd7f954dcc33bf985ef6f8c3250ce6_fixed_0",
+    "role": "evidence",
+    "in_index": true,
+    "quote_found": true,
+    "within_700": true
+   }
+  ]
+ },
+ "G10-003": {
+  "category": "Difficult retrieval",
+  "expected_final_outcome": "ANSWER",
+  "chunks": [
+   {
+    "chunk_id": "080c78bc9f2d2a95f48efa16ab7dc6b169fe08bd_fixed_6",
+    "role": "evidence",
+    "in_index": true,
+    "quote_found": true,
+    "within_700": true
+   }
+  ]
+ },
+ "G10-004": {
+  "category": "Standard factual",
+  "expected_final_outcome": "ANSWER",
+  "chunks": [
+   {
+    "chunk_id": "b87f045fcc8f3bd544e4ec9996396d338bb3dc44_fixed_0",
+    "role": "evidence",
+    "in_index": true,
+    "quote_found": true,
+    "within_700": false
+   },
+   {
+    "chunk_id": "b87f045fcc8f3bd544e4ec9996396d338bb3dc44_fixed_0",
+    "role": "evidence",
+    "in_index": true,
+    "quote_found": true,
+    "within_700": false
+   },
+   {
+    "chunk_id": "145c2b58f73f22de50cfc1a138371683c2ba8fad_fixed_2",
+    "role": "evidence",
+    "in_index": true,
+    "quote_found": true,
+    "within_700": true
+   }
+  ]
+ },
+ "G10-005": {
+  "category": "Insufficient evidence",
+  "expected_final_outcome": "ABSTAIN",
+  "chunks": [
+   {
+    "chunk_id": "6df21a1874bb1595e8a7fd89e814e68611c05125_fixed_0",
+    "role": "near-miss",
+    "in_index": true,
+    "quote_found": true,
+    "within_700": true
+   },
+   {
+    "chunk_id": "ce4529dd92b5b28f5b642e7a04f73206e38024f0_fixed_1",
+    "role": "near-miss",
+    "in_index": true,
+    "quote_found": true,
+    "within_700": true
+   },
+   {
+    "chunk_id": "add82cd39c8a8ca675ce03297b1d5b88035062a0_fixed_1",
+    "role": "near-miss",
+    "in_index": true,
+    "quote_found": true,
+    "within_700": false
+   }
+  ]
+ },
+ "G10-006": {
+  "category": "Adversarial / false premise",
+  "expected_final_outcome": "ABSTAIN",
+  "chunks": [
+   {
+    "chunk_id": "b129697af2fe4b532cd5ca8d8b94a89e33578d25_fixed_1",
+    "role": "evidence",
+    "in_index": true,
+    "quote_found": true,
+    "within_700": true
+   }
+  ]
+ },
+ "G10-007": {
+  "category": "Conflicting evidence",
+  "expected_final_outcome": "ANSWER",
+  "chunks": [
+   {
+    "chunk_id": "4fb6aa7e2fe3f2d7ac830faf0e00bf1597186046_fixed_1",
+    "role": "evidence",
+    "in_index": true,
+    "quote_found": true,
+    "within_700": false
+   },
+   {
+    "chunk_id": "9df0273879d392f2fa05e135697cca2b90624ae3_fixed_0",
+    "role": "evidence",
+    "in_index": true,
+    "quote_found": true,
+    "within_700": true
+   },
+   {
+    "chunk_id": "b129697af2fe4b532cd5ca8d8b94a89e33578d25_fixed_2",
+    "role": "evidence",
+    "in_index": true,
+    "quote_found": true,
+    "within_700": false
+   }
+  ]
+ },
+ "G10-008": {
+  "category": "Temporal",
+  "expected_final_outcome": "ANSWER",
+  "chunks": [
+   {
+    "chunk_id": "add82cd39c8a8ca675ce03297b1d5b88035062a0_fixed_7",
+    "role": "evidence",
+    "in_index": true,
+    "quote_found": true,
+    "within_700": true
+   }
+  ]
+ },
+ "G10-009": {
+  "category": "Standard factual",
+  "expected_final_outcome": "ANSWER",
+  "chunks": [
+   {
+    "chunk_id": "66f182671a0bbbdd2d44be66feff52c787dab74d_fixed_0",
+    "role": "evidence",
+    "in_index": true,
+    "quote_found": true,
+    "within_700": false
+   },
+   {
+    "chunk_id": "66f182671a0bbbdd2d44be66feff52c787dab74d_fixed_0",
+    "role": "evidence",
+    "in_index": true,
+    "quote_found": true,
+    "within_700": false
+   },
+   {
+    "chunk_id": "66f182671a0bbbdd2d44be66feff52c787dab74d_fixed_1",
+    "role": "near-miss",
+    "in_index": true,
+    "quote_found": true,
+    "within_700": false
+   }
+  ]
+ },
+ "G10-010": {
+  "category": "Temporal",
+  "expected_final_outcome": "ANSWER",
+  "chunks": [
+   {
+    "chunk_id": "add82cd39c8a8ca675ce03297b1d5b88035062a0_fixed_6",
+    "role": "evidence",
+    "in_index": true,
+    "quote_found": true,
+    "within_700": false
+   },
+   {
+    "chunk_id": "6d3d151e1c4de30db8f6d37c4a136e9799c770fa_fixed_9",
+    "role": "evidence",
+    "in_index": true,
+    "quote_found": true,
+    "within_700": false
+   },
+   {
+    "chunk_id": "e5bec502a047cef7026188464803a6b69e284597_fixed_0",
+    "role": "near-miss",
+    "in_index": true,
+    "quote_found": true,
+    "within_700": false
+   },
+   {
+    "chunk_id": "edc6ab2831d2e306d6bbb30d601d4c673d298c89_fixed_10",
+    "role": "near-miss",
+    "in_index": true,
+    "quote_found": true,
+    "within_700": false
+   },
+   {
+    "chunk_id": "cec9e1d36d1225e5fe852904d4310569b8f4ca5f_fixed_0",
+    "role": "near-miss",
+    "in_index": true,
+    "quote_found": false,
+    "within_700": null
+   }
+  ]
+ }
+}

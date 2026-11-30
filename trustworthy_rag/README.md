@@ -24,7 +24,16 @@ trustworthy_rag/
 ├── bm25_defects/
 │   ├── measure_bm25_defects.py     # BM25 alone with the two defects switchable (no LLM)
 │   └── results/
-└── reranking/
-    ├── analyze_rerank_headroom.py  # relevant chunks in the top-100 vs. top-5 of the reference runs
+├── reranking/
+│   ├── analyze_rerank_headroom.py  # relevant chunks in the top-100 vs. top-5 of the reference runs
+│   └── results/
+├── benchmark_contribution/         # Step 2: our ten cases
+│   ├── G10_cases.csv               # the cases as submitted (question, labels, evidence, validation)
+│   ├── check_contribution.py       # evidence chunks in the shared index, quote found (no LLM)
+│   └── results/
+└── shared_benchmark/               # Step 2: the shared development benchmark
+    ├── data/Development_Benchmark_v1.0.jsonl
+    ├── shared_benchmark.py         # loader: questions only for the system, labels and evidence IDs for scoring
+    ├── evidence_cut.py             # evidence IDs vs. index and qrels; evidence position vs. the 700-character window
     └── results/
 ```

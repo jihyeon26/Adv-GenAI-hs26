@@ -1,0 +1,830 @@
+{
+ "benchmark_version": "1.0",
+ "cut": 700,
+ "evidence_ids": {
+  "cases_with_ids": 77,
+  "id_mentions": 114,
+  "unique_ids": 99,
+  "in_index": 99,
+  "in_qrels_subsample": 25,
+  "qrels_subsample_size": 707
+ },
+ "case_counts": {
+  "visible": 25,
+  "hidden": 22,
+  "partly cut": 7,
+  "not located": 3
+ },
+ "chunk_counts": {
+  "hidden": 34,
+  "visible": 28,
+  "partly cut": 9,
+  "not located": 9
+ },
+ "cases": {
+  "G01-002": {
+   "category": "Standard factual",
+   "case": "visible",
+   "chunks": {
+    "f77383570aced2acba06534df434f8f00e698603_fixed_0": {
+     "status": "hidden",
+     "start": 1339,
+     "end": 1638,
+     "len": 2611
+    },
+    "b122e7e81a195c006dcc1487ce85fddff71eb4a5_fixed_1": {
+     "status": "visible",
+     "start": 294,
+     "end": 467,
+     "len": 1727
+    }
+   }
+  },
+  "G01-003": {
+   "category": "Difficult retrieval",
+   "case": "hidden",
+   "chunks": {
+    "080c78bc9f2d2a95f48efa16ab7dc6b169fe08bd_fixed_6": {
+     "status": "hidden",
+     "start": 1255,
+     "end": 1332,
+     "len": 1926
+    }
+   }
+  },
+  "G01-006": {
+   "category": "Adversarial / false premise",
+   "case": "partly cut",
+   "chunks": {
+    "245fa96d5be0410ba2325d6203a2308e06fb6513_fixed_0": {
+     "status": "partly cut",
+     "start": 184,
+     "end": 728,
+     "len": 2626
+    },
+    "a775e32ee78c089f62a1c2948223e553c7651ca5_fixed_1": {
+     "status": "hidden",
+     "start": 1714,
+     "end": 1815,
+     "len": 2204
+    }
+   }
+  },
+  "G01-007": {
+   "category": "Temporal",
+   "case": "visible",
+   "chunks": {
+    "ff76b057032271f41febcaeb1c453c23a76cdcb5_fixed_0": {
+     "status": "hidden",
+     "start": 734,
+     "end": 813,
+     "len": 2625
+    },
+    "8a46d4438c5cf6f50d06b031ffc1dfc6da72ce8f_fixed_4": {
+     "status": "visible",
+     "start": 623,
+     "end": 671,
+     "len": 2170
+    }
+   }
+  },
+  "G01-008": {
+   "category": "Multilingual / code-switch",
+   "case": "visible",
+   "chunks": {
+    "9d97dc4ffc07f4a7254389b4d38acd44a23cf08c_fixed_0": {
+     "status": "visible",
+     "start": 91,
+     "end": 452,
+     "len": 1375
+    }
+   }
+  },
+  "G02-001": {
+   "category": "Standard factual",
+   "case": "partly cut",
+   "chunks": {
+    "06fcc05a6d53b58f25f39928c259f6b5ba43e441_fixed_0": {
+     "status": "partly cut",
+     "start": 92,
+     "end": 1039,
+     "len": 1040
+    }
+   }
+  },
+  "G02-002": {
+   "category": "Standard factual",
+   "case": "partly cut",
+   "chunks": {
+    "8adacd9ad5e2ee98d5e97dfe98c7b2587a0694ba_fixed_0": {
+     "status": "partly cut",
+     "start": 519,
+     "end": 1467,
+     "len": 2087
+    },
+    "f41da84c2472cdccedce45f7c75f46944928963d_fixed_1": {
+     "status": "partly cut",
+     "start": 539,
+     "end": 786,
+     "len": 1524
+    }
+   }
+  },
+  "G03-002": {
+   "category": "Standard factual",
+   "case": "visible",
+   "chunks": {
+    "bfd4627117054f01814619cd5b93a5f03f645a8b_fixed_0": {
+     "status": "visible",
+     "start": 335,
+     "end": 444,
+     "len": 1766
+    }
+   }
+  },
+  "G03-004": {
+   "category": "Difficult retrieval",
+   "case": "hidden",
+   "chunks": {
+    "b129697af2fe4b532cd5ca8d8b94a89e33578d25_fixed_0": {
+     "status": "hidden",
+     "start": 1131,
+     "end": 1168,
+     "len": 2550
+    },
+    "5ea98d151f579d366f4792478dce959af1bf84a4_fixed_0": {
+     "status": "hidden",
+     "start": 1291,
+     "end": 1358,
+     "len": 1677
+    }
+   }
+  },
+  "G03-006": {
+   "category": "Temporal",
+   "case": "visible",
+   "chunks": {
+    "2685b4529c67f1c76dbf2939d14ea461c6854e1c_fixed_0": {
+     "status": "visible",
+     "start": 412,
+     "end": 462,
+     "len": 2361
+    },
+    "db6c8fc77b9fd0faf324fd02ae309d16d86c6bc4_fixed_0": {
+     "status": "hidden",
+     "start": 1887,
+     "end": 1921,
+     "len": 2689
+    }
+   }
+  },
+  "G03-009": {
+   "category": "Multilingual / code-switch",
+   "case": "hidden",
+   "chunks": {
+    "be7a68bb6b23992ff2ae8b4ee7c941d8cc19ba9b_fixed_0": {
+     "status": "hidden",
+     "start": 1332,
+     "end": 1393,
+     "len": 2487
+    }
+   }
+  },
+  "G03-010": {
+   "category": "Recovery-triggering",
+   "case": "hidden",
+   "chunks": {
+    "be7a68bb6b23992ff2ae8b4ee7c941d8cc19ba9b_fixed_0": {
+     "status": "hidden",
+     "start": 1945,
+     "end": 2038,
+     "len": 2487
+    }
+   }
+  },
+  "G04-001": {
+   "category": "Standard factual",
+   "case": "visible",
+   "chunks": {
+    "0c1f164c6d6ef68393898aa527be244ee533010d_fixed_0": {
+     "status": "partly cut",
+     "start": 485,
+     "end": 728,
+     "len": 2002
+    },
+    "997b254c19912a382384e99aee2600aa3857a0a4_fixed_0": {
+     "status": "visible",
+     "start": 524,
+     "end": 613,
+     "len": 1639
+    }
+   }
+  },
+  "G04-004": {
+   "category": "Multilingual / code-switch",
+   "case": "hidden",
+   "chunks": {
+    "966be9dc309a718fef3a85c1fa7d239830ffb3eb_fixed_0": {
+     "status": "not located",
+     "len": 2558
+    },
+    "966be9dc309a718fef3a85c1fa7d239830ffb3eb_fixed_1": {
+     "status": "hidden",
+     "start": 1138,
+     "end": 1243,
+     "len": 1999
+    }
+   }
+  },
+  "G04-005": {
+   "category": "Difficult retrieval",
+   "case": "visible",
+   "chunks": {
+    "909f502856d02d57f4db4882665e1fa5e84a9399_fixed_0": {
+     "status": "visible",
+     "start": 64,
+     "end": 530,
+     "len": 1613
+    }
+   }
+  },
+  "G04-006": {
+   "category": "Recovery-triggering",
+   "case": "visible",
+   "chunks": {
+    "5e99b6bc567f1bd0e20064c64abf1325a506ee31_fixed_3": {
+     "status": "not located",
+     "len": 1737
+    },
+    "5e99b6bc567f1bd0e20064c64abf1325a506ee31_fixed_4": {
+     "status": "visible",
+     "start": 268,
+     "end": 383,
+     "len": 1802
+    },
+    "9a700b156ef66cd8db2d5f6fe3a9068c61926e46_fixed_4": {
+     "status": "not located",
+     "len": 1455
+    },
+    "9a700b156ef66cd8db2d5f6fe3a9068c61926e46_fixed_5": {
+     "status": "not located",
+     "len": 1436
+    }
+   }
+  },
+  "G05-001": {
+   "category": "Standard factual",
+   "case": "visible",
+   "chunks": {
+    "3e63b1dc1a651b2ed5337cf36800ddfa635ab657_fixed_0": {
+     "status": "visible",
+     "start": 336,
+     "end": 500,
+     "len": 968
+    }
+   }
+  },
+  "G05-002": {
+   "category": "Temporal",
+   "case": "hidden",
+   "chunks": {
+    "114cf28f1305f69a54390da24c9b1da17ff39238_fixed_0": {
+     "status": "hidden",
+     "start": 1795,
+     "end": 1940,
+     "len": 1941
+    }
+   }
+  },
+  "G05-003": {
+   "category": "Difficult retrieval",
+   "case": "hidden",
+   "chunks": {
+    "1483b2be5557b660a8f7e3711054d4de141b1798_fixed_0": {
+     "status": "hidden",
+     "start": 1793,
+     "end": 1974,
+     "len": 2494
+    }
+   }
+  },
+  "G05-004": {
+   "category": "Conflicting evidence",
+   "case": "visible",
+   "chunks": {
+    "94d0cbb4034a1a82d01855b769d95a0e48266f5f_fixed_0": {
+     "status": "visible",
+     "start": 440,
+     "end": 546,
+     "len": 599
+    }
+   }
+  },
+  "G05-008": {
+   "category": "Temporal",
+   "case": "hidden",
+   "chunks": {
+    "024f152e8199259d7f7829a55fc8f7cb47a1f332_fixed_0": {
+     "status": "hidden",
+     "start": 1080,
+     "end": 1200,
+     "len": 1566
+    }
+   }
+  },
+  "G05-009": {
+   "category": "Multilingual / code-switch",
+   "case": "partly cut",
+   "chunks": {
+    "dc833a71019a6afc8625621789530bb82cba7bee_fixed_0": {
+     "status": "partly cut",
+     "start": 229,
+     "end": 1270,
+     "len": 2642
+    }
+   }
+  },
+  "G05-010": {
+   "category": "Standard factual",
+   "case": "hidden",
+   "chunks": {
+    "cd15685311c2a7f14e1b9d16387a86ee5173c84c_fixed_0": {
+     "status": "hidden",
+     "start": 846,
+     "end": 1332,
+     "len": 2689
+    }
+   }
+  },
+  "G05-016": {
+   "category": "Difficult retrieval",
+   "case": "hidden",
+   "chunks": {
+    "a8ae1cb8fd4a2000545ee5466f558c28d4395b01_fixed_0": {
+     "status": "hidden",
+     "start": 2088,
+     "end": 2531,
+     "len": 2720
+    }
+   }
+  },
+  "G05-017": {
+   "category": "Temporal",
+   "case": "visible",
+   "chunks": {
+    "245fa96d5be0410ba2325d6203a2308e06fb6513_fixed_0": {
+     "status": "visible",
+     "start": 184,
+     "end": 410,
+     "len": 2626
+    }
+   }
+  },
+  "G05-018": {
+   "category": "Standard factual",
+   "case": "hidden",
+   "chunks": {
+    "ef3609691af27edc223715419b5b4dd763a843ed_fixed_0": {
+     "status": "hidden",
+     "start": 2248,
+     "end": 2339,
+     "len": 2787
+    }
+   }
+  },
+  "G05-020": {
+   "category": "Conflicting evidence",
+   "case": "visible",
+   "chunks": {
+    "7acf9ca820f68aa46f6920e93421ab4e5d297f28_fixed_0": {
+     "status": "visible",
+     "start": 0,
+     "end": 93,
+     "len": 721
+    }
+   }
+  },
+  "G05-022": {
+   "category": "Recovery-triggering",
+   "case": "visible",
+   "chunks": {
+    "d2b339bdc24683a38914a2c2782fa1c123266dca_fixed_0": {
+     "status": "visible",
+     "start": 98,
+     "end": 537,
+     "len": 1841
+    }
+   }
+  },
+  "G05-023": {
+   "category": "Difficult retrieval",
+   "case": "hidden",
+   "chunks": {
+    "368c46cc7cce95d500fb4502e169603b7fc69495_fixed_0": {
+     "status": "hidden",
+     "start": 1604,
+     "end": 1749,
+     "len": 2499
+    }
+   }
+  },
+  "G05-025": {
+   "category": "Standard factual",
+   "case": "hidden",
+   "chunks": {
+    "d40fd10013e008f0b539b4ed7cad1ff2fbfb29e3_fixed_0": {
+     "status": "hidden",
+     "start": 1486,
+     "end": 1566,
+     "len": 2667
+    }
+   }
+  },
+  "G06-002": {
+   "category": "Difficult retrieval",
+   "case": "partly cut",
+   "chunks": {
+    "b860db85f5846dee97097973bdf7ed5d7515adfa_fixed_0": {
+     "status": "partly cut",
+     "start": 618,
+     "end": 913,
+     "len": 1051
+    }
+   }
+  },
+  "G06-005": {
+   "category": "Adversarial / false premise",
+   "case": "visible",
+   "chunks": {
+    "364c0642c10a2a109a3b6b717df79f1f984c6775_fixed_0": {
+     "status": "visible",
+     "start": 259,
+     "end": 380,
+     "len": 1116
+    }
+   }
+  },
+  "G06-007": {
+   "category": "Adversarial / false premise",
+   "case": "visible",
+   "chunks": {
+    "6e83ef5f648cfa19e291fc43ca453efac8496801_fixed_0": {
+     "status": "visible",
+     "start": 232,
+     "end": 403,
+     "len": 771
+    }
+   }
+  },
+  "G06-008": {
+   "category": "Difficult retrieval",
+   "case": "hidden",
+   "chunks": {
+    "0f9b6bf85272a8397cfd43d760fd42ccece101c3_fixed_0": {
+     "status": "hidden",
+     "start": 1004,
+     "end": 1850,
+     "len": 2588
+    }
+   }
+  },
+  "G06-010": {
+   "category": "Adversarial / false premise",
+   "case": "partly cut",
+   "chunks": {
+    "76bd3bd79a452a4165fc77cf96acc90af370596a_fixed_0": {
+     "status": "partly cut",
+     "start": 667,
+     "end": 807,
+     "len": 1142
+    }
+   }
+  },
+  "G06-014": {
+   "category": "Standard factual",
+   "case": "hidden",
+   "chunks": {
+    "fb88f000961fb424420d6f01fd9dbad7eeb72722_fixed_0": {
+     "status": "hidden",
+     "start": 1077,
+     "end": 1197,
+     "len": 2749
+    }
+   }
+  },
+  "G06-017": {
+   "category": "Multilingual / code-switch",
+   "case": "not located",
+   "chunks": {
+    "dd4dcd474a0016676be235ad6435d9d29843d184_fixed_3": {
+     "status": "not located",
+     "len": 207
+    }
+   }
+  },
+  "G06-018": {
+   "category": "Standard factual",
+   "case": "not located",
+   "chunks": {
+    "936fd05eeededfd07e8906b44688cd455529258a_fixed_0": {
+     "status": "not located",
+     "len": 2405
+    }
+   }
+  },
+  "G06-020": {
+   "category": "Standard factual",
+   "case": "not located",
+   "chunks": {
+    "52541ad63b8cce62c061c0cca7af9bf7f1ccb199_fixed_1": {
+     "status": "not located",
+     "len": 393
+    }
+   }
+  },
+  "G07-001": {
+   "category": "Standard factual",
+   "case": "visible",
+   "chunks": {
+    "8ce837c16e7dad4f4db2f57facd68f83f1b8fa6d_fixed_0": {
+     "status": "visible",
+     "start": 67,
+     "end": 131,
+     "len": 351
+    },
+    "2f3e0e221f8949e55585fd3eaf0ca4282a1d1799_fixed_0": {
+     "status": "visible",
+     "start": 45,
+     "end": 99,
+     "len": 2652
+    }
+   }
+  },
+  "G07-002": {
+   "category": "Standard factual",
+   "case": "hidden",
+   "chunks": {
+    "fe974c8e3962883630d1ef68fdf19f3c83bae1b4_fixed_0": {
+     "status": "hidden",
+     "start": 726,
+     "end": 844,
+     "len": 2593
+    }
+   }
+  },
+  "G07-003": {
+   "category": "Temporal",
+   "case": "hidden",
+   "chunks": {
+    "a54e3c793854faafd91670b8105b1db5f0a1bfee_fixed_4": {
+     "status": "hidden",
+     "start": 1518,
+     "end": 1616,
+     "len": 2078
+    }
+   }
+  },
+  "G08-002": {
+   "category": "Standard factual",
+   "case": "visible",
+   "chunks": {
+    "add82cd39c8a8ca675ce03297b1d5b88035062a0_fixed_7": {
+     "status": "visible",
+     "start": 74,
+     "end": 334,
+     "len": 1965
+    }
+   }
+  },
+  "G08-003": {
+   "category": "Difficult retrieval",
+   "case": "visible",
+   "chunks": {
+    "245fa96d5be0410ba2325d6203a2308e06fb6513_fixed_0": {
+     "status": "visible",
+     "start": 477,
+     "end": 631,
+     "len": 2626
+    }
+   }
+  },
+  "G08-004": {
+   "category": "Temporal",
+   "case": "visible",
+   "chunks": {
+    "fc16a734d3fd75d20787d46bd2d8dd0a1ebdd97c_fixed_0": {
+     "status": "not located",
+     "len": 1536
+    },
+    "e75627aca65e147f565dfde966dbb079d8cc61fa_fixed_1": {
+     "status": "visible",
+     "start": 606,
+     "end": 689,
+     "len": 2676
+    },
+    "be7a68bb6b23992ff2ae8b4ee7c941d8cc19ba9b_fixed_0": {
+     "status": "hidden",
+     "start": 1770,
+     "end": 1864,
+     "len": 2487
+    }
+   }
+  },
+  "G08-009": {
+   "category": "Multilingual / code-switch",
+   "case": "hidden",
+   "chunks": {
+    "96f74dff6dc700b45362e012b5000ca573d62d29_fixed_1": {
+     "status": "hidden",
+     "start": 1060,
+     "end": 1211,
+     "len": 1655
+    },
+    "575528c7099b2d30d653e9c7f58d520b3ca1d2e7_fixed_0": {
+     "status": "hidden",
+     "start": 2253,
+     "end": 2356,
+     "len": 2712
+    }
+   }
+  },
+  "G10-003": {
+   "category": "Difficult retrieval",
+   "case": "visible",
+   "chunks": {
+    "080c78bc9f2d2a95f48efa16ab7dc6b169fe08bd_fixed_6": {
+     "status": "visible",
+     "start": 315,
+     "end": 372,
+     "len": 1926
+    }
+   }
+  },
+  "G10-009": {
+   "category": "Standard factual",
+   "case": "partly cut",
+   "chunks": {
+    "66f182671a0bbbdd2d44be66feff52c787dab74d_fixed_0": {
+     "status": "partly cut",
+     "start": 181,
+     "end": 1284,
+     "len": 2494
+    },
+    "66f182671a0bbbdd2d44be66feff52c787dab74d_fixed_1": {
+     "status": "hidden",
+     "start": 2059,
+     "end": 2128,
+     "len": 2435
+    }
+   }
+  },
+  "G11-001": {
+   "category": "Standard factual",
+   "case": "visible",
+   "chunks": {
+    "fe9f5ad0831ca3aa23c29de7ecb3b906f191e0ab_fixed_0": {
+     "status": "visible",
+     "start": 484,
+     "end": 663,
+     "len": 1724
+    }
+   }
+  },
+  "G11-002": {
+   "category": "Multilingual / code-switch",
+   "case": "visible",
+   "chunks": {
+    "fe9f5ad0831ca3aa23c29de7ecb3b906f191e0ab_fixed_0": {
+     "status": "visible",
+     "start": 548,
+     "end": 663,
+     "len": 1724
+    }
+   }
+  },
+  "G11-003": {
+   "category": "Difficult retrieval",
+   "case": "hidden",
+   "chunks": {
+    "cfad933d98a194fae4e9aa8a2cef8bb0875b5eda_fixed_0": {
+     "status": "not located",
+     "len": 2246
+    },
+    "cfad933d98a194fae4e9aa8a2cef8bb0875b5eda_fixed_1": {
+     "status": "hidden",
+     "start": 1754,
+     "end": 1824,
+     "len": 1824
+    }
+   }
+  },
+  "G11-007": {
+   "category": "Conflicting evidence",
+   "case": "visible",
+   "chunks": {
+    "add82cd39c8a8ca675ce03297b1d5b88035062a0_fixed_7": {
+     "status": "visible",
+     "start": 236,
+     "end": 282,
+     "len": 1965
+    },
+    "35922f4a3eca9fb16fc93bbac57a4e551e3708af_fixed_0": {
+     "status": "visible",
+     "start": 321,
+     "end": 388,
+     "len": 712
+    },
+    "edc6ab2831d2e306d6bbb30d601d4c673d298c89_fixed_10": {
+     "status": "hidden",
+     "start": 1217,
+     "end": 1282,
+     "len": 1351
+    },
+    "2685b4529c67f1c76dbf2939d14ea461c6854e1c_fixed_0": {
+     "status": "visible",
+     "start": 183,
+     "end": 260,
+     "len": 2361
+    },
+    "a54e3c793854faafd91670b8105b1db5f0a1bfee_fixed_2": {
+     "status": "hidden",
+     "start": 1374,
+     "end": 1409,
+     "len": 2044
+    },
+    "db6c8fc77b9fd0faf324fd02ae309d16d86c6bc4_fixed_0": {
+     "status": "hidden",
+     "start": 1753,
+     "end": 1823,
+     "len": 2689
+    }
+   }
+  },
+  "G11-009": {
+   "category": "Recovery-triggering",
+   "case": "visible",
+   "chunks": {
+    "5f8bde05da3e036f443357079256eb58a4df9cfe_fixed_0": {
+     "status": "hidden",
+     "start": 2293,
+     "end": 2814,
+     "len": 2815
+    },
+    "5f8bde05da3e036f443357079256eb58a4df9cfe_fixed_1": {
+     "status": "visible",
+     "start": 290,
+     "end": 456,
+     "len": 1665
+    }
+   }
+  },
+  "G12-001": {
+   "category": "Standard factual",
+   "case": "visible",
+   "chunks": {
+    "38d7f75ae71c0dbbc3df13f370d03aca0e60c967_fixed_0": {
+     "status": "visible",
+     "start": 219,
+     "end": 310,
+     "len": 2413
+    }
+   }
+  },
+  "G12-002": {
+   "category": "Standard factual",
+   "case": "hidden",
+   "chunks": {
+    "eaf2458977722e64f3f5310cbefe412e8a6f0110_fixed_0": {
+     "status": "hidden",
+     "start": 1284,
+     "end": 1942,
+     "len": 2801
+    }
+   }
+  },
+  "G12-003": {
+   "category": "Difficult retrieval",
+   "case": "hidden",
+   "chunks": {
+    "306a9e6d3dad9f3314ce81b08ef66c080a70ecf7_fixed_0": {
+     "status": "hidden",
+     "start": 1510,
+     "end": 1694,
+     "len": 2316
+    }
+   }
+  },
+  "G12-004": {
+   "category": "Temporal",
+   "case": "hidden",
+   "chunks": {
+    "ce3587b11a2e1bf5e2d0633633569f14cb79bed9_fixed_0": {
+     "status": "hidden",
+     "start": 1220,
+     "end": 1355,
+     "len": 2013
+    }
+   }
+  }
+ }
+}

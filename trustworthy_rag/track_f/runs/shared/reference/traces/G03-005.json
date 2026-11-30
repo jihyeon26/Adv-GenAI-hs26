@@ -1,0 +1,94 @@
+{
+  "qid": "G03-005",
+  "query": "What place did ETH Zurich achieve in the university ranking?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": true,
+    "ambiguity_reason": "The query does not specify which ranking system (QS, Times Higher Education, Shanghai, etc.) or which year, making it ambiguous which specific answer is sought.",
+    "entities": [
+      "eth zurich",
+      "university ranking"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 2226,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": true,
+      "ambiguity_reason": "The query does not specify which ranking system (QS, Times Higher Education, Shanghai, etc.) or which year, making it ambiguous which specific answer is sought.",
+      "entities": [
+        "eth zurich",
+        "university ranking"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 2640,
+      "mode": "bm25",
+      "query": "What place did ETH Zurich achieve in the university ranking?",
+      "n_chunks": 8,
+      "top_ids": [
+        "0fa8063f21d5e4cf2d9bd66c7995262d05fbdbde_fixed_0",
+        "87399e9d60b72c06f3a46e5b4b92866e56d68570_fixed_1",
+        "03be73c7d06868ebe19d1fd227d8082b717f77af_fixed_0",
+        "063834deff4e2d2c8a06d14095ceb2d9ea4ffd81_fixed_0",
+        "7e2dfb636e2226ffa83a529c904b9936359419f7_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 2699,
+      "signals": {
+        "sufficiency": 0.5535,
+        "chunk_agreement": 0.5345,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 1,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 2699,
+      "action": "clarify",
+      "reason": "ambiguity flag set (The query does not specify which ranking system (QS, Times Higher Education, Shanghai, etc.) or which year, making it ambiguous which specific answer is sought.); evidence not strong (sufficiency 0.55 < 0.65) → clarify instead of answering",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 3515,
+      "action": "clarify",
+      "answer": null,
+      "clarifying_question": "Which university ranking are you interested in (e.g., QS, Times Higher Education, Shanghai Ranking, Academic Ranking of World Universities)?",
+      "confidence": 0.0,
+      "mode_used": "bm25",
+      "signals": {
+        "sufficiency": 0.5535,
+        "chunk_agreement": 0.5345,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 1,
+        "confidence": 0.0
+      }
+    }
+  ],
+  "final": {
+    "action": "clarify",
+    "answer": null,
+    "clarifying_question": "Which university ranking are you interested in (e.g., QS, Times Higher Education, Shanghai Ranking, Academic Ranking of World Universities)?",
+    "confidence": 0.0,
+    "mode_used": "bm25",
+    "signals": {
+      "sufficiency": 0.5535,
+      "chunk_agreement": 0.5345,
+      "grounding": 0.0,
+      "contradiction": 0.0,
+      "ambiguity": 1,
+      "confidence": 0.0
+    }
+  }
+}

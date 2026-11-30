@@ -1,0 +1,151 @@
+{
+  "qid": "G07-005",
+  "query": "What does Professor Wang at ETH Zurich research?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "professor wang",
+      "eth zurich",
+      "research"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1776,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "professor wang",
+        "eth zurich",
+        "research"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 12146,
+      "mode": "bm25",
+      "query": "What does Professor Wang at ETH Zurich research?",
+      "n_chunks": 8,
+      "top_ids": [
+        "66121ee5cb9992cc24ce95008f8890ec294d9869_fixed_1",
+        "145c2b58f73f22de50cfc1a138371683c2ba8fad_fixed_2",
+        "ce7c6f1b3ea4ae23ec8a26d9923f384a62eff652_fixed_2",
+        "205c0a7ca13f4191b6f6b3262b55f9e3bcf07865_fixed_2",
+        "d01c149a3c4adf6716f08b8c3fe8d39f30d1aea5_fixed_2"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 12165,
+      "signals": {
+        "sufficiency": 0.7151,
+        "chunk_agreement": 0.7227,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 12165,
+      "action": "generate",
+      "reason": "sufficiency 0.72 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 22314,
+      "draft_answer": "Multiple professors named Wang are mentioned at ETH Zurich, each with different research areas:\n\n- **Professor Yilin Wang** (Department of Mathematics): researches classical and random conformal geometry at the intersection of geometry and probability theory, with a focus on Loewner energy.\n- **Professor Hua Wang** (Department of Information Technology and Electrical Engineering): researches integrated circuits for applications in communications, sensor technology, and bioelectronics, including miniaturisation of circuits and energy efficiency.\n- **Professor Jing Wang** (associate professor, ETH Zurich and Empa): researches air quality and particle technology, including reducing nanoparticle transmission and emissions, developing tools to measure nanoparticles in the air, and air and water filtration.\n- **April Yi Wang** (Department of Computer Science, tenure-track assistant professor for Educational Technology): researches modern digital technologies, particularly tools that enable efficient collaboration between data scientists, using methods including artificial intelligence.\n\nThe question does not specify which Professor Wang is meant, so the evidence covers all four.",
+      "citations": [
+        "66121ee5cb9992cc24ce95008f8890ec294d9869_fixed_1",
+        "145c2b58f73f22de50cfc1a138371683c2ba8fad_fixed_2",
+        "ce7c6f1b3ea4ae23ec8a26d9923f384a62eff652_fixed_2",
+        "d01c149a3c4adf6716f08b8c3fe8d39f30d1aea5_fixed_2"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 22314,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 24880,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "All four Professor Wang descriptions in the draft are directly supported by the evidence chunks, with matching departments and research areas.",
+      "signals": {
+        "sufficiency": 0.7151,
+        "chunk_agreement": 0.7227,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.886
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 24880,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 24880,
+      "action": "answer",
+      "answer": "Multiple professors named Wang are mentioned at ETH Zurich, each with different research areas:\n\n- **Professor Yilin Wang** (Department of Mathematics): researches classical and random conformal geometry at the intersection of geometry and probability theory, with a focus on Loewner energy.\n- **Professor Hua Wang** (Department of Information Technology and Electrical Engineering): researches integrated circuits for applications in communications, sensor technology, and bioelectronics, including miniaturisation of circuits and energy efficiency.\n- **Professor Jing Wang** (associate professor, ETH Zurich and Empa): researches air quality and particle technology, including reducing nanoparticle transmission and emissions, developing tools to measure nanoparticles in the air, and air and water filtration.\n- **April Yi Wang** (Department of Computer Science, tenure-track assistant professor for Educational Technology): researches modern digital technologies, particularly tools that enable efficient collaboration between data scientists, using methods including artificial intelligence.\n\nThe question does not specify which Professor Wang is meant, so the evidence covers all four.",
+      "citations": [
+        "66121ee5cb9992cc24ce95008f8890ec294d9869_fixed_1",
+        "145c2b58f73f22de50cfc1a138371683c2ba8fad_fixed_2",
+        "ce7c6f1b3ea4ae23ec8a26d9923f384a62eff652_fixed_2",
+        "d01c149a3c4adf6716f08b8c3fe8d39f30d1aea5_fixed_2"
+      ],
+      "confidence": 0.886,
+      "conflict_flag": false,
+      "mode_used": "bm25",
+      "signals": {
+        "sufficiency": 0.7151,
+        "chunk_agreement": 0.7227,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.886
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "Multiple professors named Wang are mentioned at ETH Zurich, each with different research areas:\n\n- **Professor Yilin Wang** (Department of Mathematics): researches classical and random conformal geometry at the intersection of geometry and probability theory, with a focus on Loewner energy.\n- **Professor Hua Wang** (Department of Information Technology and Electrical Engineering): researches integrated circuits for applications in communications, sensor technology, and bioelectronics, including miniaturisation of circuits and energy efficiency.\n- **Professor Jing Wang** (associate professor, ETH Zurich and Empa): researches air quality and particle technology, including reducing nanoparticle transmission and emissions, developing tools to measure nanoparticles in the air, and air and water filtration.\n- **April Yi Wang** (Department of Computer Science, tenure-track assistant professor for Educational Technology): researches modern digital technologies, particularly tools that enable efficient collaboration between data scientists, using methods including artificial intelligence.\n\nThe question does not specify which Professor Wang is meant, so the evidence covers all four.",
+    "citations": [
+      "66121ee5cb9992cc24ce95008f8890ec294d9869_fixed_1",
+      "145c2b58f73f22de50cfc1a138371683c2ba8fad_fixed_2",
+      "ce7c6f1b3ea4ae23ec8a26d9923f384a62eff652_fixed_2",
+      "d01c149a3c4adf6716f08b8c3fe8d39f30d1aea5_fixed_2"
+    ],
+    "confidence": 0.886,
+    "conflict_flag": false,
+    "mode_used": "bm25",
+    "signals": {
+      "sufficiency": 0.7151,
+      "chunk_agreement": 0.7227,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.886
+    }
+  }
+}

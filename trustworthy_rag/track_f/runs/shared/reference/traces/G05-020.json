@@ -1,0 +1,195 @@
+{
+  "qid": "G05-020",
+  "query": "Who is the head of the Swiss National COVID-19 Science Task Force?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "swiss national covid-19 science task force",
+      "head"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1826,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "swiss national covid-19 science task force",
+        "head"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 2424,
+      "mode": "bm25",
+      "query": "Who is the head of the Swiss National COVID-19 Science Task Force?",
+      "n_chunks": 8,
+      "top_ids": [
+        "03be73c7d06868ebe19d1fd227d8082b717f77af_fixed_1",
+        "96ed94bf980bcb4c785addb1c4f5400726a7d37b_fixed_0",
+        "bb0e87fa9fdf72bcbc69024c83aebdbd0f4dc78a_fixed_0",
+        "416641e12785c9d872a1c07d733315a6e7a4ee94_fixed_3",
+        "212c7e570c295cdc83e98c6af76684e48d979746_fixed_6"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 2606,
+      "signals": {
+        "sufficiency": 0.5892,
+        "chunk_agreement": 0.6132,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 2606,
+      "action": "generate",
+      "reason": "sufficiency 0.59 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 4043,
+      "draft_answer": "The provided chunks do not contain information about the head of the Swiss National COVID-19 Science Task Force.",
+      "citations": [],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 4043,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 4875,
+      "rewritten_query": "Who heads the Swiss National COVID-19 Science Task Force OR who is the director OR chair of the Swiss coronavirus pandemic scientific advisory task force",
+      "old_mode": "bm25",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 15843,
+      "mode": "voting",
+      "query": "Who heads the Swiss National COVID-19 Science Task Force OR who is the director OR chair of the Swiss coronavirus pandemic scientific advisory task force",
+      "n_chunks": 8,
+      "top_ids": [
+        "167a8843873e6ae1ce6e83b43bf4f54a317bb7ee_fixed_0",
+        "be56bd2d0d93808aa887a0f7d02e695716b8327a_fixed_2",
+        "95dc5cfadf04700cf16809a61236732063ddec8e_fixed_1",
+        "95dc5cfadf04700cf16809a61236732063ddec8e_fixed_0",
+        "10f7aa62419fff49a5d2f359d930b16bf5946b64_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 15860,
+      "signals": {
+        "sufficiency": 0.827,
+        "chunk_agreement": 0.6888,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 15860,
+      "action": "generate",
+      "reason": "sufficiency 0.83 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 20560,
+      "draft_answer": "The Swiss National COVID-19 Science Task Force is headed by Martin Ackermann and Tanja Stadler, both professors at ETH Zurich. The chunk refers to the taskforce having a new leader and mentions both of them discussing their roles, though it does not explicitly clarify their individual titles (e.g., who is chair vs. vice-chair).",
+      "citations": [
+        "167a8843873e6ae1ce6e83b43bf4f54a317bb7ee_fixed_0"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 20560,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 1
+    },
+    {
+      "step": "verify",
+      "t_ms": 24335,
+      "grounded": true,
+      "grounding_score": 0.9,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The evidence mentions Martin Ackermann and Tanja Stadler as both professors at ETH Zurich in connection with the taskforce's new leader, and the draft appropriately hedges on individual titles, acknowledging the chunk doesn't clarify who is chair vs vice-chair.",
+      "signals": {
+        "sufficiency": 0.827,
+        "chunk_agreement": 0.6888,
+        "grounding": 0.9,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8908
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 24335,
+      "action": "answer",
+      "reason": "grounded (score 0.90) → answer",
+      "retries_left": 1
+    },
+    {
+      "step": "final",
+      "t_ms": 24335,
+      "action": "answer",
+      "answer": "The Swiss National COVID-19 Science Task Force is headed by Martin Ackermann and Tanja Stadler, both professors at ETH Zurich. The chunk refers to the taskforce having a new leader and mentions both of them discussing their roles, though it does not explicitly clarify their individual titles (e.g., who is chair vs. vice-chair).",
+      "citations": [
+        "167a8843873e6ae1ce6e83b43bf4f54a317bb7ee_fixed_0"
+      ],
+      "confidence": 0.8908,
+      "conflict_flag": false,
+      "mode_used": "voting",
+      "signals": {
+        "sufficiency": 0.827,
+        "chunk_agreement": 0.6888,
+        "grounding": 0.9,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8908
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "The Swiss National COVID-19 Science Task Force is headed by Martin Ackermann and Tanja Stadler, both professors at ETH Zurich. The chunk refers to the taskforce having a new leader and mentions both of them discussing their roles, though it does not explicitly clarify their individual titles (e.g., who is chair vs. vice-chair).",
+    "citations": [
+      "167a8843873e6ae1ce6e83b43bf4f54a317bb7ee_fixed_0"
+    ],
+    "confidence": 0.8908,
+    "conflict_flag": false,
+    "mode_used": "voting",
+    "signals": {
+      "sufficiency": 0.827,
+      "chunk_agreement": 0.6888,
+      "grounding": 0.9,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.8908
+    }
+  }
+}

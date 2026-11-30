@@ -1,0 +1,199 @@
+{
+  "qid": "G05-015",
+  "query": "How much does the NextGuide smart cane for the visually impaired cost?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "nextguide",
+      "smart cane",
+      "visually impaired"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1819,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "nextguide",
+        "smart cane",
+        "visually impaired"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 2385,
+      "mode": "bm25",
+      "query": "How much does the NextGuide smart cane for the visually impaired cost?",
+      "n_chunks": 8,
+      "top_ids": [
+        "8ece66f792326bb0b0569ce0938bfb572c5cc516_fixed_0",
+        "f8924dcd57c503e396d8e1bd5bd2faafe54ff0eb_fixed_0",
+        "e443f5c4d38db9881a7f937e314bf4573d22e92b_fixed_0",
+        "d7a08c939e694575a9d8f100ce669adc5467496e_fixed_1",
+        "d0a44cbe26a46091ce5ad765d39b1421f3724b37_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 2518,
+      "signals": {
+        "sufficiency": 0.7098,
+        "chunk_agreement": 0.5542,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 2518,
+      "action": "generate",
+      "reason": "sufficiency 0.71 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 5530,
+      "draft_answer": "The provided chunks do not state the cost of the NextGuide smart cane.",
+      "citations": [
+        "8ece66f792326bb0b0569ce0938bfb572c5cc516_fixed_0"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 5530,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 6190,
+      "rewritten_query": "smart cane navigation device visually impaired blind assistive technology price cost",
+      "old_mode": "bm25",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 7925,
+      "mode": "voting",
+      "query": "smart cane navigation device visually impaired blind assistive technology price cost",
+      "n_chunks": 8,
+      "top_ids": [
+        "8ece66f792326bb0b0569ce0938bfb572c5cc516_fixed_0",
+        "b43bb9ff5e66ebe394f92926c7c42ce1f6a039da_fixed_1",
+        "b43bb9ff5e66ebe394f92926c7c42ce1f6a039da_fixed_0",
+        "eb5d6a58584ce431e493d134e6dd5966973ddb60_fixed_0",
+        "3c249808501140c3460f9be4f07676f186e28d04_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 7937,
+      "signals": {
+        "sufficiency": 0.7889,
+        "chunk_agreement": 0.7252,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 7937,
+      "action": "generate",
+      "reason": "sufficiency 0.79 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 13318,
+      "draft_answer": "The chunks describe \"nextguide,\" a smart cane for the blind and visually impaired developed by ETH student Alexander Bayer and three other ETH students at the Student Project House. It features an integrated camera and haptic feedback, indicating direction to avoid obstacles and signaling via vibrations whether the user is in front of a door, pedestrian crossing, or staircase. The evidence does not cover the price or cost of the device.",
+      "citations": [
+        "8ece66f792326bb0b0569ce0938bfb572c5cc516_fixed_0"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 13318,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 1
+    },
+    {
+      "step": "verify",
+      "t_ms": 16385,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The draft accurately reflects the evidence in chunk 1 about the nextguide smart cane and correctly notes that the evidence does not mention price or cost.",
+      "signals": {
+        "sufficiency": 0.7889,
+        "chunk_agreement": 0.7252,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.9156
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 16385,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 1
+    },
+    {
+      "step": "final",
+      "t_ms": 16385,
+      "action": "answer",
+      "answer": "The chunks describe \"nextguide,\" a smart cane for the blind and visually impaired developed by ETH student Alexander Bayer and three other ETH students at the Student Project House. It features an integrated camera and haptic feedback, indicating direction to avoid obstacles and signaling via vibrations whether the user is in front of a door, pedestrian crossing, or staircase. The evidence does not cover the price or cost of the device.",
+      "citations": [
+        "8ece66f792326bb0b0569ce0938bfb572c5cc516_fixed_0"
+      ],
+      "confidence": 0.9156,
+      "conflict_flag": false,
+      "mode_used": "voting",
+      "signals": {
+        "sufficiency": 0.7889,
+        "chunk_agreement": 0.7252,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.9156
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "The chunks describe \"nextguide,\" a smart cane for the blind and visually impaired developed by ETH student Alexander Bayer and three other ETH students at the Student Project House. It features an integrated camera and haptic feedback, indicating direction to avoid obstacles and signaling via vibrations whether the user is in front of a door, pedestrian crossing, or staircase. The evidence does not cover the price or cost of the device.",
+    "citations": [
+      "8ece66f792326bb0b0569ce0938bfb572c5cc516_fixed_0"
+    ],
+    "confidence": 0.9156,
+    "conflict_flag": false,
+    "mode_used": "voting",
+    "signals": {
+      "sufficiency": 0.7889,
+      "chunk_agreement": 0.7252,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.9156
+    }
+  }
+}

@@ -1,0 +1,224 @@
+{
+  "qid": "G03-004",
+  "query": "Wie viele Professorinnen und Professoren der ETH sind Mitglied des ETH AI Center?",
+  "profile": {
+    "lang": "de",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "eth",
+      "eth ai center",
+      "professors"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1866,
+      "lang": "de",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "eth",
+        "eth ai center",
+        "professors"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 2264,
+      "mode": "bm25",
+      "query": "Wie viele Professorinnen und Professoren der ETH sind Mitglied des ETH AI Center?",
+      "n_chunks": 8,
+      "top_ids": [
+        "befad6e62e34275b4075b3e11b2b3747b32f4a9d_fixed_0",
+        "bd4ff6365a1aec4a5eb02679c9c7dc12d3401482_fixed_0",
+        "15f22ef6386ef3308cd416b069655e5891b6eb44_fixed_0",
+        "9f2c297cbb79b622d22c491c182a3513bcb67b2b_fixed_1",
+        "388f8c223490e81cc72b86042606acf1136394bb_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 2355,
+      "signals": {
+        "sufficiency": 0.4865,
+        "chunk_agreement": 0.54,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 2355,
+      "action": "generate",
+      "reason": "sufficiency 0.49 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 4217,
+      "draft_answer": "Die bereitgestellten Textausschnitte enthalten keine Informationen über die Anzahl der ETH-Professorinnen und -Professoren, die Mitglied des ETH AI Center sind.",
+      "citations": [],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 4217,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 5010,
+      "rewritten_query": "How many professors at ETH Zurich are members of the ETH Artificial Intelligence Center or ETH AI Centre",
+      "old_mode": "bm25",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 6062,
+      "mode": "voting",
+      "query": "How many professors at ETH Zurich are members of the ETH Artificial Intelligence Center or ETH AI Centre",
+      "n_chunks": 8,
+      "top_ids": [
+        "66ceceb62d3711c8e7e2454c70959433ad31bf18_fixed_3",
+        "7d4587a47a0afe8f596a80177143f7dce66db5bd_fixed_0",
+        "6df21a1874bb1595e8a7fd89e814e68611c05125_fixed_0",
+        "c96982031f99a92b8fdcbfd404248c1303f1f785_fixed_0",
+        "212c7e570c295cdc83e98c6af76684e48d979746_fixed_4"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 6127,
+      "signals": {
+        "sufficiency": 0.8208,
+        "chunk_agreement": 0.6741,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 6127,
+      "action": "generate",
+      "reason": "sufficiency 0.82 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 8366,
+      "draft_answer": "The evidence states that more than 100 researchers are at the ETH AI Center, but it does not specify how many of them are professors.",
+      "citations": [
+        "7d4587a47a0afe8f596a80177143f7dce66db5bd_fixed_0"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 8366,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 1
+    },
+    {
+      "step": "recover",
+      "t_ms": 9243,
+      "rewritten_query": "How many professors at ETH Zurich are members of the ETH AI Center or ETH Artificial Intelligence Center?",
+      "old_mode": "voting",
+      "new_mode": "graphrag",
+      "retries_left": 0
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 9298,
+      "mode": "graphrag",
+      "query": "How many professors at ETH Zurich are members of the ETH AI Center or ETH Artificial Intelligence Center?",
+      "n_chunks": 8,
+      "top_ids": [
+        "7d4587a47a0afe8f596a80177143f7dce66db5bd_fixed_0",
+        "e07ec359f3fad9f6f7eade8ff23bb4f7365dd446_fixed_0",
+        "7d4587a47a0afe8f596a80177143f7dce66db5bd_fixed_1",
+        "66ceceb62d3711c8e7e2454c70959433ad31bf18_fixed_3",
+        "d39766cc8107c9878a38ee7c74979275cae35650_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 9325,
+      "signals": {
+        "sufficiency": 0.8547,
+        "chunk_agreement": 0.7456,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 9325,
+      "action": "generate",
+      "reason": "sufficiency 0.85 ≥ 0.40 → generate",
+      "retries_left": 0
+    },
+    {
+      "step": "generate",
+      "t_ms": 11473,
+      "draft_answer": "The evidence does not give a specific number of professors who are members of the ETH AI Center. It only states that the ETH AI Center has 'more than 100 researchers,' without specifying how many are professors.",
+      "citations": [
+        "7d4587a47a0afe8f596a80177143f7dce66db5bd_fixed_0"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 11473,
+      "action": "abstain",
+      "reason": "generator found no supporting evidence → abstain",
+      "retries_left": 0
+    },
+    {
+      "step": "final",
+      "t_ms": 11473,
+      "action": "abstain",
+      "answer": null,
+      "abstain_reason": "generator found no supporting evidence → abstain",
+      "confidence": 0.0,
+      "mode_used": "graphrag",
+      "signals": {
+        "sufficiency": 0.8547,
+        "chunk_agreement": 0.7456,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    }
+  ],
+  "final": {
+    "action": "abstain",
+    "answer": null,
+    "abstain_reason": "generator found no supporting evidence → abstain",
+    "confidence": 0.0,
+    "mode_used": "graphrag",
+    "signals": {
+      "sufficiency": 0.8547,
+      "chunk_agreement": 0.7456,
+      "grounding": 0.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.0
+    }
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "qid": "G04-001",
+  "query": "How high are the masts of ETH Zurich's field phenotyping platform, and how large is the trial plot between them?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "eth zurich",
+      "field phenotyping platform",
+      "masts",
+      "trial plot"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1976,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "eth zurich",
+        "field phenotyping platform",
+        "masts",
+        "trial plot"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 2775,
+      "mode": "bm25",
+      "query": "How high are the masts of ETH Zurich's field phenotyping platform, and how large is the trial plot between them?",
+      "n_chunks": 8,
+      "top_ids": [
+        "0c1f164c6d6ef68393898aa527be244ee533010d_fixed_0",
+        "01ecdb6547aad649ae637f0493ab7b2e925c7435_fixed_2",
+        "25f2e4c15dc8a630784eb1d377c4f27466542312_fixed_0",
+        "b122e7e81a195c006dcc1487ce85fddff71eb4a5_fixed_3",
+        "d0a44cbe26a46091ce5ad765d39b1421f3724b37_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 2873,
+      "signals": {
+        "sufficiency": 0.5549,
+        "chunk_agreement": 0.5555,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 2873,
+      "action": "generate",
+      "reason": "sufficiency 0.55 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 5719,
+      "draft_answer": "The masts are each 24 metres high, positioned at the four corners of a trial plot measuring 100 x 130 metres.",
+      "citations": [
+        "0c1f164c6d6ef68393898aa527be244ee533010d_fixed_0"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 5719,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 8182,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The draft's claims about 24-metre masts at four corners of a 100 x 130 metre trial plot are directly supported by chunk 0c1f164c.",
+      "signals": {
+        "sufficiency": 0.5549,
+        "chunk_agreement": 0.5555,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.822
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 8182,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 8182,
+      "action": "answer",
+      "answer": "The masts are each 24 metres high, positioned at the four corners of a trial plot measuring 100 x 130 metres.",
+      "citations": [
+        "0c1f164c6d6ef68393898aa527be244ee533010d_fixed_0"
+      ],
+      "confidence": 0.822,
+      "conflict_flag": false,
+      "mode_used": "bm25",
+      "signals": {
+        "sufficiency": 0.5549,
+        "chunk_agreement": 0.5555,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.822
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "The masts are each 24 metres high, positioned at the four corners of a trial plot measuring 100 x 130 metres.",
+    "citations": [
+      "0c1f164c6d6ef68393898aa527be244ee533010d_fixed_0"
+    ],
+    "confidence": 0.822,
+    "conflict_flag": false,
+    "mode_used": "bm25",
+    "signals": {
+      "sufficiency": 0.5549,
+      "chunk_agreement": 0.5555,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.822
+    }
+  }
+}

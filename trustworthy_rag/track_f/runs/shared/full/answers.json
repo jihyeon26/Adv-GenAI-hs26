@@ -1,0 +1,722 @@
+{
+  "G01-002": {
+    "question": "How much of the muscle power does the Myosuit provide, and who is it meant to help?",
+    "action": "answer",
+    "answer": "According to the chunks, the Myosuit is a wearable exoskeleton developed by ETH (and commercialized by ETH spin-off Myoswiss AG) that provides 40 to 70 percent of the muscle power. It is intended for the elderly and people in rehabilitation whose own strength is insufficient for movement, and more generally to support everyday activities for people with limited mobility. The suit combines robotics and functional textiles, weighs less than five kilograms, and uses sensors and actuators with algorithms to control supporting forces during movement. The chunks do not provide specific torque specifications (in Nm) nor do they mention workers as a target user group.",
+    "clarifying_question": null,
+    "confidence": 0.8494,
+    "mode_used": "voting",
+    "latency_s": 49.68
+  },
+  "G01-003": {
+    "question": "How did ETH researchers use magnetic bacteria, according to the 2020 year review?",
+    "action": "answer",
+    "answer": "According to the 2020 year review, ETH researchers used magnetic bacteria to control liquids at the micro level (as micropumps). In the future, these could be used in the human bloodstream for precision delivery of cancer drugs to a tumour.",
+    "clarifying_question": null,
+    "confidence": 0.8549,
+    "mode_used": "bm25",
+    "latency_s": 21.38
+  },
+  "G01-006": {
+    "question": "Why did ETH Zurich stop its Bachelor's programme in human medicine after the first cohort?",
+    "action": "abstain",
+    "answer": null,
+    "clarifying_question": null,
+    "confidence": 0.0,
+    "mode_used": "graphrag",
+    "latency_s": 85.48
+  },
+  "G01-007": {
+    "question": "When did ETH open the Student Project House next to its main building?",
+    "action": "answer",
+    "answer": "ETH Zurich opened the Student Project House at its Zentrum campus (next to the main building) in October 2021.",
+    "clarifying_question": null,
+    "confidence": 0.8729,
+    "mode_used": "bm25",
+    "latency_s": 21.51
+  },
+  "G01-008": {
+    "question": "Who was chosen in 2016 to succeed Markus Stauffacher as the university assemblies' delegate on the ETH Board?",
+    "action": "answer",
+    "answer": "Kristin Becker van Slooten, an environmental scientist and maître d'enseignement et de recherche at EPFL, was chosen in 2016 to succeed Markus Stauffacher as the delegate of the university assemblies of ETH Zurich and EPFL on the ETH Board.",
+    "clarifying_question": null,
+    "confidence": 0.8709,
+    "mode_used": "bm25",
+    "latency_s": 21.06
+  },
+  "G02-001": {
+    "question": "When was the successor of EPFL President Patrick Aebischer meant to take office, and who formally appoints the EPFL President?",
+    "action": "answer",
+    "answer": "The successor of EPFL President Patrick Aebischer was meant to take office on 1 January 2017. The EPFL President is formally appointed (elected) by the Swiss Federal Council on application of the ETH Board.",
+    "clarifying_question": null,
+    "confidence": 0.9152,
+    "mode_used": "graphrag",
+    "latency_s": 20.13
+  },
+  "G02-002": {
+    "question": "Which two institutions run the Swiss Data Science Center, and since when have they pooled their data science expertise there?",
+    "action": "answer",
+    "answer": "The Swiss Data Science Center (SDSC) is run as a joint venture by ETH Zurich and EPFL, which have pooled their data science expertise there since 2017.",
+    "clarifying_question": null,
+    "confidence": 0.9382,
+    "mode_used": "graphrag",
+    "latency_s": 19.4
+  },
+  "G02-006": {
+    "question": "What was the acceptance rate for ETH Zurich's Master's programme in Data Science in 2023?",
+    "action": "abstain",
+    "answer": null,
+    "clarifying_question": null,
+    "confidence": 0.0,
+    "mode_used": "graphrag",
+    "latency_s": 46.21
+  },
+  "G02-007": {
+    "question": "What did the 2019 ETH Zurich study conclude about 5G radiation causing bee deaths?",
+    "action": "abstain",
+    "answer": null,
+    "clarifying_question": null,
+    "confidence": 0.0,
+    "mode_used": "graphrag",
+    "latency_s": 58.64
+  },
+  "G02-009": {
+    "question": "What did the ETH President talk about in his ETH Day speech?",
+    "action": "answer",
+    "answer": "At ETH Day, ETH President Joël Mesot honoured outgoing rector Sarah Springman, praising her support for students' learning and personal development and her role as a mentor in diversity (noting the 45% share of women in new appointments in 2021 as progress, while acknowledging more work remains). He compared the university's development to that of a gothic cathedral: \"no sooner has one part been renovated than work starts on another.\" On global challenges, he highlighted ETH innovations such as spin-offs producing solar fuels, capturing CO2, and a new communication network for the Swiss banking sector based on ETH research. Reflecting on the pandemic, he stressed the mutual reliance of science and society: universities and researchers are needed, but science also needs \"reality checks\" from dialogue with society. He closed with a political appeal: \"Our country is simply too small to be self-sufficient. We need access to the global talent pool and to scientific networks.\" Note: the evidence covers Mesot's speech at one ETH Day; other ETH Day speeches referenced in the chunks were given by different presidents (Eichler) or officials.",
+    "clarifying_question": null,
+    "confidence": 0.8476,
+    "mode_used": "bm25",
+    "latency_s": 26.75
+  },
+  "G03-002": {
+    "question": "Wie viele Forschungsgruppen gehören dem ETH Quantum Center an?",
+    "action": "answer",
+    "answer": "Dem ETH Quantum Center gehören 34 Forschungsgruppen an (mit über 700 Wissenschaftlerinnen und Wissenschaftlern aus sechs Departementen der ETH und dem Paul Scherrer Institut).",
+    "clarifying_question": null,
+    "confidence": 0.906,
+    "mode_used": "bm25",
+    "latency_s": 20.82
+  },
+  "G03-004": {
+    "question": "Wie viele Professorinnen und Professoren der ETH sind Mitglied des ETH AI Center?",
+    "action": "answer",
+    "answer": "Laut dem Chunk vom ETH AI Center umfasst das Forschungszentrum 102 Professorinnen und Professoren – fast ein Fünftel aller ETH-Professuren. Zum Start waren es 29 Professuren; das 100. Mitglied war Judit Szulágyi, Professorin für Computational Astrophysics.",
+    "clarifying_question": null,
+    "confidence": 0.9032,
+    "mode_used": "bm25",
+    "latency_s": 21.5
+  },
+  "G03-005": {
+    "question": "What place did ETH Zurich achieve in the university ranking?",
+    "action": "answer",
+    "answer": "According to the evidence, ETH Zurich's placements across various rankings include: 11th place in the Times Higher Education (THE) 2024 World University Ranking; 7th place in the QS 2024 ranking (its highest global ranking); and 20th place in the 2023 Shanghai Academic Ranking of World Universities. In earlier years, ETH ranked 12th in the QS ranking (2013), and in another year climbed to 7th in QS and 19th in the Shanghai ranking. ETH is also consistently the top-ranked university in Switzerland and among the top in Europe. In subject rankings, it was named 1st in the world for earth and marine science, geology, and geophysics (QS), and placed in the top five for several engineering and science subjects.",
+    "clarifying_question": null,
+    "confidence": 0.9366,
+    "mode_used": "bm25",
+    "latency_s": 23.37
+  },
+  "G03-006": {
+    "question": "What is ETH Zurich's position in the Shanghai Ranking (ARWU)?",
+    "action": "answer",
+    "answer": "According to the evidence, ETH Zurich's position in the Shanghai Academic Ranking of World Universities (ARWU) was 20th for 2023. In an earlier ranking cycle, ETH came in 19th place for three years in a row.",
+    "clarifying_question": null,
+    "confidence": 0.9443,
+    "mode_used": "bm25",
+    "latency_s": 23.06
+  },
+  "G03-007": {
+    "question": "Why did the Federal Council dismiss Lino Guzzella as ETH President in 2018?",
+    "action": "answer",
+    "answer": "The evidence does not support the premise of the question. According to the chunks, the Federal Council did not dismiss Lino Guzzella. Rather, Guzzella himself announced in May 2018 that he would not stand for a second term of office, and the Federal Council and the ETH Board publicly thanked him for his contributions to ETH Zurich. Joël Mesot was subsequently appointed as his successor.",
+    "clarifying_question": null,
+    "confidence": 0.9038,
+    "mode_used": "bm25",
+    "latency_s": 20.76
+  },
+  "G03-009": {
+    "question": "Seit wann ist Joël Mesot member vom ETH Board?",
+    "action": "answer",
+    "answer": "Laut den Chunks ist Joël Mesot seit 2008 Mitglied des ETH-Rats (ETH Board).",
+    "clarifying_question": null,
+    "confidence": 0.9196,
+    "mode_used": "bm25",
+    "latency_s": 17.67
+  },
+  "G03-010": {
+    "question": "What did Lino Guzela anounce in May 2018?",
+    "action": "answer",
+    "answer": "In May 2018, Lino Guzzella announced that he would not be standing for a second term of office as ETH Zurich president.",
+    "clarifying_question": null,
+    "confidence": 0.8236,
+    "mode_used": "bm25",
+    "latency_s": 18.09
+  },
+  "G04-001": {
+    "question": "How high are the masts of ETH Zurich's field phenotyping platform, and how large is the trial plot between them?",
+    "action": "answer",
+    "answer": "The ETH Zurich field phenotyping platform uses four masts, each 24 metres high, positioned at the corners of a trial plot measuring 100 × 130 metres.",
+    "clarifying_question": null,
+    "confidence": 0.8866,
+    "mode_used": "bm25",
+    "latency_s": 20.73
+  },
+  "G04-004": {
+    "question": "Wie viel Startkapital hat das ETH-Spin-off Auterion 2018 erhalten, und wer hat es gegründet?",
+    "action": "answer",
+    "answer": "Auterion was co-founded by Lorenz Meier and Kevin Sartori, who met about a decade earlier in Roland Siegwart's Autonomous Systems Lab at ETH Zurich. Meier developed the open-source PX4 software as a graduate student in the Computer Vision and Geometry Lab at ETH Zurich and later completed his doctorate in drone software architecture at ETH; Sartori holds a graduate degree in robotics from ETH Zurich and later earned an MBA at UC Berkeley with industry experience including 3D Robotics in Silicon Valley. Auterion built its commercial drone operating system on top of PX4. The company raised seed round funding from Lakestar, Mosaic Ventures, Costanoa Ventures, and Tectonic Ventures, with investors including Klaus Hommels (Lakestar) and Toby Coppel. The chunks reference a CHF/USD 10 million figure in the article title ('10 millionen fuer auterion') but do not explicitly state the exact founding date in 2018 or confirm the spin-off status beyond its ETH Zurich origins; the chunks do not provide a precise founding date.",
+    "clarifying_question": null,
+    "confidence": 0.8651,
+    "mode_used": "confidence",
+    "latency_s": 64.5
+  },
+  "G04-005": {
+    "question": "According to ETH Zurich's April 2024 announcement, for how much was the district heating network to be sold to the City of Zurich, and when was the transfer planned?",
+    "action": "answer",
+    "answer": "According to the announcement, ETH Zurich's district heating infrastructure and supply contracts were to be sold to the City of Zurich (via Entsorgung + Recycling Zürich) for approximately 8.5 million Swiss francs (excluding VAT), with the transfer planned for 1 January 2025, subject to approval by the Gemeinderat.",
+    "clarifying_question": null,
+    "confidence": 0.8445,
+    "mode_used": "bm25",
+    "latency_s": 21.84
+  },
+  "G04-006": {
+    "question": "When and where did ETH Zurich inaugurate its Euler computer?",
+    "action": "answer",
+    "answer": "ETH Zurich inaugurated its Euler supercomputer in 2014 at the CSCS data centre in Lugano. The chunks do not specify an exact date beyond this.",
+    "clarifying_question": null,
+    "confidence": 0.85,
+    "mode_used": "bm25",
+    "latency_s": 18.72
+  },
+  "G04-007": {
+    "question": "How much does ETH's new building cost?",
+    "action": "answer",
+    "answer": "The question is ambiguous because the chunks mention several different ETH buildings and their costs. Specific examples from the evidence:\n\n- The second KSB Partnerhaus (where ETH will be main tenant), opening in 2023: CHF 20 million.\n- Renovation of the ETH main building, Phase 1 (\"overhaul and structural preservation\"): estimated at around CHF 64 million (+/− 30%).\n- Equipping the new D-BSSE building in Basel: CHF 17.4 million from ETH reserves, plus CHF 2.4 million from D-BSSE.\n- Rosengarten student residence: total superstructure cost CHF 28 million (ETH contributed CHF 4 million).\n- Renovation of the former district heating power plant (Student Project House) and neighbouring machinery laboratory: around CHF 120 million, expected completion in 2025.\n\nThe evidence does not identify a single \"new building\" for ETH, so the exact figure depends on which project is meant.",
+    "clarifying_question": null,
+    "confidence": 0.9008,
+    "mode_used": "bm25",
+    "latency_s": 27.74
+  },
+  "G04-009": {
+    "question": "Why did Fondation Botnar withdraw its funding from the BRCCH?",
+    "action": "abstain",
+    "answer": null,
+    "clarifying_question": null,
+    "confidence": 0.0,
+    "mode_used": "graphrag",
+    "latency_s": 63.13
+  },
+  "G05-001": {
+    "question": "In ETH Zurich's new rolling forecast process, when is the budget value for the following year derived?",
+    "action": "answer",
+    "answer": "The budget value for the following year is derived in the fourth quarter as part of the second forecast.",
+    "clarifying_question": null,
+    "confidence": 0.8751,
+    "mode_used": "bm25",
+    "latency_s": 20.93
+  },
+  "G05-002": {
+    "question": "How many members and associated members were engaged at the Center for Learning Systems (CLS) in mid-2020?",
+    "action": "answer",
+    "answer": "51 members and associated members were engaged at the CLS: 35 professors from ETH Zurich and 16 directors and group leaders from the MPI-IS.",
+    "clarifying_question": null,
+    "confidence": 0.8726,
+    "mode_used": "bm25",
+    "latency_s": 20.09
+  },
+  "G05-003": {
+    "question": "How small are the smallest copper dots that ETH researchers can print with their modified micropipette?",
+    "action": "answer",
+    "answer": "The smallest copper 3D pixels the ETH researchers can print with their modified micropipette (FluidFM) are 800 nanometres in diameter (ranging up to more than five micrometres).",
+    "clarifying_question": null,
+    "confidence": 0.8772,
+    "mode_used": "bm25",
+    "latency_s": 20.66
+  },
+  "G05-004": {
+    "question": "What is Christian Wolfrum's position in the leadership of ETH Zurich?",
+    "action": "answer",
+    "answer": "Christian Wolfrum is Vice President for Research of ETH Zurich, appointed by the ETH Board effective 1 January 2023, succeeding Detlef Günther. Previously (from 1 June 2020), he served as Associate Vice President for Medicine within the Vice President for Research's domain.",
+    "clarifying_question": null,
+    "confidence": 0.8721,
+    "mode_used": "bm25",
+    "latency_s": 25.01
+  },
+  "G05-006": {
+    "question": "Which ETH Zurich professor received the 2020 Nobel Prize in Physics for discovering the black hole at the centre of the Milky Way?",
+    "action": "answer",
+    "answer": "The evidence does not identify any ETH Zurich professor as a recipient of the 2020 Nobel Prize in Physics. According to the chunks, the 2020 Nobel Prize in Physics was awarded to Roger Penrose, Reinhard Genzel (Max Planck Institute for Extraterrestrial Physics), and Andrea Ghez (UCLA) for work related to black holes, including the supermassive compact object at the centre of the Milky Way. None of these laureates is described as an ETH Zurich professor in the provided evidence.",
+    "clarifying_question": null,
+    "confidence": 0.8992,
+    "mode_used": "bm25",
+    "latency_s": 23.65
+  },
+  "G05-008": {
+    "question": "What was the deadline for submitting Innovedum focal point projects in 2015?",
+    "action": "answer",
+    "answer": "The deadline for submitting Innovedum focal point projects in 2015 was 1 March 2015 (with regular teaching projects due 1 October 2015).",
+    "clarifying_question": null,
+    "confidence": 0.8897,
+    "mode_used": "bm25",
+    "latency_s": 22.98
+  },
+  "G05-009": {
+    "question": "Welchen competition hat das ETH team mit den drei ANYmal robots gewonnen?",
+    "action": "answer",
+    "answer": "Das ETH-Team hat mit den drei ANYmal-Robotern die European Space Resources Challenge in Luxemburg gewonnen – einen Wettbewerb für Mond-Rover, bei dem auf einem der Mondoberfläche nachempfundenen Testgelände Mineralien gefunden und bestimmt werden mussten.",
+    "clarifying_question": null,
+    "confidence": 0.84,
+    "mode_used": "bm25",
+    "latency_s": 23.25
+  },
+  "G05-010": {
+    "question": "How many proteins did Paola Picotti's team analyse in their study on how proteins collapse when cells overheat?",
+    "action": "answer",
+    "answer": "Paola Picotti's team analysed 8,000 proteins in their study.",
+    "clarifying_question": null,
+    "confidence": 0.8973,
+    "mode_used": "bm25",
+    "latency_s": 20.0
+  },
+  "G05-011": {
+    "question": "What is the chemical structure of macrobrevin, the antibiotic substance that ETH researchers discovered on leaf surfaces?",
+    "action": "answer",
+    "answer": "The evidence confirms that ETH Zurich researchers (Vorholt, Piel, Helfrich and colleagues) discovered a new antibiotic called macrobrevin on the leaf surface microbiome of Arabidopsis plants, as part of a study identifying over 700 antibiotic interactions between microbial strains in this previously unexplored habitat. The findings were published in Nature Microbiology (2018), doi:10.1038/s41564-018-0200-0. However, the provided chunks do not describe macrobrevin's chemical structure, molecular formula, or details of its biosynthesis pathway — only that it was discovered via bioinformatic searches for gene clusters controlling substance production combined with laboratory antibiotic-interaction tests.",
+    "clarifying_question": null,
+    "confidence": 0.8702,
+    "mode_used": "voting",
+    "latency_s": 46.88
+  },
+  "G05-012": {
+    "question": "Who should I contact if I have a problem at ETH?",
+    "action": "answer",
+    "answer": "Who you contact at ETH depends on the nature of your problem:\n\n- **First port of call:** If possible, speak to your manager or supervisor, especially about workplace issues.\n- **Ombudspersons:** For general conflicts, problems you can't resolve yourself, or suspected improper behaviour (including issues related to employment relationships or behaviour towards staff), you can turn to the ETH ombudspersons. They are independent and strictly confidential. Current ombudspersons include Annette Spiro, Jonas Nakonz, Kathrin Teuscher (external, appointed May 2020), and Margrit Leuthold. Earlier ombudspersons mentioned include Gerhard Tröster, Peter Frischknecht, Wilfred van Gunsteren, and Maryvonne Landolt.\n- **Respect (internal advice and conciliation service):** For cases of bullying, harassment, or discrimination.\n- **External advice centre:** An independent external advice centre for bullying, harassment and discrimination has been available since November 2019.\n- **Confidant (Vertrauensperson):** For questions, concerns, or suspected misconduct relating to research integrity or good scientific practice (e.g., Bernhard Plattner).\n- **For study-related problems:** Student coaches (SOC) and study advisers help with academic difficulties, failed exams, or finding alternative study paths.\n\nThe specific procedures for reporting inappropriate behaviour are set out in regulations that came into force on 1 September 2020.",
+    "clarifying_question": null,
+    "confidence": 0.8678,
+    "mode_used": "confidence",
+    "latency_s": 33.17
+  },
+  "G05-013": {
+    "question": "Why was ETH Zurich's computer network hit by the ransomware attack in January 2022 that exposed data of 500,000 people?",
+    "action": "answer",
+    "answer": "The question's premise is incorrect based on the evidence. The January 2022 ransomware/cyberattack that exposed data of more than 500,000 people did not hit ETH Zurich's computer network — it targeted the International Committee of the Red Cross (ICRC). According to the chunks, the ICRC's digital infrastructure had grown considerably in recent years, and with it the number of cyberattacks on its systems. The evidence does not give a specific technical reason for why that particular attack succeeded.",
+    "clarifying_question": null,
+    "confidence": 0.9114,
+    "mode_used": "bm25",
+    "latency_s": 23.24
+  },
+  "G05-015": {
+    "question": "How much does the NextGuide smart cane for the visually impaired cost?",
+    "action": "answer",
+    "answer": "The chunks describe NextGuide, a smart cane for the blind and visually impaired being developed by ETH student Alexander Bayer and three other ETH students at the Student Project House. It features an integrated camera and haptic feedback, indicating direction to avoid obstacles and signaling via vibrations whether the user is in front of a door, pedestrian crossing, or staircase. However, the chunks do not mention any price or cost for the NextGuide smart cane.",
+    "clarifying_question": null,
+    "confidence": 0.9079,
+    "mode_used": "voting",
+    "latency_s": 35.34
+  },
+  "G05-016": {
+    "question": "By how much could the ETH self-learning system cut the number of pointless beeps that intensive-care staff hear?",
+    "action": "answer",
+    "answer": "ETH Zurich researchers, led by Walter Karlen (professor of mobile health systems), developed a self-learning machine learning system to reduce false alarms in intensive care units (ICUs). In ICUs, devices for circulatory monitoring, artificial ventilation, and brain monitoring each sound their own alarms independently when readings cross thresholds — on average, alarms sounded nearly 700 times per patient per day (about every two minutes). As part of the 'ICU Cockpit' data science project, the researchers combined and synchronized vital-sign and alarm data from multiple devices at the Zurich Neurocritical Care Unit (14 patients over several days, 14,000 alarms total) and applied novel machine learning to identify medically irrelevant alarms. Although only 1,800 (13%) of alarms were manually classified, the algorithm could categorize the rest as real or false. Allowing a 5% error rate, the system reduced false alarms by 77%. The method also worked with very little manual input — as few as 25 or 50 manual classifications — and outperformed existing machine learning methods in low-supervision settings. The work was published as Schwab et al., 'Not to Cry Wolf: Distantly Supervised Multitask Learning in Critical Care' (ICML 2018). The chunks do not specifically discuss audible notifications, beep noise levels, or sound characteristics of the alarms themselves.",
+    "clarifying_question": null,
+    "confidence": 0.8404,
+    "mode_used": "voting",
+    "latency_s": 44.47
+  },
+  "G05-017": {
+    "question": "How many students of the first cohort of ETH's Bachelor in Human Medicine, which started in 2017, had completed their bachelor's degree by 2020?",
+    "action": "answer",
+    "answer": "Of the 100 students who started the first cohort in 2017, 77 had completed their bachelor's degree by 2020 (in the minimum time permitted).",
+    "clarifying_question": null,
+    "confidence": 0.8656,
+    "mode_used": "bm25",
+    "latency_s": 19.15
+  },
+  "G05-018": {
+    "question": "How quickly can the solid-state battery developed by the ETH spin-off BTRY be recharged?",
+    "action": "answer",
+    "answer": "The solid-state battery developed by ETH spin-off BTRY can be recharged in about one minute.",
+    "clarifying_question": null,
+    "confidence": 0.8624,
+    "mode_used": "bm25",
+    "latency_s": 21.47
+  },
+  "G05-019": {
+    "question": "How precisely can ETH's new temperature sensor measure temperature?",
+    "action": "answer",
+    "answer": "ETH's new pectin-film temperature sensor can measure temperatures with a precision of one hundredth of a degree, in the range of 10 to 50 degrees Celsius. This is comparable to the sensitivity of a snake's pit organ and twice as sensitive as human skin.",
+    "clarifying_question": null,
+    "confidence": 0.8688,
+    "mode_used": "bm25",
+    "latency_s": 20.01
+  },
+  "G05-020": {
+    "question": "Who is the head of the Swiss National COVID-19 Science Task Force?",
+    "action": "answer",
+    "answer": "According to the chunks, ETH professor Martin Ackermann was appointed head of the Swiss National COVID-19 Science Task Force in 2020. In August 2021, he handed over the presidency to ETH professor Tanja Stadler, who became head of the task force.",
+    "clarifying_question": null,
+    "confidence": 0.9222,
+    "mode_used": "bm25",
+    "latency_s": 25.99
+  },
+  "G05-021": {
+    "question": "Why does iron deficiency in infancy strengthen the protection that vaccines provide?",
+    "action": "answer",
+    "answer": "According to the Kenyan studies led by Michael Zimmermann, iron deficiency anaemia in infants is associated with a weaker immune response to vaccinations: anaemic infants were more than twice as likely to lack protective antibodies against diseases like diphtheria and pneumococci despite being vaccinated. When infants were given an iron-containing micronutrient supplement, they developed a stronger immune response to the measles vaccine — producing more antibodies and antibodies that better recognised the pathogen. In other words, correcting iron deficiency is not what 'strengthens' vaccines per se; rather, iron deficiency impairs the immune system's ability to mount a full antibody response, so ensuring adequate iron at the time of vaccination allows the vaccine to achieve its full protective effect. The chunks do not spell out the detailed immunological mechanism explaining why iron is needed for this antibody response.",
+    "clarifying_question": null,
+    "confidence": 0.9228,
+    "mode_used": "graphrag",
+    "latency_s": 25.37
+  },
+  "G05-022": {
+    "question": "what dose noradrenalin realease do to brain conectivity in mice? (bohacek study eth)",
+    "action": "answer",
+    "answer": "In Bohacek's study at ETH, selectively triggering noradrenaline release in mice (via chemogenetic activation of the locus coeruleus) rapidly re-wired functional connectivity patterns between brain regions in a way strikingly similar to changes seen in humans under acute stress. Activity increased most strongly in sensory-processing networks (visual and auditory centres) and in the amygdala network associated with anxiety. Brain areas that responded most strongly also had high numbers of noradrenaline receptors.",
+    "clarifying_question": null,
+    "confidence": 0.8816,
+    "mode_used": "bm25",
+    "latency_s": 23.73
+  },
+  "G05-023": {
+    "question": "How many stable whirlpools off the southern tip of Africa, which carried the same water for almost a year, did the ETH mathematicians identify?",
+    "action": "answer",
+    "answer": "Seven Agulhas rings.",
+    "clarifying_question": null,
+    "confidence": 0.8286,
+    "mode_used": "bm25",
+    "latency_s": 23.12
+  },
+  "G05-025": {
+    "question": "Where did the ETH researchers run the simulations for their new theory of semiconductors made of nanocrystals?",
+    "action": "answer",
+    "answer": "The ETH researchers ran their simulations at the Swiss Supercomputing Centre (CSCS) in Lugano.",
+    "clarifying_question": null,
+    "confidence": 0.9221,
+    "mode_used": "bm25",
+    "latency_s": 20.43
+  },
+  "G06-002": {
+    "question": "In which years was the organiser of the 1979 Zurich bridge symposium’s scientific programme ETH Zurich’s rector?",
+    "action": "answer",
+    "answer": "Hans von Gunten, who organised the scientific programme for the 1979 IABSE bridge symposium in Zurich, was rector of ETH Zurich from 1983 to 1995.",
+    "clarifying_question": null,
+    "confidence": 0.8969,
+    "mode_used": "graphrag",
+    "latency_s": 18.11
+  },
+  "G06-003": {
+    "question": "Where should I go for my 2015 ETH flu shot?",
+    "action": "answer",
+    "answer": "For the 2015 ETH flu vaccination campaign, you could go to one of these locations (registration required, ETH members only):\n\n- **ETH Zurich, Zentrum, GEP Pavilion**: 20 October 2015 (13:30–16:30) or 16 November 2015 (08:30–11:30)\n- **ETH Zurich, D-BSSE, Basel**: 29 October 2015 (15:00–17:00)\n- **ETH Zürich, Hönggerberg, HIT Building, E 51**: 10 November 2015 (13:30–16:30) or 24 November 2015 (08:30–11:30)\n\nRegistration opened from mid-September.",
+    "clarifying_question": null,
+    "confidence": 0.8731,
+    "mode_used": "bm25",
+    "latency_s": 21.6
+  },
+  "G06-004": {
+    "question": "How much funding did Innovedum actually award to focal point projects in 2015?",
+    "action": "answer",
+    "answer": "The evidence indicates that in 2015, Innovedum focal point (Fokus) projects could apply for up to 60,000 Swiss francs in funding, with submission deadlines of 1 March 2015 and 1 October 2015. One chunk notes that the ETH Teaching Commission approved six teaching projects in total, but the chunks do not provide a total amount of grants distributed in 2015 or a breakdown of awards per focal point project.",
+    "clarifying_question": null,
+    "confidence": 0.885,
+    "mode_used": "voting",
+    "latency_s": 42.61
+  },
+  "G06-005": {
+    "question": "Why was renewable energy chosen as the main topic of the first ETH Week?",
+    "action": "abstain",
+    "answer": null,
+    "clarifying_question": null,
+    "confidence": 0.0,
+    "mode_used": "graphrag",
+    "latency_s": 53.18
+  },
+  "G06-007": {
+    "question": "Which single caterer did the ETH Catering Commission ask to improve its services after the survey?",
+    "action": "answer",
+    "answer": "The evidence does not indicate a single caterer. According to the chunks, the ETH Catering Commission asked three caterers — SV, Compass, and Eldora — to identify and adopt improvements after the survey.",
+    "clarifying_question": null,
+    "confidence": 0.8756,
+    "mode_used": "bm25",
+    "latency_s": 21.72
+  },
+  "G06-008": {
+    "question": "Which crisps did quiz winners get in the ETH course with virtual tours of Hilti factories?",
+    "action": "answer",
+    "answer": "Quiz winners received a packet of Pom-Bear crisps (along with an ETH merchandise item).",
+    "clarifying_question": null,
+    "confidence": 0.8028,
+    "mode_used": "bm25",
+    "latency_s": 19.95
+  },
+  "G06-009": {
+    "question": "How many people attended ETH Day in 2015?",
+    "action": "abstain",
+    "answer": null,
+    "clarifying_question": null,
+    "confidence": 0.0,
+    "mode_used": "graphrag",
+    "latency_s": 39.03
+  },
+  "G06-010": {
+    "question": "Why did the SNSF set aside half its 2017–2020 budget for academic careers?",
+    "action": "answer",
+    "answer": "The question's premise is not supported by the chunks. According to the evidence, the SNSF earmarked about one-fifth (not half) of the total funds budgeted in its 2017–2020 multi-year programme for measures to facilitate academic careers. The reason given was that the SNSF identified a strong need for action: ambitious and motivated young scientists are central to sustainably promoting research excellence, so talented researchers in Switzerland must be offered clearer and more appealing career prospects.",
+    "clarifying_question": null,
+    "confidence": 0.8858,
+    "mode_used": "bm25",
+    "latency_s": 24.91
+  },
+  "G06-014": {
+    "question": "What is Alexander Tanno's approach to solving the problem of detecting low concentrations of blood components in lateral flow tests?",
+    "action": "answer",
+    "answer": "Alexander Tanno addresses the problem that lateral flow tests fail when blood component concentrations are too low to produce enough bonded gold nanoparticles to be visible to the eye. His solution is to use a chemical reaction to dissolve the bonded gold particles. Once dissolved, the particles can be measured more precisely: the reaction causes electrons in the gold to flow, producing an electric current whose strength and voltage depend on the concentration of the target molecule. This allows accurate measurement of blood components even at very low concentrations. The entire technology is housed in a small, transparent prototype block. The exact chemicals and process details are being kept secret while patenting is underway.",
+    "clarifying_question": null,
+    "confidence": 0.8508,
+    "mode_used": "dense",
+    "latency_s": 21.82
+  },
+  "G06-017": {
+    "question": "Was sagt Estefania Tapias über die Zukunft von Frauen und deren Wahlmöglichkeiten zwischen persönlichen und beruflichen Zielen? (What does Estefania Tapias say about the future for women and their options for choosing between personal and professional goals?)",
+    "action": "answer",
+    "answer": "Estefania Tapias sagt, sie wolle nicht, dass Frauen in Zukunft zwischen persönlichen und beruflichen Zielen wählen müssen – sie sollen beides in ihrem Leben verfolgen können. Motiviert wird sie dabei durch das Beispiel ihrer Mutter, die stets zwischen ihrer Arbeit am Bildungsinstitut und der Fürsorge für ihre Töchter zerrissen war. Aus diesem Grund möchte Tapias in ihrer Freizeit eine Initiative für Frauen gründen.",
+    "clarifying_question": null,
+    "confidence": 0.8746,
+    "mode_used": "confidence",
+    "latency_s": 22.56
+  },
+  "G06-018": {
+    "question": "Does blockchain technology provide immediate and complete solutions for cybersecurity in financial transactions, or does it still have limitations?",
+    "action": "answer",
+    "answer": "No, blockchain does not provide immediate and complete solutions for cybersecurity in financial transactions. According to the evidence, blockchain offers significant advantages — its transparency and immutability make it well-suited for financial transactions and smart contracts, since information is stored across thousands of synchronized servers, visible to all and not manipulable by any one party. However, Cornell professor Ari Juels emphasized that blockchain technology is 'still in its infancy.' There are also practical limitations: transactions with cryptocurrencies take a long time due to the nature of blockchains (e.g., about three minutes latency for Ethereum), which is why ETH researchers like Srdjan Capkun have had to design additional systems (such as Snappy, using smart deposits) to make payments both fast and secure without undermining blockchain's core principles. Furthermore, the applications of blockchain remain 'an open question' according to Tadge Dryja of MIT Media Lab, and there is a knowledge gap between developers and academic research that still needs to be bridged. So blockchain is a promising but still maturing technology with real limitations.",
+    "clarifying_question": null,
+    "confidence": 0.8752,
+    "mode_used": "confidence",
+    "latency_s": 29.86
+  },
+  "G06-020": {
+    "question": "Wo kann man die ETH Zurich App herunterladen? (Where can you download the ETH Zurich app?)",
+    "action": "answer",
+    "answer": "Die ETH Zurich App kann im Apple App Store (iTunes) sowie bei Google Play heruntergeladen werden. Links laut Chunk: Apple iTunes (https://itunes.apple.com/ch/app/eth-zurich/id438432129) und Android Google Play (https://play.google.com/store/apps/details?id=ch.ethz.ethz).",
+    "clarifying_question": null,
+    "confidence": 0.8422,
+    "mode_used": "bm25",
+    "latency_s": 19.73
+  },
+  "G07-001": {
+    "question": "When did Joël Mesot become president of ETH Zurich?",
+    "action": "answer",
+    "answer": "Joël Mesot became president of ETH Zurich on 1 January 2019.",
+    "clarifying_question": null,
+    "confidence": 0.93,
+    "mode_used": "bm25",
+    "latency_s": 21.12
+  },
+  "G07-002": {
+    "question": "Which former head of science at NASA joined ETH Zurich in 2023?",
+    "action": "answer",
+    "answer": "Thomas Zurbuchen, the former NASA science director (Associate Administrator for the Science Mission Directorate), joined ETH Zurich starting in August 2023.",
+    "clarifying_question": null,
+    "confidence": 0.9245,
+    "mode_used": "bm25",
+    "latency_s": 18.84
+  },
+  "G07-003": {
+    "question": "Which ETH researcher was awarded the Marcel Benoist Prize in 2019?",
+    "action": "answer",
+    "answer": "Material researcher Nicola Spaldin was awarded the Marcel Benoist Prize in 2019, often referred to as the 'Swiss Nobel Prize'.",
+    "clarifying_question": null,
+    "confidence": 0.8982,
+    "mode_used": "bm25",
+    "latency_s": 19.95
+  },
+  "G07-005": {
+    "question": "What does Professor Wang at ETH Zurich research?",
+    "action": "answer",
+    "answer": "Multiple professors named Wang are mentioned at ETH Zurich, each with different research areas:\n\n- **Professor Yilin Wang** (Department of Mathematics): researches classical and random conformal geometry at the intersection of geometry and probability theory, with a focus on Loewner energy.\n- **Professor Hua Wang** (Department of Information Technology and Electrical Engineering): researches integrated circuits for applications in communications, sensor technology, and bioelectronics, including miniaturisation of circuits and energy efficiency.\n- **Professor Jing Wang** (associate professor, ETH Zurich and Empa): researches air quality and particle technology, including reducing nanoparticle transmission and emissions, developing tools to measure nanoparticles in the air, and air and water filtration.\n- **April Yi Wang** (Department of Computer Science, tenure-track assistant professor for Educational Technology): researches modern digital technologies, particularly tools that enable efficient collaboration between data scientists, using methods including artificial intelligence.\n\nThe question does not specify which Professor Wang is meant, so the evidence covers all four.",
+    "clarifying_question": null,
+    "confidence": 0.886,
+    "mode_used": "bm25",
+    "latency_s": 24.88
+  },
+  "G07-007": {
+    "question": "Why did Joël Mesot resign as president of ETH Zurich in 2021?",
+    "action": "abstain",
+    "answer": null,
+    "clarifying_question": null,
+    "confidence": 0.0,
+    "mode_used": "graphrag",
+    "latency_s": 46.06
+  },
+  "G07-008": {
+    "question": "Who will succeed Joël Mesot as president of ETH Zurich?",
+    "action": "abstain",
+    "answer": null,
+    "clarifying_question": null,
+    "confidence": 0.0,
+    "mode_used": "graphrag",
+    "latency_s": 59.55
+  },
+  "G08-002": {
+    "question": "Which overall place did ETH Zurich reach in the QS World University Rankings in 2013?",
+    "action": "answer",
+    "answer": "ETH Zurich reached 12th place overall in the QS World University Rankings in 2013.",
+    "clarifying_question": null,
+    "confidence": 0.9542,
+    "mode_used": "bm25",
+    "latency_s": 19.37
+  },
+  "G08-003": {
+    "question": "How many students from the first cohort of ETH's Bachelor's programme in Human Medicine went on to a Master's in human medicine at USI in Lugano?",
+    "action": "answer",
+    "answer": "35 students from the first cohort of ETH's Bachelor's programme in Human Medicine went on to pursue a Master's in human medicine at USI in Lugano.",
+    "clarifying_question": null,
+    "confidence": 0.8743,
+    "mode_used": "bm25",
+    "latency_s": 19.65
+  },
+  "G08-004": {
+    "question": "Who was the President of ETH Zurich in 2016?",
+    "action": "answer",
+    "answer": "In 2016, Lino Guzzella was the President of ETH Zurich. He took over from Ralph Eichler in 2015 and was later succeeded by Joël Mesot.",
+    "clarifying_question": null,
+    "confidence": 0.921,
+    "mode_used": "bm25",
+    "latency_s": 19.69
+  },
+  "G08-007": {
+    "question": "How much does the new Hönggerberg computing centre (HRZ) cost?",
+    "action": "abstain",
+    "answer": null,
+    "clarifying_question": null,
+    "confidence": 0.0,
+    "mode_used": "graphrag",
+    "latency_s": 57.08
+  },
+  "G08-008": {
+    "question": "Why did Joël Mesot resign as President of ETH Zurich in 2018?",
+    "action": "abstain",
+    "answer": null,
+    "clarifying_question": null,
+    "confidence": 0.0,
+    "mode_used": "graphrag",
+    "latency_s": 55.99
+  },
+  "G08-009": {
+    "question": "Wie viele Menschen leben laut Isabel Günther heute in extremer Armut, und wie viele waren es im Jahr 2000?",
+    "action": "answer",
+    "answer": "According to Prof. Isabel Günther, fewer than 800 million people live in extreme poverty today, compared to more than 1.6 billion in 2000. The number of people living on less than $2 per day has fallen by more than half over the past two decades.",
+    "clarifying_question": null,
+    "confidence": 0.8121,
+    "mode_used": "voting",
+    "latency_s": 34.65
+  },
+  "G10-003": {
+    "question": "How many teams from how many countries competed in the second Cybathlon?",
+    "action": "answer",
+    "answer": "51 teams from 20 countries competed in the second Cybathlon.",
+    "clarifying_question": null,
+    "confidence": 0.9051,
+    "mode_used": "bm25",
+    "latency_s": 20.02
+  },
+  "G10-009": {
+    "question": "Which architect designed the original ETH Zurich main building?",
+    "action": "answer",
+    "answer": "The original ETH Zurich main building was designed by Gottfried Semper, together with urban planning inspector Johann Caspar Wolff, who was assigned as a 'guardian of the budget'. The construction contract was awarded to them in 1858.",
+    "clarifying_question": null,
+    "confidence": 0.935,
+    "mode_used": "bm25",
+    "latency_s": 20.8
+  },
+  "G11-001": {
+    "question": "How much money did the ETH spin-off Climeworks raise in its 2022 financing round, and what does it plan to use it for?",
+    "action": "answer",
+    "answer": "In 2022, ETH spin-off Climeworks raised 600 million Swiss francs in a Series C financing round. The company plans to use the capital to build large CO2 filter plants worldwide.",
+    "clarifying_question": null,
+    "confidence": 0.902,
+    "mode_used": "voting",
+    "latency_s": 38.97
+  },
+  "G11-002": {
+    "question": "Wie viel Geld hat das ETH-Spin-off Climeworks 2022 in einer Finanzierungsrunde eingesammelt, und wofür will es das Geld einsetzen?",
+    "action": "answer",
+    "answer": "In 2022, ETH spin-off Climeworks raised 600 million Swiss francs in a financing round. The company planned to use the capital to build large CO2 filter plants worldwide. The evidence does not specify the individual investors or further detailed use breakdown.",
+    "clarifying_question": null,
+    "confidence": 0.8757,
+    "mode_used": "voting",
+    "latency_s": 38.74
+  },
+  "G11-003": {
+    "question": "Which professor from ETH Zurich's Institute of Theoretical Computer Science was listed under deaths in ETH's staff news for the second quarter of 2015?",
+    "action": "abstain",
+    "answer": null,
+    "clarifying_question": null,
+    "confidence": 0.0,
+    "mode_used": "graphrag",
+    "latency_s": 51.99
+  },
+  "G11-007": {
+    "question": "What position does ETH Zurich hold in the QS World University Rankings?",
+    "action": "answer",
+    "answer": "According to the evidence, ETH Zurich was placed 7th in the world in the QS World University Rankings for 2024. In earlier QS rankings mentioned, ETH ranked 12th (2013) and 11th (2014).",
+    "clarifying_question": null,
+    "confidence": 0.8735,
+    "mode_used": "bm25",
+    "latency_s": 25.94
+  },
+  "G11-009": {
+    "question": "Where are the Semiramiz wood pods built by ETH robots being put up, and how many pods are there?",
+    "action": "answer",
+    "answer": "The Semiramis wooden pods are being erected in Zug (shipped there by lorry for assembly and planting in spring 2022). There are five pods.",
+    "clarifying_question": null,
+    "confidence": 0.7968,
+    "mode_used": "graphrag",
+    "latency_s": 20.68
+  },
+  "G12-001": {
+    "question": "What was the maximum daily charge for hiring an Urban Connect e-bike through ETH Zurich's mobility pilot in May 2022?",
+    "action": "answer",
+    "answer": "A maximum of 3 Swiss francs per day (per 24 hours).",
+    "clarifying_question": null,
+    "confidence": 0.8942,
+    "mode_used": "bm25",
+    "latency_s": 20.95
+  },
+  "G12-002": {
+    "question": "What materials were used for the cathode, anode and electrolyte in Markus Niederberger's flexible lithium-ion battery prototype?",
+    "action": "answer",
+    "answer": "In Markus Niederberger's flexible lithium-ion battery prototype, the cathode was made of lithium manganese oxide, the anode was made of vanadium oxide, and the electrolyte was a water-based gel containing water with a high concentration of a lithium salt.",
+    "clarifying_question": null,
+    "confidence": 0.8874,
+    "mode_used": "bm25",
+    "latency_s": 22.75
+  },
+  "G12-003": {
+    "question": "Which 2022/23 ETH student engineering project aimed to inspect vertical metallic infrastructure, and what mechanism enables its robot to climb?",
+    "action": "answer",
+    "answer": "The 2022/23 ETH focus project Magnecko aimed to inspect vertical metallic (steel) infrastructure. It is a four-legged robot that climbs steel structures using magnetic feet, intended to help with future safety inspections.",
+    "clarifying_question": null,
+    "confidence": 0.8,
+    "mode_used": "graphrag",
+    "latency_s": 20.07
+  },
+  "G12-004": {
+    "question": "Under the ETH Library access rules effective from 3 January 2022, which two locations were external visitors instructed to select when ordering media for collection?",
+    "action": "answer",
+    "answer": "External visitors were instructed to select the Architecture and Civil Engineering Library (Baubibliothek) or the InfoCenter as pick-up locations when ordering their media.",
+    "clarifying_question": null,
+    "confidence": 0.8644,
+    "mode_used": "bm25",
+    "latency_s": 22.25
+  },
+  "G12-007": {
+    "question": "How much of Marcel Schuck's CHF 150,000 Pioneer Fellowship was spent specifically on the acoustic robot gripper development kit?",
+    "action": "answer",
+    "answer": "The chunks do not specify the exact amount Schuck spent on the development kit. They only state that he is using \"some of the 150,000 Swiss francs\" from the fellowship to create a development kit containing a robot gripper, control software, and instructions.",
+    "clarifying_question": null,
+    "confidence": 0.8242,
+    "mode_used": "bm25",
+    "latency_s": 25.55
+  }
+}

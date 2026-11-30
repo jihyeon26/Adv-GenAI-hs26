@@ -1,0 +1,224 @@
+{
+  "qid": "G06-004",
+  "query": "How much funding did Innovedum actually award to focal point projects in 2015?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "innovedum",
+      "focal point projects",
+      "2015",
+      "funding"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1841,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "innovedum",
+        "focal point projects",
+        "2015",
+        "funding"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 2286,
+      "mode": "bm25",
+      "query": "How much funding did Innovedum actually award to focal point projects in 2015?",
+      "n_chunks": 8,
+      "top_ids": [
+        "024f152e8199259d7f7829a55fc8f7cb47a1f332_fixed_0",
+        "eccfb3e4f62c359a0950033c156ebac963c2e77d_fixed_0",
+        "535a32e4d83c81b1deb32665cf5c73b6e71051fc_fixed_0",
+        "5c071ca5960ad97d13474790ed77f7b7faa234ae_fixed_2",
+        "6c388ba8ff4eef337a079df9537f713ec0e1c422_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 2338,
+      "signals": {
+        "sufficiency": 0.6133,
+        "chunk_agreement": 0.5443,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 2338,
+      "action": "generate",
+      "reason": "sufficiency 0.61 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 3961,
+      "draft_answer": "The provided chunks do not state the amount of funding Innovedum awarded to focal point projects in 2015.",
+      "citations": [],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 3961,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 4759,
+      "rewritten_query": "Innovedum funding awards focal point projects 2015 amount grants distributed",
+      "old_mode": "bm25",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 5842,
+      "mode": "voting",
+      "query": "Innovedum funding awards focal point projects 2015 amount grants distributed",
+      "n_chunks": 8,
+      "top_ids": [
+        "024f152e8199259d7f7829a55fc8f7cb47a1f332_fixed_0",
+        "58ec58bfa3960cd2f4d62f30bff076cc298bc5b0_fixed_0",
+        "c71e7a3a44309d2877d0555076c742bf8dc41f70_fixed_0",
+        "91a60dcd8bf579f4a418806931d2a619da492cfd_fixed_0",
+        "1221d859319146d68fcb22d5d93231ee3e87cdd6_fixed_5"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 5858,
+      "signals": {
+        "sufficiency": 0.6983,
+        "chunk_agreement": 0.6268,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 5858,
+      "action": "generate",
+      "reason": "sufficiency 0.70 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 9906,
+      "draft_answer": "The provided chunks do not state the amount of grants distributed under the Innovedum focal point projects in 2015. They only describe the focal point themes (interactive teaching fostering personal responsibility, and interdisciplinary/transdisciplinary teaching projects) but give no funding amounts or distribution figures.",
+      "citations": [
+        "024f152e8199259d7f7829a55fc8f7cb47a1f332_fixed_0"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 9906,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 1
+    },
+    {
+      "step": "recover",
+      "t_ms": 10672,
+      "rewritten_query": "Innovedum funding awards focal point projects 2015 amount grants distributed",
+      "old_mode": "voting",
+      "new_mode": "graphrag",
+      "retries_left": 0
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 10723,
+      "mode": "graphrag",
+      "query": "Innovedum funding awards focal point projects 2015 amount grants distributed",
+      "n_chunks": 8,
+      "top_ids": [
+        "a3c1508a41b0eda4e3e3a6883ae89772ec3c1c68_fixed_0",
+        "c71e7a3a44309d2877d0555076c742bf8dc41f70_fixed_0",
+        "58ec58bfa3960cd2f4d62f30bff076cc298bc5b0_fixed_0",
+        "8532474f74a03332082bfffe9da60a642df4e78b_fixed_1",
+        "f1a4e565221aacdd3b2ee3ee71e6fbe42659203e_fixed_3"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 10819,
+      "signals": {
+        "sufficiency": 0.5842,
+        "chunk_agreement": 0.7256,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 10819,
+      "action": "generate",
+      "reason": "sufficiency 0.58 ≥ 0.40 → generate",
+      "retries_left": 0
+    },
+    {
+      "step": "generate",
+      "t_ms": 12866,
+      "draft_answer": "The provided chunks contain no information about Innovedum funding awards, focal point projects in 2015, or the amounts of grants distributed under that program.",
+      "citations": [],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 12866,
+      "action": "abstain",
+      "reason": "generator found no supporting evidence → abstain",
+      "retries_left": 0
+    },
+    {
+      "step": "final",
+      "t_ms": 12866,
+      "action": "abstain",
+      "answer": null,
+      "abstain_reason": "generator found no supporting evidence → abstain",
+      "confidence": 0.0,
+      "mode_used": "graphrag",
+      "signals": {
+        "sufficiency": 0.5842,
+        "chunk_agreement": 0.7256,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    }
+  ],
+  "final": {
+    "action": "abstain",
+    "answer": null,
+    "abstain_reason": "generator found no supporting evidence → abstain",
+    "confidence": 0.0,
+    "mode_used": "graphrag",
+    "signals": {
+      "sufficiency": 0.5842,
+      "chunk_agreement": 0.7256,
+      "grounding": 0.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.0
+    }
+  }
+}

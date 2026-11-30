@@ -1,0 +1,147 @@
+{
+  "qid": "G05-022",
+  "query": "what dose noradrenalin realease do to brain conectivity in mice? (bohacek study eth)",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "noradrenaline",
+      "brain connectivity",
+      "mice",
+      "bohacek"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1790,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "noradrenaline",
+        "brain connectivity",
+        "mice",
+        "bohacek"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 2481,
+      "mode": "bm25",
+      "query": "what dose noradrenalin realease do to brain conectivity in mice? (bohacek study eth)",
+      "n_chunks": 8,
+      "top_ids": [
+        "d2b339bdc24683a38914a2c2782fa1c123266dca_fixed_0",
+        "7e5675845d3469de9bf3c2f1a464bd917259592d_fixed_3",
+        "f2b5860823e227bd22055554d4d1d8b8c779c552_fixed_0",
+        "254f8f58f5ddc9ae847c9b8e4068b07e411f716c_fixed_4",
+        "9e2ebc113904f98d7af29e8a648c9f16addb2fd3_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 2741,
+      "signals": {
+        "sufficiency": 0.6836,
+        "chunk_agreement": 0.6256,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 2741,
+      "action": "generate",
+      "reason": "sufficiency 0.68 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 6946,
+      "draft_answer": "In Bohacek's ETH study, selectively releasing noradrenaline in mice re-wired the connectivity patterns between different brain regions in a way very similar to changes seen in humans under acute stress. Sensory-processing networks (visual and auditory centres) showed the strongest increase in activity, and the amygdala network, linked to anxiety, showed a similar rise.",
+      "citations": [
+        "d2b339bdc24683a38914a2c2782fa1c123266dca_fixed_0",
+        "f2b5860823e227bd22055554d4d1d8b8c779c552_fixed_0"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 6946,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 9510,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "All claims in the draft (rewiring of connectivity similar to human acute stress, strongest increase in sensory/visual/auditory networks, and similar rise in amygdala network linked to anxiety) are directly supported by chunk d2b339bd.",
+      "signals": {
+        "sufficiency": 0.6836,
+        "chunk_agreement": 0.6256,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8734
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 9510,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 9510,
+      "action": "answer",
+      "answer": "In Bohacek's ETH study, selectively releasing noradrenaline in mice re-wired the connectivity patterns between different brain regions in a way very similar to changes seen in humans under acute stress. Sensory-processing networks (visual and auditory centres) showed the strongest increase in activity, and the amygdala network, linked to anxiety, showed a similar rise.",
+      "citations": [
+        "d2b339bdc24683a38914a2c2782fa1c123266dca_fixed_0",
+        "f2b5860823e227bd22055554d4d1d8b8c779c552_fixed_0"
+      ],
+      "confidence": 0.8734,
+      "conflict_flag": false,
+      "mode_used": "bm25",
+      "signals": {
+        "sufficiency": 0.6836,
+        "chunk_agreement": 0.6256,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8734
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "In Bohacek's ETH study, selectively releasing noradrenaline in mice re-wired the connectivity patterns between different brain regions in a way very similar to changes seen in humans under acute stress. Sensory-processing networks (visual and auditory centres) showed the strongest increase in activity, and the amygdala network, linked to anxiety, showed a similar rise.",
+    "citations": [
+      "d2b339bdc24683a38914a2c2782fa1c123266dca_fixed_0",
+      "f2b5860823e227bd22055554d4d1d8b8c779c552_fixed_0"
+    ],
+    "confidence": 0.8734,
+    "conflict_flag": false,
+    "mode_used": "bm25",
+    "signals": {
+      "sufficiency": 0.6836,
+      "chunk_agreement": 0.6256,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.8734
+    }
+  }
+}

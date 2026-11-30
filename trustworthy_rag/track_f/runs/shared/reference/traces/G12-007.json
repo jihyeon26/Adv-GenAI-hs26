@@ -1,0 +1,226 @@
+{
+  "qid": "G12-007",
+  "query": "How much of Marcel Schuck's CHF 150,000 Pioneer Fellowship was spent specifically on the acoustic robot gripper development kit?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "marcel schuck",
+      "pioneer fellowship",
+      "acoustic robot gripper"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1847,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "marcel schuck",
+        "pioneer fellowship",
+        "acoustic robot gripper"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 2712,
+      "mode": "bm25",
+      "query": "How much of Marcel Schuck's CHF 150,000 Pioneer Fellowship was spent specifically on the acoustic robot gripper development kit?",
+      "n_chunks": 8,
+      "top_ids": [
+        "985cc3bfa3651976031e287dfc5285c219c32b23_fixed_0",
+        "a2157574d9569cd35f9c88308b7cb2b058c22326_fixed_0",
+        "985cc3bfa3651976031e287dfc5285c219c32b23_fixed_1",
+        "25fba892a4ddb593ffaa5813c33c2024b4eba0b2_fixed_0",
+        "0218c66d1a878bcacd05d5bf54b2d5466904c23c_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 2765,
+      "signals": {
+        "sufficiency": 0.447,
+        "chunk_agreement": 0.5971,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 2765,
+      "action": "generate",
+      "reason": "sufficiency 0.45 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 5838,
+      "draft_answer": "The chunks do not specify how much of Marcel Schuck's CHF 150,000 Pioneer Fellowship was spent on the acoustic robot gripper development kit. They only describe the project and his goals, without a breakdown of the funding.",
+      "citations": [
+        "985cc3bfa3651976031e287dfc5285c219c32b23_fixed_0",
+        "985cc3bfa3651976031e287dfc5285c219c32b23_fixed_1"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 5838,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 6611,
+      "rewritten_query": "Marcel Schuck Pioneer Fellowship funding allocation acoustic robot gripper development kit CHF costs expenses",
+      "old_mode": "bm25",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 7384,
+      "mode": "voting",
+      "query": "Marcel Schuck Pioneer Fellowship funding allocation acoustic robot gripper development kit CHF costs expenses",
+      "n_chunks": 8,
+      "top_ids": [
+        "985cc3bfa3651976031e287dfc5285c219c32b23_fixed_0",
+        "985cc3bfa3651976031e287dfc5285c219c32b23_fixed_1",
+        "0218c66d1a878bcacd05d5bf54b2d5466904c23c_fixed_1",
+        "58ec58bfa3960cd2f4d62f30bff076cc298bc5b0_fixed_0",
+        "eb58dd38003c08e04a1173d25652c9153832e0f7_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 7413,
+      "signals": {
+        "sufficiency": 0.4773,
+        "chunk_agreement": 0.6499,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 7413,
+      "action": "generate",
+      "reason": "sufficiency 0.48 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 11098,
+      "draft_answer": "The provided chunks describe Marcel Schuck's work on an acoustic (ultrasound-based) robot gripper and his goal of developing a development kit consisting of a robot gripper, control software, and instructions, with hopes of founding a start-up by spring 2021. However, the chunks do not contain any specific information about the Pioneer Fellowship funding allocation or CHF amounts/costs/expenses related to the project.",
+      "citations": [
+        "985cc3bfa3651976031e287dfc5285c219c32b23_fixed_0",
+        "985cc3bfa3651976031e287dfc5285c219c32b23_fixed_1"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 11098,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 1
+    },
+    {
+      "step": "recover",
+      "t_ms": 11839,
+      "rewritten_query": "Marcel Schuck Pioneer Fellowship CHF 150000 acoustic robot gripper development kit funding allocation spending",
+      "old_mode": "voting",
+      "new_mode": "graphrag",
+      "retries_left": 0
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 11887,
+      "mode": "graphrag",
+      "query": "Marcel Schuck Pioneer Fellowship CHF 150000 acoustic robot gripper development kit funding allocation spending",
+      "n_chunks": 8,
+      "top_ids": [
+        "58ec58bfa3960cd2f4d62f30bff076cc298bc5b0_fixed_0",
+        "dc833a71019a6afc8625621789530bb82cba7bee_fixed_2",
+        "eb58dd38003c08e04a1173d25652c9153832e0f7_fixed_0",
+        "c71e7a3a44309d2877d0555076c742bf8dc41f70_fixed_0",
+        "e65d54ca71d9493903498937b1e12776ab9aff3c_fixed_2"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 11947,
+      "signals": {
+        "sufficiency": 0.4608,
+        "chunk_agreement": 0.6124,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 11947,
+      "action": "generate",
+      "reason": "sufficiency 0.46 ≥ 0.40 → generate",
+      "retries_left": 0
+    },
+    {
+      "step": "generate",
+      "t_ms": 13702,
+      "draft_answer": "The provided chunks contain no information about Marcel Schuck, a Pioneer Fellowship, CHF 150,000 funding, or an acoustic robot gripper development kit.",
+      "citations": [],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 13702,
+      "action": "abstain",
+      "reason": "generator found no supporting evidence → abstain",
+      "retries_left": 0
+    },
+    {
+      "step": "final",
+      "t_ms": 13702,
+      "action": "abstain",
+      "answer": null,
+      "abstain_reason": "generator found no supporting evidence → abstain",
+      "confidence": 0.0,
+      "mode_used": "graphrag",
+      "signals": {
+        "sufficiency": 0.4608,
+        "chunk_agreement": 0.6124,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    }
+  ],
+  "final": {
+    "action": "abstain",
+    "answer": null,
+    "abstain_reason": "generator found no supporting evidence → abstain",
+    "confidence": 0.0,
+    "mode_used": "graphrag",
+    "signals": {
+      "sufficiency": 0.4608,
+      "chunk_agreement": 0.6124,
+      "grounding": 0.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.0
+    }
+  }
+}

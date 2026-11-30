@@ -1,0 +1,228 @@
+{
+  "qid": "G05-013",
+  "query": "Why was ETH Zurich's computer network hit by the ransomware attack in January 2022 that exposed data of 500,000 people?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "eth zurich",
+      "ransomware attack",
+      "january 2022"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 961,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "eth zurich",
+        "ransomware attack",
+        "january 2022"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 1692,
+      "mode": "bm25",
+      "query": "Why was ETH Zurich's computer network hit by the ransomware attack in January 2022 that exposed data of 500,000 people?",
+      "n_chunks": 8,
+      "top_ids": [
+        "e934b65e6e62db1e22bac0cf16c933537210c052_fixed_0",
+        "0c9ad6a486eb24486c57800184d3da489588db06_fixed_0",
+        "e7447b11e8b8136a22184e10ba6f7d1cb43dcbf5_fixed_0",
+        "dddc12205207b89345d60e3c9c2fdded0b6a972d_fixed_3",
+        "9ba17c407327401261799aab3b0af05929dfd9dc_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 1738,
+      "signals": {
+        "sufficiency": 0.6391,
+        "chunk_agreement": 0.5676,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 1738,
+      "action": "generate",
+      "reason": "sufficiency 0.64 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 5134,
+      "draft_answer": "The provided chunks do not contain information about a January 2022 ransomware attack on ETH Zurich's network or an exposure of data of 500,000 people. The chunks discuss ETH IT security measures generally (e.g., that outdated systems without current anti-virus or OS updates can be compromised by ransomware and endanger other systems on the ETH network), but they do not describe the specific incident or its cause.",
+      "citations": [
+        "9ba17c407327401261799aab3b0af05929dfd9dc_fixed_0"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 5134,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 5907,
+      "rewritten_query": "Why was ETH Zurich's computer network hit by ransomware attack January 2022 exposing data 500000 people vulnerability breach incident",
+      "old_mode": "bm25",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 44921,
+      "mode": "voting",
+      "query": "Why was ETH Zurich's computer network hit by ransomware attack January 2022 exposing data 500000 people vulnerability breach incident",
+      "n_chunks": 8,
+      "top_ids": [
+        "9ba17c407327401261799aab3b0af05929dfd9dc_fixed_0",
+        "e934b65e6e62db1e22bac0cf16c933537210c052_fixed_0",
+        "6acd19ffbb370e5150580f63dcc1e30c3c9bca8f_fixed_0",
+        "23b7e9608002efc314545488da73a8d8b3142ae9_fixed_0",
+        "241c910e9692645fcbfc295610ef9e92b88a4b99_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 44934,
+      "signals": {
+        "sufficiency": 0.6974,
+        "chunk_agreement": 0.6402,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 44934,
+      "action": "generate",
+      "reason": "sufficiency 0.70 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 49824,
+      "draft_answer": "The provided chunks do not describe a January 2022 ransomware attack on ETH Zurich's computer network exposing data of 500,000 people. The chunks only discuss general IT security guidance about ransomware threats from infected computers connected to the ETH network, a reported rise in cyberattacks including CEO fraud, and unrelated topics (humanitarian digital emblem, energy shortages). No specific incident, cause, or breach of 500,000 people's data is mentioned.",
+      "citations": [
+        "9ba17c407327401261799aab3b0af05929dfd9dc_fixed_0",
+        "6acd19ffbb370e5150580f63dcc1e30c3c9bca8f_fixed_0"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 49824,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 1
+    },
+    {
+      "step": "recover",
+      "t_ms": 50689,
+      "rewritten_query": "ETH Zurich computer network ransomware attack January 2022 500000 people data breach exposure incident cause reason",
+      "old_mode": "voting",
+      "new_mode": "graphrag",
+      "retries_left": 0
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 51306,
+      "mode": "graphrag",
+      "query": "ETH Zurich computer network ransomware attack January 2022 500000 people data breach exposure incident cause reason",
+      "n_chunks": 8,
+      "top_ids": [
+        "e934b65e6e62db1e22bac0cf16c933537210c052_fixed_0",
+        "6acd19ffbb370e5150580f63dcc1e30c3c9bca8f_fixed_0",
+        "ab8e0ae9d585b01356892bd51a171dae17c1d5d0_fixed_0",
+        "530ac2bbbefecbbc412c3d913fadfe0f167aabdc_fixed_2",
+        "ea999ac75fad9fe0d1bc82dad45cdd536e35ec8c_fixed_3"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 51378,
+      "signals": {
+        "sufficiency": 0.6969,
+        "chunk_agreement": 0.6694,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 51378,
+      "action": "generate",
+      "reason": "sufficiency 0.70 ≥ 0.40 → generate",
+      "retries_left": 0
+    },
+    {
+      "step": "generate",
+      "t_ms": 54760,
+      "draft_answer": "The provided chunks do not contain information about a January 2022 ransomware attack on ETH Zurich's computer network or a data breach affecting 500,000 people. The chunks mention general topics like ETH's rise in cyberattacks (including CEO fraud), ransomware risks related to unpatched computers on the ETH network, and a digital emblem project with the ICRC, but none describe the specific incident referenced in the question.",
+      "citations": [
+        "6acd19ffbb370e5150580f63dcc1e30c3c9bca8f_fixed_0",
+        "ab8e0ae9d585b01356892bd51a171dae17c1d5d0_fixed_0"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 54760,
+      "action": "abstain",
+      "reason": "generator found no supporting evidence → abstain",
+      "retries_left": 0
+    },
+    {
+      "step": "final",
+      "t_ms": 54760,
+      "action": "abstain",
+      "answer": null,
+      "abstain_reason": "generator found no supporting evidence → abstain",
+      "confidence": 0.0,
+      "mode_used": "graphrag",
+      "signals": {
+        "sufficiency": 0.6969,
+        "chunk_agreement": 0.6694,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    }
+  ],
+  "final": {
+    "action": "abstain",
+    "answer": null,
+    "abstain_reason": "generator found no supporting evidence → abstain",
+    "confidence": 0.0,
+    "mode_used": "graphrag",
+    "signals": {
+      "sufficiency": 0.6969,
+      "chunk_agreement": 0.6694,
+      "grounding": 0.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.0
+    }
+  }
+}

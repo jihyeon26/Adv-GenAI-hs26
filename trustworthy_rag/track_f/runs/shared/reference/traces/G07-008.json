@@ -1,0 +1,227 @@
+{
+  "qid": "G07-008",
+  "query": "Who will succeed Joël Mesot as president of ETH Zurich?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "joël mesot",
+      "eth zurich",
+      "president"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1849,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "joël mesot",
+        "eth zurich",
+        "president"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 2627,
+      "mode": "bm25",
+      "query": "Who will succeed Joël Mesot as president of ETH Zurich?",
+      "n_chunks": 8,
+      "top_ids": [
+        "b860db85f5846dee97097973bdf7ed5d7515adfa_fixed_0",
+        "526a65065bcb77740f7ccc91a12e8ce196e79013_fixed_1",
+        "972c59707b766fc8b5df6eda3fb69160ef36b7ba_fixed_1",
+        "380333e9c3ed6d23aafd16084d8a16c1a5ecb57a_fixed_0",
+        "03be73c7d06868ebe19d1fd227d8082b717f77af_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 2756,
+      "signals": {
+        "sufficiency": 0.6059,
+        "chunk_agreement": 0.5674,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 2756,
+      "action": "generate",
+      "reason": "sufficiency 0.61 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 4511,
+      "draft_answer": "The provided chunks do not contain information about who will succeed Joël Mesot as president of ETH Zurich.",
+      "citations": [],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 4511,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 5224,
+      "rewritten_query": "Who is the new president of ETH Zurich after Joël Mesot successor replacement",
+      "old_mode": "bm25",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 6338,
+      "mode": "voting",
+      "query": "Who is the new president of ETH Zurich after Joël Mesot successor replacement",
+      "n_chunks": 8,
+      "top_ids": [
+        "b129697af2fe4b532cd5ca8d8b94a89e33578d25_fixed_1",
+        "be7a68bb6b23992ff2ae8b4ee7c941d8cc19ba9b_fixed_0",
+        "8ce837c16e7dad4f4db2f57facd68f83f1b8fa6d_fixed_0",
+        "980e651c034073054b4ce14a297d842808a6c3aa_fixed_1",
+        "add82cd39c8a8ca675ce03297b1d5b88035062a0_fixed_7"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 6444,
+      "signals": {
+        "sufficiency": 0.837,
+        "chunk_agreement": 0.7487,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 6444,
+      "action": "generate",
+      "reason": "sufficiency 0.84 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 8919,
+      "draft_answer": "The provided chunks do not identify a successor to Joël Mesot as president of ETH Zurich. They only confirm that Joël Mesot himself has been president of ETH Zurich since 1 January 2019.",
+      "citations": [
+        "8ce837c16e7dad4f4db2f57facd68f83f1b8fa6d_fixed_0",
+        "be7a68bb6b23992ff2ae8b4ee7c941d8cc19ba9b_fixed_0"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 8919,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 1
+    },
+    {
+      "step": "recover",
+      "t_ms": 9650,
+      "rewritten_query": "Who will succeed Joël Mesot as president of ETH Zurich OR who is the next president of ETH Zurich after Joël Mesot",
+      "old_mode": "voting",
+      "new_mode": "graphrag",
+      "retries_left": 0
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 9696,
+      "mode": "graphrag",
+      "query": "Who will succeed Joël Mesot as president of ETH Zurich OR who is the next president of ETH Zurich after Joël Mesot",
+      "n_chunks": 8,
+      "top_ids": [
+        "be7a68bb6b23992ff2ae8b4ee7c941d8cc19ba9b_fixed_0",
+        "980e651c034073054b4ce14a297d842808a6c3aa_fixed_1",
+        "b129697af2fe4b532cd5ca8d8b94a89e33578d25_fixed_1",
+        "8ce837c16e7dad4f4db2f57facd68f83f1b8fa6d_fixed_0",
+        "be7a68bb6b23992ff2ae8b4ee7c941d8cc19ba9b_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 9778,
+      "signals": {
+        "sufficiency": 0.8651,
+        "chunk_agreement": 0.8033,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 9778,
+      "action": "generate",
+      "reason": "sufficiency 0.87 ≥ 0.40 → generate",
+      "retries_left": 0
+    },
+    {
+      "step": "generate",
+      "t_ms": 12799,
+      "draft_answer": "The provided chunks do not identify a successor to Joël Mesot as president of ETH Zurich. They describe Mesot's own appointment as president (succeeding Lino Guzzella) and his ongoing role since 1 January 2019, but contain no information about who will follow him.",
+      "citations": [
+        "be7a68bb6b23992ff2ae8b4ee7c941d8cc19ba9b_fixed_0",
+        "be7a68bb6b23992ff2ae8b4ee7c941d8cc19ba9b_fixed_1",
+        "8ce837c16e7dad4f4db2f57facd68f83f1b8fa6d_fixed_0"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 12799,
+      "action": "abstain",
+      "reason": "generator found no supporting evidence → abstain",
+      "retries_left": 0
+    },
+    {
+      "step": "final",
+      "t_ms": 12799,
+      "action": "abstain",
+      "answer": null,
+      "abstain_reason": "generator found no supporting evidence → abstain",
+      "confidence": 0.0,
+      "mode_used": "graphrag",
+      "signals": {
+        "sufficiency": 0.8651,
+        "chunk_agreement": 0.8033,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    }
+  ],
+  "final": {
+    "action": "abstain",
+    "answer": null,
+    "abstain_reason": "generator found no supporting evidence → abstain",
+    "confidence": 0.0,
+    "mode_used": "graphrag",
+    "signals": {
+      "sufficiency": 0.8651,
+      "chunk_agreement": 0.8033,
+      "grounding": 0.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.0
+    }
+  }
+}

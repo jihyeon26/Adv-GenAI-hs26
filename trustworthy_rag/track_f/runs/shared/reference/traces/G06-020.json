@@ -1,0 +1,198 @@
+{
+  "qid": "G06-020",
+  "query": "Wo kann man die ETH Zurich App herunterladen? (Where can you download the ETH Zurich app?)",
+  "profile": {
+    "lang": "de",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "eth zurich app",
+      "download"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1762,
+      "lang": "de",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "eth zurich app",
+        "download"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 2351,
+      "mode": "bm25",
+      "query": "Wo kann man die ETH Zurich App herunterladen? (Where can you download the ETH Zurich app?)",
+      "n_chunks": 8,
+      "top_ids": [
+        "052bdeeaa40133c195445e9284830135d42ca9ef_fixed_1",
+        "8ed92000b1fadfbbeb905ff08f99a47e0176dc1c_fixed_0",
+        "3006c4ba6844ae5cd617c29c80ee611d19d2270d_fixed_1",
+        "5435a1cab03998b648b583231b7af23d4c8b0179_fixed_0",
+        "251f7dd6e93e2f2de9b9a3cd244126273280d667_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 2395,
+      "signals": {
+        "sufficiency": 0.4007,
+        "chunk_agreement": 0.5854,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 2395,
+      "action": "generate",
+      "reason": "sufficiency 0.40 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 4484,
+      "draft_answer": "Die bereitgestellten Textausschnitte enthalten keine Informationen darüber, wo man die ETH Zurich App herunterladen kann.",
+      "citations": [],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 4484,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 5153,
+      "rewritten_query": "ETH Zurich mobile application download installation iOS Android smartphone",
+      "old_mode": "bm25",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 5696,
+      "mode": "voting",
+      "query": "ETH Zurich mobile application download installation iOS Android smartphone",
+      "n_chunks": 8,
+      "top_ids": [
+        "52541ad63b8cce62c061c0cca7af9bf7f1ccb199_fixed_1",
+        "3690d6d1f5ee1cf334e542300db19828b277618a_fixed_0",
+        "ab0b2e11a105d31725daeb9dd59da345018bcadb_fixed_0",
+        "23b7e9608002efc314545488da73a8d8b3142ae9_fixed_0",
+        "fb0fd7784854091f072037b1352feb30034722d8_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 5734,
+      "signals": {
+        "sufficiency": 0.6278,
+        "chunk_agreement": 0.6522,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 5734,
+      "action": "generate",
+      "reason": "sufficiency 0.63 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 10769,
+      "draft_answer": "The ETH Zurich app is available for download from the Apple App Store for iOS (https://apps.apple.com/ch/app/eth-zurich/id438432129?mt=8) and from Google Play for Android (https://play.google.com/store/apps/details?id=ch.ethz.ethz&hl=de). ETH also offers an 'ETH Zurich Tours' app for smartphone-based campus tours. The provided evidence does not give detailed installation instructions beyond the store links.",
+      "citations": [
+        "52541ad63b8cce62c061c0cca7af9bf7f1ccb199_fixed_1",
+        "ab0b2e11a105d31725daeb9dd59da345018bcadb_fixed_0"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 10769,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 1
+    },
+    {
+      "step": "verify",
+      "t_ms": 13183,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The draft's claims about the iOS and Android store links are directly supported by chunk 1, and the mention of the ETH Zurich Tours app is supported by chunk 3. The draft correctly notes that detailed installation instructions are not in the evidence.",
+      "signals": {
+        "sufficiency": 0.6278,
+        "chunk_agreement": 0.6522,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8511
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 13183,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 1
+    },
+    {
+      "step": "final",
+      "t_ms": 13183,
+      "action": "answer",
+      "answer": "The ETH Zurich app is available for download from the Apple App Store for iOS (https://apps.apple.com/ch/app/eth-zurich/id438432129?mt=8) and from Google Play for Android (https://play.google.com/store/apps/details?id=ch.ethz.ethz&hl=de). ETH also offers an 'ETH Zurich Tours' app for smartphone-based campus tours. The provided evidence does not give detailed installation instructions beyond the store links.",
+      "citations": [
+        "52541ad63b8cce62c061c0cca7af9bf7f1ccb199_fixed_1",
+        "ab0b2e11a105d31725daeb9dd59da345018bcadb_fixed_0"
+      ],
+      "confidence": 0.8511,
+      "conflict_flag": false,
+      "mode_used": "voting",
+      "signals": {
+        "sufficiency": 0.6278,
+        "chunk_agreement": 0.6522,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8511
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "The ETH Zurich app is available for download from the Apple App Store for iOS (https://apps.apple.com/ch/app/eth-zurich/id438432129?mt=8) and from Google Play for Android (https://play.google.com/store/apps/details?id=ch.ethz.ethz&hl=de). ETH also offers an 'ETH Zurich Tours' app for smartphone-based campus tours. The provided evidence does not give detailed installation instructions beyond the store links.",
+    "citations": [
+      "52541ad63b8cce62c061c0cca7af9bf7f1ccb199_fixed_1",
+      "ab0b2e11a105d31725daeb9dd59da345018bcadb_fixed_0"
+    ],
+    "confidence": 0.8511,
+    "conflict_flag": false,
+    "mode_used": "voting",
+    "signals": {
+      "sufficiency": 0.6278,
+      "chunk_agreement": 0.6522,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.8511
+    }
+  }
+}

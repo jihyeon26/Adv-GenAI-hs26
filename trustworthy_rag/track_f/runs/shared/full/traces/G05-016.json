@@ -1,0 +1,203 @@
+{
+  "qid": "G05-016",
+  "query": "By how much could the ETH self-learning system cut the number of pointless beeps that intensive-care staff hear?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "eth self-learning system",
+      "intensive-care",
+      "beeps"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1844,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "eth self-learning system",
+        "intensive-care",
+        "beeps"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 14115,
+      "mode": "bm25",
+      "query": "By how much could the ETH self-learning system cut the number of pointless beeps that intensive-care staff hear?",
+      "n_chunks": 8,
+      "top_ids": [
+        "6fb332e4cced1c2d636c267b9cf9fc741c5d9bea_fixed_2",
+        "b1be7cde6f20f57319c0b29f7a3f61d6d5aaede4_fixed_3",
+        "a5ecdc6495002fc689faed2f80ee72fec8fc73f3_fixed_0",
+        "cf8d96d8ad72fa05a74b1e40bea2e718c5d9f105_fixed_1",
+        "7820fdb2a02c24c8ecd2f85bb1e8d6a5dbfee280_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 14135,
+      "signals": {
+        "sufficiency": 0.415,
+        "chunk_agreement": 0.5981,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 14135,
+      "action": "generate",
+      "reason": "sufficiency 0.41 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 15842,
+      "draft_answer": "The provided chunks do not contain information about an ETH self-learning system for reducing false alarms or beeps in intensive care units.",
+      "citations": [],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 15842,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 16775,
+      "rewritten_query": "self-learning system alert reduction intensive care unit ICU false alarms audible notifications beep noise",
+      "old_mode": "bm25",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 28237,
+      "mode": "voting",
+      "query": "self-learning system alert reduction intensive care unit ICU false alarms audible notifications beep noise",
+      "n_chunks": 8,
+      "top_ids": [
+        "a8ae1cb8fd4a2000545ee5466f558c28d4395b01_fixed_1",
+        "a8ae1cb8fd4a2000545ee5466f558c28d4395b01_fixed_0",
+        "76828a20ece236af69be5b2a9469f8070f40a95e_fixed_1",
+        "a041a63641f6a2969b0feea45a69071c7c79e9d9_fixed_0",
+        "9ab62a2b60d3aa9bedca39003c26edb838a05baa_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 28257,
+      "signals": {
+        "sufficiency": 0.6011,
+        "chunk_agreement": 0.7096,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 28257,
+      "action": "generate",
+      "reason": "sufficiency 0.60 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 40499,
+      "draft_answer": "ETH Zurich researchers, led by Walter Karlen (professor of mobile health systems), developed a self-learning machine learning system to reduce false alarms in intensive care units (ICUs). In ICUs, devices for circulatory monitoring, artificial ventilation, and brain monitoring each sound their own alarms independently when readings cross thresholds — on average, alarms sounded nearly 700 times per patient per day (about every two minutes). As part of the 'ICU Cockpit' data science project, the researchers combined and synchronized vital-sign and alarm data from multiple devices at the Zurich Neurocritical Care Unit (14 patients over several days, 14,000 alarms total) and applied novel machine learning to identify medically irrelevant alarms. Although only 1,800 (13%) of alarms were manually classified, the algorithm could categorize the rest as real or false. Allowing a 5% error rate, the system reduced false alarms by 77%. The method also worked with very little manual input — as few as 25 or 50 manual classifications — and outperformed existing machine learning methods in low-supervision settings. The work was published as Schwab et al., 'Not to Cry Wolf: Distantly Supervised Multitask Learning in Critical Care' (ICML 2018). The chunks do not specifically discuss audible notifications, beep noise levels, or sound characteristics of the alarms themselves.",
+      "citations": [
+        "a8ae1cb8fd4a2000545ee5466f558c28d4395b01_fixed_0",
+        "a8ae1cb8fd4a2000545ee5466f558c28d4395b01_fixed_1",
+        "76828a20ece236af69be5b2a9469f8070f40a95e_fixed_1"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 40499,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 1
+    },
+    {
+      "step": "verify",
+      "t_ms": 44470,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "All factual claims in the draft are directly supported by the evidence chunks, including the Karlen attribution, ICU Cockpit project, alarm statistics, 77% reduction with 5% error rate, 25/50 manual classifications, and the ICML 2018 publication. The draft also correctly notes that audible/beep sound characteristics are not discussed.",
+      "signals": {
+        "sufficiency": 0.6011,
+        "chunk_agreement": 0.7096,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8404
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 44470,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 1
+    },
+    {
+      "step": "final",
+      "t_ms": 44470,
+      "action": "answer",
+      "answer": "ETH Zurich researchers, led by Walter Karlen (professor of mobile health systems), developed a self-learning machine learning system to reduce false alarms in intensive care units (ICUs). In ICUs, devices for circulatory monitoring, artificial ventilation, and brain monitoring each sound their own alarms independently when readings cross thresholds — on average, alarms sounded nearly 700 times per patient per day (about every two minutes). As part of the 'ICU Cockpit' data science project, the researchers combined and synchronized vital-sign and alarm data from multiple devices at the Zurich Neurocritical Care Unit (14 patients over several days, 14,000 alarms total) and applied novel machine learning to identify medically irrelevant alarms. Although only 1,800 (13%) of alarms were manually classified, the algorithm could categorize the rest as real or false. Allowing a 5% error rate, the system reduced false alarms by 77%. The method also worked with very little manual input — as few as 25 or 50 manual classifications — and outperformed existing machine learning methods in low-supervision settings. The work was published as Schwab et al., 'Not to Cry Wolf: Distantly Supervised Multitask Learning in Critical Care' (ICML 2018). The chunks do not specifically discuss audible notifications, beep noise levels, or sound characteristics of the alarms themselves.",
+      "citations": [
+        "a8ae1cb8fd4a2000545ee5466f558c28d4395b01_fixed_0",
+        "a8ae1cb8fd4a2000545ee5466f558c28d4395b01_fixed_1",
+        "76828a20ece236af69be5b2a9469f8070f40a95e_fixed_1"
+      ],
+      "confidence": 0.8404,
+      "conflict_flag": false,
+      "mode_used": "voting",
+      "signals": {
+        "sufficiency": 0.6011,
+        "chunk_agreement": 0.7096,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8404
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "ETH Zurich researchers, led by Walter Karlen (professor of mobile health systems), developed a self-learning machine learning system to reduce false alarms in intensive care units (ICUs). In ICUs, devices for circulatory monitoring, artificial ventilation, and brain monitoring each sound their own alarms independently when readings cross thresholds — on average, alarms sounded nearly 700 times per patient per day (about every two minutes). As part of the 'ICU Cockpit' data science project, the researchers combined and synchronized vital-sign and alarm data from multiple devices at the Zurich Neurocritical Care Unit (14 patients over several days, 14,000 alarms total) and applied novel machine learning to identify medically irrelevant alarms. Although only 1,800 (13%) of alarms were manually classified, the algorithm could categorize the rest as real or false. Allowing a 5% error rate, the system reduced false alarms by 77%. The method also worked with very little manual input — as few as 25 or 50 manual classifications — and outperformed existing machine learning methods in low-supervision settings. The work was published as Schwab et al., 'Not to Cry Wolf: Distantly Supervised Multitask Learning in Critical Care' (ICML 2018). The chunks do not specifically discuss audible notifications, beep noise levels, or sound characteristics of the alarms themselves.",
+    "citations": [
+      "a8ae1cb8fd4a2000545ee5466f558c28d4395b01_fixed_0",
+      "a8ae1cb8fd4a2000545ee5466f558c28d4395b01_fixed_1",
+      "76828a20ece236af69be5b2a9469f8070f40a95e_fixed_1"
+    ],
+    "confidence": 0.8404,
+    "conflict_flag": false,
+    "mode_used": "voting",
+    "signals": {
+      "sufficiency": 0.6011,
+      "chunk_agreement": 0.7096,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.8404
+    }
+  }
+}

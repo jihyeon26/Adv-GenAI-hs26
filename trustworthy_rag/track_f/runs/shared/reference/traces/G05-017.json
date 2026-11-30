@@ -1,0 +1,144 @@
+{
+  "qid": "G05-017",
+  "query": "How many students of the first cohort of ETH's Bachelor in Human Medicine, which started in 2017, had completed their bachelor's degree by 2020?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "eth",
+      "bachelor in human medicine",
+      "2017",
+      "2020"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1998,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "eth",
+        "bachelor in human medicine",
+        "2017",
+        "2020"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 2768,
+      "mode": "bm25",
+      "query": "How many students of the first cohort of ETH's Bachelor in Human Medicine, which started in 2017, had completed their bachelor's degree by 2020?",
+      "n_chunks": 8,
+      "top_ids": [
+        "245fa96d5be0410ba2325d6203a2308e06fb6513_fixed_0",
+        "fa94c591a957f01f5e3d33666bf07a4ad08ff140_fixed_0",
+        "ff1d698117ba19bdb28df719ecafb60a843664ce_fixed_1",
+        "438134546ab29f0265bf3115b4be9b28959d8f83_fixed_0",
+        "f3830f07fb3818b5cbf5ed6a7411a524bf908d3b_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 2812,
+      "signals": {
+        "sufficiency": 0.6772,
+        "chunk_agreement": 0.5751,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 2812,
+      "action": "generate",
+      "reason": "sufficiency 0.68 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 5817,
+      "draft_answer": "77 students from the first cohort that started in 2017 had completed their bachelor's degree by 2020 (in the minimum time permitted).",
+      "citations": [
+        "245fa96d5be0410ba2325d6203a2308e06fb6513_fixed_0"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 5817,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 7749,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The first evidence chunk directly supports the claim that 77 students from the 2017 cohort completed their bachelor's degree in the minimum time permitted.",
+      "signals": {
+        "sufficiency": 0.6772,
+        "chunk_agreement": 0.5751,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8709
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 7749,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 7749,
+      "action": "answer",
+      "answer": "77 students from the first cohort that started in 2017 had completed their bachelor's degree by 2020 (in the minimum time permitted).",
+      "citations": [
+        "245fa96d5be0410ba2325d6203a2308e06fb6513_fixed_0"
+      ],
+      "confidence": 0.8709,
+      "conflict_flag": false,
+      "mode_used": "bm25",
+      "signals": {
+        "sufficiency": 0.6772,
+        "chunk_agreement": 0.5751,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8709
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "77 students from the first cohort that started in 2017 had completed their bachelor's degree by 2020 (in the minimum time permitted).",
+    "citations": [
+      "245fa96d5be0410ba2325d6203a2308e06fb6513_fixed_0"
+    ],
+    "confidence": 0.8709,
+    "conflict_flag": false,
+    "mode_used": "bm25",
+    "signals": {
+      "sufficiency": 0.6772,
+      "chunk_agreement": 0.5751,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.8709
+    }
+  }
+}

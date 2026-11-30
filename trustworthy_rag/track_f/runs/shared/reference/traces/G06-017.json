@@ -1,0 +1,197 @@
+{
+  "qid": "G06-017",
+  "query": "Was sagt Estefania Tapias über die Zukunft von Frauen und deren Wahlmöglichkeiten zwischen persönlichen und beruflichen Zielen? (What does Estefania Tapias say about the future for women and their options for choosing between personal and professional goals?)",
+  "profile": {
+    "lang": "de",
+    "query_type": "opinion",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "estefania tapias",
+      "women",
+      "career choices"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1875,
+      "lang": "de",
+      "query_type": "opinion",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "estefania tapias",
+        "women",
+        "career choices"
+      ],
+      "initial_mode": "confidence"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 2961,
+      "mode": "confidence",
+      "query": "Was sagt Estefania Tapias über die Zukunft von Frauen und deren Wahlmöglichkeiten zwischen persönlichen und beruflichen Zielen? (What does Estefania Tapias say about the future for women and their options for choosing between personal and professional goals?)",
+      "n_chunks": 8,
+      "top_ids": [
+        "d5123c658d64bd6e6fc768024cf0e28e350a52ea_fixed_0",
+        "c8cf72b0811d7a1774e7d903b9a70f492b80e65b_fixed_4",
+        "73afc89edd471ff98176f33babf28b62dccf4ac6_fixed_1",
+        "8b26ac4f04226c6598041cc947a5bbf515506c64_fixed_1",
+        "a42f93c7e864bd9c8b75924c53b0abce6fe2fe4d_fixed_6"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 2999,
+      "signals": {
+        "sufficiency": 0.5639,
+        "chunk_agreement": 0.6335,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 2999,
+      "action": "generate",
+      "reason": "sufficiency 0.56 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 5871,
+      "draft_answer": "Die bereitgestellten Textausschnitte enthalten keine Aussagen von Estefania Tapias zur Zukunft von Frauen oder deren Wahl zwischen persönlichen und beruflichen Zielen. Estefania Tapias wird in den Chunks nicht erwähnt.",
+      "citations": [],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 5871,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 6668,
+      "rewritten_query": "Estefania Tapia women future career personal professional goals choices balance family work opportunities",
+      "old_mode": "confidence",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 7510,
+      "mode": "voting",
+      "query": "Estefania Tapia women future career personal professional goals choices balance family work opportunities",
+      "n_chunks": 8,
+      "top_ids": [
+        "d5123c658d64bd6e6fc768024cf0e28e350a52ea_fixed_0",
+        "bacec7d15ca02ff8dc10c1ebd4262eda72788e93_fixed_2",
+        "6ff123cbe5dae097f1796dc8b815d747aa2c1bb4_fixed_0",
+        "9d0ce0331dbf7358823ed59f6bc473de4431a8d5_fixed_0",
+        "13583958d9dec94cb1d49020c0d40efcd9dbc213_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 7576,
+      "signals": {
+        "sufficiency": 0.6624,
+        "chunk_agreement": 0.6298,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 7576,
+      "action": "generate",
+      "reason": "sufficiency 0.66 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 11249,
+      "draft_answer": "The provided chunks contain only limited information about Estefania Tapias. They mention that she originally wanted to be an artist but her father advised against it, valuing a solid academic foundation. As a compromise, she decided to study architecture at Pontificia Universidad Javeriana in Bogota, though she soon realised something (text cut off). The chunks do not cover her future career plans, personal/professional goals, choices about balancing family and work, or specific opportunities she pursued.",
+      "citations": [
+        "9d0ce0331dbf7358823ed59f6bc473de4431a8d5_fixed_0"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 11249,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 1
+    },
+    {
+      "step": "verify",
+      "t_ms": 14863,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The draft accurately reflects the Estefania Tapias chunk, mentioning her artistic aspirations, her father's advice, and her compromise to study architecture at Pontificia Universidad Javeriana in Bogota. It also correctly notes the absence of information about her future goals and work-life balance.",
+      "signals": {
+        "sufficiency": 0.6624,
+        "chunk_agreement": 0.6298,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.865
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 14863,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 1
+    },
+    {
+      "step": "final",
+      "t_ms": 14863,
+      "action": "answer",
+      "answer": "The provided chunks contain only limited information about Estefania Tapias. They mention that she originally wanted to be an artist but her father advised against it, valuing a solid academic foundation. As a compromise, she decided to study architecture at Pontificia Universidad Javeriana in Bogota, though she soon realised something (text cut off). The chunks do not cover her future career plans, personal/professional goals, choices about balancing family and work, or specific opportunities she pursued.",
+      "citations": [
+        "9d0ce0331dbf7358823ed59f6bc473de4431a8d5_fixed_0"
+      ],
+      "confidence": 0.865,
+      "conflict_flag": false,
+      "mode_used": "voting",
+      "signals": {
+        "sufficiency": 0.6624,
+        "chunk_agreement": 0.6298,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.865
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "The provided chunks contain only limited information about Estefania Tapias. They mention that she originally wanted to be an artist but her father advised against it, valuing a solid academic foundation. As a compromise, she decided to study architecture at Pontificia Universidad Javeriana in Bogota, though she soon realised something (text cut off). The chunks do not cover her future career plans, personal/professional goals, choices about balancing family and work, or specific opportunities she pursued.",
+    "citations": [
+      "9d0ce0331dbf7358823ed59f6bc473de4431a8d5_fixed_0"
+    ],
+    "confidence": 0.865,
+    "conflict_flag": false,
+    "mode_used": "voting",
+    "signals": {
+      "sufficiency": 0.6624,
+      "chunk_agreement": 0.6298,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.865
+    }
+  }
+}

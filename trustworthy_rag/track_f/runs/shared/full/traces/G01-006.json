@@ -1,0 +1,232 @@
+{
+  "qid": "G01-006",
+  "query": "Why did ETH Zurich stop its Bachelor's programme in human medicine after the first cohort?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "eth zurich",
+      "bachelor's programme",
+      "human medicine"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1988,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "eth zurich",
+        "bachelor's programme",
+        "human medicine"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 13859,
+      "mode": "bm25",
+      "query": "Why did ETH Zurich stop its Bachelor's programme in human medicine after the first cohort?",
+      "n_chunks": 8,
+      "top_ids": [
+        "245fa96d5be0410ba2325d6203a2308e06fb6513_fixed_0",
+        "f3a573671f09ff82e10eac134debfd6d8b6690a3_fixed_1",
+        "c6d97a8571c20410874b38e47c5dde9e3236f81a_fixed_0",
+        "5a806b668caec4cf851a5ab15a0459c429e3fe1b_fixed_0",
+        "245fa96d5be0410ba2325d6203a2308e06fb6513_fixed_2"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 13880,
+      "signals": {
+        "sufficiency": 0.8481,
+        "chunk_agreement": 0.7537,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 13880,
+      "action": "generate",
+      "reason": "sufficiency 0.85 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 19303,
+      "draft_answer": "The evidence provided does not indicate that ETH Zurich stopped its Bachelor's programme in human medicine after the first cohort. On the contrary, the chunks describe the programme as ongoing: there are currently three cohorts, about 85–90% of students are expected to complete the degree, and ETH is working to strengthen clinical teaching and partnerships (e.g., with Kantonsspital Baden) to further develop the programme. So the premise of the question is not supported by the chunks.",
+      "citations": [
+        "245fa96d5be0410ba2325d6203a2308e06fb6513_fixed_0",
+        "c6d97a8571c20410874b38e47c5dde9e3236f81a_fixed_0",
+        "245fa96d5be0410ba2325d6203a2308e06fb6513_fixed_2"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 19303,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 20146,
+      "rewritten_query": "Why did ETH Zurich discontinue terminate end its Bachelor's degree programme in human medicine after the first cohort completed graduated",
+      "old_mode": "bm25",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 62271,
+      "mode": "voting",
+      "query": "Why did ETH Zurich discontinue terminate end its Bachelor's degree programme in human medicine after the first cohort completed graduated",
+      "n_chunks": 8,
+      "top_ids": [
+        "245fa96d5be0410ba2325d6203a2308e06fb6513_fixed_0",
+        "f3a573671f09ff82e10eac134debfd6d8b6690a3_fixed_1",
+        "245fa96d5be0410ba2325d6203a2308e06fb6513_fixed_2",
+        "5a806b668caec4cf851a5ab15a0459c429e3fe1b_fixed_0",
+        "245fa96d5be0410ba2325d6203a2308e06fb6513_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 62291,
+      "signals": {
+        "sufficiency": 0.8309,
+        "chunk_agreement": 0.7555,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 62291,
+      "action": "generate",
+      "reason": "sufficiency 0.83 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 68073,
+      "draft_answer": "The evidence provided does not indicate that ETH Zurich discontinued its Bachelor's degree programme in human medicine. On the contrary, the chunks describe the programme as ongoing and successful: 75 of the first cohort's graduates moved on to master's programmes (in Zurich, Basel, and USI Lugano), prospective student interest has grown, and ETH leaders (Wolfrum, Goldhahn, and Rector Springman) discuss future plans to strengthen clinical teaching and establish further medical training (e.g., a MAS in clinical research). No reason for termination is given because no termination is mentioned.",
+      "citations": [
+        "245fa96d5be0410ba2325d6203a2308e06fb6513_fixed_0",
+        "245fa96d5be0410ba2325d6203a2308e06fb6513_fixed_1",
+        "245fa96d5be0410ba2325d6203a2308e06fb6513_fixed_2"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 68073,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 1
+    },
+    {
+      "step": "recover",
+      "t_ms": 69397,
+      "rewritten_query": "Why did ETH Zurich discontinue terminate end its undergraduate bachelor degree programme in human medicine clinical medicine after the initial first cohort of students",
+      "old_mode": "voting",
+      "new_mode": "graphrag",
+      "retries_left": 0
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 79211,
+      "mode": "graphrag",
+      "query": "Why did ETH Zurich discontinue terminate end its undergraduate bachelor degree programme in human medicine clinical medicine after the initial first cohort of students",
+      "n_chunks": 8,
+      "top_ids": [
+        "245fa96d5be0410ba2325d6203a2308e06fb6513_fixed_0",
+        "245fa96d5be0410ba2325d6203a2308e06fb6513_fixed_2",
+        "5a806b668caec4cf851a5ab15a0459c429e3fe1b_fixed_0",
+        "e521e65ed29aa77417d1561c3257e573122fe8fe_fixed_2",
+        "f3a573671f09ff82e10eac134debfd6d8b6690a3_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 79230,
+      "signals": {
+        "sufficiency": 0.8367,
+        "chunk_agreement": 0.743,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 79230,
+      "action": "generate",
+      "reason": "sufficiency 0.84 ≥ 0.40 → generate",
+      "retries_left": 0
+    },
+    {
+      "step": "generate",
+      "t_ms": 85480,
+      "draft_answer": "The provided chunks do not state that ETH Zurich discontinued its bachelor's degree programme in human medicine after the first cohort. On the contrary, the evidence indicates the programme continued beyond the first cohort: it references \"the current three cohorts\" and ongoing plans to strengthen clinical teaching, integrate clinical partners, and expand into further medical training (e.g., a planned MAS in clinical research). Therefore, the premise of the question is not supported by the chunks.",
+      "citations": [
+        "245fa96d5be0410ba2325d6203a2308e06fb6513_fixed_0",
+        "245fa96d5be0410ba2325d6203a2308e06fb6513_fixed_2",
+        "f3a573671f09ff82e10eac134debfd6d8b6690a3_fixed_1"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 85480,
+      "action": "abstain",
+      "reason": "generator found no supporting evidence → abstain",
+      "retries_left": 0
+    },
+    {
+      "step": "final",
+      "t_ms": 85480,
+      "action": "abstain",
+      "answer": null,
+      "abstain_reason": "generator found no supporting evidence → abstain",
+      "confidence": 0.0,
+      "mode_used": "graphrag",
+      "signals": {
+        "sufficiency": 0.8367,
+        "chunk_agreement": 0.743,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    }
+  ],
+  "final": {
+    "action": "abstain",
+    "answer": null,
+    "abstain_reason": "generator found no supporting evidence → abstain",
+    "confidence": 0.0,
+    "mode_used": "graphrag",
+    "signals": {
+      "sufficiency": 0.8367,
+      "chunk_agreement": 0.743,
+      "grounding": 0.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.0
+    }
+  }
+}

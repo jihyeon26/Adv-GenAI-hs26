@@ -1,0 +1,261 @@
+{
+  "qid": "G08-008",
+  "query": "Why did Joël Mesot resign as President of ETH Zurich in 2018?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "joël mesot",
+      "eth zurich",
+      "president",
+      "resignation",
+      "2018"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 4188,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "joël mesot",
+        "eth zurich",
+        "president",
+        "resignation",
+        "2018"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 4611,
+      "mode": "bm25",
+      "query": "Why did Joël Mesot resign as President of ETH Zurich in 2018?",
+      "n_chunks": 8,
+      "top_ids": [
+        "996dd0fdbefd765b0550714e2c655c37e9459676_fixed_1",
+        "8a71b2cf6c4aa6886484c87824267a78b771db40_fixed_4",
+        "996dd0fdbefd765b0550714e2c655c37e9459676_fixed_0",
+        "8a71b2cf6c4aa6886484c87824267a78b771db40_fixed_3",
+        "4317188c2a84878754e495b52e9f9bfd40da958b_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 4664,
+      "signals": {
+        "sufficiency": 0.6209,
+        "chunk_agreement": 0.6629,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 4664,
+      "action": "generate",
+      "reason": "sufficiency 0.62 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 7972,
+      "draft_answer": "The provided chunks do not contain information about Joël Mesot resigning as President of ETH Zurich in 2018. (In fact, Mesot became President of ETH Zurich; the chunks do not address this question.)",
+      "citations": [],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 7972,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 9806,
+      "rewritten_query": "When did Joël Mesot resign as President of ETH Zurich and what were the reasons for his resignation",
+      "old_mode": "bm25",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 10614,
+      "mode": "voting",
+      "query": "When did Joël Mesot resign as President of ETH Zurich and what were the reasons for his resignation",
+      "n_chunks": 8,
+      "top_ids": [
+        "0c5605ca4f653c54d3d3ae5f59ae8444d864e725_fixed_0",
+        "996dd0fdbefd765b0550714e2c655c37e9459676_fixed_1",
+        "4317188c2a84878754e495b52e9f9bfd40da958b_fixed_1",
+        "b129697af2fe4b532cd5ca8d8b94a89e33578d25_fixed_0",
+        "8ce837c16e7dad4f4db2f57facd68f83f1b8fa6d_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 10701,
+      "signals": {
+        "sufficiency": 0.7405,
+        "chunk_agreement": 0.6926,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 10701,
+      "action": "generate",
+      "reason": "sufficiency 0.74 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 13259,
+      "draft_answer": "The provided chunks do not state that Joël Mesot resigned as President of ETH Zurich, nor do they give a date or reasons for any such resignation. They only indicate that he has been President of ETH Zurich since 1 January 2019.",
+      "citations": [
+        "8ce837c16e7dad4f4db2f57facd68f83f1b8fa6d_fixed_0"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 13259,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 1
+    },
+    {
+      "step": "recover",
+      "t_ms": 14387,
+      "rewritten_query": "Why did Joël Mesot resign step down leave position as President Rector of Swiss Federal Institute of Technology Zurich ETH Zürich in 2018?",
+      "old_mode": "voting",
+      "new_mode": "graphrag",
+      "retries_left": 0
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 14435,
+      "mode": "graphrag",
+      "query": "Why did Joël Mesot resign step down leave position as President Rector of Swiss Federal Institute of Technology Zurich ETH Zürich in 2018?",
+      "n_chunks": 8,
+      "top_ids": [
+        "b129697af2fe4b532cd5ca8d8b94a89e33578d25_fixed_1",
+        "be7a68bb6b23992ff2ae8b4ee7c941d8cc19ba9b_fixed_0",
+        "b129697af2fe4b532cd5ca8d8b94a89e33578d25_fixed_0",
+        "8ce837c16e7dad4f4db2f57facd68f83f1b8fa6d_fixed_0",
+        "980e651c034073054b4ce14a297d842808a6c3aa_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 14503,
+      "signals": {
+        "sufficiency": 0.8019,
+        "chunk_agreement": 0.8082,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 14503,
+      "action": "generate",
+      "reason": "sufficiency 0.80 ≥ 0.40 → generate",
+      "retries_left": 0
+    },
+    {
+      "step": "generate",
+      "t_ms": 17781,
+      "draft_answer": "The provided chunks do not state that Joël Mesot resigned or stepped down from the ETH Zurich presidency in 2018. On the contrary, they indicate he was appointed as ETH president and began serving on 1 January 2019, having previously been director of the Paul Scherrer Institute (PSI). The evidence does not support the premise of the question.",
+      "citations": [
+        "be7a68bb6b23992ff2ae8b4ee7c941d8cc19ba9b_fixed_0",
+        "8ce837c16e7dad4f4db2f57facd68f83f1b8fa6d_fixed_0"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 17781,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 0
+    },
+    {
+      "step": "verify",
+      "t_ms": 20409,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The draft correctly notes that the evidence does not support the premise. The chunks confirm Mesot became ETH president on 1 January 2019 after heading PSI, and none mention a 2018 resignation.",
+      "signals": {
+        "sufficiency": 0.8019,
+        "chunk_agreement": 0.8082,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.9208
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 20409,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 0
+    },
+    {
+      "step": "final",
+      "t_ms": 20409,
+      "action": "answer",
+      "answer": "The provided chunks do not state that Joël Mesot resigned or stepped down from the ETH Zurich presidency in 2018. On the contrary, they indicate he was appointed as ETH president and began serving on 1 January 2019, having previously been director of the Paul Scherrer Institute (PSI). The evidence does not support the premise of the question.",
+      "citations": [
+        "be7a68bb6b23992ff2ae8b4ee7c941d8cc19ba9b_fixed_0",
+        "8ce837c16e7dad4f4db2f57facd68f83f1b8fa6d_fixed_0"
+      ],
+      "confidence": 0.9208,
+      "conflict_flag": false,
+      "mode_used": "graphrag",
+      "signals": {
+        "sufficiency": 0.8019,
+        "chunk_agreement": 0.8082,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.9208
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "The provided chunks do not state that Joël Mesot resigned or stepped down from the ETH Zurich presidency in 2018. On the contrary, they indicate he was appointed as ETH president and began serving on 1 January 2019, having previously been director of the Paul Scherrer Institute (PSI). The evidence does not support the premise of the question.",
+    "citations": [
+      "be7a68bb6b23992ff2ae8b4ee7c941d8cc19ba9b_fixed_0",
+      "8ce837c16e7dad4f4db2f57facd68f83f1b8fa6d_fixed_0"
+    ],
+    "confidence": 0.9208,
+    "conflict_flag": false,
+    "mode_used": "graphrag",
+    "signals": {
+      "sufficiency": 0.8019,
+      "chunk_agreement": 0.8082,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.9208
+    }
+  }
+}

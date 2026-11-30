@@ -1,0 +1,222 @@
+{
+  "qid": "G05-002",
+  "query": "How many members and associated members were engaged at the Center for Learning Systems (CLS) in mid-2020?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "center for learning systems",
+      "cls",
+      "members",
+      "2020"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1825,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "center for learning systems",
+        "cls",
+        "members",
+        "2020"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 2341,
+      "mode": "bm25",
+      "query": "How many members and associated members were engaged at the Center for Learning Systems (CLS) in mid-2020?",
+      "n_chunks": 8,
+      "top_ids": [
+        "ae5b830c9cab4ca4e9e224525d7202e8c45858d7_fixed_0",
+        "02e33ac9acd4632df4a782b7906d7e4327cfb8a0_fixed_1",
+        "b129697af2fe4b532cd5ca8d8b94a89e33578d25_fixed_2",
+        "abe6479749057a06b54afb1af9ec1522cba6fdb0_fixed_1",
+        "95c66281802d1703b9077d0323540867e4c3ef80_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 2392,
+      "signals": {
+        "sufficiency": 0.4905,
+        "chunk_agreement": 0.5955,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 2392,
+      "action": "generate",
+      "reason": "sufficiency 0.49 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 3767,
+      "draft_answer": "The provided chunks contain no information about the Center for Learning Systems (CLS) or its membership numbers in mid-2020.",
+      "citations": [],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 3767,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 4468,
+      "rewritten_query": "Center for Learning Systems CLS members associated members staff 2020",
+      "old_mode": "bm25",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 5083,
+      "mode": "voting",
+      "query": "Center for Learning Systems CLS members associated members staff 2020",
+      "n_chunks": 8,
+      "top_ids": [
+        "bff4a731cbf5dd80df65c77eddfbf3e51e397b97_fixed_0",
+        "2f103eab4183480cacc9a157e84002a2f2271487_fixed_3",
+        "33b82aa3677c7d8d2331e106e0a0f2c28c386971_fixed_0",
+        "4ac6bf13893a7a7773e635455a6ca0b337d30cb5_fixed_0",
+        "b49db4e18732f85c13981af5af52788e67fbeb87_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 5098,
+      "signals": {
+        "sufficiency": 0.533,
+        "chunk_agreement": 0.6465,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 5098,
+      "action": "generate",
+      "reason": "sufficiency 0.53 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 6778,
+      "draft_answer": "The provided chunks do not contain information about the Center for Learning Systems (CLS), its members, associated members, or staff in 2020.",
+      "citations": [],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 6778,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 1
+    },
+    {
+      "step": "recover",
+      "t_ms": 7519,
+      "rewritten_query": "Center for Learning Systems CLS members associated members staff 2020 mid-year",
+      "old_mode": "voting",
+      "new_mode": "graphrag",
+      "retries_left": 0
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 7570,
+      "mode": "graphrag",
+      "query": "Center for Learning Systems CLS members associated members staff 2020 mid-year",
+      "n_chunks": 8,
+      "top_ids": [
+        "4ac6bf13893a7a7773e635455a6ca0b337d30cb5_fixed_0",
+        "ac984cadf6dc649ef2a54866c27da0c6eacda1bf_fixed_0",
+        "dd8c42834ce64098d636dff50543adb2b093d487_fixed_0",
+        "f8f81250d76c51208add895e66ea99aec5b92101_fixed_1",
+        "9955af99ab82a0413d1a00256b3edeced886a7d9_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 7601,
+      "signals": {
+        "sufficiency": 0.6297,
+        "chunk_agreement": 0.682,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 7601,
+      "action": "generate",
+      "reason": "sufficiency 0.63 ≥ 0.40 → generate",
+      "retries_left": 0
+    },
+    {
+      "step": "generate",
+      "t_ms": 9262,
+      "draft_answer": "The provided chunks do not contain any information about the Center for Learning Systems (CLS) members, associated members, or staff as of mid-year 2020.",
+      "citations": [],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 9262,
+      "action": "abstain",
+      "reason": "generator found no supporting evidence → abstain",
+      "retries_left": 0
+    },
+    {
+      "step": "final",
+      "t_ms": 9262,
+      "action": "abstain",
+      "answer": null,
+      "abstain_reason": "generator found no supporting evidence → abstain",
+      "confidence": 0.0,
+      "mode_used": "graphrag",
+      "signals": {
+        "sufficiency": 0.6297,
+        "chunk_agreement": 0.682,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    }
+  ],
+  "final": {
+    "action": "abstain",
+    "answer": null,
+    "abstain_reason": "generator found no supporting evidence → abstain",
+    "confidence": 0.0,
+    "mode_used": "graphrag",
+    "signals": {
+      "sufficiency": 0.6297,
+      "chunk_agreement": 0.682,
+      "grounding": 0.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.0
+    }
+  }
+}

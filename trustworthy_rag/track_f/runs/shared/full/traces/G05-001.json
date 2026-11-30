@@ -1,0 +1,145 @@
+{
+  "qid": "G05-001",
+  "query": "In ETH Zurich's new rolling forecast process, when is the budget value for the following year derived?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "eth zurich",
+      "rolling forecast process",
+      "budget"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1841,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "eth zurich",
+        "rolling forecast process",
+        "budget"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 14351,
+      "mode": "bm25",
+      "query": "In ETH Zurich's new rolling forecast process, when is the budget value for the following year derived?",
+      "n_chunks": 8,
+      "top_ids": [
+        "3e63b1dc1a651b2ed5337cf36800ddfa635ab657_fixed_0",
+        "ec6156d27949b531a3f4a2a36cd9c5a078c26a6c_fixed_0",
+        "6af37a5d24c787016f746ab4797012fcaf97d605_fixed_1",
+        "c263cf9dccb7f5bb3fb93d4f788ce1d28f0baefd_fixed_1",
+        "6af37a5d24c787016f746ab4797012fcaf97d605_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 14371,
+      "signals": {
+        "sufficiency": 0.6877,
+        "chunk_agreement": 0.6888,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 14371,
+      "action": "generate",
+      "reason": "sufficiency 0.69 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 18674,
+      "draft_answer": "The budget value for the following year is derived in the fourth quarter as part of the second forecast.",
+      "citations": [
+        "3e63b1dc1a651b2ed5337cf36800ddfa635ab657_fixed_0",
+        "ec6156d27949b531a3f4a2a36cd9c5a078c26a6c_fixed_0"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 18674,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 20930,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The draft answer directly matches the evidence in chunks 3e63b1dc and ec6156d2, which state the budget value for the following year is derived in the fourth quarter as part of the second forecast.",
+      "signals": {
+        "sufficiency": 0.6877,
+        "chunk_agreement": 0.6888,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8751
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 20930,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 20930,
+      "action": "answer",
+      "answer": "The budget value for the following year is derived in the fourth quarter as part of the second forecast.",
+      "citations": [
+        "3e63b1dc1a651b2ed5337cf36800ddfa635ab657_fixed_0",
+        "ec6156d27949b531a3f4a2a36cd9c5a078c26a6c_fixed_0"
+      ],
+      "confidence": 0.8751,
+      "conflict_flag": false,
+      "mode_used": "bm25",
+      "signals": {
+        "sufficiency": 0.6877,
+        "chunk_agreement": 0.6888,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8751
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "The budget value for the following year is derived in the fourth quarter as part of the second forecast.",
+    "citations": [
+      "3e63b1dc1a651b2ed5337cf36800ddfa635ab657_fixed_0",
+      "ec6156d27949b531a3f4a2a36cd9c5a078c26a6c_fixed_0"
+    ],
+    "confidence": 0.8751,
+    "conflict_flag": false,
+    "mode_used": "bm25",
+    "signals": {
+      "sufficiency": 0.6877,
+      "chunk_agreement": 0.6888,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.8751
+    }
+  }
+}

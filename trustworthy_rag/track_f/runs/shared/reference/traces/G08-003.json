@@ -1,0 +1,146 @@
+{
+  "qid": "G08-003",
+  "query": "How many students from the first cohort of ETH's Bachelor's programme in Human Medicine went on to a Master's in human medicine at USI in Lugano?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "eth",
+      "bachelor's programme",
+      "human medicine",
+      "usi",
+      "lugano"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1895,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "eth",
+        "bachelor's programme",
+        "human medicine",
+        "usi",
+        "lugano"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 2773,
+      "mode": "bm25",
+      "query": "How many students from the first cohort of ETH's Bachelor's programme in Human Medicine went on to a Master's in human medicine at USI in Lugano?",
+      "n_chunks": 8,
+      "top_ids": [
+        "245fa96d5be0410ba2325d6203a2308e06fb6513_fixed_0",
+        "23d2d834f55e09fa188949152a363377df8b9fac_fixed_0",
+        "44ed8d4b91d5b9ceb1ccb6801f6563c48b9e8d95_fixed_0",
+        "bcf29af37575cb9f3424fba77d2aae360691388a_fixed_2",
+        "3457fe7e9618792280b900c8351d6b521beeffe1_fixed_2"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 2911,
+      "signals": {
+        "sufficiency": 0.662,
+        "chunk_agreement": 0.5501,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 2911,
+      "action": "generate",
+      "reason": "sufficiency 0.66 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 6027,
+      "draft_answer": "35 students from the first cohort went on to a Master's in human medicine at USI in Lugano.",
+      "citations": [
+        "245fa96d5be0410ba2325d6203a2308e06fb6513_fixed_0"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 6027,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 8116,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The first chunk explicitly states that 35 students from the first cohort are studying for a master's in human medicine at USI in Lugano, directly supporting the draft.",
+      "signals": {
+        "sufficiency": 0.662,
+        "chunk_agreement": 0.5501,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8648
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 8116,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 8116,
+      "action": "answer",
+      "answer": "35 students from the first cohort went on to a Master's in human medicine at USI in Lugano.",
+      "citations": [
+        "245fa96d5be0410ba2325d6203a2308e06fb6513_fixed_0"
+      ],
+      "confidence": 0.8648,
+      "conflict_flag": false,
+      "mode_used": "bm25",
+      "signals": {
+        "sufficiency": 0.662,
+        "chunk_agreement": 0.5501,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8648
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "35 students from the first cohort went on to a Master's in human medicine at USI in Lugano.",
+    "citations": [
+      "245fa96d5be0410ba2325d6203a2308e06fb6513_fixed_0"
+    ],
+    "confidence": 0.8648,
+    "conflict_flag": false,
+    "mode_used": "bm25",
+    "signals": {
+      "sufficiency": 0.662,
+      "chunk_agreement": 0.5501,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.8648
+    }
+  }
+}

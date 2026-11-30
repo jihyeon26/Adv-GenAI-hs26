@@ -1,0 +1,145 @@
+{
+  "qid": "G05-003",
+  "query": "How small are the smallest copper dots that ETH researchers can print with their modified micropipette?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "copper dots",
+      "micropipette",
+      "ETH researchers"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1881,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "copper dots",
+        "micropipette",
+        "ETH researchers"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 14524,
+      "mode": "bm25",
+      "query": "How small are the smallest copper dots that ETH researchers can print with their modified micropipette?",
+      "n_chunks": 8,
+      "top_ids": [
+        "9f5fcb389528e7ca86769075e6d807076fe4d341_fixed_1",
+        "1483b2be5557b660a8f7e3711054d4de141b1798_fixed_0",
+        "1483b2be5557b660a8f7e3711054d4de141b1798_fixed_1",
+        "6923202b056460218bb314e0b94b80a6be2e060e_fixed_1",
+        "9f5fcb389528e7ca86769075e6d807076fe4d341_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 14549,
+      "signals": {
+        "sufficiency": 0.6929,
+        "chunk_agreement": 0.7208,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 14549,
+      "action": "generate",
+      "reason": "sufficiency 0.69 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 18443,
+      "draft_answer": "The smallest copper 3D pixels the ETH researchers can print with their modified micropipette (FluidFM) are 800 nanometres in diameter (ranging up to more than five micrometres).",
+      "citations": [
+        "1483b2be5557b660a8f7e3711054d4de141b1798_fixed_0",
+        "9f5fcb389528e7ca86769075e6d807076fe4d341_fixed_1"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 18443,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 20660,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The draft's claim that the smallest copper 3D pixels are 800 nanometres in diameter (up to more than five micrometres) is directly supported by the evidence chunks.",
+      "signals": {
+        "sufficiency": 0.6929,
+        "chunk_agreement": 0.7208,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8772
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 20660,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 20660,
+      "action": "answer",
+      "answer": "The smallest copper 3D pixels the ETH researchers can print with their modified micropipette (FluidFM) are 800 nanometres in diameter (ranging up to more than five micrometres).",
+      "citations": [
+        "1483b2be5557b660a8f7e3711054d4de141b1798_fixed_0",
+        "9f5fcb389528e7ca86769075e6d807076fe4d341_fixed_1"
+      ],
+      "confidence": 0.8772,
+      "conflict_flag": false,
+      "mode_used": "bm25",
+      "signals": {
+        "sufficiency": 0.6929,
+        "chunk_agreement": 0.7208,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8772
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "The smallest copper 3D pixels the ETH researchers can print with their modified micropipette (FluidFM) are 800 nanometres in diameter (ranging up to more than five micrometres).",
+    "citations": [
+      "1483b2be5557b660a8f7e3711054d4de141b1798_fixed_0",
+      "9f5fcb389528e7ca86769075e6d807076fe4d341_fixed_1"
+    ],
+    "confidence": 0.8772,
+    "conflict_flag": false,
+    "mode_used": "bm25",
+    "signals": {
+      "sufficiency": 0.6929,
+      "chunk_agreement": 0.7208,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.8772
+    }
+  }
+}

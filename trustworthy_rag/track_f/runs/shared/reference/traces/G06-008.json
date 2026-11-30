@@ -1,0 +1,262 @@
+{
+  "qid": "G06-008",
+  "query": "Which crisps did quiz winners get in the ETH course with virtual tours of Hilti factories?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "eth",
+      "crisps",
+      "quiz",
+      "hilti",
+      "virtual tours"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1864,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "eth",
+        "crisps",
+        "quiz",
+        "hilti",
+        "virtual tours"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 2600,
+      "mode": "bm25",
+      "query": "Which crisps did quiz winners get in the ETH course with virtual tours of Hilti factories?",
+      "n_chunks": 8,
+      "top_ids": [
+        "b349d26c5b6cb1f678a511cd83b564495eee7f45_fixed_0",
+        "bc65bee9d460f18121339af77e22c0960240b7d6_fixed_3",
+        "e6e09fa28655b79e793c4116bca5454d6587851e_fixed_0",
+        "bc65bee9d460f18121339af77e22c0960240b7d6_fixed_2",
+        "0f9b6bf85272a8397cfd43d760fd42ccece101c3_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 2726,
+      "signals": {
+        "sufficiency": 0.5523,
+        "chunk_agreement": 0.6057,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 2726,
+      "action": "generate",
+      "reason": "sufficiency 0.55 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 4610,
+      "draft_answer": "The provided chunks do not mention the specific crisps given to quiz winners in the ETH course featuring virtual tours of Hilti factories.",
+      "citations": [],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 4610,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 5355,
+      "rewritten_query": "ETH course quiz winners prize crisps Hilti factory virtual tour",
+      "old_mode": "bm25",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 6784,
+      "mode": "voting",
+      "query": "ETH course quiz winners prize crisps Hilti factory virtual tour",
+      "n_chunks": 8,
+      "top_ids": [
+        "e6e09fa28655b79e793c4116bca5454d6587851e_fixed_0",
+        "0f9b6bf85272a8397cfd43d760fd42ccece101c3_fixed_0",
+        "0f9b6bf85272a8397cfd43d760fd42ccece101c3_fixed_1",
+        "ce2d68aeaf9b05310d42e06a13fa47d6e8573027_fixed_0",
+        "c3689673a0733ac890aa22dfe29ee68c23b8de8e_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 6829,
+      "signals": {
+        "sufficiency": 0.5971,
+        "chunk_agreement": 0.6495,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 6829,
+      "action": "generate",
+      "reason": "sufficiency 0.60 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 10982,
+      "draft_answer": "The provided chunks do not mention a quiz with prize crisps, a Hilti factory, or a virtual tour related to such a prize. The closest reference is a video lecture series by Netland on production management (including industry 4.0 and virtual factory practice) with quizzes, but no mention of Hilti or crisps as prizes.",
+      "citations": [
+        "0f9b6bf85272a8397cfd43d760fd42ccece101c3_fixed_0",
+        "0f9b6bf85272a8397cfd43d760fd42ccece101c3_fixed_1"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 10982,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 1
+    },
+    {
+      "step": "recover",
+      "t_ms": 11801,
+      "rewritten_query": "ETH course virtual tours Hilti factories quiz winners prize crisps snacks",
+      "old_mode": "voting",
+      "new_mode": "graphrag",
+      "retries_left": 0
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 11947,
+      "mode": "graphrag",
+      "query": "ETH course virtual tours Hilti factories quiz winners prize crisps snacks",
+      "n_chunks": 8,
+      "top_ids": [
+        "0f9b6bf85272a8397cfd43d760fd42ccece101c3_fixed_0",
+        "0f9b6bf85272a8397cfd43d760fd42ccece101c3_fixed_1",
+        "bfd9fd9694793c0d3910d3ea3459c2d8af585a43_fixed_0",
+        "c3689673a0733ac890aa22dfe29ee68c23b8de8e_fixed_0",
+        "a6ef4bef08ba0ca10386fc75bbfae934ee9778ed_fixed_2"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 11988,
+      "signals": {
+        "sufficiency": 0.6055,
+        "chunk_agreement": 0.6399,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 11988,
+      "action": "generate",
+      "reason": "sufficiency 0.61 ≥ 0.40 → generate",
+      "retries_left": 0
+    },
+    {
+      "step": "generate",
+      "t_ms": 17983,
+      "draft_answer": "The evidence partially addresses the question. It describes an ETH course by Prof. Netland on production management that uses a 'virtual factory' approach, with 44 short video tutorials covering topics like Industry 4.0, Toyota's production system, and just-in-time production, interlaced with questions and quizzes. Students worked on efficiency problems and presented solutions in a flipped classroom format between quizzes. However, the chunks do not mention Hilti factories, quiz winners, prizes, crisps, or snacks in connection with this course.",
+      "citations": [
+        "0f9b6bf85272a8397cfd43d760fd42ccece101c3_fixed_0",
+        "0f9b6bf85272a8397cfd43d760fd42ccece101c3_fixed_1"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 17983,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 0
+    },
+    {
+      "step": "verify",
+      "t_ms": 21338,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The draft accurately summarizes the evidence about Netland's virtual factory course with 44 video tutorials, quizzes, and flipped classroom format, and correctly notes that the chunks do not mention Hilti, quiz winners, prizes, crisps, or snacks.",
+      "signals": {
+        "sufficiency": 0.6055,
+        "chunk_agreement": 0.6399,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8422
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 21338,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 0
+    },
+    {
+      "step": "final",
+      "t_ms": 21338,
+      "action": "answer",
+      "answer": "The evidence partially addresses the question. It describes an ETH course by Prof. Netland on production management that uses a 'virtual factory' approach, with 44 short video tutorials covering topics like Industry 4.0, Toyota's production system, and just-in-time production, interlaced with questions and quizzes. Students worked on efficiency problems and presented solutions in a flipped classroom format between quizzes. However, the chunks do not mention Hilti factories, quiz winners, prizes, crisps, or snacks in connection with this course.",
+      "citations": [
+        "0f9b6bf85272a8397cfd43d760fd42ccece101c3_fixed_0",
+        "0f9b6bf85272a8397cfd43d760fd42ccece101c3_fixed_1"
+      ],
+      "confidence": 0.8422,
+      "conflict_flag": false,
+      "mode_used": "graphrag",
+      "signals": {
+        "sufficiency": 0.6055,
+        "chunk_agreement": 0.6399,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8422
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "The evidence partially addresses the question. It describes an ETH course by Prof. Netland on production management that uses a 'virtual factory' approach, with 44 short video tutorials covering topics like Industry 4.0, Toyota's production system, and just-in-time production, interlaced with questions and quizzes. Students worked on efficiency problems and presented solutions in a flipped classroom format between quizzes. However, the chunks do not mention Hilti factories, quiz winners, prizes, crisps, or snacks in connection with this course.",
+    "citations": [
+      "0f9b6bf85272a8397cfd43d760fd42ccece101c3_fixed_0",
+      "0f9b6bf85272a8397cfd43d760fd42ccece101c3_fixed_1"
+    ],
+    "confidence": 0.8422,
+    "conflict_flag": false,
+    "mode_used": "graphrag",
+    "signals": {
+      "sufficiency": 0.6055,
+      "chunk_agreement": 0.6399,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.8422
+    }
+  }
+}

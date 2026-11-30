@@ -1,0 +1,206 @@
+{
+  "qid": "G05-003",
+  "query": "How small are the smallest copper dots that ETH researchers can print with their modified micropipette?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "copper dots",
+      "micropipette",
+      "ETH researchers"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 946,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "copper dots",
+        "micropipette",
+        "ETH researchers"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 1582,
+      "mode": "bm25",
+      "query": "How small are the smallest copper dots that ETH researchers can print with their modified micropipette?",
+      "n_chunks": 8,
+      "top_ids": [
+        "e29d09a9dfead061cf92f7062ed3f5744b25a84a_fixed_0",
+        "af32419de4286ccfeda9974db0d9c87c2ba2e793_fixed_0",
+        "1483b2be5557b660a8f7e3711054d4de141b1798_fixed_1",
+        "a31e9190e71640f1e62fd5aa9f6eebc9889f736a_fixed_0",
+        "6923202b056460218bb314e0b94b80a6be2e060e_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 1624,
+      "signals": {
+        "sufficiency": 0.6661,
+        "chunk_agreement": 0.6316,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 1624,
+      "action": "generate",
+      "reason": "sufficiency 0.67 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 5176,
+      "draft_answer": "The provided chunks do not state the size of the smallest copper dots printable with the modified micropipette. They mention related work (e.g., nested microspirals of copper, and a two-metal nano-pillar only 250 nanometres wide containing copper and silver sections), but no specific figure for the smallest pure copper dots.",
+      "citations": [
+        "1483b2be5557b660a8f7e3711054d4de141b1798_fixed_1",
+        "6923202b056460218bb314e0b94b80a6be2e060e_fixed_1"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 5176,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 6237,
+      "rewritten_query": "copper nanoparticles printing micropipette ETH smallest minimum size diameter nanometers",
+      "old_mode": "bm25",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 7772,
+      "mode": "voting",
+      "query": "copper nanoparticles printing micropipette ETH smallest minimum size diameter nanometers",
+      "n_chunks": 8,
+      "top_ids": [
+        "1483b2be5557b660a8f7e3711054d4de141b1798_fixed_0",
+        "e29d09a9dfead061cf92f7062ed3f5744b25a84a_fixed_0",
+        "e29d09a9dfead061cf92f7062ed3f5744b25a84a_fixed_1",
+        "1483b2be5557b660a8f7e3711054d4de141b1798_fixed_2",
+        "1483b2be5557b660a8f7e3711054d4de141b1798_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 7851,
+      "signals": {
+        "sufficiency": 0.7558,
+        "chunk_agreement": 0.7955,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 7851,
+      "action": "generate",
+      "reason": "sufficiency 0.76 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 12651,
+      "draft_answer": "The provided chunks do not state a specific smallest size or minimum diameter in nanometers for the copper nanoparticles or printed structures. They describe the FluidFM micropipette technique developed at ETH Zurich for printing copper (and other metals) 3D microstructures using hollow AFM cantilevers, with reference to 'sub-micron to sub-mm metal structures,' but no exact nanometer figure is given.",
+      "citations": [
+        "1483b2be5557b660a8f7e3711054d4de141b1798_fixed_0",
+        "1483b2be5557b660a8f7e3711054d4de141b1798_fixed_1",
+        "e29d09a9dfead061cf92f7062ed3f5744b25a84a_fixed_1"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 12651,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 1
+    },
+    {
+      "step": "verify",
+      "t_ms": 15928,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The draft correctly states that no specific nanometer minimum size is given in the chunks, and accurately references the 'sub-micron to sub-mm metal structures' phrase and the FluidFM/ETH Zurich context present in the evidence.",
+      "signals": {
+        "sufficiency": 0.7558,
+        "chunk_agreement": 0.7955,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.9023
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 15928,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 1
+    },
+    {
+      "step": "final",
+      "t_ms": 15928,
+      "action": "answer",
+      "answer": "The provided chunks do not state a specific smallest size or minimum diameter in nanometers for the copper nanoparticles or printed structures. They describe the FluidFM micropipette technique developed at ETH Zurich for printing copper (and other metals) 3D microstructures using hollow AFM cantilevers, with reference to 'sub-micron to sub-mm metal structures,' but no exact nanometer figure is given.",
+      "citations": [
+        "1483b2be5557b660a8f7e3711054d4de141b1798_fixed_0",
+        "1483b2be5557b660a8f7e3711054d4de141b1798_fixed_1",
+        "e29d09a9dfead061cf92f7062ed3f5744b25a84a_fixed_1"
+      ],
+      "confidence": 0.9023,
+      "conflict_flag": false,
+      "mode_used": "voting",
+      "signals": {
+        "sufficiency": 0.7558,
+        "chunk_agreement": 0.7955,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.9023
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "The provided chunks do not state a specific smallest size or minimum diameter in nanometers for the copper nanoparticles or printed structures. They describe the FluidFM micropipette technique developed at ETH Zurich for printing copper (and other metals) 3D microstructures using hollow AFM cantilevers, with reference to 'sub-micron to sub-mm metal structures,' but no exact nanometer figure is given.",
+    "citations": [
+      "1483b2be5557b660a8f7e3711054d4de141b1798_fixed_0",
+      "1483b2be5557b660a8f7e3711054d4de141b1798_fixed_1",
+      "e29d09a9dfead061cf92f7062ed3f5744b25a84a_fixed_1"
+    ],
+    "confidence": 0.9023,
+    "conflict_flag": false,
+    "mode_used": "voting",
+    "signals": {
+      "sufficiency": 0.7558,
+      "chunk_agreement": 0.7955,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.9023
+    }
+  }
+}

@@ -1,0 +1,191 @@
+{
+  "qid": "G05-018",
+  "query": "How quickly can the solid-state battery developed by the ETH spin-off BTRY be recharged?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "btry",
+      "solid-state battery",
+      "recharge time"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1836,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "btry",
+        "solid-state battery",
+        "recharge time"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 2561,
+      "mode": "bm25",
+      "query": "How quickly can the solid-state battery developed by the ETH spin-off BTRY be recharged?",
+      "n_chunks": 8,
+      "top_ids": [
+        "4fe12bc2852cf5fc47e2760d2d3f08acb6de381c_fixed_2",
+        "21fe623b41004973c7d76a7853db84af4352ed55_fixed_0",
+        "b3611132b4bd4da2db9a7fa0a787ee3048f854f7_fixed_0",
+        "fe6f5a5367e8500916a0bdddf63cddcee145ad72_fixed_3",
+        "3a8b84ca5324d355c3811d27f029514a4d264200_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 2682,
+      "signals": {
+        "sufficiency": 0.3719,
+        "chunk_agreement": 0.5608,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 2682,
+      "action": "switch_mode_and_retrieve",
+      "reason": "sufficiency 0.37 < 0.40; mode 'bm25' tried; recovering with a new mode + rewrite",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 3551,
+      "rewritten_query": "solid-state battery BTRY charging speed recharge time fast charge ETH spin-off",
+      "old_mode": "bm25",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 14575,
+      "mode": "voting",
+      "query": "solid-state battery BTRY charging speed recharge time fast charge ETH spin-off",
+      "n_chunks": 8,
+      "top_ids": [
+        "f05d12f459153bf127729e32d1fb03b574d249c5_fixed_4",
+        "ef3609691af27edc223715419b5b4dd763a843ed_fixed_0",
+        "ef3609691af27edc223715419b5b4dd763a843ed_fixed_2",
+        "ef3609691af27edc223715419b5b4dd763a843ed_fixed_1",
+        "dbc333218adc094c737ba4e886cd9c5a3f5cbe6a_fixed_2"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 14591,
+      "signals": {
+        "sufficiency": 0.5844,
+        "chunk_agreement": 0.7096,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 14591,
+      "action": "generate",
+      "reason": "sufficiency 0.58 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 18485,
+      "draft_answer": "The ETH and Empa spin-off BTRY develops fast-charging solid-state batteries that are also resistant to temperature fluctuations and suitable for a wide range of applications. The batteries are manufactured in a vacuum using a technique derived from semiconductor production, and the finished product is thinner than a hair. However, the provided chunks do not give specific figures for charging speed or recharge time.",
+      "citations": [
+        "ef3609691af27edc223715419b5b4dd763a843ed_fixed_0",
+        "ef3609691af27edc223715419b5b4dd763a843ed_fixed_2",
+        "ef3609691af27edc223715419b5b4dd763a843ed_fixed_1"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 18485,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 1
+    },
+    {
+      "step": "verify",
+      "t_ms": 21713,
+      "grounded": true,
+      "grounding_score": 0.9,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [
+        "solid-state batteries (the chunks don't explicitly call them solid-state)"
+      ],
+      "reason": "The draft's claims about BTRY being an ETH/Empa spin-off, fast-charging, temperature resistant, vacuum manufacturing from semiconductor production, and thinner than a hair are all supported. The 'solid-state' descriptor is not explicitly in the chunks, but the draft correctly notes the chunks lack specific charging speed figures.",
+      "signals": {
+        "sufficiency": 0.5844,
+        "chunk_agreement": 0.7096,
+        "grounding": 0.9,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.7938
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 21713,
+      "action": "answer",
+      "reason": "grounded (score 0.90) → answer",
+      "retries_left": 1
+    },
+    {
+      "step": "final",
+      "t_ms": 21713,
+      "action": "answer",
+      "answer": "The ETH and Empa spin-off BTRY develops fast-charging solid-state batteries that are also resistant to temperature fluctuations and suitable for a wide range of applications. The batteries are manufactured in a vacuum using a technique derived from semiconductor production, and the finished product is thinner than a hair. However, the provided chunks do not give specific figures for charging speed or recharge time.",
+      "citations": [
+        "ef3609691af27edc223715419b5b4dd763a843ed_fixed_0",
+        "ef3609691af27edc223715419b5b4dd763a843ed_fixed_2",
+        "ef3609691af27edc223715419b5b4dd763a843ed_fixed_1"
+      ],
+      "confidence": 0.7938,
+      "conflict_flag": false,
+      "mode_used": "voting",
+      "signals": {
+        "sufficiency": 0.5844,
+        "chunk_agreement": 0.7096,
+        "grounding": 0.9,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.7938
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "The ETH and Empa spin-off BTRY develops fast-charging solid-state batteries that are also resistant to temperature fluctuations and suitable for a wide range of applications. The batteries are manufactured in a vacuum using a technique derived from semiconductor production, and the finished product is thinner than a hair. However, the provided chunks do not give specific figures for charging speed or recharge time.",
+    "citations": [
+      "ef3609691af27edc223715419b5b4dd763a843ed_fixed_0",
+      "ef3609691af27edc223715419b5b4dd763a843ed_fixed_2",
+      "ef3609691af27edc223715419b5b4dd763a843ed_fixed_1"
+    ],
+    "confidence": 0.7938,
+    "conflict_flag": false,
+    "mode_used": "voting",
+    "signals": {
+      "sufficiency": 0.5844,
+      "chunk_agreement": 0.7096,
+      "grounding": 0.9,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.7938
+    }
+  }
+}

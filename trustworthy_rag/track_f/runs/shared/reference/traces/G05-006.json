@@ -1,0 +1,207 @@
+{
+  "qid": "G05-006",
+  "query": "Which ETH Zurich professor received the 2020 Nobel Prize in Physics for discovering the black hole at the centre of the Milky Way?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "ETH Zurich",
+      "Nobel Prize in Physics",
+      "2020",
+      "black hole",
+      "Milky Way"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 2023,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "ETH Zurich",
+        "Nobel Prize in Physics",
+        "2020",
+        "black hole",
+        "Milky Way"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 2888,
+      "mode": "bm25",
+      "query": "Which ETH Zurich professor received the 2020 Nobel Prize in Physics for discovering the black hole at the centre of the Milky Way?",
+      "n_chunks": 8,
+      "top_ids": [
+        "b48e365d7ea9716afe000d3e0297f0614bd8d5b0_fixed_0",
+        "84e72448accbc98244956d404e5c9a024451ae81_fixed_0",
+        "0fe3c058346939cf242f8ab70960f5e08f64dfd7_fixed_0",
+        "2eefa22bc3c4c90d461232a537f3d012dc8384b9_fixed_0",
+        "b48e365d7ea9716afe000d3e0297f0614bd8d5b0_fixed_2"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 2968,
+      "signals": {
+        "sufficiency": 0.6555,
+        "chunk_agreement": 0.6201,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 2968,
+      "action": "generate",
+      "reason": "sufficiency 0.66 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 6965,
+      "draft_answer": "The provided chunks do not identify any ETH Zurich professor as a 2020 Nobel Prize in Physics laureate. The chunks mention Reinhard Genzel (Max Planck Institute for Extraterrestrial Physics) and Andrea Ghez (UCLA) as having provided conclusive evidence for the supermassive black hole Sagittarius A* at the centre of the Milky Way, but neither is described as an ETH Zurich professor, and the 2020 Nobel Prize is not explicitly mentioned.",
+      "citations": [
+        "b48e365d7ea9716afe000d3e0297f0614bd8d5b0_fixed_0",
+        "b48e365d7ea9716afe000d3e0297f0614bd8d5b0_fixed_2"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 6965,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 7822,
+      "rewritten_query": "Which ETH Zurich professor received the 2020 Nobel Prize in Physics for discovering the supermassive black hole at the galactic centre of the Milky Way galaxy?",
+      "old_mode": "bm25",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 8925,
+      "mode": "voting",
+      "query": "Which ETH Zurich professor received the 2020 Nobel Prize in Physics for discovering the supermassive black hole at the galactic centre of the Milky Way galaxy?",
+      "n_chunks": 8,
+      "top_ids": [
+        "b48e365d7ea9716afe000d3e0297f0614bd8d5b0_fixed_0",
+        "b48e365d7ea9716afe000d3e0297f0614bd8d5b0_fixed_3",
+        "b48e365d7ea9716afe000d3e0297f0614bd8d5b0_fixed_2",
+        "0fe3c058346939cf242f8ab70960f5e08f64dfd7_fixed_0",
+        "212c7e570c295cdc83e98c6af76684e48d979746_fixed_5"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 8940,
+      "signals": {
+        "sufficiency": 0.8526,
+        "chunk_agreement": 0.7671,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 8940,
+      "action": "generate",
+      "reason": "sufficiency 0.85 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 13348,
+      "draft_answer": "The evidence does not indicate that any ETH Zurich professor received the 2020 Nobel Prize in Physics for this discovery. According to the chunks, the 2020 Nobel Prize in Physics laureates mentioned in connection with the supermassive black hole at the centre of the Milky Way are Reinhard Genzel (Director of the Max Planck Institute for Extraterrestrial Physics) and Andrea Ghez (Professor of Physics & Astronomy at the University of California, Los Angeles). Ghez was invited to give the Paul Bernays Lectures 2021 at ETH Zurich but is not an ETH Zurich professor.",
+      "citations": [
+        "b48e365d7ea9716afe000d3e0297f0614bd8d5b0_fixed_0",
+        "b48e365d7ea9716afe000d3e0297f0614bd8d5b0_fixed_3"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 13348,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 1
+    },
+    {
+      "step": "verify",
+      "t_ms": 15868,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The draft accurately reflects the evidence: the 2020 Nobel laureates mentioned are Genzel and Ghez, neither of whom is an ETH Zurich professor, and Ghez was invited to the Paul Bernays Lectures 2021.",
+      "signals": {
+        "sufficiency": 0.8526,
+        "chunk_agreement": 0.7671,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.941
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 15868,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 1
+    },
+    {
+      "step": "final",
+      "t_ms": 15868,
+      "action": "answer",
+      "answer": "The evidence does not indicate that any ETH Zurich professor received the 2020 Nobel Prize in Physics for this discovery. According to the chunks, the 2020 Nobel Prize in Physics laureates mentioned in connection with the supermassive black hole at the centre of the Milky Way are Reinhard Genzel (Director of the Max Planck Institute for Extraterrestrial Physics) and Andrea Ghez (Professor of Physics & Astronomy at the University of California, Los Angeles). Ghez was invited to give the Paul Bernays Lectures 2021 at ETH Zurich but is not an ETH Zurich professor.",
+      "citations": [
+        "b48e365d7ea9716afe000d3e0297f0614bd8d5b0_fixed_0",
+        "b48e365d7ea9716afe000d3e0297f0614bd8d5b0_fixed_3"
+      ],
+      "confidence": 0.941,
+      "conflict_flag": false,
+      "mode_used": "voting",
+      "signals": {
+        "sufficiency": 0.8526,
+        "chunk_agreement": 0.7671,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.941
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "The evidence does not indicate that any ETH Zurich professor received the 2020 Nobel Prize in Physics for this discovery. According to the chunks, the 2020 Nobel Prize in Physics laureates mentioned in connection with the supermassive black hole at the centre of the Milky Way are Reinhard Genzel (Director of the Max Planck Institute for Extraterrestrial Physics) and Andrea Ghez (Professor of Physics & Astronomy at the University of California, Los Angeles). Ghez was invited to give the Paul Bernays Lectures 2021 at ETH Zurich but is not an ETH Zurich professor.",
+    "citations": [
+      "b48e365d7ea9716afe000d3e0297f0614bd8d5b0_fixed_0",
+      "b48e365d7ea9716afe000d3e0297f0614bd8d5b0_fixed_3"
+    ],
+    "confidence": 0.941,
+    "conflict_flag": false,
+    "mode_used": "voting",
+    "signals": {
+      "sufficiency": 0.8526,
+      "chunk_agreement": 0.7671,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.941
+    }
+  }
+}

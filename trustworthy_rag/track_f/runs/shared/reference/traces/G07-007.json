@@ -1,0 +1,231 @@
+{
+  "qid": "G07-007",
+  "query": "Why did Joël Mesot resign as president of ETH Zurich in 2021?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "joël mesot",
+      "eth zurich",
+      "president",
+      "2021"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1834,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "joël mesot",
+        "eth zurich",
+        "president",
+        "2021"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 2324,
+      "mode": "bm25",
+      "query": "Why did Joël Mesot resign as president of ETH Zurich in 2021?",
+      "n_chunks": 8,
+      "top_ids": [
+        "996dd0fdbefd765b0550714e2c655c37e9459676_fixed_1",
+        "ea8d22b9ab99e7353716aff3b516180148babd86_fixed_2",
+        "996dd0fdbefd765b0550714e2c655c37e9459676_fixed_0",
+        "2a4078003823dfdc04ce008248994daa15490c4b_fixed_0",
+        "4317188c2a84878754e495b52e9f9bfd40da958b_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 2413,
+      "signals": {
+        "sufficiency": 0.5785,
+        "chunk_agreement": 0.5978,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 2413,
+      "action": "generate",
+      "reason": "sufficiency 0.58 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 4369,
+      "draft_answer": "The provided chunks do not contain information about Joël Mesot resigning as president of ETH Zurich in 2021 or any reasons for such a resignation.",
+      "citations": [],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 4369,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 5179,
+      "rewritten_query": "Why did Joël Mesot resign step down as president rector of ETH Zurich Swiss Federal Institute of Technology Zurich in 2021 2022",
+      "old_mode": "bm25",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 6180,
+      "mode": "voting",
+      "query": "Why did Joël Mesot resign step down as president rector of ETH Zurich Swiss Federal Institute of Technology Zurich in 2021 2022",
+      "n_chunks": 8,
+      "top_ids": [
+        "b129697af2fe4b532cd5ca8d8b94a89e33578d25_fixed_1",
+        "00859327fafc62821b53b9ad083e2a244c1b4470_fixed_2",
+        "996dd0fdbefd765b0550714e2c655c37e9459676_fixed_1",
+        "b129697af2fe4b532cd5ca8d8b94a89e33578d25_fixed_0",
+        "be7a68bb6b23992ff2ae8b4ee7c941d8cc19ba9b_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 6272,
+      "signals": {
+        "sufficiency": 0.7598,
+        "chunk_agreement": 0.7437,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 6272,
+      "action": "generate",
+      "reason": "sufficiency 0.76 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 9746,
+      "draft_answer": "The provided chunks do not indicate that Joël Mesot resigned or stepped down as President of ETH Zurich in 2021 or 2022. The chunks mention him acting as ETH President (e.g., commenting on Detlef Günther's resignation and his own appointment as president), but contain no information about him resigning.",
+      "citations": [
+        "b129697af2fe4b532cd5ca8d8b94a89e33578d25_fixed_1",
+        "b129697af2fe4b532cd5ca8d8b94a89e33578d25_fixed_0",
+        "be7a68bb6b23992ff2ae8b4ee7c941d8cc19ba9b_fixed_0"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 9746,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 1
+    },
+    {
+      "step": "recover",
+      "t_ms": 10354,
+      "rewritten_query": "Joël Mesot resignation president ETH Zurich 2021 reasons why",
+      "old_mode": "voting",
+      "new_mode": "graphrag",
+      "retries_left": 0
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 10460,
+      "mode": "graphrag",
+      "query": "Joël Mesot resignation president ETH Zurich 2021 reasons why",
+      "n_chunks": 8,
+      "top_ids": [
+        "b129697af2fe4b532cd5ca8d8b94a89e33578d25_fixed_1",
+        "be7a68bb6b23992ff2ae8b4ee7c941d8cc19ba9b_fixed_0",
+        "b129697af2fe4b532cd5ca8d8b94a89e33578d25_fixed_0",
+        "8ce837c16e7dad4f4db2f57facd68f83f1b8fa6d_fixed_0",
+        "980e651c034073054b4ce14a297d842808a6c3aa_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 10516,
+      "signals": {
+        "sufficiency": 0.7729,
+        "chunk_agreement": 0.8082,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 10516,
+      "action": "generate",
+      "reason": "sufficiency 0.77 ≥ 0.40 → generate",
+      "retries_left": 0
+    },
+    {
+      "step": "generate",
+      "t_ms": 15398,
+      "draft_answer": "The provided chunks do not mention any resignation of Joël Mesot as president of ETH Zurich in 2021. They indicate he became ETH president on 1 January 2019 and reference his ongoing activities as president (e.g., launching the Rethink project, appointing vice presidents, and commenting on Detlef Günther's resignation). The resignation discussed in the chunks is that of Vice President Detlef Günther, not Mesot. No reasons for a Mesot resignation are given in the evidence.",
+      "citations": [
+        "8ce837c16e7dad4f4db2f57facd68f83f1b8fa6d_fixed_0",
+        "b129697af2fe4b532cd5ca8d8b94a89e33578d25_fixed_1",
+        "b129697af2fe4b532cd5ca8d8b94a89e33578d25_fixed_0",
+        "980e651c034073054b4ce14a297d842808a6c3aa_fixed_1"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 15398,
+      "action": "abstain",
+      "reason": "generator found no supporting evidence → abstain",
+      "retries_left": 0
+    },
+    {
+      "step": "final",
+      "t_ms": 15398,
+      "action": "abstain",
+      "answer": null,
+      "abstain_reason": "generator found no supporting evidence → abstain",
+      "confidence": 0.0,
+      "mode_used": "graphrag",
+      "signals": {
+        "sufficiency": 0.7729,
+        "chunk_agreement": 0.8082,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    }
+  ],
+  "final": {
+    "action": "abstain",
+    "answer": null,
+    "abstain_reason": "generator found no supporting evidence → abstain",
+    "confidence": 0.0,
+    "mode_used": "graphrag",
+    "signals": {
+      "sufficiency": 0.7729,
+      "chunk_agreement": 0.8082,
+      "grounding": 0.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.0
+    }
+  }
+}

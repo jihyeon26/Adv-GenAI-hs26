@@ -1,0 +1,231 @@
+{
+  "qid": "G07-007",
+  "query": "Why did Joël Mesot resign as president of ETH Zurich in 2021?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "joël mesot",
+      "eth zurich",
+      "president",
+      "2021"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 853,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "joël mesot",
+        "eth zurich",
+        "president",
+        "2021"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 11610,
+      "mode": "bm25",
+      "query": "Why did Joël Mesot resign as president of ETH Zurich in 2021?",
+      "n_chunks": 8,
+      "top_ids": [
+        "b129697af2fe4b532cd5ca8d8b94a89e33578d25_fixed_0",
+        "b129697af2fe4b532cd5ca8d8b94a89e33578d25_fixed_1",
+        "5ea98d151f579d366f4792478dce959af1bf84a4_fixed_0",
+        "be7a68bb6b23992ff2ae8b4ee7c941d8cc19ba9b_fixed_0",
+        "5ea98d151f579d366f4792478dce959af1bf84a4_fixed_2"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 11629,
+      "signals": {
+        "sufficiency": 0.716,
+        "chunk_agreement": 0.6877,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 11629,
+      "action": "generate",
+      "reason": "sufficiency 0.72 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 16957,
+      "draft_answer": "The provided chunks do not state that Joël Mesot resigned as president of ETH Zurich in 2021. In fact, they show him still serving as ETH president and commenting on other resignations (such as Vice President for Research Detlef Günther, who is stepping down at the end of 2022). No evidence of a 2021 resignation by Mesot is found.",
+      "citations": [
+        "b129697af2fe4b532cd5ca8d8b94a89e33578d25_fixed_0",
+        "b129697af2fe4b532cd5ca8d8b94a89e33578d25_fixed_1",
+        "5ea98d151f579d366f4792478dce959af1bf84a4_fixed_2"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 16958,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 17840,
+      "rewritten_query": "Joël Mesot resignation president ETH Zurich 2021 reasons why",
+      "old_mode": "bm25",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 28918,
+      "mode": "voting",
+      "query": "Joël Mesot resignation president ETH Zurich 2021 reasons why",
+      "n_chunks": 8,
+      "top_ids": [
+        "b129697af2fe4b532cd5ca8d8b94a89e33578d25_fixed_0",
+        "b129697af2fe4b532cd5ca8d8b94a89e33578d25_fixed_1",
+        "be7a68bb6b23992ff2ae8b4ee7c941d8cc19ba9b_fixed_0",
+        "5ea98d151f579d366f4792478dce959af1bf84a4_fixed_0",
+        "5ea98d151f579d366f4792478dce959af1bf84a4_fixed_2"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 28938,
+      "signals": {
+        "sufficiency": 0.7121,
+        "chunk_agreement": 0.6877,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 28938,
+      "action": "generate",
+      "reason": "sufficiency 0.71 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 36573,
+      "draft_answer": "The provided chunks do not mention any resignation of Joël Mesot as president of ETH Zurich in 2021. On the contrary, Joël Mesot is referred to as the current ETH president who comments on the resignation of Vice President for Research Detlef Günther (effective end of 2022). One chunk also describes Mesot's appointment as ETH president (succeeding Lino Guzzella, who did not stand for a second term in 2018). No reasons for a Mesot resignation are given because no such resignation is documented in these chunks.",
+      "citations": [
+        "b129697af2fe4b532cd5ca8d8b94a89e33578d25_fixed_0",
+        "b129697af2fe4b532cd5ca8d8b94a89e33578d25_fixed_1",
+        "be7a68bb6b23992ff2ae8b4ee7c941d8cc19ba9b_fixed_0",
+        "5ea98d151f579d366f4792478dce959af1bf84a4_fixed_2"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 36573,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 1
+    },
+    {
+      "step": "recover",
+      "t_ms": 37471,
+      "rewritten_query": "Joël Mesot resignation president ETH Zurich 2021 reasons why",
+      "old_mode": "voting",
+      "new_mode": "graphrag",
+      "retries_left": 0
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 42177,
+      "mode": "graphrag",
+      "query": "Joël Mesot resignation president ETH Zurich 2021 reasons why",
+      "n_chunks": 8,
+      "top_ids": [
+        "b129697af2fe4b532cd5ca8d8b94a89e33578d25_fixed_0",
+        "b129697af2fe4b532cd5ca8d8b94a89e33578d25_fixed_1",
+        "be7a68bb6b23992ff2ae8b4ee7c941d8cc19ba9b_fixed_0",
+        "0c5605ca4f653c54d3d3ae5f59ae8444d864e725_fixed_0",
+        "fe974c8e3962883630d1ef68fdf19f3c83bae1b4_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 42197,
+      "signals": {
+        "sufficiency": 0.7498,
+        "chunk_agreement": 0.745,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 42197,
+      "action": "generate",
+      "reason": "sufficiency 0.75 ≥ 0.40 → generate",
+      "retries_left": 0
+    },
+    {
+      "step": "generate",
+      "t_ms": 46063,
+      "draft_answer": "The provided chunks do not contain any information about Joël Mesot resigning as president of ETH Zurich in 2021 or reasons for such a resignation. The chunks instead discuss his appointment as ETH president (succeeding Lino Guzzella), the resignation of Vice President for Research Detlef Günther, a disciplinary investigation interview, and the hiring of Thomas Zurbuchen. No evidence of Mesot's resignation is present.",
+      "citations": [],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 46063,
+      "action": "abstain",
+      "reason": "generator found no supporting evidence → abstain",
+      "retries_left": 0
+    },
+    {
+      "step": "final",
+      "t_ms": 46063,
+      "action": "abstain",
+      "answer": null,
+      "abstain_reason": "generator found no supporting evidence → abstain",
+      "confidence": 0.0,
+      "mode_used": "graphrag",
+      "signals": {
+        "sufficiency": 0.7498,
+        "chunk_agreement": 0.745,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    }
+  ],
+  "final": {
+    "action": "abstain",
+    "answer": null,
+    "abstain_reason": "generator found no supporting evidence → abstain",
+    "confidence": 0.0,
+    "mode_used": "graphrag",
+    "signals": {
+      "sufficiency": 0.7498,
+      "chunk_agreement": 0.745,
+      "grounding": 0.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.0
+    }
+  }
+}

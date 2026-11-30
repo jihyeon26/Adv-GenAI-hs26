@@ -1,0 +1,142 @@
+{
+  "qid": "G10-009",
+  "query": "Which architect designed the original ETH Zurich main building?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "eth zurich",
+      "main building",
+      "architect"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1949,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "eth zurich",
+        "main building",
+        "architect"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 14237,
+      "mode": "bm25",
+      "query": "Which architect designed the original ETH Zurich main building?",
+      "n_chunks": 8,
+      "top_ids": [
+        "66f182671a0bbbdd2d44be66feff52c787dab74d_fixed_0",
+        "66f182671a0bbbdd2d44be66feff52c787dab74d_fixed_1",
+        "d1819b10fa596d4ae4d77d84df2447399b7366c5_fixed_0",
+        "ab5e9d85da75c5a1377bb446c42d4f5634acca04_fixed_0",
+        "00daf781272df2fe9f500569579c7401060c2fc5_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 14257,
+      "signals": {
+        "sufficiency": 0.8376,
+        "chunk_agreement": 0.7571,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 14257,
+      "action": "generate",
+      "reason": "sufficiency 0.84 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 18185,
+      "draft_answer": "The original ETH Zurich main building was designed by Gottfried Semper, together with urban planning inspector Johann Caspar Wolff, who was assigned as a 'guardian of the budget'. The construction contract was awarded to them in 1858.",
+      "citations": [
+        "66f182671a0bbbdd2d44be66feff52c787dab74d_fixed_0"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 18185,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 20796,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The draft's claims about Gottfried Semper designing the building, Johann Caspar Wolff being assigned as 'guardian of the budget', and the contract being awarded in 1858 are all directly supported by chunk 0.",
+      "signals": {
+        "sufficiency": 0.8376,
+        "chunk_agreement": 0.7571,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.935
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 20796,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 20796,
+      "action": "answer",
+      "answer": "The original ETH Zurich main building was designed by Gottfried Semper, together with urban planning inspector Johann Caspar Wolff, who was assigned as a 'guardian of the budget'. The construction contract was awarded to them in 1858.",
+      "citations": [
+        "66f182671a0bbbdd2d44be66feff52c787dab74d_fixed_0"
+      ],
+      "confidence": 0.935,
+      "conflict_flag": false,
+      "mode_used": "bm25",
+      "signals": {
+        "sufficiency": 0.8376,
+        "chunk_agreement": 0.7571,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.935
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "The original ETH Zurich main building was designed by Gottfried Semper, together with urban planning inspector Johann Caspar Wolff, who was assigned as a 'guardian of the budget'. The construction contract was awarded to them in 1858.",
+    "citations": [
+      "66f182671a0bbbdd2d44be66feff52c787dab74d_fixed_0"
+    ],
+    "confidence": 0.935,
+    "conflict_flag": false,
+    "mode_used": "bm25",
+    "signals": {
+      "sufficiency": 0.8376,
+      "chunk_agreement": 0.7571,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.935
+    }
+  }
+}

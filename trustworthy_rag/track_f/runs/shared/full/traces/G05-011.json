@@ -1,0 +1,201 @@
+{
+  "qid": "G05-011",
+  "query": "What is the chemical structure of macrobrevin, the antibiotic substance that ETH researchers discovered on leaf surfaces?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "macrobrevin",
+      "antibiotic",
+      "eth researchers",
+      "leaf surfaces"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1926,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "macrobrevin",
+        "antibiotic",
+        "eth researchers",
+        "leaf surfaces"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 14856,
+      "mode": "bm25",
+      "query": "What is the chemical structure of macrobrevin, the antibiotic substance that ETH researchers discovered on leaf surfaces?",
+      "n_chunks": 8,
+      "top_ids": [
+        "fecf11056a4dfb65f579dd62e0d0588daf9737ee_fixed_0",
+        "8a36b2887f6be70b7683b1eea19d0359e5bc9f26_fixed_0",
+        "73b3c47e0f280f88dd19d897f54fc90310ab4658_fixed_0",
+        "41c032ecf724596deaeac686357ed3b6c8365eb2_fixed_0",
+        "5e99b6bc567f1bd0e20064c64abf1325a506ee31_fixed_4"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 14878,
+      "signals": {
+        "sufficiency": 0.7339,
+        "chunk_agreement": 0.5824,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 14878,
+      "action": "generate",
+      "reason": "sufficiency 0.73 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 19643,
+      "draft_answer": "The provided chunks mention that ETH researchers discovered macrobrevin on leaf surfaces as part of their study of antibiotic interactions in the Arabidopsis leaf microbiome, but they do not describe the chemical structure of macrobrevin.",
+      "citations": [
+        "fecf11056a4dfb65f579dd62e0d0588daf9737ee_fixed_0"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 19643,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 20579,
+      "rewritten_query": "chemical structure macrobrevin antibiotic leaf surface ETH Zurich researchers discovery biosynthesis molecular formula",
+      "old_mode": "bm25",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 33814,
+      "mode": "voting",
+      "query": "chemical structure macrobrevin antibiotic leaf surface ETH Zurich researchers discovery biosynthesis molecular formula",
+      "n_chunks": 8,
+      "top_ids": [
+        "fecf11056a4dfb65f579dd62e0d0588daf9737ee_fixed_0",
+        "ba6dace3cdccdfd67b63eb9c00ee7b0dc649d0f3_fixed_0",
+        "db5c31cae1a010011b7bcd331d4171cac27dcb95_fixed_0",
+        "1be37e573d4614a7eebd55ce44043fd7bcee4ebb_fixed_0",
+        "41c032ecf724596deaeac686357ed3b6c8365eb2_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 33836,
+      "signals": {
+        "sufficiency": 0.7755,
+        "chunk_agreement": 0.7186,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 33836,
+      "action": "generate",
+      "reason": "sufficiency 0.78 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 40713,
+      "draft_answer": "The evidence confirms that ETH Zurich researchers (Vorholt, Piel, Helfrich and colleagues) discovered a new antibiotic called macrobrevin on the leaf surface microbiome of Arabidopsis plants, as part of a study identifying over 700 antibiotic interactions between microbial strains in this previously unexplored habitat. The findings were published in Nature Microbiology (2018), doi:10.1038/s41564-018-0200-0. However, the provided chunks do not describe macrobrevin's chemical structure, molecular formula, or details of its biosynthesis pathway — only that it was discovered via bioinformatic searches for gene clusters controlling substance production combined with laboratory antibiotic-interaction tests.",
+      "citations": [
+        "fecf11056a4dfb65f579dd62e0d0588daf9737ee_fixed_0"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 40713,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 1
+    },
+    {
+      "step": "verify",
+      "t_ms": 46882,
+      "grounded": true,
+      "grounding_score": 0.9,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The draft's claims about ETH researchers discovering macrobrevin on the Arabidopsis leaf microbiome, the 700+ antibiotic interactions, the bioinformatic/lab methodology, and the Nature Microbiology 2018 citation are all supported by chunk fecf11056. The draft correctly notes that the chunks do not describe the chemical structure, molecular formula, or biosynthesis pathway. Only minor attribution of names (Piel, Helfrich) is partially supported — Piel and Helfrich appear in the chunk, Vorholt is quoted; this is grounded.",
+      "signals": {
+        "sufficiency": 0.7755,
+        "chunk_agreement": 0.7186,
+        "grounding": 0.9,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8702
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 46882,
+      "action": "answer",
+      "reason": "grounded (score 0.90) → answer",
+      "retries_left": 1
+    },
+    {
+      "step": "final",
+      "t_ms": 46882,
+      "action": "answer",
+      "answer": "The evidence confirms that ETH Zurich researchers (Vorholt, Piel, Helfrich and colleagues) discovered a new antibiotic called macrobrevin on the leaf surface microbiome of Arabidopsis plants, as part of a study identifying over 700 antibiotic interactions between microbial strains in this previously unexplored habitat. The findings were published in Nature Microbiology (2018), doi:10.1038/s41564-018-0200-0. However, the provided chunks do not describe macrobrevin's chemical structure, molecular formula, or details of its biosynthesis pathway — only that it was discovered via bioinformatic searches for gene clusters controlling substance production combined with laboratory antibiotic-interaction tests.",
+      "citations": [
+        "fecf11056a4dfb65f579dd62e0d0588daf9737ee_fixed_0"
+      ],
+      "confidence": 0.8702,
+      "conflict_flag": false,
+      "mode_used": "voting",
+      "signals": {
+        "sufficiency": 0.7755,
+        "chunk_agreement": 0.7186,
+        "grounding": 0.9,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8702
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "The evidence confirms that ETH Zurich researchers (Vorholt, Piel, Helfrich and colleagues) discovered a new antibiotic called macrobrevin on the leaf surface microbiome of Arabidopsis plants, as part of a study identifying over 700 antibiotic interactions between microbial strains in this previously unexplored habitat. The findings were published in Nature Microbiology (2018), doi:10.1038/s41564-018-0200-0. However, the provided chunks do not describe macrobrevin's chemical structure, molecular formula, or details of its biosynthesis pathway — only that it was discovered via bioinformatic searches for gene clusters controlling substance production combined with laboratory antibiotic-interaction tests.",
+    "citations": [
+      "fecf11056a4dfb65f579dd62e0d0588daf9737ee_fixed_0"
+    ],
+    "confidence": 0.8702,
+    "conflict_flag": false,
+    "mode_used": "voting",
+    "signals": {
+      "sufficiency": 0.7755,
+      "chunk_agreement": 0.7186,
+      "grounding": 0.9,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.8702
+    }
+  }
+}

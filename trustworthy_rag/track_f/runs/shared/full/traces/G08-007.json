@@ -1,0 +1,228 @@
+{
+  "qid": "G08-007",
+  "query": "How much does the new Hönggerberg computing centre (HRZ) cost?",
+  "profile": {
+    "lang": "de",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "hönggerberg computing centre",
+      "hrz",
+      "cost"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1740,
+      "lang": "de",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "hönggerberg computing centre",
+        "hrz",
+        "cost"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 13578,
+      "mode": "bm25",
+      "query": "How much does the new Hönggerberg computing centre (HRZ) cost?",
+      "n_chunks": 8,
+      "top_ids": [
+        "0f7148418e5ea89f8314d70b3f71fda2dd2fe932_fixed_2",
+        "2e90226c334b9623aa8052462bdf0c2c9b1eb9d2_fixed_0",
+        "d11f01149aae548806860e33ac86dd9d3cef89c0_fixed_1",
+        "ab19f7e9eac31c11b98f836fd7a99cb9072a4c30_fixed_0",
+        "c4643ca79e372a626c8d24d263e4be7f1d3cf351_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 13601,
+      "signals": {
+        "sufficiency": 0.7729,
+        "chunk_agreement": 0.6422,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 13601,
+      "action": "generate",
+      "reason": "sufficiency 0.77 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 19152,
+      "draft_answer": "The provided chunks describe the new Hönggerberg computing centre (HRZ) and its purpose, design, and sustainability features, but they do not state its cost.",
+      "citations": [
+        "2e90226c334b9623aa8052462bdf0c2c9b1eb9d2_fixed_0",
+        "ab19f7e9eac31c11b98f836fd7a99cb9072a4c30_fixed_0"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 19152,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 19867,
+      "rewritten_query": "computing centre Hönggerberg cost price budget construction expenses",
+      "old_mode": "bm25",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 33464,
+      "mode": "voting",
+      "query": "computing centre Hönggerberg cost price budget construction expenses",
+      "n_chunks": 8,
+      "top_ids": [
+        "188f3859cfc3e88bbe2a2a92901114d432e9c72c_fixed_0",
+        "0f7148418e5ea89f8314d70b3f71fda2dd2fe932_fixed_2",
+        "2e90226c334b9623aa8052462bdf0c2c9b1eb9d2_fixed_0",
+        "bd4ff6365a1aec4a5eb02679c9c7dc12d3401482_fixed_3",
+        "ccb038a0dd816fc2b02336978484609e94f83bf2_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 33485,
+      "signals": {
+        "sufficiency": 0.7594,
+        "chunk_agreement": 0.6799,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 33485,
+      "action": "generate",
+      "reason": "sufficiency 0.76 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 39361,
+      "draft_answer": "The provided chunks describe the new Hönggerberg computing centre (HRZ) — its purpose (secure long-term data repository, consolidating existing computing centres, housing servers/storage/communication systems), its design (four interlocking wings, wood supporting structure, recycled concrete, energy-efficient indirect outside-air cooling, photovoltaic roof) — but they do not state a cost price, budget, or construction expenses figure for the HRZ. No evidence on the specific financial amount is given.",
+      "citations": [
+        "2e90226c334b9623aa8052462bdf0c2c9b1eb9d2_fixed_0"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 39361,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 1
+    },
+    {
+      "step": "recover",
+      "t_ms": 40259,
+      "rewritten_query": "Hönggerberg computing centre HRZ cost price budget construction expenses",
+      "old_mode": "voting",
+      "new_mode": "graphrag",
+      "retries_left": 0
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 50966,
+      "mode": "graphrag",
+      "query": "Hönggerberg computing centre HRZ cost price budget construction expenses",
+      "n_chunks": 8,
+      "top_ids": [
+        "2e90226c334b9623aa8052462bdf0c2c9b1eb9d2_fixed_0",
+        "bd4ff6365a1aec4a5eb02679c9c7dc12d3401482_fixed_3",
+        "ab19f7e9eac31c11b98f836fd7a99cb9072a4c30_fixed_0",
+        "0f7148418e5ea89f8314d70b3f71fda2dd2fe932_fixed_1",
+        "41c4936bfc26fa1f0ef8292ca431be09d374c10f_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 50986,
+      "signals": {
+        "sufficiency": 0.7602,
+        "chunk_agreement": 0.6847,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 50986,
+      "action": "generate",
+      "reason": "sufficiency 0.76 ≥ 0.40 → generate",
+      "retries_left": 0
+    },
+    {
+      "step": "generate",
+      "t_ms": 57076,
+      "draft_answer": "The provided chunks describe the purpose, design, and sustainability features of the new Hönggerberg computing centre (HRZ) — including its role in data storage and computing capacity, its four interlocking wings, energy-efficient cooling, photovoltaic systems, and wildlife-friendly construction — but they do not state any cost price, budget, or construction expenses for the HRZ.",
+      "citations": [
+        "2e90226c334b9623aa8052462bdf0c2c9b1eb9d2_fixed_0",
+        "ab19f7e9eac31c11b98f836fd7a99cb9072a4c30_fixed_0"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 57076,
+      "action": "abstain",
+      "reason": "generator found no supporting evidence → abstain",
+      "retries_left": 0
+    },
+    {
+      "step": "final",
+      "t_ms": 57076,
+      "action": "abstain",
+      "answer": null,
+      "abstain_reason": "generator found no supporting evidence → abstain",
+      "confidence": 0.0,
+      "mode_used": "graphrag",
+      "signals": {
+        "sufficiency": 0.7602,
+        "chunk_agreement": 0.6847,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    }
+  ],
+  "final": {
+    "action": "abstain",
+    "answer": null,
+    "abstain_reason": "generator found no supporting evidence → abstain",
+    "confidence": 0.0,
+    "mode_used": "graphrag",
+    "signals": {
+      "sufficiency": 0.7602,
+      "chunk_agreement": 0.6847,
+      "grounding": 0.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.0
+    }
+  }
+}

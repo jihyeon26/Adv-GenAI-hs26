@@ -1,0 +1,148 @@
+{
+  "qid": "G03-006",
+  "query": "What is ETH Zurich's position in the Shanghai Ranking (ARWU)?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "eth zurich",
+      "shanghai ranking",
+      "arwu"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1845,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "eth zurich",
+        "shanghai ranking",
+        "arwu"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 12800,
+      "mode": "bm25",
+      "query": "What is ETH Zurich's position in the Shanghai Ranking (ARWU)?",
+      "n_chunks": 8,
+      "top_ids": [
+        "a39f97e36da76093026e352435478ddb4a5697ef_fixed_1",
+        "2685b4529c67f1c76dbf2939d14ea461c6854e1c_fixed_0",
+        "db6c8fc77b9fd0faf324fd02ae309d16d86c6bc4_fixed_0",
+        "5e99b6bc567f1bd0e20064c64abf1325a506ee31_fixed_10",
+        "30f8a589ac13aff69406c713b3912178cc8f6fed_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 12819,
+      "signals": {
+        "sufficiency": 0.8607,
+        "chunk_agreement": 0.8187,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 12819,
+      "action": "generate",
+      "reason": "sufficiency 0.86 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 19771,
+      "draft_answer": "According to the evidence, ETH Zurich's position in the Shanghai Academic Ranking of World Universities (ARWU) was 20th for 2023. In an earlier ranking cycle, ETH came in 19th place for three years in a row.",
+      "citations": [
+        "db6c8fc77b9fd0faf324fd02ae309d16d86c6bc4_fixed_0",
+        "a39f97e36da76093026e352435478ddb4a5697ef_fixed_1",
+        "2685b4529c67f1c76dbf2939d14ea461c6854e1c_fixed_0"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 19771,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 23061,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "Both claims are supported: chunk db6c8fc7 and a39f97e3 confirm 20th place in ARWU for 2023, and chunk 2685b452 confirms ETH came in 19th place for three years in a row.",
+      "signals": {
+        "sufficiency": 0.8607,
+        "chunk_agreement": 0.8187,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.9443
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 23061,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 23061,
+      "action": "answer",
+      "answer": "According to the evidence, ETH Zurich's position in the Shanghai Academic Ranking of World Universities (ARWU) was 20th for 2023. In an earlier ranking cycle, ETH came in 19th place for three years in a row.",
+      "citations": [
+        "db6c8fc77b9fd0faf324fd02ae309d16d86c6bc4_fixed_0",
+        "a39f97e36da76093026e352435478ddb4a5697ef_fixed_1",
+        "2685b4529c67f1c76dbf2939d14ea461c6854e1c_fixed_0"
+      ],
+      "confidence": 0.9443,
+      "conflict_flag": false,
+      "mode_used": "bm25",
+      "signals": {
+        "sufficiency": 0.8607,
+        "chunk_agreement": 0.8187,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.9443
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "According to the evidence, ETH Zurich's position in the Shanghai Academic Ranking of World Universities (ARWU) was 20th for 2023. In an earlier ranking cycle, ETH came in 19th place for three years in a row.",
+    "citations": [
+      "db6c8fc77b9fd0faf324fd02ae309d16d86c6bc4_fixed_0",
+      "a39f97e36da76093026e352435478ddb4a5697ef_fixed_1",
+      "2685b4529c67f1c76dbf2939d14ea461c6854e1c_fixed_0"
+    ],
+    "confidence": 0.9443,
+    "conflict_flag": false,
+    "mode_used": "bm25",
+    "signals": {
+      "sufficiency": 0.8607,
+      "chunk_agreement": 0.8187,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.9443
+    }
+  }
+}

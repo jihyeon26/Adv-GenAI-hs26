@@ -1,0 +1,145 @@
+{
+  "qid": "G06-007",
+  "query": "Which single caterer did the ETH Catering Commission ask to improve its services after the survey?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "eth catering commission",
+      "catering services",
+      "survey"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1841,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "eth catering commission",
+        "catering services",
+        "survey"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 14187,
+      "mode": "bm25",
+      "query": "Which single caterer did the ETH Catering Commission ask to improve its services after the survey?",
+      "n_chunks": 8,
+      "top_ids": [
+        "6e83ef5f648cfa19e291fc43ca453efac8496801_fixed_0",
+        "09d2034d9ea62a048cc026a0e9d1f6e736fd4379_fixed_0",
+        "c2a0f54e64dc66d4b7be5556ac81ed893c0952a3_fixed_2",
+        "4f5e823b25099732082159159988f3c77f781e43_fixed_0",
+        "5332a42a9964718615782bfa6dccf3eb849575b4_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 14206,
+      "signals": {
+        "sufficiency": 0.689,
+        "chunk_agreement": 0.6825,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 14206,
+      "action": "generate",
+      "reason": "sufficiency 0.69 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 19055,
+      "draft_answer": "The evidence does not indicate a single caterer. According to the chunks, the ETH Catering Commission asked three caterers — SV, Compass, and Eldora — to identify and adopt improvements after the survey.",
+      "citations": [
+        "6e83ef5f648cfa19e291fc43ca453efac8496801_fixed_0",
+        "09d2034d9ea62a048cc026a0e9d1f6e736fd4379_fixed_0"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 19055,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 21721,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The draft correctly states that the evidence does not mention a single caterer, but rather three (SV, Compass, Eldora) asked by the Catering Commission, which is directly supported by the first two chunks.",
+      "signals": {
+        "sufficiency": 0.689,
+        "chunk_agreement": 0.6825,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8756
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 21721,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 21721,
+      "action": "answer",
+      "answer": "The evidence does not indicate a single caterer. According to the chunks, the ETH Catering Commission asked three caterers — SV, Compass, and Eldora — to identify and adopt improvements after the survey.",
+      "citations": [
+        "6e83ef5f648cfa19e291fc43ca453efac8496801_fixed_0",
+        "09d2034d9ea62a048cc026a0e9d1f6e736fd4379_fixed_0"
+      ],
+      "confidence": 0.8756,
+      "conflict_flag": false,
+      "mode_used": "bm25",
+      "signals": {
+        "sufficiency": 0.689,
+        "chunk_agreement": 0.6825,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8756
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "The evidence does not indicate a single caterer. According to the chunks, the ETH Catering Commission asked three caterers — SV, Compass, and Eldora — to identify and adopt improvements after the survey.",
+    "citations": [
+      "6e83ef5f648cfa19e291fc43ca453efac8496801_fixed_0",
+      "09d2034d9ea62a048cc026a0e9d1f6e736fd4379_fixed_0"
+    ],
+    "confidence": 0.8756,
+    "conflict_flag": false,
+    "mode_used": "bm25",
+    "signals": {
+      "sufficiency": 0.689,
+      "chunk_agreement": 0.6825,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.8756
+    }
+  }
+}

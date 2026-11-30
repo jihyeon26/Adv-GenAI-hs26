@@ -1,0 +1,142 @@
+{
+  "qid": "G02-001",
+  "query": "When was the successor of EPFL President Patrick Aebischer meant to take office, and who formally appoints the EPFL President?",
+  "profile": {
+    "lang": "en",
+    "query_type": "multihop",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "epfl",
+      "patrick aebischer",
+      "epfl president"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1922,
+      "lang": "en",
+      "query_type": "multihop",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "epfl",
+        "patrick aebischer",
+        "epfl president"
+      ],
+      "initial_mode": "graphrag"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 2927,
+      "mode": "graphrag",
+      "query": "When was the successor of EPFL President Patrick Aebischer meant to take office, and who formally appoints the EPFL President?",
+      "n_chunks": 8,
+      "top_ids": [
+        "06fcc05a6d53b58f25f39928c259f6b5ba43e441_fixed_0",
+        "3e45e3a7acb8e28344ba03424ad4b03287d64c7e_fixed_0",
+        "afdc13575972b93840ae5ad9cb374de679c46fa4_fixed_1",
+        "9d97dc4ffc07f4a7254389b4d38acd44a23cf08c_fixed_0",
+        "f8f81250d76c51208add895e66ea99aec5b92101_fixed_2"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 2949,
+      "signals": {
+        "sufficiency": 0.7002,
+        "chunk_agreement": 0.6983,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 2949,
+      "action": "generate",
+      "reason": "sufficiency 0.70 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 7046,
+      "draft_answer": "The successor to EPFL President Patrick Aebischer was meant to take office at the end of 2016 (Aebischer gave up the EPFL presidency at the end of 2016). The EPFL President is formally appointed by the Swiss Federal Council, upon application of the ETH Board.",
+      "citations": [
+        "06fcc05a6d53b58f25f39928c259f6b5ba43e441_fixed_0"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 7046,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 10096,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The draft's claims are supported by chunk 06fcc05a: Aebischer gave up EPFL presidency at end of 2016, and the EPFL President is appointed by the Federal Council on application of the ETH Board.",
+      "signals": {
+        "sufficiency": 0.7002,
+        "chunk_agreement": 0.6983,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8801
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 10096,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 10096,
+      "action": "answer",
+      "answer": "The successor to EPFL President Patrick Aebischer was meant to take office at the end of 2016 (Aebischer gave up the EPFL presidency at the end of 2016). The EPFL President is formally appointed by the Swiss Federal Council, upon application of the ETH Board.",
+      "citations": [
+        "06fcc05a6d53b58f25f39928c259f6b5ba43e441_fixed_0"
+      ],
+      "confidence": 0.8801,
+      "conflict_flag": false,
+      "mode_used": "graphrag",
+      "signals": {
+        "sufficiency": 0.7002,
+        "chunk_agreement": 0.6983,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8801
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "The successor to EPFL President Patrick Aebischer was meant to take office at the end of 2016 (Aebischer gave up the EPFL presidency at the end of 2016). The EPFL President is formally appointed by the Swiss Federal Council, upon application of the ETH Board.",
+    "citations": [
+      "06fcc05a6d53b58f25f39928c259f6b5ba43e441_fixed_0"
+    ],
+    "confidence": 0.8801,
+    "conflict_flag": false,
+    "mode_used": "graphrag",
+    "signals": {
+      "sufficiency": 0.7002,
+      "chunk_agreement": 0.6983,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.8801
+    }
+  }
+}

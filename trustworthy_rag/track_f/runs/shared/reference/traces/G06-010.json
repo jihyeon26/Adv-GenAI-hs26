@@ -1,0 +1,266 @@
+{
+  "qid": "G06-010",
+  "query": "Why did the SNSF set aside half its 2017–2020 budget for academic careers?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "snsf",
+      "academic careers",
+      "2017-2020 budget"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1950,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "snsf",
+        "academic careers",
+        "2017-2020 budget"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 2472,
+      "mode": "bm25",
+      "query": "Why did the SNSF set aside half its 2017–2020 budget for academic careers?",
+      "n_chunks": 8,
+      "top_ids": [
+        "66f182671a0bbbdd2d44be66feff52c787dab74d_fixed_0",
+        "b67ea16eb3b945d5f5cd11370db06072bfa60357_fixed_4",
+        "7ec014e731c0d33cec3589aa96bb1cb0c0847c64_fixed_0",
+        "f273cad2deafbe7d8a9319a40d1cdbbf886b34fd_fixed_3",
+        "188f3859cfc3e88bbe2a2a92901114d432e9c72c_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 2575,
+      "signals": {
+        "sufficiency": 0.3949,
+        "chunk_agreement": 0.5913,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 2575,
+      "action": "switch_mode_and_retrieve",
+      "reason": "sufficiency 0.39 < 0.40; mode 'bm25' tried; recovering with a new mode + rewrite",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 3455,
+      "rewritten_query": "Why did the Swiss National Science Foundation SNSF allocate or reserve half its 2017-2020 budget for academic careers researcher development funding",
+      "old_mode": "bm25",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 4511,
+      "mode": "voting",
+      "query": "Why did the Swiss National Science Foundation SNSF allocate or reserve half its 2017-2020 budget for academic careers researcher development funding",
+      "n_chunks": 8,
+      "top_ids": [
+        "76bd3bd79a452a4165fc77cf96acc90af370596a_fixed_0",
+        "58ec58bfa3960cd2f4d62f30bff076cc298bc5b0_fixed_1",
+        "455c5e6fa03aaf70b745bcec98f92048a0fdd3d1_fixed_0",
+        "dbf25900ab567c33c85747b42517855a6d268f26_fixed_0",
+        "58ec58bfa3960cd2f4d62f30bff076cc298bc5b0_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 4564,
+      "signals": {
+        "sufficiency": 0.7867,
+        "chunk_agreement": 0.809,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 4564,
+      "action": "generate",
+      "reason": "sufficiency 0.79 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 9790,
+      "draft_answer": "According to the SNSF's multi-year programme 2017-2020, the SNSF identified a strong need for action in supporting academic careers. It views ambitious and motivated young scientists as central to the sustainable promotion of research excellence, and together with its partners agreed that talented researchers in Switzerland must be offered clearer and more appealing career prospects. The evidence mentions that about one-fifth was earmarked (the text is cut off before specifying 'half'), so the chunks do not fully confirm that half the budget was allocated to this purpose.",
+      "citations": [
+        "76bd3bd79a452a4165fc77cf96acc90af370596a_fixed_0"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 9790,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 1
+    },
+    {
+      "step": "verify",
+      "t_ms": 12765,
+      "grounded": false,
+      "grounding_score": 0.7,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [
+        "The premise that half the budget was allocated/reserved for academic careers"
+      ],
+      "reason": "The draft correctly notes the evidence says 'about one-fifth' was earmarked, not half, and appropriately flags that the chunks don't confirm the question's premise. Other claims about needs for action and career prospects are supported.",
+      "signals": {
+        "sufficiency": 0.7867,
+        "chunk_agreement": 0.809,
+        "grounding": 0.7,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.7947
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 12765,
+      "action": "switch_mode_and_retrieve",
+      "reason": "ungrounded (score 0.70 < 0.60); recovering with a new mode + rewrite",
+      "retries_left": 1
+    },
+    {
+      "step": "recover",
+      "t_ms": 13619,
+      "rewritten_query": "Why did the Swiss National Science Foundation SNSF allocate or reserve half of its 2017-2020 budget for academic careers OR researcher career development OR career support programs?",
+      "old_mode": "voting",
+      "new_mode": "graphrag",
+      "retries_left": 0
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 13731,
+      "mode": "graphrag",
+      "query": "Why did the Swiss National Science Foundation SNSF allocate or reserve half of its 2017-2020 budget for academic careers OR researcher career development OR career support programs?",
+      "n_chunks": 8,
+      "top_ids": [
+        "76bd3bd79a452a4165fc77cf96acc90af370596a_fixed_0",
+        "dbf25900ab567c33c85747b42517855a6d268f26_fixed_0",
+        "58ec58bfa3960cd2f4d62f30bff076cc298bc5b0_fixed_1",
+        "58ec58bfa3960cd2f4d62f30bff076cc298bc5b0_fixed_0",
+        "3142def7abef8a9d8d2176c45056d8fc980361c1_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 13757,
+      "signals": {
+        "sufficiency": 0.786,
+        "chunk_agreement": 0.8176,
+        "grounding": 0.7,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.7947
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 13757,
+      "action": "generate",
+      "reason": "sufficiency 0.79 ≥ 0.40 → generate",
+      "retries_left": 0
+    },
+    {
+      "step": "generate",
+      "t_ms": 19491,
+      "draft_answer": "According to the chunks, the SNSF identified a strong need for action to support academic careers in its 2017-2020 multi-year programme. It recognized that ambitious and motivated young scientists are central to sustainably promoting research excellence, and together with its partners agreed that talented researchers in Switzerland must be offered clearer and more appealing career prospects. The chunks mention the SNSF 'earmarked about one-fifth' (the text is cut off), but do not explicitly confirm that half of the budget was allocated to career support — only that there was a strong need for action in this area.",
+      "citations": [
+        "76bd3bd79a452a4165fc77cf96acc90af370596a_fixed_0"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 19491,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 0
+    },
+    {
+      "step": "verify",
+      "t_ms": 22125,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The draft accurately reflects the evidence, noting the SNSF identified a strong need for action on academic careers and correctly points out that the chunk says 'earmarked about one-fifth' rather than half, properly flagging that the premise of the question is not confirmed.",
+      "signals": {
+        "sufficiency": 0.786,
+        "chunk_agreement": 0.8176,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.9144
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 22125,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 0
+    },
+    {
+      "step": "final",
+      "t_ms": 22125,
+      "action": "answer",
+      "answer": "According to the chunks, the SNSF identified a strong need for action to support academic careers in its 2017-2020 multi-year programme. It recognized that ambitious and motivated young scientists are central to sustainably promoting research excellence, and together with its partners agreed that talented researchers in Switzerland must be offered clearer and more appealing career prospects. The chunks mention the SNSF 'earmarked about one-fifth' (the text is cut off), but do not explicitly confirm that half of the budget was allocated to career support — only that there was a strong need for action in this area.",
+      "citations": [
+        "76bd3bd79a452a4165fc77cf96acc90af370596a_fixed_0"
+      ],
+      "confidence": 0.9144,
+      "conflict_flag": false,
+      "mode_used": "graphrag",
+      "signals": {
+        "sufficiency": 0.786,
+        "chunk_agreement": 0.8176,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.9144
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "According to the chunks, the SNSF identified a strong need for action to support academic careers in its 2017-2020 multi-year programme. It recognized that ambitious and motivated young scientists are central to sustainably promoting research excellence, and together with its partners agreed that talented researchers in Switzerland must be offered clearer and more appealing career prospects. The chunks mention the SNSF 'earmarked about one-fifth' (the text is cut off), but do not explicitly confirm that half of the budget was allocated to career support — only that there was a strong need for action in this area.",
+    "citations": [
+      "76bd3bd79a452a4165fc77cf96acc90af370596a_fixed_0"
+    ],
+    "confidence": 0.9144,
+    "conflict_flag": false,
+    "mode_used": "graphrag",
+    "signals": {
+      "sufficiency": 0.786,
+      "chunk_agreement": 0.8176,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.9144
+    }
+  }
+}

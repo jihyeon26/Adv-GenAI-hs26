@@ -1,0 +1,226 @@
+{
+  "qid": "G01-006",
+  "query": "Why did ETH Zurich stop its Bachelor's programme in human medicine after the first cohort?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "eth zurich",
+      "bachelor's programme",
+      "human medicine"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 2041,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "eth zurich",
+        "bachelor's programme",
+        "human medicine"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 2680,
+      "mode": "bm25",
+      "query": "Why did ETH Zurich stop its Bachelor's programme in human medicine after the first cohort?",
+      "n_chunks": 8,
+      "top_ids": [
+        "1d6c8f82a9c80acddf7c687620c19f1bd4ad7f4a_fixed_0",
+        "914ccdd50f9ce801ea5701714e239fb5121ce895_fixed_1",
+        "f590a161f5a8a8f48dd241979c9ded884169b955_fixed_0",
+        "cc854dfe561af3c91a51ea3ddeb8e3765b474cf5_fixed_3",
+        "211ca47aad6f575349d8aa5ddba292814a4bf8e2_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 2732,
+      "signals": {
+        "sufficiency": 0.5033,
+        "chunk_agreement": 0.5443,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 2732,
+      "action": "generate",
+      "reason": "sufficiency 0.50 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 4990,
+      "draft_answer": "The provided chunks do not contain any information about ETH Zurich's Bachelor's programme in human medicine or why it was stopped.",
+      "citations": [],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 4990,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 5777,
+      "rewritten_query": "Why did ETH Zurich discontinue terminate end its Bachelor's degree programme in human medicine after the first cohort graduation initial students?",
+      "old_mode": "bm25",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 42048,
+      "mode": "voting",
+      "query": "Why did ETH Zurich discontinue terminate end its Bachelor's degree programme in human medicine after the first cohort graduation initial students?",
+      "n_chunks": 8,
+      "top_ids": [
+        "245fa96d5be0410ba2325d6203a2308e06fb6513_fixed_0",
+        "484df9438eecf15bd45936ee9c6ae22c5c28f6c9_fixed_1",
+        "33b80b46c733512a713caf512b3eb9a0d432d31c_fixed_0",
+        "245fa96d5be0410ba2325d6203a2308e06fb6513_fixed_2",
+        "ede695ab03381bf8b9aa35f708143fc2376aa78d_fixed_6"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 42062,
+      "signals": {
+        "sufficiency": 0.7407,
+        "chunk_agreement": 0.7458,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 42062,
+      "action": "generate",
+      "reason": "sufficiency 0.74 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 45755,
+      "draft_answer": "The provided chunks do not explain why ETH Zurich discontinued its Bachelor's degree programme in human medicine after the first cohort. They only describe the success of the first cohort (87 of 100 students remaining, 77 completing the bachelor's in minimum time, and 75 moving on to master's programmes in Zurich, Basel, or Lugano) and ETH's role in establishing the new USI master's programme, but no reason for discontinuation is given.",
+      "citations": [
+        "245fa96d5be0410ba2325d6203a2308e06fb6513_fixed_0",
+        "245fa96d5be0410ba2325d6203a2308e06fb6513_fixed_2"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 45755,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 1
+    },
+    {
+      "step": "recover",
+      "t_ms": 46583,
+      "rewritten_query": "Why did ETH Zurich discontinue terminate end its Bachelor's degree programme in human medicine after the first cohort graduation initial students",
+      "old_mode": "voting",
+      "new_mode": "graphrag",
+      "retries_left": 0
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 51211,
+      "mode": "graphrag",
+      "query": "Why did ETH Zurich discontinue terminate end its Bachelor's degree programme in human medicine after the first cohort graduation initial students",
+      "n_chunks": 8,
+      "top_ids": [
+        "245fa96d5be0410ba2325d6203a2308e06fb6513_fixed_0",
+        "245fa96d5be0410ba2325d6203a2308e06fb6513_fixed_2",
+        "484df9438eecf15bd45936ee9c6ae22c5c28f6c9_fixed_1",
+        "cf8d96d8ad72fa05a74b1e40bea2e718c5d9f105_fixed_2",
+        "415db6f4afdbe2b6332a3a4e04efd29ebd476f46_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 51227,
+      "signals": {
+        "sufficiency": 0.7523,
+        "chunk_agreement": 0.7799,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 51227,
+      "action": "generate",
+      "reason": "sufficiency 0.75 ≥ 0.40 → generate",
+      "retries_left": 0
+    },
+    {
+      "step": "generate",
+      "t_ms": 55176,
+      "draft_answer": "The provided chunks do not explain why ETH Zurich discontinued its Bachelor's degree programme in human medicine after the first cohort. The chunks describe the first cohort's outcomes (e.g., 77 of 100 completed the bachelor's in minimum time, with most continuing to master's programmes in Zurich, Basel, or Lugano) and student recommendations about the programme, but they contain no statement that the programme was terminated or any reasons for such a decision.",
+      "citations": [
+        "245fa96d5be0410ba2325d6203a2308e06fb6513_fixed_0",
+        "245fa96d5be0410ba2325d6203a2308e06fb6513_fixed_2"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 55176,
+      "action": "abstain",
+      "reason": "generator found no supporting evidence → abstain",
+      "retries_left": 0
+    },
+    {
+      "step": "final",
+      "t_ms": 55176,
+      "action": "abstain",
+      "answer": null,
+      "abstain_reason": "generator found no supporting evidence → abstain",
+      "confidence": 0.0,
+      "mode_used": "graphrag",
+      "signals": {
+        "sufficiency": 0.7523,
+        "chunk_agreement": 0.7799,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    }
+  ],
+  "final": {
+    "action": "abstain",
+    "answer": null,
+    "abstain_reason": "generator found no supporting evidence → abstain",
+    "confidence": 0.0,
+    "mode_used": "graphrag",
+    "signals": {
+      "sufficiency": 0.7523,
+      "chunk_agreement": 0.7799,
+      "grounding": 0.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.0
+    }
+  }
+}

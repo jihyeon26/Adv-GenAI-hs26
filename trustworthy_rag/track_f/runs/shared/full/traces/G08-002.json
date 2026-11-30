@@ -1,0 +1,145 @@
+{
+  "qid": "G08-002",
+  "query": "Which overall place did ETH Zurich reach in the QS World University Rankings in 2013?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "eth zurich",
+      "qs world university rankings",
+      "2013"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1847,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "eth zurich",
+        "qs world university rankings",
+        "2013"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 12800,
+      "mode": "bm25",
+      "query": "Which overall place did ETH Zurich reach in the QS World University Rankings in 2013?",
+      "n_chunks": 8,
+      "top_ids": [
+        "add82cd39c8a8ca675ce03297b1d5b88035062a0_fixed_7",
+        "30f8a589ac13aff69406c713b3912178cc8f6fed_fixed_0",
+        "a39f97e36da76093026e352435478ddb4a5697ef_fixed_1",
+        "a42d90a2b0c2c04d037f3110b333579f3a6ba299_fixed_0",
+        "a42d90a2b0c2c04d037f3110b333579f3a6ba299_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 12818,
+      "signals": {
+        "sufficiency": 0.8855,
+        "chunk_agreement": 0.811,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 12818,
+      "action": "generate",
+      "reason": "sufficiency 0.89 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 17063,
+      "draft_answer": "ETH Zurich reached 12th place overall in the QS World University Rankings in 2013.",
+      "citations": [
+        "add82cd39c8a8ca675ce03297b1d5b88035062a0_fixed_7",
+        "30f8a589ac13aff69406c713b3912178cc8f6fed_fixed_0"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 17063,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 19373,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The draft's claim that ETH Zurich reached 12th place in the 2013 QS World University Rankings is directly supported by the first two evidence chunks.",
+      "signals": {
+        "sufficiency": 0.8855,
+        "chunk_agreement": 0.811,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.9542
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 19373,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 19373,
+      "action": "answer",
+      "answer": "ETH Zurich reached 12th place overall in the QS World University Rankings in 2013.",
+      "citations": [
+        "add82cd39c8a8ca675ce03297b1d5b88035062a0_fixed_7",
+        "30f8a589ac13aff69406c713b3912178cc8f6fed_fixed_0"
+      ],
+      "confidence": 0.9542,
+      "conflict_flag": false,
+      "mode_used": "bm25",
+      "signals": {
+        "sufficiency": 0.8855,
+        "chunk_agreement": 0.811,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.9542
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "ETH Zurich reached 12th place overall in the QS World University Rankings in 2013.",
+    "citations": [
+      "add82cd39c8a8ca675ce03297b1d5b88035062a0_fixed_7",
+      "30f8a589ac13aff69406c713b3912178cc8f6fed_fixed_0"
+    ],
+    "confidence": 0.9542,
+    "conflict_flag": false,
+    "mode_used": "bm25",
+    "signals": {
+      "sufficiency": 0.8855,
+      "chunk_agreement": 0.811,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.9542
+    }
+  }
+}

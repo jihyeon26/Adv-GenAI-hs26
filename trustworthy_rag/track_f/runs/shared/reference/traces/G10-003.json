@@ -1,0 +1,183 @@
+{
+  "qid": "G10-003",
+  "query": "How many teams from how many countries competed in the second Cybathlon?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "cybathlon",
+      "teams",
+      "countries"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1106,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "cybathlon",
+        "teams",
+        "countries"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 1601,
+      "mode": "bm25",
+      "query": "How many teams from how many countries competed in the second Cybathlon?",
+      "n_chunks": 8,
+      "top_ids": [
+        "70f6967390eb0062ae919028b9ef5e946586a4e2_fixed_0",
+        "11ab56feadef81d2cebea6632e789453a2dd3b7f_fixed_0",
+        "a23621424f0e33e62c944cd024765a0bd896434a_fixed_0",
+        "72758e1117f68c6cb8d8b638848af6ebb06054c7_fixed_3",
+        "cb7ba5b5ee69afd662b159e641ee86007ce53d92_fixed_2"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 1710,
+      "signals": {
+        "sufficiency": 0.3814,
+        "chunk_agreement": 0.5556,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 1710,
+      "action": "switch_mode_and_retrieve",
+      "reason": "sufficiency 0.38 < 0.40; mode 'bm25' tried; recovering with a new mode + rewrite",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 2373,
+      "rewritten_query": "Cybathlon 2016 international teams countries participants competitors",
+      "old_mode": "bm25",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 2968,
+      "mode": "voting",
+      "query": "Cybathlon 2016 international teams countries participants competitors",
+      "n_chunks": 8,
+      "top_ids": [
+        "5b55e49d9d9a72f33d87c3a5561afa04f4a2e57a_fixed_0",
+        "52b3c04676f160e480075498b45ce9520e6d898c_fixed_3",
+        "c52338b228fe9d87ffdeda63c4d61f1a6c6923ac_fixed_1",
+        "16f49b83f2f6f702c29efa8987cb10c0ce68b7c7_fixed_0",
+        "cbf3c51b548e0c0ee8781c0181d95bf6f394001a_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 3049,
+      "signals": {
+        "sufficiency": 0.554,
+        "chunk_agreement": 0.6703,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 3049,
+      "action": "generate",
+      "reason": "sufficiency 0.55 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 5734,
+      "draft_answer": "The evidence only briefly mentions Cybathlon 2016: it was described as a series of Olympic-style competitions to advance assistive devices, scheduled to take place in Zurich on 8 October 2016, and was founded by Robert Riener, head of the Department of Health Sciences and Technology at ETH Zurich. The chunks do not provide information about the international teams, countries, participants, or competitors involved.",
+      "citations": [
+        "c52338b228fe9d87ffdeda63c4d61f1a6c6923ac_fixed_1"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 5734,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 1
+    },
+    {
+      "step": "verify",
+      "t_ms": 8935,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The draft accurately reflects the evidence: chunk c52338b mentions Cybathlon as Olympic-style competitions for assistive devices in Zurich on 8 October 2016, founded by Robert Riener, head of the Department of Health Sciences and Technology at ETH Zurich. The draft correctly notes the chunks lack details on teams/countries/participants.",
+      "signals": {
+        "sufficiency": 0.554,
+        "chunk_agreement": 0.6703,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8216
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 8935,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 1
+    },
+    {
+      "step": "final",
+      "t_ms": 8935,
+      "action": "answer",
+      "answer": "The evidence only briefly mentions Cybathlon 2016: it was described as a series of Olympic-style competitions to advance assistive devices, scheduled to take place in Zurich on 8 October 2016, and was founded by Robert Riener, head of the Department of Health Sciences and Technology at ETH Zurich. The chunks do not provide information about the international teams, countries, participants, or competitors involved.",
+      "citations": [
+        "c52338b228fe9d87ffdeda63c4d61f1a6c6923ac_fixed_1"
+      ],
+      "confidence": 0.8216,
+      "conflict_flag": false,
+      "mode_used": "voting",
+      "signals": {
+        "sufficiency": 0.554,
+        "chunk_agreement": 0.6703,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8216
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "The evidence only briefly mentions Cybathlon 2016: it was described as a series of Olympic-style competitions to advance assistive devices, scheduled to take place in Zurich on 8 October 2016, and was founded by Robert Riener, head of the Department of Health Sciences and Technology at ETH Zurich. The chunks do not provide information about the international teams, countries, participants, or competitors involved.",
+    "citations": [
+      "c52338b228fe9d87ffdeda63c4d61f1a6c6923ac_fixed_1"
+    ],
+    "confidence": 0.8216,
+    "conflict_flag": false,
+    "mode_used": "voting",
+    "signals": {
+      "sufficiency": 0.554,
+      "chunk_agreement": 0.6703,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.8216
+    }
+  }
+}

@@ -1,0 +1,228 @@
+{
+  "qid": "G02-006",
+  "query": "What was the acceptance rate for ETH Zurich's Master's programme in Data Science in 2023?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "eth zurich",
+      "master's programme",
+      "data science",
+      "acceptance rate",
+      "2023"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1995,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "eth zurich",
+        "master's programme",
+        "data science",
+        "acceptance rate",
+        "2023"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 13036,
+      "mode": "bm25",
+      "query": "What was the acceptance rate for ETH Zurich's Master's programme in Data Science in 2023?",
+      "n_chunks": 8,
+      "top_ids": [
+        "4c761210fd8d34dcb24b971c5bfadae511d8cbb3_fixed_1",
+        "8cfe466a5fd2a16093c7710e8bfa3c5fa7fa2bab_fixed_1",
+        "8cfe466a5fd2a16093c7710e8bfa3c5fa7fa2bab_fixed_0",
+        "64c935f290d940cd1af272807fc88107dbcaefd8_fixed_1",
+        "8adacd9ad5e2ee98d5e97dfe98c7b2587a0694ba_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 13055,
+      "signals": {
+        "sufficiency": 0.6799,
+        "chunk_agreement": 0.7046,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 13055,
+      "action": "generate",
+      "reason": "sufficiency 0.68 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 16732,
+      "draft_answer": "The provided chunks do not state an acceptance rate for ETH Zurich's Master's programme in Data Science in 2023. They mention enrollment numbers (22 students in 2017, 176 students in 2022) and note that new programme regulations took effect in 2023, but no acceptance rate is given.",
+      "citations": [
+        "4c761210fd8d34dcb24b971c5bfadae511d8cbb3_fixed_1"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 16732,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 17471,
+      "rewritten_query": "Master's programme Data Science ETH Zurich acceptance rate admission rate 2023",
+      "old_mode": "bm25",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 29068,
+      "mode": "voting",
+      "query": "Master's programme Data Science ETH Zurich acceptance rate admission rate 2023",
+      "n_chunks": 8,
+      "top_ids": [
+        "db6c8fc77b9fd0faf324fd02ae309d16d86c6bc4_fixed_0",
+        "614469fe185f26c02c01008e4f3ae10b3314881b_fixed_0",
+        "4c761210fd8d34dcb24b971c5bfadae511d8cbb3_fixed_1",
+        "8adacd9ad5e2ee98d5e97dfe98c7b2587a0694ba_fixed_0",
+        "6af37a5d24c787016f746ab4797012fcaf97d605_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 29088,
+      "signals": {
+        "sufficiency": 0.6599,
+        "chunk_agreement": 0.6618,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 29088,
+      "action": "generate",
+      "reason": "sufficiency 0.66 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 32896,
+      "draft_answer": "The provided chunks do not state an acceptance or admission rate for the Master's programme in Data Science at ETH Zurich in 2023. The only related figures are enrolment numbers: the programme had 22 students in 2017 and 176 students in 2022.",
+      "citations": [
+        "4c761210fd8d34dcb24b971c5bfadae511d8cbb3_fixed_1"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 32896,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 1
+    },
+    {
+      "step": "recover",
+      "t_ms": 33710,
+      "rewritten_query": "What was the admission rate acceptance percentage for ETH Zurich's Master's programme program in Data Science DS in 2023?",
+      "old_mode": "voting",
+      "new_mode": "graphrag",
+      "retries_left": 0
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 43089,
+      "mode": "graphrag",
+      "query": "What was the admission rate acceptance percentage for ETH Zurich's Master's programme program in Data Science DS in 2023?",
+      "n_chunks": 8,
+      "top_ids": [
+        "db6c8fc77b9fd0faf324fd02ae309d16d86c6bc4_fixed_0",
+        "8cfe466a5fd2a16093c7710e8bfa3c5fa7fa2bab_fixed_1",
+        "8adacd9ad5e2ee98d5e97dfe98c7b2587a0694ba_fixed_0",
+        "5a806b668caec4cf851a5ab15a0459c429e3fe1b_fixed_0",
+        "64c935f290d940cd1af272807fc88107dbcaefd8_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 43108,
+      "signals": {
+        "sufficiency": 0.7012,
+        "chunk_agreement": 0.7507,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 43108,
+      "action": "generate",
+      "reason": "sufficiency 0.70 ≥ 0.40 → generate",
+      "retries_left": 0
+    },
+    {
+      "step": "generate",
+      "t_ms": 46207,
+      "draft_answer": "The provided chunks do not contain any information about the admission or acceptance rate for ETH Zurich's Master's programme in Data Science in 2023.",
+      "citations": [],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 46207,
+      "action": "abstain",
+      "reason": "generator found no supporting evidence → abstain",
+      "retries_left": 0
+    },
+    {
+      "step": "final",
+      "t_ms": 46207,
+      "action": "abstain",
+      "answer": null,
+      "abstain_reason": "generator found no supporting evidence → abstain",
+      "confidence": 0.0,
+      "mode_used": "graphrag",
+      "signals": {
+        "sufficiency": 0.7012,
+        "chunk_agreement": 0.7507,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    }
+  ],
+  "final": {
+    "action": "abstain",
+    "answer": null,
+    "abstain_reason": "generator found no supporting evidence → abstain",
+    "confidence": 0.0,
+    "mode_used": "graphrag",
+    "signals": {
+      "sufficiency": 0.7012,
+      "chunk_agreement": 0.7507,
+      "grounding": 0.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.0
+    }
+  }
+}

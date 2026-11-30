@@ -1,0 +1,202 @@
+{
+  "qid": "G04-007",
+  "query": "How much does ETH's new building cost?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "ETH",
+      "building",
+      "cost"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 2035,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "ETH",
+        "building",
+        "cost"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 2334,
+      "mode": "bm25",
+      "query": "How much does ETH's new building cost?",
+      "n_chunks": 8,
+      "top_ids": [
+        "5c2f03b8108786b58b3c422514c7771af1021744_fixed_1",
+        "e1b5049ab53945e9fd905aefaf7d2f65b41e2cc0_fixed_7",
+        "6dc17998dfc90eaccd9f7813576c97841114c9bb_fixed_2",
+        "994e3dc018fd881ad650e05225586f347862364d_fixed_2",
+        "d7bd43e9afcda5ea7214b4c4e256a0483701ea64_fixed_2"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 2378,
+      "signals": {
+        "sufficiency": 0.4745,
+        "chunk_agreement": 0.5229,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 2378,
+      "action": "generate",
+      "reason": "sufficiency 0.47 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 5981,
+      "draft_answer": "The evidence does not describe a new ETH building or its cost. It only mentions costs for equipment purchases: a triaxial press 'LabQuake' costing 970,000 francs and an electron beam microprobe costing about 1.2 million francs.",
+      "citations": [
+        "e1b5049ab53945e9fd905aefaf7d2f65b41e2cc0_fixed_7"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 5981,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 6924,
+      "rewritten_query": "ETH Zurich new building construction cost expenses budget",
+      "old_mode": "bm25",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 7721,
+      "mode": "voting",
+      "query": "ETH Zurich new building construction cost expenses budget",
+      "n_chunks": 8,
+      "top_ids": [
+        "6af37a5d24c787016f746ab4797012fcaf97d605_fixed_0",
+        "188f3859cfc3e88bbe2a2a92901114d432e9c72c_fixed_0",
+        "cff3f1e6e849e197c69ce1c30db51c6f9cd8e36d_fixed_3",
+        "03be73c7d06868ebe19d1fd227d8082b717f77af_fixed_4",
+        "e4454b1bb33369f4b12d1b898e4cae255d44900a_fixed_2"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 7803,
+      "signals": {
+        "sufficiency": 0.7856,
+        "chunk_agreement": 0.6969,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 7803,
+      "action": "generate",
+      "reason": "sufficiency 0.79 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 13411,
+      "draft_answer": "The chunks do not provide a specific budget or cost figure for a new ETH Zurich building construction. They mention that ETH Zurich faces financial obligations of roughly half a billion francs tied to upcoming construction investments, which led the Executive Board to suspend plans to renovate the Polyterrasse due to financial constraints (declining liquidity, insufficient federal contributions, and COVID-related impacts). No itemized construction cost expenses or budgets for a specific new building are given in the evidence.",
+      "citations": [
+        "188f3859cfc3e88bbe2a2a92901114d432e9c72c_fixed_0",
+        "6af37a5d24c787016f746ab4797012fcaf97d605_fixed_0"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 13411,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 1
+    },
+    {
+      "step": "verify",
+      "t_ms": 16446,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The draft accurately reflects the evidence: it correctly notes the ~half billion francs in financial obligations tied to construction investment, the suspension of the Polyterrasse renovation, and the financial pressures mentioned. It also appropriately states that no specific new building budget is provided.",
+      "signals": {
+        "sufficiency": 0.7856,
+        "chunk_agreement": 0.6969,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.9142
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 16446,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 1
+    },
+    {
+      "step": "final",
+      "t_ms": 16446,
+      "action": "answer",
+      "answer": "The chunks do not provide a specific budget or cost figure for a new ETH Zurich building construction. They mention that ETH Zurich faces financial obligations of roughly half a billion francs tied to upcoming construction investments, which led the Executive Board to suspend plans to renovate the Polyterrasse due to financial constraints (declining liquidity, insufficient federal contributions, and COVID-related impacts). No itemized construction cost expenses or budgets for a specific new building are given in the evidence.",
+      "citations": [
+        "188f3859cfc3e88bbe2a2a92901114d432e9c72c_fixed_0",
+        "6af37a5d24c787016f746ab4797012fcaf97d605_fixed_0"
+      ],
+      "confidence": 0.9142,
+      "conflict_flag": false,
+      "mode_used": "voting",
+      "signals": {
+        "sufficiency": 0.7856,
+        "chunk_agreement": 0.6969,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.9142
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "The chunks do not provide a specific budget or cost figure for a new ETH Zurich building construction. They mention that ETH Zurich faces financial obligations of roughly half a billion francs tied to upcoming construction investments, which led the Executive Board to suspend plans to renovate the Polyterrasse due to financial constraints (declining liquidity, insufficient federal contributions, and COVID-related impacts). No itemized construction cost expenses or budgets for a specific new building are given in the evidence.",
+    "citations": [
+      "188f3859cfc3e88bbe2a2a92901114d432e9c72c_fixed_0",
+      "6af37a5d24c787016f746ab4797012fcaf97d605_fixed_0"
+    ],
+    "confidence": 0.9142,
+    "conflict_flag": false,
+    "mode_used": "voting",
+    "signals": {
+      "sufficiency": 0.7856,
+      "chunk_agreement": 0.6969,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.9142
+    }
+  }
+}

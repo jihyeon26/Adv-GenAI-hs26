@@ -1,0 +1,197 @@
+{
+  "qid": "G01-007",
+  "query": "When did ETH open the Student Project House next to its main building?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "eth",
+      "student project house",
+      "main building"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1925,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "eth",
+        "student project house",
+        "main building"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 2316,
+      "mode": "bm25",
+      "query": "When did ETH open the Student Project House next to its main building?",
+      "n_chunks": 8,
+      "top_ids": [
+        "211ca47aad6f575349d8aa5ddba292814a4bf8e2_fixed_1",
+        "cdb4fcd2a68199d6c5853805d2a42bbe2ec1c27a_fixed_0",
+        "0c9ca64f6ecf4a226e73ba35338d2b55accc9402_fixed_0",
+        "9c45f5a011e75f6eeb005e108869dfdbeb21c556_fixed_2",
+        "a82fc5a86c2948bfb4f7906a18bfd2fe1392fc5c_fixed_2"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 2356,
+      "signals": {
+        "sufficiency": 0.5052,
+        "chunk_agreement": 0.5496,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 2356,
+      "action": "generate",
+      "reason": "sufficiency 0.51 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 4813,
+      "draft_answer": "The provided chunks do not state when ETH opened the Student Project House next to its main building.",
+      "citations": [],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 4813,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 5547,
+      "rewritten_query": "When did ETH Zurich open the Student Project House SPH next to main building campus center?",
+      "old_mode": "bm25",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 6417,
+      "mode": "voting",
+      "query": "When did ETH Zurich open the Student Project House SPH next to main building campus center?",
+      "n_chunks": 8,
+      "top_ids": [
+        "00859327fafc62821b53b9ad083e2a244c1b4470_fixed_1",
+        "5d6d1fdfbdbdeab5ca6f23ed05e53319449c3213_fixed_0",
+        "0f1996ad3696c72ce286e08995e6be2d4dbbbb4a_fixed_0",
+        "663c52a61b41ec89327926d31b389a4a83b0071a_fixed_0",
+        "d1819b10fa596d4ae4d77d84df2447399b7366c5_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 6437,
+      "signals": {
+        "sufficiency": 0.8291,
+        "chunk_agreement": 0.6993,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 6437,
+      "action": "generate",
+      "reason": "sufficiency 0.83 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 8500,
+      "draft_answer": "The provided chunks mention that a Student Project House opened at the Zentrum campus in a five-storey building, but they do not give a specific opening date.",
+      "citations": [
+        "0f1996ad3696c72ce286e08995e6be2d4dbbbb4a_fixed_0"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 8500,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 1
+    },
+    {
+      "step": "verify",
+      "t_ms": 11411,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The draft correctly states the chunks mention a Student Project House opening in a five-storey building on the Zentrum campus but do not specify an opening date.",
+      "signals": {
+        "sufficiency": 0.8291,
+        "chunk_agreement": 0.6993,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.9316
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 11411,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 1
+    },
+    {
+      "step": "final",
+      "t_ms": 11411,
+      "action": "answer",
+      "answer": "The provided chunks mention that a Student Project House opened at the Zentrum campus in a five-storey building, but they do not give a specific opening date.",
+      "citations": [
+        "0f1996ad3696c72ce286e08995e6be2d4dbbbb4a_fixed_0"
+      ],
+      "confidence": 0.9316,
+      "conflict_flag": false,
+      "mode_used": "voting",
+      "signals": {
+        "sufficiency": 0.8291,
+        "chunk_agreement": 0.6993,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.9316
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "The provided chunks mention that a Student Project House opened at the Zentrum campus in a five-storey building, but they do not give a specific opening date.",
+    "citations": [
+      "0f1996ad3696c72ce286e08995e6be2d4dbbbb4a_fixed_0"
+    ],
+    "confidence": 0.9316,
+    "conflict_flag": false,
+    "mode_used": "voting",
+    "signals": {
+      "sufficiency": 0.8291,
+      "chunk_agreement": 0.6993,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.9316
+    }
+  }
+}

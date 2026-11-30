@@ -1,0 +1,222 @@
+{
+  "qid": "G06-009",
+  "query": "How many people attended ETH Day in 2015?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "eth day",
+      "2015"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 2165,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "eth day",
+        "2015"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 12593,
+      "mode": "bm25",
+      "query": "How many people attended ETH Day in 2015?",
+      "n_chunks": 8,
+      "top_ids": [
+        "edc6ab2831d2e306d6bbb30d601d4c673d298c89_fixed_10",
+        "288879e5ad994227d9f59560e9b41464a102535d_fixed_0",
+        "73afc89edd471ff98176f33babf28b62dccf4ac6_fixed_0",
+        "8a46d4438c5cf6f50d06b031ffc1dfc6da72ce8f_fixed_4",
+        "23d2d834f55e09fa188949152a363377df8b9fac_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 12617,
+      "signals": {
+        "sufficiency": 0.58,
+        "chunk_agreement": 0.5892,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 12617,
+      "action": "generate",
+      "reason": "sufficiency 0.58 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 15051,
+      "draft_answer": "The provided chunks do not state the number of people who attended ETH Day in 2015. The chunk about ETH Tag 2015 discusses honorary doctorates and a speech by the mayor but does not mention attendance figures.",
+      "citations": [
+        "23d2d834f55e09fa188949152a363377df8b9fac_fixed_1"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 15051,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 15688,
+      "rewritten_query": "ETH Day 2015 attendance number participants visitors",
+      "old_mode": "bm25",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 26034,
+      "mode": "voting",
+      "query": "ETH Day 2015 attendance number participants visitors",
+      "n_chunks": 8,
+      "top_ids": [
+        "edc6ab2831d2e306d6bbb30d601d4c673d298c89_fixed_10",
+        "bfd9fd9694793c0d3910d3ea3459c2d8af585a43_fixed_1",
+        "288879e5ad994227d9f59560e9b41464a102535d_fixed_0",
+        "df2daa30277f15cff7a961773c72d238944df310_fixed_1",
+        "c7d0dd05b10d3159fdb2c3de598e1091abb85a97_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 26053,
+      "signals": {
+        "sufficiency": 0.5881,
+        "chunk_agreement": 0.6343,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 26053,
+      "action": "generate",
+      "reason": "sufficiency 0.59 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 29997,
+      "draft_answer": "The provided chunks do not contain attendance figures for an \"ETH Day 2015\" event. The only 2015 visitor number mentioned is for Scientifica, which attracted 25,000 visitors on the theme of light shortly before the start of the semester.",
+      "citations": [
+        "edc6ab2831d2e306d6bbb30d601d4c673d298c89_fixed_10"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 29997,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 1
+    },
+    {
+      "step": "recover",
+      "t_ms": 30673,
+      "rewritten_query": "ETH Day 2015 attendance number participants visitors",
+      "old_mode": "voting",
+      "new_mode": "graphrag",
+      "retries_left": 0
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 37302,
+      "mode": "graphrag",
+      "query": "ETH Day 2015 attendance number participants visitors",
+      "n_chunks": 8,
+      "top_ids": [
+        "288879e5ad994227d9f59560e9b41464a102535d_fixed_0",
+        "52f9affbd8e4b7a0d84dbbc747e04085af5686b5_fixed_0",
+        "eda4721174a1ff5dc324b87b20686cd916e7997b_fixed_0",
+        "90d169723e38d19f2463df0f420792abd0d5bc00_fixed_0",
+        "c29b5b128a9b64258606c84aaae5acbeaeb1286f_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 37325,
+      "signals": {
+        "sufficiency": 0.619,
+        "chunk_agreement": 0.6821,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 37326,
+      "action": "generate",
+      "reason": "sufficiency 0.62 ≥ 0.40 → generate",
+      "retries_left": 0
+    },
+    {
+      "step": "generate",
+      "t_ms": 39027,
+      "draft_answer": "The provided chunks do not contain any information about ETH Day 2015 attendance numbers, participants, or visitors.",
+      "citations": [],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 39027,
+      "action": "abstain",
+      "reason": "generator found no supporting evidence → abstain",
+      "retries_left": 0
+    },
+    {
+      "step": "final",
+      "t_ms": 39027,
+      "action": "abstain",
+      "answer": null,
+      "abstain_reason": "generator found no supporting evidence → abstain",
+      "confidence": 0.0,
+      "mode_used": "graphrag",
+      "signals": {
+        "sufficiency": 0.619,
+        "chunk_agreement": 0.6821,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    }
+  ],
+  "final": {
+    "action": "abstain",
+    "answer": null,
+    "abstain_reason": "generator found no supporting evidence → abstain",
+    "confidence": 0.0,
+    "mode_used": "graphrag",
+    "signals": {
+      "sufficiency": 0.619,
+      "chunk_agreement": 0.6821,
+      "grounding": 0.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.0
+    }
+  }
+}

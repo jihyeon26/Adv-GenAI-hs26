@@ -1,0 +1,195 @@
+{
+  "qid": "G03-009",
+  "query": "Seit wann ist Joël Mesot member vom ETH Board?",
+  "profile": {
+    "lang": "de",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "joël mesot",
+      "eth board"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1796,
+      "lang": "de",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "joël mesot",
+        "eth board"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 1811,
+      "mode": "bm25",
+      "query": "Seit wann ist Joël Mesot member vom ETH Board?",
+      "n_chunks": 8,
+      "top_ids": [
+        "c2f92b732551c624c74cb8927f274f0baacbd8d3_fixed_0",
+        "eec369b5c44c8999045e568911b512fa413bfb35_fixed_1",
+        "5a0b64cc8309cfa07148f70c313d56c2979d35dc_fixed_2",
+        "9c7ef00e2b912b79fbae73d0a623146446f6b993_fixed_0",
+        "e0f072176f23fbf0c36b197299eea1a634fd17e6_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 1867,
+      "signals": {
+        "sufficiency": 0.4129,
+        "chunk_agreement": 0.5697,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 1867,
+      "action": "generate",
+      "reason": "sufficiency 0.41 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 3737,
+      "draft_answer": "Die bereitgestellten Textauszüge enthalten keine Informationen darüber, seit wann Joël Mesot Mitglied des ETH-Rats ist.",
+      "citations": [],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 3737,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 4454,
+      "rewritten_query": "When did Joël Mesot become member of the ETH Board? OR Joël Mesot ETH Board membership start date appointment",
+      "old_mode": "bm25",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 5360,
+      "mode": "voting",
+      "query": "When did Joël Mesot become member of the ETH Board? OR Joël Mesot ETH Board membership start date appointment",
+      "n_chunks": 8,
+      "top_ids": [
+        "8ce837c16e7dad4f4db2f57facd68f83f1b8fa6d_fixed_0",
+        "64c935f290d940cd1af272807fc88107dbcaefd8_fixed_2",
+        "be7a68bb6b23992ff2ae8b4ee7c941d8cc19ba9b_fixed_0",
+        "980e651c034073054b4ce14a297d842808a6c3aa_fixed_1",
+        "65abfde52dbdb2cbf89d4c5bcb6e38ba0deb2995_fixed_2"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 5424,
+      "signals": {
+        "sufficiency": 0.6502,
+        "chunk_agreement": 0.6799,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 5424,
+      "action": "generate",
+      "reason": "sufficiency 0.65 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 7666,
+      "draft_answer": "Joël Mesot became President of ETH Zurich on 1 January 2019. The chunks do not specifically address his membership on the ETH Board as a separate appointment date.",
+      "citations": [
+        "8ce837c16e7dad4f4db2f57facd68f83f1b8fa6d_fixed_0"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 7666,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 1
+    },
+    {
+      "step": "verify",
+      "t_ms": 10233,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The draft's claim that Mesot became President of ETH Zurich on 1 January 2019 is directly supported by chunk 8ce837c1. The draft appropriately notes that the chunks do not address ETH Board membership specifically.",
+      "signals": {
+        "sufficiency": 0.6502,
+        "chunk_agreement": 0.6799,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8601
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 10233,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 1
+    },
+    {
+      "step": "final",
+      "t_ms": 10233,
+      "action": "answer",
+      "answer": "Joël Mesot became President of ETH Zurich on 1 January 2019. The chunks do not specifically address his membership on the ETH Board as a separate appointment date.",
+      "citations": [
+        "8ce837c16e7dad4f4db2f57facd68f83f1b8fa6d_fixed_0"
+      ],
+      "confidence": 0.8601,
+      "conflict_flag": false,
+      "mode_used": "voting",
+      "signals": {
+        "sufficiency": 0.6502,
+        "chunk_agreement": 0.6799,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8601
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "Joël Mesot became President of ETH Zurich on 1 January 2019. The chunks do not specifically address his membership on the ETH Board as a separate appointment date.",
+    "citations": [
+      "8ce837c16e7dad4f4db2f57facd68f83f1b8fa6d_fixed_0"
+    ],
+    "confidence": 0.8601,
+    "conflict_flag": false,
+    "mode_used": "voting",
+    "signals": {
+      "sufficiency": 0.6502,
+      "chunk_agreement": 0.6799,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.8601
+    }
+  }
+}

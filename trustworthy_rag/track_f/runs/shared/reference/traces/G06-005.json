@@ -1,0 +1,218 @@
+{
+  "qid": "G06-005",
+  "query": "Why was renewable energy chosen as the main topic of the first ETH Week?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "renewable energy",
+      "eth week"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 2087,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "renewable energy",
+        "eth week"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 2609,
+      "mode": "bm25",
+      "query": "Why was renewable energy chosen as the main topic of the first ETH Week?",
+      "n_chunks": 8,
+      "top_ids": [
+        "9de0d96b7913eff81118db97fd8f3de45fe79a46_fixed_0",
+        "0fdd35e529491ad64af49488e5a92226aab0f764_fixed_3",
+        "2b6b8b93319d5ad85f195bb7a248b95c5ecf4c37_fixed_0",
+        "9d97dc4ffc07f4a7254389b4d38acd44a23cf08c_fixed_0",
+        "26664da8bbca88d61cc476c142ffa9c93e8ed368_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 2721,
+      "signals": {
+        "sufficiency": 0.4121,
+        "chunk_agreement": 0.5668,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 2721,
+      "action": "generate",
+      "reason": "sufficiency 0.41 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 4873,
+      "draft_answer": "The provided chunks do not contain any information about the first ETH Week or why renewable energy was chosen as its main topic.",
+      "citations": [],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 4873,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 5768,
+      "rewritten_query": "renewable energy sustainability main topic ETH Week first inaugural conference choice decision rationale",
+      "old_mode": "bm25",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 7222,
+      "mode": "voting",
+      "query": "renewable energy sustainability main topic ETH Week first inaugural conference choice decision rationale",
+      "n_chunks": 8,
+      "top_ids": [
+        "fae7eadac20adf0efb53371771daec16f9469088_fixed_0",
+        "fae7eadac20adf0efb53371771daec16f9469088_fixed_1",
+        "0e04b2a6e54791b456a8ae049b6c94658580d3b4_fixed_0",
+        "252cc829e304a9076c5d5a00949f0e795a2e0ce4_fixed_0",
+        "e266e00f1b95c6b53a287df7c4cde19b4e5f6f86_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 7328,
+      "signals": {
+        "sufficiency": 0.4518,
+        "chunk_agreement": 0.6235,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 7328,
+      "action": "generate",
+      "reason": "sufficiency 0.45 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 10310,
+      "draft_answer": "The provided chunks do not contain information about ETH Week, its first/inaugural conference, or the rationale for choosing renewable energy/sustainability as its main topic. The chunks discuss sustainability efforts at ETH Zurich (climate programme, canteens, World Food System Center), energy competence centres on mobility electrification, a WEF event called 'Rethinking Living,' and an AI game — but none address ETH Week specifically.",
+      "citations": [],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 10310,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 1
+    },
+    {
+      "step": "recover",
+      "t_ms": 11190,
+      "rewritten_query": "Why was renewable energy selected as the primary focus theme subject of the inaugural first ETH Week event conference sustainability sustainable energy",
+      "old_mode": "voting",
+      "new_mode": "graphrag",
+      "retries_left": 0
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 11353,
+      "mode": "graphrag",
+      "query": "Why was renewable energy selected as the primary focus theme subject of the inaugural first ETH Week event conference sustainability sustainable energy",
+      "n_chunks": 8,
+      "top_ids": [
+        "eb0e19ed9f019b8dce0ad01a0b9d33edbc7420c5_fixed_1",
+        "a746594bbdb39ce954e3aa891c4a49f3009cb78e_fixed_0",
+        "f609a24e4c4387b14563808d1a89e0c2a188f198_fixed_0",
+        "87a6ab74381ef191dc1c0d30867462f1330ebd84_fixed_0",
+        "fae7eadac20adf0efb53371771daec16f9469088_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 11394,
+      "signals": {
+        "sufficiency": 0.5055,
+        "chunk_agreement": 0.7218,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 11394,
+      "action": "generate",
+      "reason": "sufficiency 0.51 ≥ 0.40 → generate",
+      "retries_left": 0
+    },
+    {
+      "step": "generate",
+      "t_ms": 13859,
+      "draft_answer": "The provided chunks do not explain why renewable energy was selected as the focus theme of the first ETH Week. They discuss ETH's sustainability efforts, net zero programme, energy efficiency challenges, and an energy symposium, but none address the rationale for the inaugural ETH Week's topic selection.",
+      "citations": [],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 13859,
+      "action": "abstain",
+      "reason": "generator found no supporting evidence → abstain",
+      "retries_left": 0
+    },
+    {
+      "step": "final",
+      "t_ms": 13859,
+      "action": "abstain",
+      "answer": null,
+      "abstain_reason": "generator found no supporting evidence → abstain",
+      "confidence": 0.0,
+      "mode_used": "graphrag",
+      "signals": {
+        "sufficiency": 0.5055,
+        "chunk_agreement": 0.7218,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    }
+  ],
+  "final": {
+    "action": "abstain",
+    "answer": null,
+    "abstain_reason": "generator found no supporting evidence → abstain",
+    "confidence": 0.0,
+    "mode_used": "graphrag",
+    "signals": {
+      "sufficiency": 0.5055,
+      "chunk_agreement": 0.7218,
+      "grounding": 0.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.0
+    }
+  }
+}

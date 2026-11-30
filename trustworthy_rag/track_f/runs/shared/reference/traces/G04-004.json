@@ -1,0 +1,201 @@
+{
+  "qid": "G04-004",
+  "query": "Wie viel Startkapital hat das ETH-Spin-off Auterion 2018 erhalten, und wer hat es gegründet?",
+  "profile": {
+    "lang": "de",
+    "query_type": "multihop",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "auterion",
+      "eth spin-off",
+      "2018",
+      "funding",
+      "founders"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 2005,
+      "lang": "de",
+      "query_type": "multihop",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "auterion",
+        "eth spin-off",
+        "2018",
+        "funding",
+        "founders"
+      ],
+      "initial_mode": "graphrag"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 2371,
+      "mode": "graphrag",
+      "query": "Wie viel Startkapital hat das ETH-Spin-off Auterion 2018 erhalten, und wer hat es gegründet?",
+      "n_chunks": 8,
+      "top_ids": [
+        "edc6ab2831d2e306d6bbb30d601d4c673d298c89_fixed_16",
+        "769efae5e1b3c7b9dac3d81e8f3838bcb05c3962_fixed_2",
+        "c4c9676c8c73ea9ff7315c9a345f8f20e05b86c2_fixed_6",
+        "f37573630b773a8e92b3634232bbd961aa84800e_fixed_2",
+        "a42609b4dfaeff541b31c8d4f8ec211c4d7bceb8_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 2408,
+      "signals": {
+        "sufficiency": 0.561,
+        "chunk_agreement": 0.6852,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 2408,
+      "action": "generate",
+      "reason": "sufficiency 0.56 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 4272,
+      "draft_answer": "Die bereitgestellten Evidenzstücke enthalten keine Informationen über das ETH-Spin-off Auterion, dessen Startkapital 2018 oder dessen Gründer.",
+      "citations": [],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 4272,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 5078,
+      "rewritten_query": "ETH spin-off Auterion founding 2018 initial funding seed capital founders team",
+      "old_mode": "graphrag",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 5877,
+      "mode": "voting",
+      "query": "ETH spin-off Auterion founding 2018 initial funding seed capital founders team",
+      "n_chunks": 8,
+      "top_ids": [
+        "966be9dc309a718fef3a85c1fa7d239830ffb3eb_fixed_1",
+        "f7344911a425c45fde15e61b5baece68e996085b_fixed_0",
+        "36fec229a515a2a353dd740b38d7d1daa5248c47_fixed_1",
+        "36fec229a515a2a353dd740b38d7d1daa5248c47_fixed_0",
+        "49e73ce31dfe604f844f6d2ce9369d1f19e98745_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 5956,
+      "signals": {
+        "sufficiency": 0.7464,
+        "chunk_agreement": 0.7378,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 5956,
+      "action": "generate",
+      "reason": "sufficiency 0.75 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 10854,
+      "draft_answer": "The chunks mention Auterion in the context of a '10 million for Auterion' funding reference and include a quote from Klaus Hommels of Lakestar expressing belief in Auterion's software for the drone and autonomous robot industry. However, the provided chunks do not specify the 2018 founding date, the exact initial seed capital amount, or the names of the founders and team members.",
+      "citations": [
+        "966be9dc309a718fef3a85c1fa7d239830ffb3eb_fixed_1"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 10854,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 1
+    },
+    {
+      "step": "verify",
+      "t_ms": 14167,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The draft accurately reports what is in the chunks (the 10 million funding reference and Klaus Hommels quote) and correctly acknowledges that the founding date, seed amount, and founders are not specified in the evidence.",
+      "signals": {
+        "sufficiency": 0.7464,
+        "chunk_agreement": 0.7378,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8986
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 14167,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 1
+    },
+    {
+      "step": "final",
+      "t_ms": 14167,
+      "action": "answer",
+      "answer": "The chunks mention Auterion in the context of a '10 million for Auterion' funding reference and include a quote from Klaus Hommels of Lakestar expressing belief in Auterion's software for the drone and autonomous robot industry. However, the provided chunks do not specify the 2018 founding date, the exact initial seed capital amount, or the names of the founders and team members.",
+      "citations": [
+        "966be9dc309a718fef3a85c1fa7d239830ffb3eb_fixed_1"
+      ],
+      "confidence": 0.8986,
+      "conflict_flag": false,
+      "mode_used": "voting",
+      "signals": {
+        "sufficiency": 0.7464,
+        "chunk_agreement": 0.7378,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8986
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "The chunks mention Auterion in the context of a '10 million for Auterion' funding reference and include a quote from Klaus Hommels of Lakestar expressing belief in Auterion's software for the drone and autonomous robot industry. However, the provided chunks do not specify the 2018 founding date, the exact initial seed capital amount, or the names of the founders and team members.",
+    "citations": [
+      "966be9dc309a718fef3a85c1fa7d239830ffb3eb_fixed_1"
+    ],
+    "confidence": 0.8986,
+    "conflict_flag": false,
+    "mode_used": "voting",
+    "signals": {
+      "sufficiency": 0.7464,
+      "chunk_agreement": 0.7378,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.8986
+    }
+  }
+}

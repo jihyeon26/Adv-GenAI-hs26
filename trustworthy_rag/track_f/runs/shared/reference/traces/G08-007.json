@@ -1,0 +1,211 @@
+{
+  "qid": "G08-007",
+  "query": "How much does the new Hönggerberg computing centre (HRZ) cost?",
+  "profile": {
+    "lang": "de",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "hönggerberg computing centre",
+      "hrz",
+      "cost"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1904,
+      "lang": "de",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "hönggerberg computing centre",
+        "hrz",
+        "cost"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 2323,
+      "mode": "bm25",
+      "query": "How much does the new Hönggerberg computing centre (HRZ) cost?",
+      "n_chunks": 8,
+      "top_ids": [
+        "5c2f03b8108786b58b3c422514c7771af1021744_fixed_1",
+        "e1b5049ab53945e9fd905aefaf7d2f65b41e2cc0_fixed_7",
+        "3bb4ff1933600458913bcfc4442a72c0209b02e6_fixed_0",
+        "d6513cae9ff17ce95a0a787b739207a329afda43_fixed_2",
+        "6dc17998dfc90eaccd9f7813576c97841114c9bb_fixed_2"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 2437,
+      "signals": {
+        "sufficiency": 0.3657,
+        "chunk_agreement": 0.5277,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 2437,
+      "action": "switch_mode_and_retrieve",
+      "reason": "sufficiency 0.37 < 0.40; mode 'bm25' tried; recovering with a new mode + rewrite",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 3537,
+      "rewritten_query": "How much does the new Hönggerberg computing centre cost? OR HRZ cost OR high performance computing center Hönggerberg OR computing centre Hönggerberg budget OR Hönggerberg Rechenzentrum kosten",
+      "old_mode": "bm25",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 5459,
+      "mode": "voting",
+      "query": "How much does the new Hönggerberg computing centre cost? OR HRZ cost OR high performance computing center Hönggerberg OR computing centre Hönggerberg budget OR Hönggerberg Rechenzentrum kosten",
+      "n_chunks": 8,
+      "top_ids": [
+        "2e90226c334b9623aa8052462bdf0c2c9b1eb9d2_fixed_0",
+        "d1819b10fa596d4ae4d77d84df2447399b7366c5_fixed_2",
+        "ab19f7e9eac31c11b98f836fd7a99cb9072a4c30_fixed_0",
+        "b49db4e18732f85c13981af5af52788e67fbeb87_fixed_1",
+        "f2a77e0c802cfeef2a77a35db85f18b4147fc905_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 5557,
+      "signals": {
+        "sufficiency": 0.7779,
+        "chunk_agreement": 0.6332,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 5557,
+      "action": "generate",
+      "reason": "sufficiency 0.78 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 9812,
+      "draft_answer": "The provided chunks describe the purpose and functions of the new Hönggerberg computing centre (HRZ) — such as providing secure long-term data storage, meeting rising computing capacity demand, and consolidating several existing provisional computing centres on the Hönggerberg campus — but they do not state the cost or budget of the new centre.",
+      "citations": [
+        "2e90226c334b9623aa8052462bdf0c2c9b1eb9d2_fixed_0",
+        "ab19f7e9eac31c11b98f836fd7a99cb9072a4c30_fixed_0"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 9812,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 1
+    },
+    {
+      "step": "recover",
+      "t_ms": 10555,
+      "rewritten_query": "How much does the new Hönggerberg computing centre HRZ cost total budget expense",
+      "old_mode": "voting",
+      "new_mode": "graphrag",
+      "retries_left": 0
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 10612,
+      "mode": "graphrag",
+      "query": "How much does the new Hönggerberg computing centre HRZ cost total budget expense",
+      "n_chunks": 8,
+      "top_ids": [
+        "2e90226c334b9623aa8052462bdf0c2c9b1eb9d2_fixed_0",
+        "757e2d0c828298911cde3994de63a4a70274fd6a_fixed_0",
+        "cb6d36440afffae4c57bf413a7aa1ec689386fd4_fixed_0",
+        "0f7148418e5ea89f8314d70b3f71fda2dd2fe932_fixed_1",
+        "5235ed96f1b4f04c43487ae4b646f511bc56e07b_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 10642,
+      "signals": {
+        "sufficiency": 0.7134,
+        "chunk_agreement": 0.7731,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 10642,
+      "action": "generate",
+      "reason": "sufficiency 0.71 ≥ 0.40 → generate",
+      "retries_left": 0
+    },
+    {
+      "step": "generate",
+      "t_ms": 13935,
+      "draft_answer": "The provided chunks do not state the total cost or budget of the new Hönggerberg computing centre (HRZ). They only describe its purpose and functions.",
+      "citations": [
+        "2e90226c334b9623aa8052462bdf0c2c9b1eb9d2_fixed_0"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 13935,
+      "action": "abstain",
+      "reason": "generator found no supporting evidence → abstain",
+      "retries_left": 0
+    },
+    {
+      "step": "final",
+      "t_ms": 13935,
+      "action": "abstain",
+      "answer": null,
+      "abstain_reason": "generator found no supporting evidence → abstain",
+      "confidence": 0.0,
+      "mode_used": "graphrag",
+      "signals": {
+        "sufficiency": 0.7134,
+        "chunk_agreement": 0.7731,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    }
+  ],
+  "final": {
+    "action": "abstain",
+    "answer": null,
+    "abstain_reason": "generator found no supporting evidence → abstain",
+    "confidence": 0.0,
+    "mode_used": "graphrag",
+    "signals": {
+      "sufficiency": 0.7134,
+      "chunk_agreement": 0.7731,
+      "grounding": 0.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.0
+    }
+  }
+}

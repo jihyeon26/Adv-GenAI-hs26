@@ -1,0 +1,225 @@
+{
+  "qid": "G08-009",
+  "query": "Wie viele Menschen leben laut Isabel Günther heute in extremer Armut, und wie viele waren es im Jahr 2000?",
+  "profile": {
+    "lang": "de",
+    "query_type": "multihop",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "isabel günther",
+      "extremer armut",
+      "armut statistics"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1672,
+      "lang": "de",
+      "query_type": "multihop",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "isabel günther",
+        "extremer armut",
+        "armut statistics"
+      ],
+      "initial_mode": "graphrag"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 1776,
+      "mode": "graphrag",
+      "query": "Wie viele Menschen leben laut Isabel Günther heute in extremer Armut, und wie viele waren es im Jahr 2000?",
+      "n_chunks": 8,
+      "top_ids": [
+        "cb888f8b6403a3ecd45f5b101403808e861e09c2_fixed_4",
+        "2362059639330c7d3e59e10bbb66becc0786de22_fixed_1",
+        "e2edcef2e9074054a0d23991f5bb2369f59233fd_fixed_0",
+        "060311ce08ca3f62c3b982b56cfea54f8a5aad5b_fixed_2",
+        "fce8143bc19095e8c107d6ee98fdafd43625bde7_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 1817,
+      "signals": {
+        "sufficiency": 0.4804,
+        "chunk_agreement": 0.6527,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 1817,
+      "action": "generate",
+      "reason": "sufficiency 0.48 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 3716,
+      "draft_answer": "Die bereitgestellten Textauszüge enthalten keine Aussagen von Isabel Günther zu extremer Armut oder entsprechende Zahlen.",
+      "citations": [],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 3716,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 4393,
+      "rewritten_query": "Isabel Günther extreme poverty 2000 today number people living statistics",
+      "old_mode": "graphrag",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 4878,
+      "mode": "voting",
+      "query": "Isabel Günther extreme poverty 2000 today number people living statistics",
+      "n_chunks": 8,
+      "top_ids": [
+        "575528c7099b2d30d653e9c7f58d520b3ca1d2e7_fixed_0",
+        "09e7030edbae78f91e05efe2d553eec99ef80093_fixed_0",
+        "96f74dff6dc700b45362e012b5000ca573d62d29_fixed_1",
+        "575528c7099b2d30d653e9c7f58d520b3ca1d2e7_fixed_1",
+        "a23621424f0e33e62c944cd024765a0bd896434a_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 4906,
+      "signals": {
+        "sufficiency": 0.5465,
+        "chunk_agreement": 0.6292,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 4906,
+      "action": "generate",
+      "reason": "sufficiency 0.55 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 8905,
+      "draft_answer": "The evidence chunks do not provide specific statistics from Isabel Günther comparing the number of people living in extreme poverty in 2000 versus today. The chunks discuss a survey on Swiss attitudes toward development cooperation and global poverty, noting that only one in four respondents is aware that more than 60% of the world's population lives on less than ten dollars a day, but they do not give figures on extreme poverty trends from 2000 to the present.",
+      "citations": [
+        "96f74dff6dc700b45362e012b5000ca573d62d29_fixed_1",
+        "575528c7099b2d30d653e9c7f58d520b3ca1d2e7_fixed_1"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 8905,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 1
+    },
+    {
+      "step": "recover",
+      "t_ms": 9768,
+      "rewritten_query": "Isabel Günther extreme poverty people living 2000 today statistics figures",
+      "old_mode": "voting",
+      "new_mode": "confidence",
+      "retries_left": 0
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 10444,
+      "mode": "confidence",
+      "query": "Isabel Günther extreme poverty people living 2000 today statistics figures",
+      "n_chunks": 8,
+      "top_ids": [
+        "09e7030edbae78f91e05efe2d553eec99ef80093_fixed_0",
+        "575528c7099b2d30d653e9c7f58d520b3ca1d2e7_fixed_1",
+        "2878fa8b58ddcea304fe0cfdfdbdf41845154262_fixed_0",
+        "6045cb06b9f930192d2612b103cd232c97a42472_fixed_0",
+        "4373c5adac981f1a73cdf0d28f460541d3b71ece_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 10472,
+      "signals": {
+        "sufficiency": 0.5554,
+        "chunk_agreement": 0.6249,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 10472,
+      "action": "generate",
+      "reason": "sufficiency 0.56 ≥ 0.40 → generate",
+      "retries_left": 0
+    },
+    {
+      "step": "generate",
+      "t_ms": 14760,
+      "draft_answer": "The provided chunks mention Isabel Günther in connection with a survey about the Swiss population's views on development cooperation and global inequality, but they do not contain specific statistics or figures comparing the number of people living in extreme poverty in 2000 versus today.",
+      "citations": [
+        "575528c7099b2d30d653e9c7f58d520b3ca1d2e7_fixed_1"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 14760,
+      "action": "abstain",
+      "reason": "generator found no supporting evidence → abstain",
+      "retries_left": 0
+    },
+    {
+      "step": "final",
+      "t_ms": 14760,
+      "action": "abstain",
+      "answer": null,
+      "abstain_reason": "generator found no supporting evidence → abstain",
+      "confidence": 0.0,
+      "mode_used": "confidence",
+      "signals": {
+        "sufficiency": 0.5554,
+        "chunk_agreement": 0.6249,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    }
+  ],
+  "final": {
+    "action": "abstain",
+    "answer": null,
+    "abstain_reason": "generator found no supporting evidence → abstain",
+    "confidence": 0.0,
+    "mode_used": "confidence",
+    "signals": {
+      "sufficiency": 0.5554,
+      "chunk_agreement": 0.6249,
+      "grounding": 0.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.0
+    }
+  }
+}

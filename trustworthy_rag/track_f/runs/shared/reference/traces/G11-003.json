@@ -1,0 +1,224 @@
+{
+  "qid": "G11-003",
+  "query": "Which professor from ETH Zurich's Institute of Theoretical Computer Science was listed under deaths in ETH's staff news for the second quarter of 2015?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "eth zurich",
+      "institute of theoretical computer science",
+      "deaths",
+      "2015"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1914,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "eth zurich",
+        "institute of theoretical computer science",
+        "deaths",
+        "2015"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 2625,
+      "mode": "bm25",
+      "query": "Which professor from ETH Zurich's Institute of Theoretical Computer Science was listed under deaths in ETH's staff news for the second quarter of 2015?",
+      "n_chunks": 8,
+      "top_ids": [
+        "318a3d6b4767aa4211ef00809f47d0ac45969e50_fixed_0",
+        "ff6e9d042bbbe4cc032b42d55e335ef6cf7a25d7_fixed_1",
+        "00859327fafc62821b53b9ad083e2a244c1b4470_fixed_2",
+        "9e2eccbfcb0fe1ea92968504197b9fd2ef97e748_fixed_0",
+        "b1be7cde6f20f57319c0b29f7a3f61d6d5aaede4_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 2766,
+      "signals": {
+        "sufficiency": 0.602,
+        "chunk_agreement": 0.6064,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 2766,
+      "action": "generate",
+      "reason": "sufficiency 0.60 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 4669,
+      "draft_answer": "The provided chunks do not contain information about ETH Zurich's staff news deaths listings for the second quarter of 2015, so I cannot identify the professor from the Institute of Theoretical Computer Science.",
+      "citations": [],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 4669,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 5506,
+      "rewritten_query": "professor theoretical computer science ETH Zurich ICS TCS institute death died obituary staff news Q2 2015 second quarter",
+      "old_mode": "bm25",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 6481,
+      "mode": "voting",
+      "query": "professor theoretical computer science ETH Zurich ICS TCS institute death died obituary staff news Q2 2015 second quarter",
+      "n_chunks": 8,
+      "top_ids": [
+        "00859327fafc62821b53b9ad083e2a244c1b4470_fixed_2",
+        "cfad933d98a194fae4e9aa8a2cef8bb0875b5eda_fixed_0",
+        "66ceceb62d3711c8e7e2454c70959433ad31bf18_fixed_3",
+        "212c7e570c295cdc83e98c6af76684e48d979746_fixed_4",
+        "4f96f542fbf531822b80751202c2a2b5cde91d2b_fixed_3"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 6592,
+      "signals": {
+        "sufficiency": 0.6277,
+        "chunk_agreement": 0.6722,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 6592,
+      "action": "generate",
+      "reason": "sufficiency 0.63 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 11329,
+      "draft_answer": "The provided chunks do not contain any obituary or death notice for a professor of theoretical computer science at ETH Zurich in the second quarter of 2015. One chunk lists anniversaries (service milestones) for Q2 2015 staff, but it does not mention any death of a theoretical computer science professor.",
+      "citations": [
+        "cfad933d98a194fae4e9aa8a2cef8bb0875b5eda_fixed_0"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 11329,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 1
+    },
+    {
+      "step": "recover",
+      "t_ms": 12222,
+      "rewritten_query": "professor theoretical computer science ETH Zurich died death obituary Q2 2015 second quarter staff news",
+      "old_mode": "voting",
+      "new_mode": "graphrag",
+      "retries_left": 0
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 12278,
+      "mode": "graphrag",
+      "query": "professor theoretical computer science ETH Zurich died death obituary Q2 2015 second quarter staff news",
+      "n_chunks": 8,
+      "top_ids": [
+        "212c7e570c295cdc83e98c6af76684e48d979746_fixed_6",
+        "66ceceb62d3711c8e7e2454c70959433ad31bf18_fixed_3",
+        "a4e97ef99b07226ad5fce84ff6a88ff613484116_fixed_0",
+        "dd8c42834ce64098d636dff50543adb2b093d487_fixed_0",
+        "c789e88284babc5b58b1378b8deceb73c634d43f_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 12339,
+      "signals": {
+        "sufficiency": 0.6799,
+        "chunk_agreement": 0.7597,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 12339,
+      "action": "generate",
+      "reason": "sufficiency 0.68 ≥ 0.40 → generate",
+      "retries_left": 0
+    },
+    {
+      "step": "generate",
+      "t_ms": 15079,
+      "draft_answer": "The provided chunks do not contain any obituary or death notice for a professor of theoretical computer science at ETH Zurich in Q2 2015. The chunks mention other computer science faculty (Emo Welzl's retirement, Ce Zhang's departure, Gerhard Tröster, Dieter Wüest, Hermann Lehner), but none relate to a death in the second quarter of 2015.",
+      "citations": [],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 15079,
+      "action": "abstain",
+      "reason": "generator found no supporting evidence → abstain",
+      "retries_left": 0
+    },
+    {
+      "step": "final",
+      "t_ms": 15079,
+      "action": "abstain",
+      "answer": null,
+      "abstain_reason": "generator found no supporting evidence → abstain",
+      "confidence": 0.0,
+      "mode_used": "graphrag",
+      "signals": {
+        "sufficiency": 0.6799,
+        "chunk_agreement": 0.7597,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    }
+  ],
+  "final": {
+    "action": "abstain",
+    "answer": null,
+    "abstain_reason": "generator found no supporting evidence → abstain",
+    "confidence": 0.0,
+    "mode_used": "graphrag",
+    "signals": {
+      "sufficiency": 0.6799,
+      "chunk_agreement": 0.7597,
+      "grounding": 0.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.0
+    }
+  }
+}

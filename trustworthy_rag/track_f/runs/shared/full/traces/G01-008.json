@@ -1,0 +1,144 @@
+{
+  "qid": "G01-008",
+  "query": "Who was chosen in 2016 to succeed Markus Stauffacher as the university assemblies' delegate on the ETH Board?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "markus stauffacher",
+      "eth board",
+      "university assemblies",
+      "2016"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1959,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "markus stauffacher",
+        "eth board",
+        "university assemblies",
+        "2016"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 13274,
+      "mode": "bm25",
+      "query": "Who was chosen in 2016 to succeed Markus Stauffacher as the university assemblies' delegate on the ETH Board?",
+      "n_chunks": 8,
+      "top_ids": [
+        "9d97dc4ffc07f4a7254389b4d38acd44a23cf08c_fixed_0",
+        "f142f52d9d384135e3b3e1564208abc9f1ebbfaf_fixed_0",
+        "d66d82c821792d9ce1879812f79e7f5646d58d71_fixed_1",
+        "aab71c244c8d729a3928242a8e39acaf74b3623d_fixed_0",
+        "0b3a0280840308eec90fc7180a26fd66456e2c99_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 13298,
+      "signals": {
+        "sufficiency": 0.6773,
+        "chunk_agreement": 0.6165,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 13298,
+      "action": "generate",
+      "reason": "sufficiency 0.68 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 17200,
+      "draft_answer": "Kristin Becker van Slooten, an environmental scientist and maître d'enseignement et de recherche at EPFL, was chosen in 2016 to succeed Markus Stauffacher as the delegate of the university assemblies of ETH Zurich and EPFL on the ETH Board.",
+      "citations": [
+        "9d97dc4ffc07f4a7254389b4d38acd44a23cf08c_fixed_0"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 17200,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 21061,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The draft's claims about Kristin Becker van Slooten being chosen in 2016 to succeed Markus Stauffacher as delegate of the university assemblies of ETH Zurich and EPFL on the ETH Board, and her being an environmental scientist and maître d'enseignement et de recherche at EPFL, are directly supported by the first evidence chunk.",
+      "signals": {
+        "sufficiency": 0.6773,
+        "chunk_agreement": 0.6165,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8709
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 21061,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 21061,
+      "action": "answer",
+      "answer": "Kristin Becker van Slooten, an environmental scientist and maître d'enseignement et de recherche at EPFL, was chosen in 2016 to succeed Markus Stauffacher as the delegate of the university assemblies of ETH Zurich and EPFL on the ETH Board.",
+      "citations": [
+        "9d97dc4ffc07f4a7254389b4d38acd44a23cf08c_fixed_0"
+      ],
+      "confidence": 0.8709,
+      "conflict_flag": false,
+      "mode_used": "bm25",
+      "signals": {
+        "sufficiency": 0.6773,
+        "chunk_agreement": 0.6165,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8709
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "Kristin Becker van Slooten, an environmental scientist and maître d'enseignement et de recherche at EPFL, was chosen in 2016 to succeed Markus Stauffacher as the delegate of the university assemblies of ETH Zurich and EPFL on the ETH Board.",
+    "citations": [
+      "9d97dc4ffc07f4a7254389b4d38acd44a23cf08c_fixed_0"
+    ],
+    "confidence": 0.8709,
+    "conflict_flag": false,
+    "mode_used": "bm25",
+    "signals": {
+      "sufficiency": 0.6773,
+      "chunk_agreement": 0.6165,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.8709
+    }
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "qid": "G03-002",
+  "query": "Wie viele Forschungsgruppen gehören dem ETH Quantum Center an?",
+  "profile": {
+    "lang": "de",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "eth quantum center",
+      "forschungsgruppen"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1912,
+      "lang": "de",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "eth quantum center",
+        "forschungsgruppen"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 13341,
+      "mode": "bm25",
+      "query": "Wie viele Forschungsgruppen gehören dem ETH Quantum Center an?",
+      "n_chunks": 8,
+      "top_ids": [
+        "bfd4627117054f01814619cd5b93a5f03f645a8b_fixed_0",
+        "e07ec359f3fad9f6f7eade8ff23bb4f7365dd446_fixed_0",
+        "7d4587a47a0afe8f596a80177143f7dce66db5bd_fixed_1",
+        "6d22a307dd96051f414547af969788ce17ad7c81_fixed_0",
+        "d21ca14e372cae8360c7a00d21368581f284b712_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 13361,
+      "signals": {
+        "sufficiency": 0.7649,
+        "chunk_agreement": 0.6701,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 13361,
+      "action": "generate",
+      "reason": "sufficiency 0.76 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 18598,
+      "draft_answer": "Dem ETH Quantum Center gehören 34 Forschungsgruppen an (mit über 700 Wissenschaftlerinnen und Wissenschaftlern aus sechs Departementen der ETH und dem Paul Scherrer Institut).",
+      "citations": [
+        "bfd4627117054f01814619cd5b93a5f03f645a8b_fixed_0",
+        "e07ec359f3fad9f6f7eade8ff23bb4f7365dd446_fixed_0"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 18598,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 20823,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The draft's claims about 34 research groups, over 700 scientists, six departments, and the Paul Scherrer Institute are all directly supported by the evidence chunks.",
+      "signals": {
+        "sufficiency": 0.7649,
+        "chunk_agreement": 0.6701,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.906
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 20823,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 20823,
+      "action": "answer",
+      "answer": "Dem ETH Quantum Center gehören 34 Forschungsgruppen an (mit über 700 Wissenschaftlerinnen und Wissenschaftlern aus sechs Departementen der ETH und dem Paul Scherrer Institut).",
+      "citations": [
+        "bfd4627117054f01814619cd5b93a5f03f645a8b_fixed_0",
+        "e07ec359f3fad9f6f7eade8ff23bb4f7365dd446_fixed_0"
+      ],
+      "confidence": 0.906,
+      "conflict_flag": false,
+      "mode_used": "bm25",
+      "signals": {
+        "sufficiency": 0.7649,
+        "chunk_agreement": 0.6701,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.906
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "Dem ETH Quantum Center gehören 34 Forschungsgruppen an (mit über 700 Wissenschaftlerinnen und Wissenschaftlern aus sechs Departementen der ETH und dem Paul Scherrer Institut).",
+    "citations": [
+      "bfd4627117054f01814619cd5b93a5f03f645a8b_fixed_0",
+      "e07ec359f3fad9f6f7eade8ff23bb4f7365dd446_fixed_0"
+    ],
+    "confidence": 0.906,
+    "conflict_flag": false,
+    "mode_used": "bm25",
+    "signals": {
+      "sufficiency": 0.7649,
+      "chunk_agreement": 0.6701,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.906
+    }
+  }
+}

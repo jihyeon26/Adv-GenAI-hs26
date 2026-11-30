@@ -1,0 +1,206 @@
+{
+  "qid": "G01-003",
+  "query": "How did ETH researchers use magnetic bacteria, according to the 2020 year review?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "ETH researchers",
+      "magnetic bacteria",
+      "2020 year review"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 901,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "ETH researchers",
+        "magnetic bacteria",
+        "2020 year review"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 1504,
+      "mode": "bm25",
+      "query": "How did ETH researchers use magnetic bacteria, according to the 2020 year review?",
+      "n_chunks": 8,
+      "top_ids": [
+        "2512118f9515b2ea0baa7ffc84290ed5a4d23f3e_fixed_0",
+        "7156480180dd0bafb19794789f1d639fc9aedb7e_fixed_0",
+        "03be73c7d06868ebe19d1fd227d8082b717f77af_fixed_0",
+        "0b638bd25149cdfc7d844ccac3ee06774771ebeb_fixed_6",
+        "7bef9ee669e8e3d2bce7ef4266f5882c34dd580c_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 1603,
+      "signals": {
+        "sufficiency": 0.3943,
+        "chunk_agreement": 0.5608,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 1603,
+      "action": "switch_mode_and_retrieve",
+      "reason": "sufficiency 0.39 < 0.40; mode 'bm25' tried; recovering with a new mode + rewrite",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 2540,
+      "rewritten_query": "ETH researchers magnetic bacteria applications synthesis manipulation 2020 annual report review",
+      "old_mode": "bm25",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 8811,
+      "mode": "voting",
+      "query": "ETH researchers magnetic bacteria applications synthesis manipulation 2020 annual report review",
+      "n_chunks": 8,
+      "top_ids": [
+        "c9b70590a59773186e37d27e28a151b8ba26dcb5_fixed_0",
+        "c9b70590a59773186e37d27e28a151b8ba26dcb5_fixed_2",
+        "3c3b4cae18d1a766653238f7083cbe86a8c09c08_fixed_0",
+        "74a965219cf4e1fe8ded8129637385896242966e_fixed_0",
+        "92a3631236af11477e7f1deea6cd73ecc319c9ee_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 8826,
+      "signals": {
+        "sufficiency": 0.4229,
+        "chunk_agreement": 0.5865,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 8826,
+      "action": "generate",
+      "reason": "sufficiency 0.42 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 12803,
+      "draft_answer": "The provided chunks do not contain information about ETH researchers working on magnetic bacteria, their synthesis or manipulation, nor a 2020 annual report review on this topic. The chunks discuss methylotrophic bacteria for climate-neutral chemical production from methanol, an NCCR Digital Fabrication annual review (2018), the ETH Day 2020 academic ceremony, and an executive board update about a new ombudsperson — none of which address magnetic bacteria.",
+      "citations": [],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 12803,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 1
+    },
+    {
+      "step": "recover",
+      "t_ms": 13533,
+      "rewritten_query": "ETH researchers magnetic bacteria applications 2020 annual review report",
+      "old_mode": "voting",
+      "new_mode": "graphrag",
+      "retries_left": 0
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 17231,
+      "mode": "graphrag",
+      "query": "ETH researchers magnetic bacteria applications 2020 annual review report",
+      "n_chunks": 8,
+      "top_ids": [
+        "241c943272f49fe7d1b90ab507462aad33d39a05_fixed_1",
+        "f77383570aced2acba06534df434f8f00e698603_fixed_1",
+        "8e5ce65802a24cf44bf1202bec3d839cd543a624_fixed_3",
+        "c9b70590a59773186e37d27e28a151b8ba26dcb5_fixed_2",
+        "f77383570aced2acba06534df434f8f00e698603_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 17246,
+      "signals": {
+        "sufficiency": 0.4686,
+        "chunk_agreement": 0.6152,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 17246,
+      "action": "generate",
+      "reason": "sufficiency 0.47 ≥ 0.40 → generate",
+      "retries_left": 0
+    },
+    {
+      "step": "generate",
+      "t_ms": 18855,
+      "draft_answer": "The provided chunks do not contain information about ETH researchers' work on magnetic bacteria applications or a 2020 annual review report on that topic.",
+      "citations": [],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 18855,
+      "action": "abstain",
+      "reason": "generator found no supporting evidence → abstain",
+      "retries_left": 0
+    },
+    {
+      "step": "final",
+      "t_ms": 18855,
+      "action": "abstain",
+      "answer": null,
+      "abstain_reason": "generator found no supporting evidence → abstain",
+      "confidence": 0.0,
+      "mode_used": "graphrag",
+      "signals": {
+        "sufficiency": 0.4686,
+        "chunk_agreement": 0.6152,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    }
+  ],
+  "final": {
+    "action": "abstain",
+    "answer": null,
+    "abstain_reason": "generator found no supporting evidence → abstain",
+    "confidence": 0.0,
+    "mode_used": "graphrag",
+    "signals": {
+      "sufficiency": 0.4686,
+      "chunk_agreement": 0.6152,
+      "grounding": 0.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.0
+    }
+  }
+}

@@ -1,0 +1,229 @@
+{
+  "qid": "G03-007",
+  "query": "Why did the Federal Council dismiss Lino Guzzella as ETH President in 2018?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "lino guzzella",
+      "eth president",
+      "federal council",
+      "2018"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 6761,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "lino guzzella",
+        "eth president",
+        "federal council",
+        "2018"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 7209,
+      "mode": "bm25",
+      "query": "Why did the Federal Council dismiss Lino Guzzella as ETH President in 2018?",
+      "n_chunks": 8,
+      "top_ids": [
+        "021671c6c6b7604e09def61cd9b054c3dca9499e_fixed_0",
+        "c4668ab3d2692c80d7cf0a761e3697da26745aca_fixed_0",
+        "152469a8126e3d1897b53a9dc0e197c10d679424_fixed_0",
+        "8a71b2cf6c4aa6886484c87824267a78b771db40_fixed_2",
+        "21c53d6950338a546f00f942b325971581060eb9_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 7261,
+      "signals": {
+        "sufficiency": 0.5518,
+        "chunk_agreement": 0.5549,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 7261,
+      "action": "generate",
+      "reason": "sufficiency 0.55 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 9711,
+      "draft_answer": "The provided evidence chunks do not contain any information about the Federal Council dismissing Lino Guzzella as ETH President in 2018.",
+      "citations": [],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 9711,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 10658,
+      "rewritten_query": "Why did the Swiss Federal Council dismiss or remove Lino Guzzella from his position as President of the Swiss Federal Institute of Technology Zurich (ETH Zurich) in 2018?",
+      "old_mode": "bm25",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 11612,
+      "mode": "voting",
+      "query": "Why did the Swiss Federal Council dismiss or remove Lino Guzzella from his position as President of the Swiss Federal Institute of Technology Zurich (ETH Zurich) in 2018?",
+      "n_chunks": 8,
+      "top_ids": [
+        "731f7aa08b550dc467d692a8ed92d8bcca108eff_fixed_0",
+        "21c53d6950338a546f00f942b325971581060eb9_fixed_0",
+        "ede695ab03381bf8b9aa35f708143fc2376aa78d_fixed_6",
+        "a9b8cfc6363e7f235d2f621f8e1f6ddd2dd06b39_fixed_0",
+        "e31abd58569b82ea1b3ce8c7158f1d827e604180_fixed_3"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 11634,
+      "signals": {
+        "sufficiency": 0.5759,
+        "chunk_agreement": 0.6794,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 11634,
+      "action": "generate",
+      "reason": "sufficiency 0.58 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 16367,
+      "draft_answer": "The provided chunks do not state that the Swiss Federal Council dismissed or removed Lino Guzzella from his position as President of ETH Zurich in 2018. The chunks mention Guzzella in the context of an administrative enquiry into a professor's conduct toward doctoral students and include praise for his presidency, but contain no information about any dismissal or removal by the Federal Council.",
+      "citations": [
+        "731f7aa08b550dc467d692a8ed92d8bcca108eff_fixed_0",
+        "a9b8cfc6363e7f235d2f621f8e1f6ddd2dd06b39_fixed_0"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 16367,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 1
+    },
+    {
+      "step": "recover",
+      "t_ms": 17140,
+      "rewritten_query": "Federal Council dismissal Lino Guzzella ETH president 2018 OR removal OR resignation OR departure",
+      "old_mode": "voting",
+      "new_mode": "graphrag",
+      "retries_left": 0
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 17766,
+      "mode": "graphrag",
+      "query": "Federal Council dismissal Lino Guzzella ETH president 2018 OR removal OR resignation OR departure",
+      "n_chunks": 8,
+      "top_ids": [
+        "06fcc05a6d53b58f25f39928c259f6b5ba43e441_fixed_0",
+        "152469a8126e3d1897b53a9dc0e197c10d679424_fixed_0",
+        "4317188c2a84878754e495b52e9f9bfd40da958b_fixed_2",
+        "731f7aa08b550dc467d692a8ed92d8bcca108eff_fixed_0",
+        "a9b8cfc6363e7f235d2f621f8e1f6ddd2dd06b39_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 17783,
+      "signals": {
+        "sufficiency": 0.7296,
+        "chunk_agreement": 0.7185,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 17783,
+      "action": "generate",
+      "reason": "sufficiency 0.73 ≥ 0.40 → generate",
+      "retries_left": 0
+    },
+    {
+      "step": "generate",
+      "t_ms": 23090,
+      "draft_answer": "The provided chunks do not describe any dismissal, removal, or resignation of Lino Guzzella as ETH president by the Federal Council in 2018. The chunks mention Guzzella in his role as ETH Zurich president (e.g., involvement in the EPFL succession process, commenting on an administrative enquiry in 2017, and tributes to his presidency), but contain no information about his departure in 2018.",
+      "citations": [
+        "06fcc05a6d53b58f25f39928c259f6b5ba43e441_fixed_0",
+        "731f7aa08b550dc467d692a8ed92d8bcca108eff_fixed_0",
+        "a9b8cfc6363e7f235d2f621f8e1f6ddd2dd06b39_fixed_0"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 23090,
+      "action": "abstain",
+      "reason": "generator found no supporting evidence → abstain",
+      "retries_left": 0
+    },
+    {
+      "step": "final",
+      "t_ms": 23090,
+      "action": "abstain",
+      "answer": null,
+      "abstain_reason": "generator found no supporting evidence → abstain",
+      "confidence": 0.0,
+      "mode_used": "graphrag",
+      "signals": {
+        "sufficiency": 0.7296,
+        "chunk_agreement": 0.7185,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    }
+  ],
+  "final": {
+    "action": "abstain",
+    "answer": null,
+    "abstain_reason": "generator found no supporting evidence → abstain",
+    "confidence": 0.0,
+    "mode_used": "graphrag",
+    "signals": {
+      "sufficiency": 0.7296,
+      "chunk_agreement": 0.7185,
+      "grounding": 0.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.0
+    }
+  }
+}

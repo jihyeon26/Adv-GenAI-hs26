@@ -1,0 +1,144 @@
+{
+  "qid": "G08-003",
+  "query": "How many students from the first cohort of ETH's Bachelor's programme in Human Medicine went on to a Master's in human medicine at USI in Lugano?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "eth",
+      "bachelor's programme in human medicine",
+      "master's in human medicine",
+      "usi lugano"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 2074,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "eth",
+        "bachelor's programme in human medicine",
+        "master's in human medicine",
+        "usi lugano"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 13829,
+      "mode": "bm25",
+      "query": "How many students from the first cohort of ETH's Bachelor's programme in Human Medicine went on to a Master's in human medicine at USI in Lugano?",
+      "n_chunks": 8,
+      "top_ids": [
+        "245fa96d5be0410ba2325d6203a2308e06fb6513_fixed_0",
+        "245fa96d5be0410ba2325d6203a2308e06fb6513_fixed_2",
+        "6df21a1874bb1595e8a7fd89e814e68611c05125_fixed_0",
+        "5a806b668caec4cf851a5ab15a0459c429e3fe1b_fixed_0",
+        "ccb038a0dd816fc2b02336978484609e94f83bf2_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 13848,
+      "signals": {
+        "sufficiency": 0.6858,
+        "chunk_agreement": 0.761,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 13848,
+      "action": "generate",
+      "reason": "sufficiency 0.69 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 17380,
+      "draft_answer": "35 students from the first cohort of ETH's Bachelor's programme in Human Medicine went on to pursue a Master's in human medicine at USI in Lugano.",
+      "citations": [
+        "245fa96d5be0410ba2325d6203a2308e06fb6513_fixed_0"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 17380,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 19651,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The evidence explicitly states that 35 students from the first cohort went on to study for a master's in human medicine at USI in Lugano, which matches the draft answer.",
+      "signals": {
+        "sufficiency": 0.6858,
+        "chunk_agreement": 0.761,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8743
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 19651,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 19651,
+      "action": "answer",
+      "answer": "35 students from the first cohort of ETH's Bachelor's programme in Human Medicine went on to pursue a Master's in human medicine at USI in Lugano.",
+      "citations": [
+        "245fa96d5be0410ba2325d6203a2308e06fb6513_fixed_0"
+      ],
+      "confidence": 0.8743,
+      "conflict_flag": false,
+      "mode_used": "bm25",
+      "signals": {
+        "sufficiency": 0.6858,
+        "chunk_agreement": 0.761,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8743
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "35 students from the first cohort of ETH's Bachelor's programme in Human Medicine went on to pursue a Master's in human medicine at USI in Lugano.",
+    "citations": [
+      "245fa96d5be0410ba2325d6203a2308e06fb6513_fixed_0"
+    ],
+    "confidence": 0.8743,
+    "conflict_flag": false,
+    "mode_used": "bm25",
+    "signals": {
+      "sufficiency": 0.6858,
+      "chunk_agreement": 0.761,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.8743
+    }
+  }
+}

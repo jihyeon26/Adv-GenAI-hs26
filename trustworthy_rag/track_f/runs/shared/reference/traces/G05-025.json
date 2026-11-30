@@ -1,0 +1,254 @@
+{
+  "qid": "G05-025",
+  "query": "Where did the ETH researchers run the simulations for their new theory of semiconductors made of nanocrystals?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "eth researchers",
+      "simulations",
+      "semiconductors",
+      "nanocrystals"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1903,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "eth researchers",
+        "simulations",
+        "semiconductors",
+        "nanocrystals"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 3018,
+      "mode": "bm25",
+      "query": "Where did the ETH researchers run the simulations for their new theory of semiconductors made of nanocrystals?",
+      "n_chunks": 8,
+      "top_ids": [
+        "1330de058828affc7c9bfe922d16a1cd2384fada_fixed_2",
+        "a48634b93de19e9b881f6b20c7716004ab61c19e_fixed_1",
+        "5e2c911429e6c0a0577af00fd726ce13f85e6680_fixed_0",
+        "22601f66c8e1f341ba7b55f6255a06ad6e269f47_fixed_1",
+        "24028bb3f9ae6eaf1f77538041b3231fa618d6be_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 3283,
+      "signals": {
+        "sufficiency": 0.3849,
+        "chunk_agreement": 0.5258,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 3283,
+      "action": "switch_mode_and_retrieve",
+      "reason": "sufficiency 0.38 < 0.40; mode 'bm25' tried; recovering with a new mode + rewrite",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 4212,
+      "rewritten_query": "Where did ETH Zurich researchers conduct or perform simulations for their theory of semiconductors nanocrystals quantum dots",
+      "old_mode": "bm25",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 6686,
+      "mode": "voting",
+      "query": "Where did ETH Zurich researchers conduct or perform simulations for their theory of semiconductors nanocrystals quantum dots",
+      "n_chunks": 8,
+      "top_ids": [
+        "12560970a0d79c0ebc16f8d2b60f9158b78d3535_fixed_2",
+        "fd012a762b9e8c456b155611fa9e66844495fd94_fixed_1",
+        "d40fd10013e008f0b539b4ed7cad1ff2fbfb29e3_fixed_0",
+        "eac34e3e53d22f9a3f06ccf415838bdc9dea3fe5_fixed_2",
+        "eac34e3e53d22f9a3f06ccf415838bdc9dea3fe5_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 6778,
+      "signals": {
+        "sufficiency": 0.6665,
+        "chunk_agreement": 0.6844,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 6778,
+      "action": "generate",
+      "reason": "sufficiency 0.67 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 8975,
+      "draft_answer": "The provided chunks describe a new theory for semiconductors made of nanocrystal quantum dots, but they do not specify where the ETH Zurich researchers conducted or performed their simulations.",
+      "citations": [
+        "d40fd10013e008f0b539b4ed7cad1ff2fbfb29e3_fixed_0"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 8975,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 1
+    },
+    {
+      "step": "recover",
+      "t_ms": 10000,
+      "rewritten_query": "ETH researchers simulations location nanocrystal semiconductor theory computational methods",
+      "old_mode": "voting",
+      "new_mode": "graphrag",
+      "retries_left": 0
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 10459,
+      "mode": "graphrag",
+      "query": "ETH researchers simulations location nanocrystal semiconductor theory computational methods",
+      "n_chunks": 8,
+      "top_ids": [
+        "d40fd10013e008f0b539b4ed7cad1ff2fbfb29e3_fixed_0",
+        "17398e5af1c8640137d223f2ac077f1e6bc3fda6_fixed_0",
+        "2ea896ab9e9cf005412e1df593b3149a1fb8552b_fixed_3",
+        "1438012fdea89cac9bb71d0bf45e6965acf4f250_fixed_0",
+        "1438012fdea89cac9bb71d0bf45e6965acf4f250_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 10477,
+      "signals": {
+        "sufficiency": 0.7184,
+        "chunk_agreement": 0.7129,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 10477,
+      "action": "generate",
+      "reason": "sufficiency 0.72 ≥ 0.40 → generate",
+      "retries_left": 0
+    },
+    {
+      "step": "generate",
+      "t_ms": 23087,
+      "draft_answer": "ETH researchers have carried out simulations of nanocrystal semiconductors and nanoelectronic devices using advanced computational methods. A new theory was developed for semiconductors made of nanocrystal quantum dots, since classical semiconductor theory (known for 90+ years) cannot treat them — in nanocrystals, doping does not necessarily produce free charge carriers. For device-scale simulations, ETH professors Mathieu Luisier (Institute for Integrated Systems) and Joost VandeVondele (Nanoscale Simulations group) combined two software programs and developed a new algorithm exploiting hybrid CPU/GPU systems, speeding up nanodevice simulations 50-fold and enabling simulation of structures with over 50,000 atoms. Further work with Torsten Hoefler's Scalable Parallel Computing Laboratory (with PhD student Alexandros Ziogas and postdoc Tal Ben-Nun) reorganised computations based on data dependencies, using the supercomputers 'Piz Daint' (CSCS) and 'Summit' (Oak Ridge), earning a Gordon Bell Prize nomination. Collaborators at Università della Svizzera Italiana and EPF Lausanne are developing new algorithms, with the aim of moving from empirical to 'ab-initio' models. The chunks do not specify a single physical location for the simulations beyond ETH Zurich and the supercomputing centres named.",
+      "citations": [
+        "d40fd10013e008f0b539b4ed7cad1ff2fbfb29e3_fixed_0",
+        "17398e5af1c8640137d223f2ac077f1e6bc3fda6_fixed_0",
+        "2ea896ab9e9cf005412e1df593b3149a1fb8552b_fixed_3",
+        "1438012fdea89cac9bb71d0bf45e6965acf4f250_fixed_0",
+        "1438012fdea89cac9bb71d0bf45e6965acf4f250_fixed_1"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 23087,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 0
+    },
+    {
+      "step": "verify",
+      "t_ms": 26321,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "All factual claims in the draft are supported by the evidence chunks, including the new nanocrystal theory, the professors and their affiliations, the 50-fold speedup, 50,000+ atoms, the collaborators, the supercomputers used, and the Gordon Bell Prize nomination.",
+      "signals": {
+        "sufficiency": 0.7184,
+        "chunk_agreement": 0.7129,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8874
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 26321,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 0
+    },
+    {
+      "step": "final",
+      "t_ms": 26321,
+      "action": "answer",
+      "answer": "ETH researchers have carried out simulations of nanocrystal semiconductors and nanoelectronic devices using advanced computational methods. A new theory was developed for semiconductors made of nanocrystal quantum dots, since classical semiconductor theory (known for 90+ years) cannot treat them — in nanocrystals, doping does not necessarily produce free charge carriers. For device-scale simulations, ETH professors Mathieu Luisier (Institute for Integrated Systems) and Joost VandeVondele (Nanoscale Simulations group) combined two software programs and developed a new algorithm exploiting hybrid CPU/GPU systems, speeding up nanodevice simulations 50-fold and enabling simulation of structures with over 50,000 atoms. Further work with Torsten Hoefler's Scalable Parallel Computing Laboratory (with PhD student Alexandros Ziogas and postdoc Tal Ben-Nun) reorganised computations based on data dependencies, using the supercomputers 'Piz Daint' (CSCS) and 'Summit' (Oak Ridge), earning a Gordon Bell Prize nomination. Collaborators at Università della Svizzera Italiana and EPF Lausanne are developing new algorithms, with the aim of moving from empirical to 'ab-initio' models. The chunks do not specify a single physical location for the simulations beyond ETH Zurich and the supercomputing centres named.",
+      "citations": [
+        "d40fd10013e008f0b539b4ed7cad1ff2fbfb29e3_fixed_0",
+        "17398e5af1c8640137d223f2ac077f1e6bc3fda6_fixed_0",
+        "2ea896ab9e9cf005412e1df593b3149a1fb8552b_fixed_3",
+        "1438012fdea89cac9bb71d0bf45e6965acf4f250_fixed_0",
+        "1438012fdea89cac9bb71d0bf45e6965acf4f250_fixed_1"
+      ],
+      "confidence": 0.8874,
+      "conflict_flag": false,
+      "mode_used": "graphrag",
+      "signals": {
+        "sufficiency": 0.7184,
+        "chunk_agreement": 0.7129,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8874
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "ETH researchers have carried out simulations of nanocrystal semiconductors and nanoelectronic devices using advanced computational methods. A new theory was developed for semiconductors made of nanocrystal quantum dots, since classical semiconductor theory (known for 90+ years) cannot treat them — in nanocrystals, doping does not necessarily produce free charge carriers. For device-scale simulations, ETH professors Mathieu Luisier (Institute for Integrated Systems) and Joost VandeVondele (Nanoscale Simulations group) combined two software programs and developed a new algorithm exploiting hybrid CPU/GPU systems, speeding up nanodevice simulations 50-fold and enabling simulation of structures with over 50,000 atoms. Further work with Torsten Hoefler's Scalable Parallel Computing Laboratory (with PhD student Alexandros Ziogas and postdoc Tal Ben-Nun) reorganised computations based on data dependencies, using the supercomputers 'Piz Daint' (CSCS) and 'Summit' (Oak Ridge), earning a Gordon Bell Prize nomination. Collaborators at Università della Svizzera Italiana and EPF Lausanne are developing new algorithms, with the aim of moving from empirical to 'ab-initio' models. The chunks do not specify a single physical location for the simulations beyond ETH Zurich and the supercomputing centres named.",
+    "citations": [
+      "d40fd10013e008f0b539b4ed7cad1ff2fbfb29e3_fixed_0",
+      "17398e5af1c8640137d223f2ac077f1e6bc3fda6_fixed_0",
+      "2ea896ab9e9cf005412e1df593b3149a1fb8552b_fixed_3",
+      "1438012fdea89cac9bb71d0bf45e6965acf4f250_fixed_0",
+      "1438012fdea89cac9bb71d0bf45e6965acf4f250_fixed_1"
+    ],
+    "confidence": 0.8874,
+    "conflict_flag": false,
+    "mode_used": "graphrag",
+    "signals": {
+      "sufficiency": 0.7184,
+      "chunk_agreement": 0.7129,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.8874
+    }
+  }
+}

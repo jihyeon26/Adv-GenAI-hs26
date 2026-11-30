@@ -1,0 +1,204 @@
+{
+  "qid": "G12-004",
+  "query": "Under the ETH Library access rules effective from 3 January 2022, which two locations were external visitors instructed to select when ordering media for collection?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "eth library",
+      "access rules",
+      "external visitors",
+      "2022"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 2043,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "eth library",
+        "access rules",
+        "external visitors",
+        "2022"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 3076,
+      "mode": "bm25",
+      "query": "Under the ETH Library access rules effective from 3 January 2022, which two locations were external visitors instructed to select when ordering media for collection?",
+      "n_chunks": 8,
+      "top_ids": [
+        "4f1922a2de2d118c657cc69a417ca424726ff65b_fixed_0",
+        "a2a7e4349fa4540111187283009a9a0634f960db_fixed_1",
+        "ce3587b11a2e1bf5e2d0633633569f14cb79bed9_fixed_0",
+        "c36afe59537f4482300f5dbca3fa759c92f0ec8b_fixed_0",
+        "e4feab91fd1230c089b576df21c8b0bd04442762_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 3194,
+      "signals": {
+        "sufficiency": 0.5897,
+        "chunk_agreement": 0.5931,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 3194,
+      "action": "generate",
+      "reason": "sufficiency 0.59 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 5611,
+      "draft_answer": "The provided chunks mention the ETH Library corona regulations from 3 January 2022 and list locations/access status, but they do not specify the two locations that external visitors were instructed to select when ordering media for collection.",
+      "citations": [
+        "ce3587b11a2e1bf5e2d0633633569f14cb79bed9_fixed_0"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 5611,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 6416,
+      "rewritten_query": "ETH Library media ordering access rules January 2022 external visitors collection locations service points",
+      "old_mode": "bm25",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 7367,
+      "mode": "voting",
+      "query": "ETH Library media ordering access rules January 2022 external visitors collection locations service points",
+      "n_chunks": 8,
+      "top_ids": [
+        "ce3587b11a2e1bf5e2d0633633569f14cb79bed9_fixed_0",
+        "627ac7feef7d030d2d0328270c0ee0b67044e235_fixed_0",
+        "667b135e6bb865be87d0d44706252ec390bff417_fixed_0",
+        "ce3587b11a2e1bf5e2d0633633569f14cb79bed9_fixed_1",
+        "d47d8df30362144210416656ac354930bb3970bc_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 7443,
+      "signals": {
+        "sufficiency": 0.6734,
+        "chunk_agreement": 0.7999,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 7443,
+      "action": "generate",
+      "reason": "sufficiency 0.67 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 12203,
+      "draft_answer": "The provided chunks do not contain specific rules about media ordering access for external visitors as of January 2022. They describe which ETH Library locations were open or closed from 3 January 2022 (e.g., Architecture and Civil Engineering Library open regularly, Earth Sciences Library open to ETH members only, Hönggerberg Depot Library closed, GESS Library mentioned but truncated), and note that the reading room for collections and archives requires pre-registration, while the Thomas Mann Archives are accessible by appointment. However, the chunks do not explicitly detail media ordering procedures, service point access for external visitors, or collection location rules specific to external users.",
+      "citations": [
+        "ce3587b11a2e1bf5e2d0633633569f14cb79bed9_fixed_0",
+        "ce3587b11a2e1bf5e2d0633633569f14cb79bed9_fixed_1"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 12203,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 1
+    },
+    {
+      "step": "verify",
+      "t_ms": 15518,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The draft accurately summarizes that the chunks describe location access rules from 3 January 2022 but do not contain specific media ordering rules for external visitors. All claims about specific locations (Architecture/Civil Engineering open, Earth Sciences for ETH members, Hönggerberg Depot closed, GESS truncated, reading room pre-registration, Thomas Mann Archives by appointment) are supported by the evidence.",
+      "signals": {
+        "sufficiency": 0.6734,
+        "chunk_agreement": 0.7999,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8694
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 15518,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 1
+    },
+    {
+      "step": "final",
+      "t_ms": 15518,
+      "action": "answer",
+      "answer": "The provided chunks do not contain specific rules about media ordering access for external visitors as of January 2022. They describe which ETH Library locations were open or closed from 3 January 2022 (e.g., Architecture and Civil Engineering Library open regularly, Earth Sciences Library open to ETH members only, Hönggerberg Depot Library closed, GESS Library mentioned but truncated), and note that the reading room for collections and archives requires pre-registration, while the Thomas Mann Archives are accessible by appointment. However, the chunks do not explicitly detail media ordering procedures, service point access for external visitors, or collection location rules specific to external users.",
+      "citations": [
+        "ce3587b11a2e1bf5e2d0633633569f14cb79bed9_fixed_0",
+        "ce3587b11a2e1bf5e2d0633633569f14cb79bed9_fixed_1"
+      ],
+      "confidence": 0.8694,
+      "conflict_flag": false,
+      "mode_used": "voting",
+      "signals": {
+        "sufficiency": 0.6734,
+        "chunk_agreement": 0.7999,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8694
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "The provided chunks do not contain specific rules about media ordering access for external visitors as of January 2022. They describe which ETH Library locations were open or closed from 3 January 2022 (e.g., Architecture and Civil Engineering Library open regularly, Earth Sciences Library open to ETH members only, Hönggerberg Depot Library closed, GESS Library mentioned but truncated), and note that the reading room for collections and archives requires pre-registration, while the Thomas Mann Archives are accessible by appointment. However, the chunks do not explicitly detail media ordering procedures, service point access for external visitors, or collection location rules specific to external users.",
+    "citations": [
+      "ce3587b11a2e1bf5e2d0633633569f14cb79bed9_fixed_0",
+      "ce3587b11a2e1bf5e2d0633633569f14cb79bed9_fixed_1"
+    ],
+    "confidence": 0.8694,
+    "conflict_flag": false,
+    "mode_used": "voting",
+    "signals": {
+      "sufficiency": 0.6734,
+      "chunk_agreement": 0.7999,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.8694
+    }
+  }
+}

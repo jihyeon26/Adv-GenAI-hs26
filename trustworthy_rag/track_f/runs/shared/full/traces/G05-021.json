@@ -1,0 +1,147 @@
+{
+  "qid": "G05-021",
+  "query": "Why does iron deficiency in infancy strengthen the protection that vaccines provide?",
+  "profile": {
+    "lang": "en",
+    "query_type": "multihop",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "iron deficiency",
+      "infancy",
+      "vaccines",
+      "protection"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 2750,
+      "lang": "en",
+      "query_type": "multihop",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "iron deficiency",
+        "infancy",
+        "vaccines",
+        "protection"
+      ],
+      "initial_mode": "graphrag"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 14362,
+      "mode": "graphrag",
+      "query": "Why does iron deficiency in infancy strengthen the protection that vaccines provide?",
+      "n_chunks": 8,
+      "top_ids": [
+        "ff1d698117ba19bdb28df719ecafb60a843664ce_fixed_1",
+        "ff1d698117ba19bdb28df719ecafb60a843664ce_fixed_0",
+        "2a973fd414d1224dd4be06e71e559054db6439bf_fixed_0",
+        "2a973fd414d1224dd4be06e71e559054db6439bf_fixed_1",
+        "88e798abe613469d7ddb0da931b8d46bc6a08c8f_fixed_3"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 14381,
+      "signals": {
+        "sufficiency": 0.857,
+        "chunk_agreement": 0.792,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 14381,
+      "action": "generate",
+      "reason": "sufficiency 0.86 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 22200,
+      "draft_answer": "According to the Kenyan studies led by Michael Zimmermann, iron deficiency anaemia in infants is associated with a weaker immune response to vaccinations: anaemic infants were more than twice as likely to lack protective antibodies against diseases like diphtheria and pneumococci despite being vaccinated. When infants were given an iron-containing micronutrient supplement, they developed a stronger immune response to the measles vaccine — producing more antibodies and antibodies that better recognised the pathogen. In other words, correcting iron deficiency is not what 'strengthens' vaccines per se; rather, iron deficiency impairs the immune system's ability to mount a full antibody response, so ensuring adequate iron at the time of vaccination allows the vaccine to achieve its full protective effect. The chunks do not spell out the detailed immunological mechanism explaining why iron is needed for this antibody response.",
+      "citations": [
+        "ff1d698117ba19bdb28df719ecafb60a843664ce_fixed_0",
+        "ff1d698117ba19bdb28df719ecafb60a843664ce_fixed_1"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 22200,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 25373,
+      "grounded": true,
+      "grounding_score": 0.95,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The draft's claims about anaemic infants being twice as likely to lack protective antibodies, the measles vaccine response improving with iron supplementation, and the lack of mechanistic detail are all supported by the evidence chunks.",
+      "signals": {
+        "sufficiency": 0.857,
+        "chunk_agreement": 0.792,
+        "grounding": 0.95,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.9228
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 25373,
+      "action": "answer",
+      "reason": "grounded (score 0.95) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 25373,
+      "action": "answer",
+      "answer": "According to the Kenyan studies led by Michael Zimmermann, iron deficiency anaemia in infants is associated with a weaker immune response to vaccinations: anaemic infants were more than twice as likely to lack protective antibodies against diseases like diphtheria and pneumococci despite being vaccinated. When infants were given an iron-containing micronutrient supplement, they developed a stronger immune response to the measles vaccine — producing more antibodies and antibodies that better recognised the pathogen. In other words, correcting iron deficiency is not what 'strengthens' vaccines per se; rather, iron deficiency impairs the immune system's ability to mount a full antibody response, so ensuring adequate iron at the time of vaccination allows the vaccine to achieve its full protective effect. The chunks do not spell out the detailed immunological mechanism explaining why iron is needed for this antibody response.",
+      "citations": [
+        "ff1d698117ba19bdb28df719ecafb60a843664ce_fixed_0",
+        "ff1d698117ba19bdb28df719ecafb60a843664ce_fixed_1"
+      ],
+      "confidence": 0.9228,
+      "conflict_flag": false,
+      "mode_used": "graphrag",
+      "signals": {
+        "sufficiency": 0.857,
+        "chunk_agreement": 0.792,
+        "grounding": 0.95,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.9228
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "According to the Kenyan studies led by Michael Zimmermann, iron deficiency anaemia in infants is associated with a weaker immune response to vaccinations: anaemic infants were more than twice as likely to lack protective antibodies against diseases like diphtheria and pneumococci despite being vaccinated. When infants were given an iron-containing micronutrient supplement, they developed a stronger immune response to the measles vaccine — producing more antibodies and antibodies that better recognised the pathogen. In other words, correcting iron deficiency is not what 'strengthens' vaccines per se; rather, iron deficiency impairs the immune system's ability to mount a full antibody response, so ensuring adequate iron at the time of vaccination allows the vaccine to achieve its full protective effect. The chunks do not spell out the detailed immunological mechanism explaining why iron is needed for this antibody response.",
+    "citations": [
+      "ff1d698117ba19bdb28df719ecafb60a843664ce_fixed_0",
+      "ff1d698117ba19bdb28df719ecafb60a843664ce_fixed_1"
+    ],
+    "confidence": 0.9228,
+    "conflict_flag": false,
+    "mode_used": "graphrag",
+    "signals": {
+      "sufficiency": 0.857,
+      "chunk_agreement": 0.792,
+      "grounding": 0.95,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.9228
+    }
+  }
+}

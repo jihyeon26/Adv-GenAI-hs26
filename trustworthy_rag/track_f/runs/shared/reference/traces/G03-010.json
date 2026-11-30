@@ -1,0 +1,212 @@
+{
+  "qid": "G03-010",
+  "query": "What did Lino Guzela anounce in May 2018?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "lino guzela",
+      "may 2018"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1907,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "lino guzela",
+        "may 2018"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 2289,
+      "mode": "bm25",
+      "query": "What did Lino Guzela anounce in May 2018?",
+      "n_chunks": 8,
+      "top_ids": [
+        "0fa8063f21d5e4cf2d9bd66c7995262d05fbdbde_fixed_0",
+        "ec1d0a4f6316172b1c9d042695eafe94a176ff4f_fixed_0",
+        "0c9ca64f6ecf4a226e73ba35338d2b55accc9402_fixed_0",
+        "c4668ab3d2692c80d7cf0a761e3697da26745aca_fixed_0",
+        "c2dd285efff6bd215b7fbb88a33c7ddce2572184_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 2390,
+      "signals": {
+        "sufficiency": 0.383,
+        "chunk_agreement": 0.5737,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 2390,
+      "action": "switch_mode_and_retrieve",
+      "reason": "sufficiency 0.38 < 0.40; mode 'bm25' tried; recovering with a new mode + rewrite",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 3196,
+      "rewritten_query": "Lino Guzzella announcement May 2018",
+      "old_mode": "bm25",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 3895,
+      "mode": "voting",
+      "query": "Lino Guzzella announcement May 2018",
+      "n_chunks": 8,
+      "top_ids": [
+        "2ff817ce2f3b1be6d48c0fcabc0cd957ec55f808_fixed_0",
+        "a9b8cfc6363e7f235d2f621f8e1f6ddd2dd06b39_fixed_0",
+        "e020869e213502cef055029d9b1839c6b5710f77_fixed_1",
+        "f49b076eef17af52c7b3e1aebc6b3c5bab4eaa92_fixed_0",
+        "3cbcc336799ee16c444db49d8d6ffd2313edc223_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 3914,
+      "signals": {
+        "sufficiency": 0.4375,
+        "chunk_agreement": 0.6256,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 3914,
+      "action": "generate",
+      "reason": "sufficiency 0.44 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 6884,
+      "draft_answer": "The provided chunks do not contain any specific announcement by Lino Guzzella in May 2018. The chunks reference Guzzella's role as ETH president and quotes about his leadership, but no May 2018 announcement is mentioned.",
+      "citations": [
+        "a9b8cfc6363e7f235d2f621f8e1f6ddd2dd06b39_fixed_0",
+        "3cbcc336799ee16c444db49d8d6ffd2313edc223_fixed_0"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 6884,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 1
+    },
+    {
+      "step": "recover",
+      "t_ms": 7531,
+      "rewritten_query": "Lino Guzzella announcement May 2018",
+      "old_mode": "voting",
+      "new_mode": "graphrag",
+      "retries_left": 0
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 7584,
+      "mode": "graphrag",
+      "query": "Lino Guzzella announcement May 2018",
+      "n_chunks": 8,
+      "top_ids": [
+        "a9b8cfc6363e7f235d2f621f8e1f6ddd2dd06b39_fixed_0",
+        "9a700b156ef66cd8db2d5f6fe3a9068c61926e46_fixed_17",
+        "199dc10948cc945a2da7f8b86465b4a1576f5455_fixed_1",
+        "e75627aca65e147f565dfde966dbb079d8cc61fa_fixed_1",
+        "3cbcc336799ee16c444db49d8d6ffd2313edc223_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 7615,
+      "signals": {
+        "sufficiency": 0.464,
+        "chunk_agreement": 0.6549,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 7615,
+      "action": "generate",
+      "reason": "sufficiency 0.46 ≥ 0.40 → generate",
+      "retries_left": 0
+    },
+    {
+      "step": "generate",
+      "t_ms": 14308,
+      "draft_answer": "The provided chunks do not contain any specific announcement by Lino Guzzella from May 2018. They mention his role as ETH president, tributes from Corine Mauch and Klaus Schwab, his taking over the presidency from Ralph Eichler in 2014/2015, and his opening of an energy symposium in April 2017, but nothing dated May 2018.",
+      "citations": [
+        "a9b8cfc6363e7f235d2f621f8e1f6ddd2dd06b39_fixed_0",
+        "9a700b156ef66cd8db2d5f6fe3a9068c61926e46_fixed_17",
+        "e75627aca65e147f565dfde966dbb079d8cc61fa_fixed_1",
+        "3cbcc336799ee16c444db49d8d6ffd2313edc223_fixed_0"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 14308,
+      "action": "abstain",
+      "reason": "generator found no supporting evidence → abstain",
+      "retries_left": 0
+    },
+    {
+      "step": "final",
+      "t_ms": 14308,
+      "action": "abstain",
+      "answer": null,
+      "abstain_reason": "generator found no supporting evidence → abstain",
+      "confidence": 0.0,
+      "mode_used": "graphrag",
+      "signals": {
+        "sufficiency": 0.464,
+        "chunk_agreement": 0.6549,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    }
+  ],
+  "final": {
+    "action": "abstain",
+    "answer": null,
+    "abstain_reason": "generator found no supporting evidence → abstain",
+    "confidence": 0.0,
+    "mode_used": "graphrag",
+    "signals": {
+      "sufficiency": 0.464,
+      "chunk_agreement": 0.6549,
+      "grounding": 0.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.0
+    }
+  }
+}

@@ -1,0 +1,189 @@
+{
+  "qid": "G05-016",
+  "query": "By how much could the ETH self-learning system cut the number of pointless beeps that intensive-care staff hear?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "eth self-learning system",
+      "intensive-care",
+      "alarm beeps"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 2033,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "eth self-learning system",
+        "intensive-care",
+        "alarm beeps"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 2987,
+      "mode": "bm25",
+      "query": "By how much could the ETH self-learning system cut the number of pointless beeps that intensive-care staff hear?",
+      "n_chunks": 8,
+      "top_ids": [
+        "7ded79ee4bfa617e4748eaf6f57e2dbce0fca115_fixed_2",
+        "a7a2d10ca55c0f5bd66c45e51457b55ce12dc29c_fixed_1",
+        "7de2abc32f69a0ba9399552a34974a7924467a34_fixed_1",
+        "f0bdfc10693e01444ac637f147bafd38b1670950_fixed_1",
+        "f2742effb30e1ea1f101007cda9c0362104dc02a_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 3087,
+      "signals": {
+        "sufficiency": 0.3706,
+        "chunk_agreement": 0.521,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 3087,
+      "action": "switch_mode_and_retrieve",
+      "reason": "sufficiency 0.37 < 0.40; mode 'bm25' tried; recovering with a new mode + rewrite",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 3906,
+      "rewritten_query": "self-learning system intelligent alert reduction ICU intensive care unit false alarms alarm fatigue clinical monitoring",
+      "old_mode": "bm25",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 7980,
+      "mode": "voting",
+      "query": "self-learning system intelligent alert reduction ICU intensive care unit false alarms alarm fatigue clinical monitoring",
+      "n_chunks": 8,
+      "top_ids": [
+        "a8ae1cb8fd4a2000545ee5466f558c28d4395b01_fixed_0",
+        "a8ae1cb8fd4a2000545ee5466f558c28d4395b01_fixed_1",
+        "76828a20ece236af69be5b2a9469f8070f40a95e_fixed_1",
+        "71f43b2799c66b1a26d88445ab852a6888f5fe1d_fixed_3",
+        "afef12ad3f6321c43b65d045e2b1273cd1303ed9_fixed_2"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 8011,
+      "signals": {
+        "sufficiency": 0.5019,
+        "chunk_agreement": 0.6849,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 8011,
+      "action": "generate",
+      "reason": "sufficiency 0.50 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 14146,
+      "draft_answer": "ETH Zurich researchers, as part of the ICU Cockpit data science project (NFP 75), developed a self-learning system to reduce false alarms in intensive care units. In ICUs, devices for circulatory monitoring, artificial ventilation, and brain monitoring operate independently, each sounding its own alarms when readings exceed thresholds. Using comprehensive intensive care recordings of patients' vital signs stored at high temporal resolution along with alarms, the researchers trained a system that classifies alarms as true or false. Allowing a 5% error rate, the system reduced false alarms by 77%. The method also works with very limited manual input — only 25 or 50 manual classifications were enough to flag many alarms as false — and in low-supervision settings it outperforms existing machine learning methods. The analysis so far was retrospective on clinical data; the researchers are considering further studies. The chunks do not explicitly discuss 'alarm fatigue' as a term.",
+      "citations": [
+        "a8ae1cb8fd4a2000545ee5466f558c28d4395b01_fixed_0",
+        "a8ae1cb8fd4a2000545ee5466f558c28d4395b01_fixed_1",
+        "76828a20ece236af69be5b2a9469f8070f40a95e_fixed_1"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 14146,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 1
+    },
+    {
+      "step": "verify",
+      "t_ms": 17253,
+      "grounded": true,
+      "grounding_score": 0.95,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The draft's claims about the ICU Cockpit project, the 77% reduction with 5% error rate, the 25/50 manual classifications, outperforming existing ML methods in low-supervision settings, and the retrospective nature are all directly supported by chunks 0 and 1. The note about 'alarm fatigue' not being mentioned is accurate.",
+      "signals": {
+        "sufficiency": 0.5019,
+        "chunk_agreement": 0.6849,
+        "grounding": 0.95,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.7808
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 17253,
+      "action": "answer",
+      "reason": "grounded (score 0.95) → answer",
+      "retries_left": 1
+    },
+    {
+      "step": "final",
+      "t_ms": 17253,
+      "action": "answer",
+      "answer": "ETH Zurich researchers, as part of the ICU Cockpit data science project (NFP 75), developed a self-learning system to reduce false alarms in intensive care units. In ICUs, devices for circulatory monitoring, artificial ventilation, and brain monitoring operate independently, each sounding its own alarms when readings exceed thresholds. Using comprehensive intensive care recordings of patients' vital signs stored at high temporal resolution along with alarms, the researchers trained a system that classifies alarms as true or false. Allowing a 5% error rate, the system reduced false alarms by 77%. The method also works with very limited manual input — only 25 or 50 manual classifications were enough to flag many alarms as false — and in low-supervision settings it outperforms existing machine learning methods. The analysis so far was retrospective on clinical data; the researchers are considering further studies. The chunks do not explicitly discuss 'alarm fatigue' as a term.",
+      "citations": [
+        "a8ae1cb8fd4a2000545ee5466f558c28d4395b01_fixed_0",
+        "a8ae1cb8fd4a2000545ee5466f558c28d4395b01_fixed_1",
+        "76828a20ece236af69be5b2a9469f8070f40a95e_fixed_1"
+      ],
+      "confidence": 0.7808,
+      "conflict_flag": false,
+      "mode_used": "voting",
+      "signals": {
+        "sufficiency": 0.5019,
+        "chunk_agreement": 0.6849,
+        "grounding": 0.95,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.7808
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "ETH Zurich researchers, as part of the ICU Cockpit data science project (NFP 75), developed a self-learning system to reduce false alarms in intensive care units. In ICUs, devices for circulatory monitoring, artificial ventilation, and brain monitoring operate independently, each sounding its own alarms when readings exceed thresholds. Using comprehensive intensive care recordings of patients' vital signs stored at high temporal resolution along with alarms, the researchers trained a system that classifies alarms as true or false. Allowing a 5% error rate, the system reduced false alarms by 77%. The method also works with very limited manual input — only 25 or 50 manual classifications were enough to flag many alarms as false — and in low-supervision settings it outperforms existing machine learning methods. The analysis so far was retrospective on clinical data; the researchers are considering further studies. The chunks do not explicitly discuss 'alarm fatigue' as a term.",
+    "citations": [
+      "a8ae1cb8fd4a2000545ee5466f558c28d4395b01_fixed_0",
+      "a8ae1cb8fd4a2000545ee5466f558c28d4395b01_fixed_1",
+      "76828a20ece236af69be5b2a9469f8070f40a95e_fixed_1"
+    ],
+    "confidence": 0.7808,
+    "conflict_flag": false,
+    "mode_used": "voting",
+    "signals": {
+      "sufficiency": 0.5019,
+      "chunk_agreement": 0.6849,
+      "grounding": 0.95,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.7808
+    }
+  }
+}

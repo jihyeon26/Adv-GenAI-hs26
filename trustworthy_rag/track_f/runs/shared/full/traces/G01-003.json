@@ -1,0 +1,142 @@
+{
+  "qid": "G01-003",
+  "query": "How did ETH researchers use magnetic bacteria, according to the 2020 year review?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "eth researchers",
+      "magnetic bacteria",
+      "2020 year review"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1054,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "eth researchers",
+        "magnetic bacteria",
+        "2020 year review"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 12435,
+      "mode": "bm25",
+      "query": "How did ETH researchers use magnetic bacteria, according to the 2020 year review?",
+      "n_chunks": 8,
+      "top_ids": [
+        "080c78bc9f2d2a95f48efa16ab7dc6b169fe08bd_fixed_6",
+        "3f2b89e29ed75f63867b1ea8b78bfafeb740e375_fixed_0",
+        "080c78bc9f2d2a95f48efa16ab7dc6b169fe08bd_fixed_0",
+        "080c78bc9f2d2a95f48efa16ab7dc6b169fe08bd_fixed_3",
+        "a775e32ee78c089f62a1c2948223e553c7651ca5_fixed_2"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 12460,
+      "signals": {
+        "sufficiency": 0.6373,
+        "chunk_agreement": 0.6096,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 12460,
+      "action": "generate",
+      "reason": "sufficiency 0.64 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 16454,
+      "draft_answer": "According to the 2020 year review, ETH researchers used magnetic bacteria to control liquids at the micro level (as micropumps). In the future, these could be used in the human bloodstream for precision delivery of cancer drugs to a tumour.",
+      "citations": [
+        "080c78bc9f2d2a95f48efa16ab7dc6b169fe08bd_fixed_6"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 16454,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 21377,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The draft's claims about ETH researchers using magnetic bacteria to control liquids at the micro level and the future application for precision cancer drug delivery in the bloodstream are directly supported by chunk 080c78bc9f2d2a95f48efa16ab7dc6b169fe08bd_fixed_6.",
+      "signals": {
+        "sufficiency": 0.6373,
+        "chunk_agreement": 0.6096,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8549
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 21377,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 21377,
+      "action": "answer",
+      "answer": "According to the 2020 year review, ETH researchers used magnetic bacteria to control liquids at the micro level (as micropumps). In the future, these could be used in the human bloodstream for precision delivery of cancer drugs to a tumour.",
+      "citations": [
+        "080c78bc9f2d2a95f48efa16ab7dc6b169fe08bd_fixed_6"
+      ],
+      "confidence": 0.8549,
+      "conflict_flag": false,
+      "mode_used": "bm25",
+      "signals": {
+        "sufficiency": 0.6373,
+        "chunk_agreement": 0.6096,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8549
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "According to the 2020 year review, ETH researchers used magnetic bacteria to control liquids at the micro level (as micropumps). In the future, these could be used in the human bloodstream for precision delivery of cancer drugs to a tumour.",
+    "citations": [
+      "080c78bc9f2d2a95f48efa16ab7dc6b169fe08bd_fixed_6"
+    ],
+    "confidence": 0.8549,
+    "conflict_flag": false,
+    "mode_used": "bm25",
+    "signals": {
+      "sufficiency": 0.6373,
+      "chunk_agreement": 0.6096,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.8549
+    }
+  }
+}

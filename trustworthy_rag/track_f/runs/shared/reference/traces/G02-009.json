@@ -1,0 +1,201 @@
+{
+  "qid": "G02-009",
+  "query": "What did the ETH President talk about in his ETH Day speech?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "eth president",
+      "eth day speech"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1844,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "eth president",
+        "eth day speech"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 2317,
+      "mode": "bm25",
+      "query": "What did the ETH President talk about in his ETH Day speech?",
+      "n_chunks": 8,
+      "top_ids": [
+        "225d9618e624e91e5cacfd1961d7e7305c71b5e6_fixed_0",
+        "87399e9d60b72c06f3a46e5b4b92866e56d68570_fixed_1",
+        "5e02253aaf17a3e7c0a3b6ff6c29bb1e16afbfd1_fixed_1",
+        "063834deff4e2d2c8a06d14095ceb2d9ea4ffd81_fixed_0",
+        "5e02253aaf17a3e7c0a3b6ff6c29bb1e16afbfd1_fixed_2"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 2366,
+      "signals": {
+        "sufficiency": 0.4013,
+        "chunk_agreement": 0.5875,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 2366,
+      "action": "generate",
+      "reason": "sufficiency 0.40 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 3695,
+      "draft_answer": "The provided chunks do not contain information about the ETH President's ETH Day speech.",
+      "citations": [],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 3695,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 4444,
+      "rewritten_query": "ETH President address speech ETH Day annual address remarks",
+      "old_mode": "bm25",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 5404,
+      "mode": "voting",
+      "query": "ETH President address speech ETH Day annual address remarks",
+      "n_chunks": 8,
+      "top_ids": [
+        "f9038e0c00a019293b178b6b81b828c5eed30fae_fixed_0",
+        "2f3e0e221f8949e55585fd3eaf0ca4282a1d1799_fixed_1",
+        "20aed32900c864b6d99d046fa3706c8dec5194d6_fixed_1",
+        "af4ba4c446b5043c23da2a1258e3b9e4f9b4efef_fixed_0",
+        "52f9affbd8e4b7a0d84dbbc747e04085af5686b5_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 5474,
+      "signals": {
+        "sufficiency": 0.6351,
+        "chunk_agreement": 0.707,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 5474,
+      "action": "generate",
+      "reason": "sufficiency 0.64 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 10177,
+      "draft_answer": "The chunks mention several ETH President speeches but do not provide a single comprehensive ETH Day address transcript. At ETH Day 2021, President Joël Mesot emphasized that science needs \"reality checks\" from dialogue with society, and appealed to politics: \"our country is simply too small to be self-sufficient. We need access to the global talent pool and to scientific networks.\" At the virtual year-end event, Mesot thanked ETH members for their commitment over the past year. At ETH Day 2019, remarks referenced focused on attracting top international students and controlling admissions. The chunks do not contain the full text of any ETH President's ETH Day annual address.",
+      "citations": [
+        "20aed32900c864b6d99d046fa3706c8dec5194d6_fixed_1",
+        "52f9affbd8e4b7a0d84dbbc747e04085af5686b5_fixed_0",
+        "2f3e0e221f8949e55585fd3eaf0ca4282a1d1799_fixed_1"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 10177,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 1
+    },
+    {
+      "step": "verify",
+      "t_ms": 12778,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "All claims in the draft are supported by the evidence chunks: Mesot's ETH Day 2021 remarks about reality checks and the global talent pool quote, the virtual year-end thanks, and the ETH Day 2019 reference to admissions and international students are all present.",
+      "signals": {
+        "sufficiency": 0.6351,
+        "chunk_agreement": 0.707,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.854
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 12778,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 1
+    },
+    {
+      "step": "final",
+      "t_ms": 12778,
+      "action": "answer",
+      "answer": "The chunks mention several ETH President speeches but do not provide a single comprehensive ETH Day address transcript. At ETH Day 2021, President Joël Mesot emphasized that science needs \"reality checks\" from dialogue with society, and appealed to politics: \"our country is simply too small to be self-sufficient. We need access to the global talent pool and to scientific networks.\" At the virtual year-end event, Mesot thanked ETH members for their commitment over the past year. At ETH Day 2019, remarks referenced focused on attracting top international students and controlling admissions. The chunks do not contain the full text of any ETH President's ETH Day annual address.",
+      "citations": [
+        "20aed32900c864b6d99d046fa3706c8dec5194d6_fixed_1",
+        "52f9affbd8e4b7a0d84dbbc747e04085af5686b5_fixed_0",
+        "2f3e0e221f8949e55585fd3eaf0ca4282a1d1799_fixed_1"
+      ],
+      "confidence": 0.854,
+      "conflict_flag": false,
+      "mode_used": "voting",
+      "signals": {
+        "sufficiency": 0.6351,
+        "chunk_agreement": 0.707,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.854
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "The chunks mention several ETH President speeches but do not provide a single comprehensive ETH Day address transcript. At ETH Day 2021, President Joël Mesot emphasized that science needs \"reality checks\" from dialogue with society, and appealed to politics: \"our country is simply too small to be self-sufficient. We need access to the global talent pool and to scientific networks.\" At the virtual year-end event, Mesot thanked ETH members for their commitment over the past year. At ETH Day 2019, remarks referenced focused on attracting top international students and controlling admissions. The chunks do not contain the full text of any ETH President's ETH Day annual address.",
+    "citations": [
+      "20aed32900c864b6d99d046fa3706c8dec5194d6_fixed_1",
+      "52f9affbd8e4b7a0d84dbbc747e04085af5686b5_fixed_0",
+      "2f3e0e221f8949e55585fd3eaf0ca4282a1d1799_fixed_1"
+    ],
+    "confidence": 0.854,
+    "conflict_flag": false,
+    "mode_used": "voting",
+    "signals": {
+      "sufficiency": 0.6351,
+      "chunk_agreement": 0.707,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.854
+    }
+  }
+}

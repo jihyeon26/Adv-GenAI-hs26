@@ -1,0 +1,146 @@
+{
+  "qid": "G12-001",
+  "query": "What was the maximum daily charge for hiring an Urban Connect e-bike through ETH Zurich's mobility pilot in May 2022?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "urban connect",
+      "e-bike",
+      "eth zurich",
+      "mobility pilot",
+      "may 2022"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1895,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "urban connect",
+        "e-bike",
+        "eth zurich",
+        "mobility pilot",
+        "may 2022"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 2878,
+      "mode": "bm25",
+      "query": "What was the maximum daily charge for hiring an Urban Connect e-bike through ETH Zurich's mobility pilot in May 2022?",
+      "n_chunks": 8,
+      "top_ids": [
+        "38d7f75ae71c0dbbc3df13f370d03aca0e60c967_fixed_0",
+        "a6c09a2c21443385806c1779b96537227ddcb365_fixed_1",
+        "81c03e9241983f1b1e801b17e627097174d6539f_fixed_0",
+        "e881c5f9cf24023c9ff10e074baa6ce6c68d3fc2_fixed_0",
+        "9ebdcee79af879804fccd0bdf2ed757f6f91451c_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 2979,
+      "signals": {
+        "sufficiency": 0.5412,
+        "chunk_agreement": 0.5432,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 2979,
+      "action": "generate",
+      "reason": "sufficiency 0.54 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 6178,
+      "draft_answer": "The maximum daily charge was 3 Swiss francs per day (24 hours).",
+      "citations": [
+        "38d7f75ae71c0dbbc3df13f370d03aca0e60c967_fixed_0"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 6178,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 8335,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The first evidence chunk directly states the bikes cost a maximum of 3 Swiss francs per day (24 hours), which matches the draft answer.",
+      "signals": {
+        "sufficiency": 0.5412,
+        "chunk_agreement": 0.5432,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8165
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 8335,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 8335,
+      "action": "answer",
+      "answer": "The maximum daily charge was 3 Swiss francs per day (24 hours).",
+      "citations": [
+        "38d7f75ae71c0dbbc3df13f370d03aca0e60c967_fixed_0"
+      ],
+      "confidence": 0.8165,
+      "conflict_flag": false,
+      "mode_used": "bm25",
+      "signals": {
+        "sufficiency": 0.5412,
+        "chunk_agreement": 0.5432,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8165
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "The maximum daily charge was 3 Swiss francs per day (24 hours).",
+    "citations": [
+      "38d7f75ae71c0dbbc3df13f370d03aca0e60c967_fixed_0"
+    ],
+    "confidence": 0.8165,
+    "conflict_flag": false,
+    "mode_used": "bm25",
+    "signals": {
+      "sufficiency": 0.5412,
+      "chunk_agreement": 0.5432,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.8165
+    }
+  }
+}

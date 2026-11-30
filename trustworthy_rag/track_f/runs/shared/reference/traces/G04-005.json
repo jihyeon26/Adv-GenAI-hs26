@@ -1,0 +1,222 @@
+{
+  "qid": "G04-005",
+  "query": "According to ETH Zurich's April 2024 announcement, for how much was the district heating network to be sold to the City of Zurich, and when was the transfer planned?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "eth zurich",
+      "district heating network",
+      "city of zurich",
+      "april 2024"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 2128,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "eth zurich",
+        "district heating network",
+        "city of zurich",
+        "april 2024"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 2956,
+      "mode": "bm25",
+      "query": "According to ETH Zurich's April 2024 announcement, for how much was the district heating network to be sold to the City of Zurich, and when was the transfer planned?",
+      "n_chunks": 8,
+      "top_ids": [
+        "f68cde8d2b2c9b35e38c172aa715d77e108693fc_fixed_0",
+        "2458eee59c1c80b24ab486cd711e99f935631a34_fixed_3",
+        "b75d56cf9fddf38b3b9da3c50449578c84f8fc37_fixed_0",
+        "5e46a0288364ae85d7814cd834d84c3a12afa769_fixed_1",
+        "188f3859cfc3e88bbe2a2a92901114d432e9c72c_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 3007,
+      "signals": {
+        "sufficiency": 0.4755,
+        "chunk_agreement": 0.5664,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 3007,
+      "action": "generate",
+      "reason": "sufficiency 0.48 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 4764,
+      "draft_answer": "The provided evidence chunks do not contain any information about ETH Zurich's April 2024 announcement regarding the sale of the district heating network to the City of Zurich or the planned transfer date.",
+      "citations": [],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 4764,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 5669,
+      "rewritten_query": "district heating network sale City of Zurich April 2024 price transfer date planned handover ETH announcement",
+      "old_mode": "bm25",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 6373,
+      "mode": "voting",
+      "query": "district heating network sale City of Zurich April 2024 price transfer date planned handover ETH announcement",
+      "n_chunks": 8,
+      "top_ids": [
+        "3d506aac78b2447a36f5778b37216af92a3a5047_fixed_0",
+        "3d506aac78b2447a36f5778b37216af92a3a5047_fixed_1",
+        "241c910e9692645fcbfc295610ef9e92b88a4b99_fixed_1",
+        "188f3859cfc3e88bbe2a2a92901114d432e9c72c_fixed_1",
+        "d1819b10fa596d4ae4d77d84df2447399b7366c5_fixed_2"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 6399,
+      "signals": {
+        "sufficiency": 0.6661,
+        "chunk_agreement": 0.7794,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 6399,
+      "action": "generate",
+      "reason": "sufficiency 0.67 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 9558,
+      "draft_answer": "The provided chunks contain no information about a sale of a district heating network to the City of Zurich, nor any April 2024 announcement regarding price, transfer date, or planned handover. The chunks cover electricity cost projections, energy shortage preparations, the Polyterrasse renovation suspension, and Hönggerberg campus planning, but nothing on the district heating network sale.",
+      "citations": [],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 9558,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 1
+    },
+    {
+      "step": "recover",
+      "t_ms": 10378,
+      "rewritten_query": "ETH Zurich district heating network sale City of Zurich April 2024 price transfer date planned handover",
+      "old_mode": "voting",
+      "new_mode": "graphrag",
+      "retries_left": 0
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 10488,
+      "mode": "graphrag",
+      "query": "ETH Zurich district heating network sale City of Zurich April 2024 price transfer date planned handover",
+      "n_chunks": 8,
+      "top_ids": [
+        "5235ed96f1b4f04c43487ae4b646f511bc56e07b_fixed_1",
+        "5235ed96f1b4f04c43487ae4b646f511bc56e07b_fixed_2",
+        "fb0fd7784854091f072037b1352feb30034722d8_fixed_0",
+        "3d506aac78b2447a36f5778b37216af92a3a5047_fixed_1",
+        "d1819b10fa596d4ae4d77d84df2447399b7366c5_fixed_2"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 10557,
+      "signals": {
+        "sufficiency": 0.6682,
+        "chunk_agreement": 0.7602,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 10557,
+      "action": "generate",
+      "reason": "sufficiency 0.67 ≥ 0.40 → generate",
+      "retries_left": 0
+    },
+    {
+      "step": "generate",
+      "t_ms": 12853,
+      "draft_answer": "The provided chunks contain no information about the sale of an ETH Zurich district heating network to the City of Zurich, nor about any price, transfer date, or planned handover in April 2024.",
+      "citations": [],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 12853,
+      "action": "abstain",
+      "reason": "generator found no supporting evidence → abstain",
+      "retries_left": 0
+    },
+    {
+      "step": "final",
+      "t_ms": 12853,
+      "action": "abstain",
+      "answer": null,
+      "abstain_reason": "generator found no supporting evidence → abstain",
+      "confidence": 0.0,
+      "mode_used": "graphrag",
+      "signals": {
+        "sufficiency": 0.6682,
+        "chunk_agreement": 0.7602,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    }
+  ],
+  "final": {
+    "action": "abstain",
+    "answer": null,
+    "abstain_reason": "generator found no supporting evidence → abstain",
+    "confidence": 0.0,
+    "mode_used": "graphrag",
+    "signals": {
+      "sufficiency": 0.6682,
+      "chunk_agreement": 0.7602,
+      "grounding": 0.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.0
+    }
+  }
+}

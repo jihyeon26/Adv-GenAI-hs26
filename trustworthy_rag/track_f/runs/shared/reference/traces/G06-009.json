@@ -1,0 +1,222 @@
+{
+  "qid": "G06-009",
+  "query": "How many people attended ETH Day in 2015?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "eth day",
+      "2015"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1854,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "eth day",
+        "2015"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 2275,
+      "mode": "bm25",
+      "query": "How many people attended ETH Day in 2015?",
+      "n_chunks": 8,
+      "top_ids": [
+        "8b87dce10c8035baa9cdba37e1cc9c354fcaa1b6_fixed_0",
+        "d638caa81487294ccc3d050bb677004f81791b4e_fixed_0",
+        "dd8c42834ce64098d636dff50543adb2b093d487_fixed_0",
+        "5c071ca5960ad97d13474790ed77f7b7faa234ae_fixed_2",
+        "12560970a0d79c0ebc16f8d2b60f9158b78d3535_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 2321,
+      "signals": {
+        "sufficiency": 0.5651,
+        "chunk_agreement": 0.583,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 2321,
+      "action": "generate",
+      "reason": "sufficiency 0.57 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 3713,
+      "draft_answer": "The provided chunks do not contain information about the number of attendees at ETH Day in 2015.",
+      "citations": [],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 3713,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 4479,
+      "rewritten_query": "ETH Day 2015 attendance number participants visitors",
+      "old_mode": "bm25",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 4851,
+      "mode": "voting",
+      "query": "ETH Day 2015 attendance number participants visitors",
+      "n_chunks": 8,
+      "top_ids": [
+        "288879e5ad994227d9f59560e9b41464a102535d_fixed_0",
+        "dc442f25a14f4ad7e1043d6e2e34bfeca7474188_fixed_0",
+        "349edfa81c2a04acd1d9cd7150d1656ae6f254e4_fixed_0",
+        "8cd6bd43c782177c78df28c361eddc9f0502234b_fixed_0",
+        "ae5784818e2daa714750edf020becd9593d36831_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 4874,
+      "signals": {
+        "sufficiency": 0.7987,
+        "chunk_agreement": 0.7207,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 4874,
+      "action": "generate",
+      "reason": "sufficiency 0.80 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 6845,
+      "draft_answer": "The provided chunks do not contain any attendance numbers for ETH Day 2015. They only include a registration invitation, with no participant or visitor counts.",
+      "citations": [
+        "8cd6bd43c782177c78df28c361eddc9f0502234b_fixed_0"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 6845,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 1
+    },
+    {
+      "step": "recover",
+      "t_ms": 7536,
+      "rewritten_query": "ETH Day 2015 attendance number participants visitors",
+      "old_mode": "voting",
+      "new_mode": "graphrag",
+      "retries_left": 0
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 7608,
+      "mode": "graphrag",
+      "query": "ETH Day 2015 attendance number participants visitors",
+      "n_chunks": 8,
+      "top_ids": [
+        "ae5784818e2daa714750edf020becd9593d36831_fixed_0",
+        "8cd6bd43c782177c78df28c361eddc9f0502234b_fixed_0",
+        "f609a24e4c4387b14563808d1a89e0c2a188f198_fixed_2",
+        "2f103eab4183480cacc9a157e84002a2f2271487_fixed_4",
+        "eef1be27e10b2d3d98f04fe707e67a46222fbde6_fixed_2"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 7635,
+      "signals": {
+        "sufficiency": 0.8165,
+        "chunk_agreement": 0.7439,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 7635,
+      "action": "generate",
+      "reason": "sufficiency 0.82 ≥ 0.40 → generate",
+      "retries_left": 0
+    },
+    {
+      "step": "generate",
+      "t_ms": 9739,
+      "draft_answer": "The provided chunks do not contain any attendance numbers for ETH Day 2015. They only include an invitation to register for the event by 23 October 2015.",
+      "citations": [
+        "8cd6bd43c782177c78df28c361eddc9f0502234b_fixed_0"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 9739,
+      "action": "abstain",
+      "reason": "generator found no supporting evidence → abstain",
+      "retries_left": 0
+    },
+    {
+      "step": "final",
+      "t_ms": 9739,
+      "action": "abstain",
+      "answer": null,
+      "abstain_reason": "generator found no supporting evidence → abstain",
+      "confidence": 0.0,
+      "mode_used": "graphrag",
+      "signals": {
+        "sufficiency": 0.8165,
+        "chunk_agreement": 0.7439,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    }
+  ],
+  "final": {
+    "action": "abstain",
+    "answer": null,
+    "abstain_reason": "generator found no supporting evidence → abstain",
+    "confidence": 0.0,
+    "mode_used": "graphrag",
+    "signals": {
+      "sufficiency": 0.8165,
+      "chunk_agreement": 0.7439,
+      "grounding": 0.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.0
+    }
+  }
+}

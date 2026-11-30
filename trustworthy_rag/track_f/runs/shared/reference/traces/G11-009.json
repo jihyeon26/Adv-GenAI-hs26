@@ -1,0 +1,142 @@
+{
+  "qid": "G11-009",
+  "query": "Where are the Semiramiz wood pods built by ETH robots being put up, and how many pods are there?",
+  "profile": {
+    "lang": "en",
+    "query_type": "multihop",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "semiramiz wood pods",
+      "eth robots",
+      "location"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1801,
+      "lang": "en",
+      "query_type": "multihop",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "semiramiz wood pods",
+        "eth robots",
+        "location"
+      ],
+      "initial_mode": "graphrag"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 1913,
+      "mode": "graphrag",
+      "query": "Where are the Semiramiz wood pods built by ETH robots being put up, and how many pods are there?",
+      "n_chunks": 8,
+      "top_ids": [
+        "5f8bde05da3e036f443357079256eb58a4df9cfe_fixed_1",
+        "5f8bde05da3e036f443357079256eb58a4df9cfe_fixed_0",
+        "a6ff7d05fd604abccf4cd8baff850f3fcb8e2bc9_fixed_1",
+        "c18f4d0e063822370caba468a7af36e4604ed3da_fixed_0",
+        "e01b3c3e430f06c48a1ead01b49c40afc9d311c7_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 1937,
+      "signals": {
+        "sufficiency": 0.6022,
+        "chunk_agreement": 0.7245,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 1937,
+      "action": "generate",
+      "reason": "sufficiency 0.60 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 4211,
+      "draft_answer": "The Semiramis wooden pods are being erected in Zug, where individual pod segments are shipped by lorry for assembly and planting in spring 2022. The provided evidence does not specify the exact number of pods.",
+      "citations": [
+        "5f8bde05da3e036f443357079256eb58a4df9cfe_fixed_1"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 4211,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 6920,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The draft's claims about Zug, lorry shipment, and spring 2022 assembly are directly supported by chunk 5f8bde05...1. The draft correctly notes the evidence does not specify the number of pods.",
+      "signals": {
+        "sufficiency": 0.6022,
+        "chunk_agreement": 0.7245,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8409
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 6920,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 6920,
+      "action": "answer",
+      "answer": "The Semiramis wooden pods are being erected in Zug, where individual pod segments are shipped by lorry for assembly and planting in spring 2022. The provided evidence does not specify the exact number of pods.",
+      "citations": [
+        "5f8bde05da3e036f443357079256eb58a4df9cfe_fixed_1"
+      ],
+      "confidence": 0.8409,
+      "conflict_flag": false,
+      "mode_used": "graphrag",
+      "signals": {
+        "sufficiency": 0.6022,
+        "chunk_agreement": 0.7245,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8409
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "The Semiramis wooden pods are being erected in Zug, where individual pod segments are shipped by lorry for assembly and planting in spring 2022. The provided evidence does not specify the exact number of pods.",
+    "citations": [
+      "5f8bde05da3e036f443357079256eb58a4df9cfe_fixed_1"
+    ],
+    "confidence": 0.8409,
+    "conflict_flag": false,
+    "mode_used": "graphrag",
+    "signals": {
+      "sufficiency": 0.6022,
+      "chunk_agreement": 0.7245,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.8409
+    }
+  }
+}

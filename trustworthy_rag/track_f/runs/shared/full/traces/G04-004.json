@@ -1,0 +1,287 @@
+{
+  "qid": "G04-004",
+  "query": "Wie viel Startkapital hat das ETH-Spin-off Auterion 2018 erhalten, und wer hat es gegründet?",
+  "profile": {
+    "lang": "de",
+    "query_type": "multihop",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "auterion",
+      "eth spin-off",
+      "startkapital",
+      "2018"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 2061,
+      "lang": "de",
+      "query_type": "multihop",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "auterion",
+        "eth spin-off",
+        "startkapital",
+        "2018"
+      ],
+      "initial_mode": "graphrag"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 12202,
+      "mode": "graphrag",
+      "query": "Wie viel Startkapital hat das ETH-Spin-off Auterion 2018 erhalten, und wer hat es gegründet?",
+      "n_chunks": 8,
+      "top_ids": [
+        "8284591111f2ff809bb78940e96bc77d643e60b5_fixed_0",
+        "db746e21e0320563c91208ca5f547c10b17f74f7_fixed_1",
+        "4cc532235bc31917970ad90f24077b99b0774bbb_fixed_1",
+        "f060bc1893e0d4528e6151bca9c8235c8e169c0b_fixed_1",
+        "edc6ab2831d2e306d6bbb30d601d4c673d298c89_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 12227,
+      "signals": {
+        "sufficiency": 0.5588,
+        "chunk_agreement": 0.728,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 12227,
+      "action": "generate",
+      "reason": "sufficiency 0.56 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 14732,
+      "draft_answer": "Die bereitgestellten Evidenz-Chunks enthalten keine Informationen über das ETH-Spin-off Auterion, dessen Startkapital 2018 oder dessen Gründer.",
+      "citations": [],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 14732,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 15610,
+      "rewritten_query": "ETH spin-off Auterion founding 2018 seed funding initial capital founders who founded",
+      "old_mode": "graphrag",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 26601,
+      "mode": "voting",
+      "query": "ETH spin-off Auterion founding 2018 seed funding initial capital founders who founded",
+      "n_chunks": 8,
+      "top_ids": [
+        "966be9dc309a718fef3a85c1fa7d239830ffb3eb_fixed_1",
+        "45d6a51d56f51ecd112f1a00f25dd2bfa2dbedb9_fixed_0",
+        "ef3609691af27edc223715419b5b4dd763a843ed_fixed_1",
+        "953665ea12d3d38267930b84d87915f8be724507_fixed_0",
+        "5e1f3aedca72416e564571716b79fc584571a333_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 26621,
+      "signals": {
+        "sufficiency": 0.6885,
+        "chunk_agreement": 0.6575,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 26621,
+      "action": "generate",
+      "reason": "sufficiency 0.69 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 32975,
+      "draft_answer": "According to the chunk about Auterion, founders Meier and Sartori (Lorenz Meier and Kevin Sartori, implied) strategically approached investors and accepted seed round funding from Lakestar, Mosaic Ventures, Costanoa Ventures, and Tectonic Ventures. The chunk's title references '10 Millionen für Auterion' (10 million for Auterion), suggesting the seed round totaled around 10 million. The chunk does not explicitly state the exact founding year (2018) or give a precise initial capital figure beyond what's implied in the headline.",
+      "citations": [
+        "966be9dc309a718fef3a85c1fa7d239830ffb3eb_fixed_1"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 32975,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 1
+    },
+    {
+      "step": "verify",
+      "t_ms": 38619,
+      "grounded": false,
+      "grounding_score": 0.6,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [
+        "Founders' full names Lorenz Meier and Kevin Sartori",
+        "Founding year 2018",
+        "Seed round totaled around 10 million (the headline says '10 Millionen für Auterion' but the draft's inference is speculative)"
+      ],
+      "reason": "The chunk supports the investor list (Lakestar, Mosaic Ventures, Costanoa Ventures, Tectonic Ventures) and mentions founders by surnames Meier and Sartori, but does not give their first names, the founding year, or explicitly state the seed amount. The draft hedges on these but still introduces the names and amount as implied facts not directly supported.",
+      "signals": {
+        "sufficiency": 0.6885,
+        "chunk_agreement": 0.6575,
+        "grounding": 0.6,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.7154
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 38619,
+      "action": "switch_mode_and_retrieve",
+      "reason": "ungrounded (score 0.60 < 0.60); recovering with a new mode + rewrite",
+      "retries_left": 1
+    },
+    {
+      "step": "recover",
+      "t_ms": 39439,
+      "rewritten_query": "Auterion founding 2018 seed capital funding founders spin-off ETH Zurich",
+      "old_mode": "voting",
+      "new_mode": "confidence",
+      "retries_left": 0
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 51617,
+      "mode": "confidence",
+      "query": "Auterion founding 2018 seed capital funding founders spin-off ETH Zurich",
+      "n_chunks": 8,
+      "top_ids": [
+        "966be9dc309a718fef3a85c1fa7d239830ffb3eb_fixed_1",
+        "966be9dc309a718fef3a85c1fa7d239830ffb3eb_fixed_0",
+        "a8ba827c47dc7f38700c0c1b787bd1d1b0281096_fixed_0",
+        "f3a43e5af7420050a268094bcb2b23ff2c7db818_fixed_0",
+        "93422c30d851bcf00ae6110232a629d43956c96c_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 51636,
+      "signals": {
+        "sufficiency": 0.7128,
+        "chunk_agreement": 0.7369,
+        "grounding": 0.6,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.7154
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 51636,
+      "action": "generate",
+      "reason": "sufficiency 0.71 ≥ 0.40 → generate",
+      "retries_left": 0
+    },
+    {
+      "step": "generate",
+      "t_ms": 60533,
+      "draft_answer": "Auterion was co-founded by Lorenz Meier and Kevin Sartori, who met about a decade earlier in Roland Siegwart's Autonomous Systems Lab at ETH Zurich. Meier developed the open-source PX4 software as a graduate student in the Computer Vision and Geometry Lab at ETH Zurich and later completed his doctorate in drone software architecture at ETH; Sartori holds a graduate degree in robotics from ETH Zurich and later earned an MBA at UC Berkeley with industry experience including 3D Robotics in Silicon Valley. Auterion built its commercial drone operating system on top of PX4. The company raised seed round funding from Lakestar, Mosaic Ventures, Costanoa Ventures, and Tectonic Ventures, with investors including Klaus Hommels (Lakestar) and Toby Coppel. The chunks reference a CHF/USD 10 million figure in the article title ('10 millionen fuer auterion') but do not explicitly state the exact founding date in 2018 or confirm the spin-off status beyond its ETH Zurich origins; the chunks do not provide a precise founding date.",
+      "citations": [
+        "966be9dc309a718fef3a85c1fa7d239830ffb3eb_fixed_1",
+        "966be9dc309a718fef3a85c1fa7d239830ffb3eb_fixed_0"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 60533,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 0
+    },
+    {
+      "step": "verify",
+      "t_ms": 64497,
+      "grounded": true,
+      "grounding_score": 0.95,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The draft's claims about founders, their backgrounds, PX4 origin, seed investors (Lakestar, Mosaic, Costanoa, Tectonic), Hommels and Coppel, and the acknowledgment that the chunks don't give an explicit 2018 founding date are all supported by the evidence.",
+      "signals": {
+        "sufficiency": 0.7128,
+        "chunk_agreement": 0.7369,
+        "grounding": 0.95,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8651
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 64497,
+      "action": "answer",
+      "reason": "grounded (score 0.95) → answer",
+      "retries_left": 0
+    },
+    {
+      "step": "final",
+      "t_ms": 64497,
+      "action": "answer",
+      "answer": "Auterion was co-founded by Lorenz Meier and Kevin Sartori, who met about a decade earlier in Roland Siegwart's Autonomous Systems Lab at ETH Zurich. Meier developed the open-source PX4 software as a graduate student in the Computer Vision and Geometry Lab at ETH Zurich and later completed his doctorate in drone software architecture at ETH; Sartori holds a graduate degree in robotics from ETH Zurich and later earned an MBA at UC Berkeley with industry experience including 3D Robotics in Silicon Valley. Auterion built its commercial drone operating system on top of PX4. The company raised seed round funding from Lakestar, Mosaic Ventures, Costanoa Ventures, and Tectonic Ventures, with investors including Klaus Hommels (Lakestar) and Toby Coppel. The chunks reference a CHF/USD 10 million figure in the article title ('10 millionen fuer auterion') but do not explicitly state the exact founding date in 2018 or confirm the spin-off status beyond its ETH Zurich origins; the chunks do not provide a precise founding date.",
+      "citations": [
+        "966be9dc309a718fef3a85c1fa7d239830ffb3eb_fixed_1",
+        "966be9dc309a718fef3a85c1fa7d239830ffb3eb_fixed_0"
+      ],
+      "confidence": 0.8651,
+      "conflict_flag": false,
+      "mode_used": "confidence",
+      "signals": {
+        "sufficiency": 0.7128,
+        "chunk_agreement": 0.7369,
+        "grounding": 0.95,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8651
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "Auterion was co-founded by Lorenz Meier and Kevin Sartori, who met about a decade earlier in Roland Siegwart's Autonomous Systems Lab at ETH Zurich. Meier developed the open-source PX4 software as a graduate student in the Computer Vision and Geometry Lab at ETH Zurich and later completed his doctorate in drone software architecture at ETH; Sartori holds a graduate degree in robotics from ETH Zurich and later earned an MBA at UC Berkeley with industry experience including 3D Robotics in Silicon Valley. Auterion built its commercial drone operating system on top of PX4. The company raised seed round funding from Lakestar, Mosaic Ventures, Costanoa Ventures, and Tectonic Ventures, with investors including Klaus Hommels (Lakestar) and Toby Coppel. The chunks reference a CHF/USD 10 million figure in the article title ('10 millionen fuer auterion') but do not explicitly state the exact founding date in 2018 or confirm the spin-off status beyond its ETH Zurich origins; the chunks do not provide a precise founding date.",
+    "citations": [
+      "966be9dc309a718fef3a85c1fa7d239830ffb3eb_fixed_1",
+      "966be9dc309a718fef3a85c1fa7d239830ffb3eb_fixed_0"
+    ],
+    "confidence": 0.8651,
+    "conflict_flag": false,
+    "mode_used": "confidence",
+    "signals": {
+      "sufficiency": 0.7128,
+      "chunk_agreement": 0.7369,
+      "grounding": 0.95,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.8651
+    }
+  }
+}

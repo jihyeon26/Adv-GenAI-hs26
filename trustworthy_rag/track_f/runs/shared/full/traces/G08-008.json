@@ -1,0 +1,229 @@
+{
+  "qid": "G08-008",
+  "query": "Why did Joël Mesot resign as President of ETH Zurich in 2018?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "joël mesot",
+      "eth zurich",
+      "president",
+      "2018"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 2045,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "joël mesot",
+        "eth zurich",
+        "president",
+        "2018"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 14329,
+      "mode": "bm25",
+      "query": "Why did Joël Mesot resign as President of ETH Zurich in 2018?",
+      "n_chunks": 8,
+      "top_ids": [
+        "b129697af2fe4b532cd5ca8d8b94a89e33578d25_fixed_0",
+        "b129697af2fe4b532cd5ca8d8b94a89e33578d25_fixed_1",
+        "be7a68bb6b23992ff2ae8b4ee7c941d8cc19ba9b_fixed_0",
+        "5ea98d151f579d366f4792478dce959af1bf84a4_fixed_0",
+        "5ea98d151f579d366f4792478dce959af1bf84a4_fixed_2"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 14355,
+      "signals": {
+        "sufficiency": 0.7925,
+        "chunk_agreement": 0.6877,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 14355,
+      "action": "generate",
+      "reason": "sufficiency 0.79 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 19385,
+      "draft_answer": "The evidence does not state that Joël Mesot resigned as President of ETH Zurich in 2018. In fact, the chunks indicate that Mesot was appointed as the new ETH president to succeed Lino Guzzella, who announced in May 2018 that he would not stand for a second term. The chunks do not describe any resignation by Mesot in 2018.",
+      "citations": [
+        "be7a68bb6b23992ff2ae8b4ee7c941d8cc19ba9b_fixed_0"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 19385,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 20137,
+      "rewritten_query": "Joël Mesot resignation President ETH Zurich 2018 reasons why",
+      "old_mode": "bm25",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 32940,
+      "mode": "voting",
+      "query": "Joël Mesot resignation President ETH Zurich 2018 reasons why",
+      "n_chunks": 8,
+      "top_ids": [
+        "b129697af2fe4b532cd5ca8d8b94a89e33578d25_fixed_0",
+        "be7a68bb6b23992ff2ae8b4ee7c941d8cc19ba9b_fixed_0",
+        "b129697af2fe4b532cd5ca8d8b94a89e33578d25_fixed_1",
+        "5ea98d151f579d366f4792478dce959af1bf84a4_fixed_0",
+        "0c5605ca4f653c54d3d3ae5f59ae8444d864e725_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 32959,
+      "signals": {
+        "sufficiency": 0.8028,
+        "chunk_agreement": 0.6853,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 32959,
+      "action": "generate",
+      "reason": "sufficiency 0.80 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 38254,
+      "draft_answer": "The evidence does not describe Joël Mesot resigning as President of ETH Zurich in 2018. On the contrary, the chunks indicate that Mesot was appointed as the new ETH president, succeeding Lino Guzzella, who announced in May 2018 that he would not stand for a second term. The chunks do not give reasons for Guzzella's decision beyond the fact that he chose not to seek reelection, nor do they mention any resignation by Mesot.",
+      "citations": [
+        "be7a68bb6b23992ff2ae8b4ee7c941d8cc19ba9b_fixed_0"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 38254,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 1
+    },
+    {
+      "step": "recover",
+      "t_ms": 39175,
+      "rewritten_query": "When did Joël Mesot resign as President of ETH Zurich and what were the reasons for his resignation",
+      "old_mode": "voting",
+      "new_mode": "graphrag",
+      "retries_left": 0
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 49670,
+      "mode": "graphrag",
+      "query": "When did Joël Mesot resign as President of ETH Zurich and what were the reasons for his resignation",
+      "n_chunks": 8,
+      "top_ids": [
+        "b129697af2fe4b532cd5ca8d8b94a89e33578d25_fixed_1",
+        "8ce837c16e7dad4f4db2f57facd68f83f1b8fa6d_fixed_0",
+        "be7a68bb6b23992ff2ae8b4ee7c941d8cc19ba9b_fixed_0",
+        "b129697af2fe4b532cd5ca8d8b94a89e33578d25_fixed_0",
+        "a34e7cbaea62b2ac3ca14195ae91da5dea2e2831_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 49695,
+      "signals": {
+        "sufficiency": 0.8339,
+        "chunk_agreement": 0.7675,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 49695,
+      "action": "generate",
+      "reason": "sufficiency 0.83 ≥ 0.40 → generate",
+      "retries_left": 0
+    },
+    {
+      "step": "generate",
+      "t_ms": 55992,
+      "draft_answer": "The provided chunks do not mention Joël Mesot resigning as President of ETH Zurich. They only confirm that he became President on 1 January 2019 and reference his prior role as director of the Paul Scherrer Institute. No date or reasons for a resignation are given in the evidence.",
+      "citations": [
+        "8ce837c16e7dad4f4db2f57facd68f83f1b8fa6d_fixed_0",
+        "be7a68bb6b23992ff2ae8b4ee7c941d8cc19ba9b_fixed_0"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 55992,
+      "action": "abstain",
+      "reason": "generator found no supporting evidence → abstain",
+      "retries_left": 0
+    },
+    {
+      "step": "final",
+      "t_ms": 55992,
+      "action": "abstain",
+      "answer": null,
+      "abstain_reason": "generator found no supporting evidence → abstain",
+      "confidence": 0.0,
+      "mode_used": "graphrag",
+      "signals": {
+        "sufficiency": 0.8339,
+        "chunk_agreement": 0.7675,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    }
+  ],
+  "final": {
+    "action": "abstain",
+    "answer": null,
+    "abstain_reason": "generator found no supporting evidence → abstain",
+    "confidence": 0.0,
+    "mode_used": "graphrag",
+    "signals": {
+      "sufficiency": 0.8339,
+      "chunk_agreement": 0.7675,
+      "grounding": 0.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.0
+    }
+  }
+}

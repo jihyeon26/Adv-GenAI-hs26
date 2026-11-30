@@ -1,0 +1,140 @@
+{
+  "qid": "G04-006",
+  "query": "When and where did ETH Zurich inaugurate its Euler computer?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "eth zurich",
+      "euler computer"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1152,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "eth zurich",
+        "euler computer"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 12435,
+      "mode": "bm25",
+      "query": "When and where did ETH Zurich inaugurate its Euler computer?",
+      "n_chunks": 8,
+      "top_ids": [
+        "5e99b6bc567f1bd0e20064c64abf1325a506ee31_fixed_4",
+        "add82cd39c8a8ca675ce03297b1d5b88035062a0_fixed_8",
+        "a54e3c793854faafd91670b8105b1db5f0a1bfee_fixed_0",
+        "c667aa4608fd813e5d288c570dc33224b0d9d89b_fixed_0",
+        "a258363537b61248385d305a8fa44056ad11203f_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 12455,
+      "signals": {
+        "sufficiency": 0.6251,
+        "chunk_agreement": 0.6657,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 12455,
+      "action": "generate",
+      "reason": "sufficiency 0.63 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 16041,
+      "draft_answer": "ETH Zurich inaugurated its Euler supercomputer in 2014 at the CSCS data centre in Lugano. The chunks do not specify an exact date beyond this.",
+      "citations": [
+        "5e99b6bc567f1bd0e20064c64abf1325a506ee31_fixed_4"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 16041,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 18724,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The evidence states ETH Zurich inaugurated the Euler supercomputer at the CSCS data centre in Lugano, and the 2014 retrospective context supports the year 2014. The draft also correctly notes that no exact date is given.",
+      "signals": {
+        "sufficiency": 0.6251,
+        "chunk_agreement": 0.6657,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.85
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 18724,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 18724,
+      "action": "answer",
+      "answer": "ETH Zurich inaugurated its Euler supercomputer in 2014 at the CSCS data centre in Lugano. The chunks do not specify an exact date beyond this.",
+      "citations": [
+        "5e99b6bc567f1bd0e20064c64abf1325a506ee31_fixed_4"
+      ],
+      "confidence": 0.85,
+      "conflict_flag": false,
+      "mode_used": "bm25",
+      "signals": {
+        "sufficiency": 0.6251,
+        "chunk_agreement": 0.6657,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.85
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "ETH Zurich inaugurated its Euler supercomputer in 2014 at the CSCS data centre in Lugano. The chunks do not specify an exact date beyond this.",
+    "citations": [
+      "5e99b6bc567f1bd0e20064c64abf1325a506ee31_fixed_4"
+    ],
+    "confidence": 0.85,
+    "conflict_flag": false,
+    "mode_used": "bm25",
+    "signals": {
+      "sufficiency": 0.6251,
+      "chunk_agreement": 0.6657,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.85
+    }
+  }
+}

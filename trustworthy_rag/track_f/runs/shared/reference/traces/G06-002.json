@@ -1,0 +1,144 @@
+{
+  "qid": "G06-002",
+  "query": "In which years was the organiser of the 1979 Zurich bridge symposium’s scientific programme ETH Zurich’s rector?",
+  "profile": {
+    "lang": "en",
+    "query_type": "multihop",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "zurich bridge symposium",
+      "eth zurich",
+      "rector",
+      "1979"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1840,
+      "lang": "en",
+      "query_type": "multihop",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "zurich bridge symposium",
+        "eth zurich",
+        "rector",
+        "1979"
+      ],
+      "initial_mode": "graphrag"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 4564,
+      "mode": "graphrag",
+      "query": "In which years was the organiser of the 1979 Zurich bridge symposium’s scientific programme ETH Zurich’s rector?",
+      "n_chunks": 8,
+      "top_ids": [
+        "b860db85f5846dee97097973bdf7ed5d7515adfa_fixed_0",
+        "f7f24fc4b9c131b32ea73051b0a7b1e8cdd9be36_fixed_0",
+        "b87f045fcc8f3bd544e4ec9996396d338bb3dc44_fixed_2",
+        "10f7aa62419fff49a5d2f359d930b16bf5946b64_fixed_1",
+        "f7f24fc4b9c131b32ea73051b0a7b1e8cdd9be36_fixed_2"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 4578,
+      "signals": {
+        "sufficiency": 0.7634,
+        "chunk_agreement": 0.7598,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 4578,
+      "action": "generate",
+      "reason": "sufficiency 0.76 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 8482,
+      "draft_answer": "The evidence identifies Hans von Gunten as the organiser of the scientific programme for the IABSE bridge symposium and describes him as the 'first full-time rector of ETH Zurich,' but the chunks do not state the specific years during which he served as rector.",
+      "citations": [
+        "b860db85f5846dee97097973bdf7ed5d7515adfa_fixed_0"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 8482,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 11417,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The draft accurately states that the evidence identifies Hans von Gunten as the organiser of the IABSE bridge symposium's scientific programme and as the first full-time rector of ETH Zurich, and correctly notes that the specific years of his rectorship are not given in the chunks.",
+      "signals": {
+        "sufficiency": 0.7634,
+        "chunk_agreement": 0.7598,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.9054
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 11417,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 11417,
+      "action": "answer",
+      "answer": "The evidence identifies Hans von Gunten as the organiser of the scientific programme for the IABSE bridge symposium and describes him as the 'first full-time rector of ETH Zurich,' but the chunks do not state the specific years during which he served as rector.",
+      "citations": [
+        "b860db85f5846dee97097973bdf7ed5d7515adfa_fixed_0"
+      ],
+      "confidence": 0.9054,
+      "conflict_flag": false,
+      "mode_used": "graphrag",
+      "signals": {
+        "sufficiency": 0.7634,
+        "chunk_agreement": 0.7598,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.9054
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "The evidence identifies Hans von Gunten as the organiser of the scientific programme for the IABSE bridge symposium and describes him as the 'first full-time rector of ETH Zurich,' but the chunks do not state the specific years during which he served as rector.",
+    "citations": [
+      "b860db85f5846dee97097973bdf7ed5d7515adfa_fixed_0"
+    ],
+    "confidence": 0.9054,
+    "conflict_flag": false,
+    "mode_used": "graphrag",
+    "signals": {
+      "sufficiency": 0.7634,
+      "chunk_agreement": 0.7598,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.9054
+    }
+  }
+}

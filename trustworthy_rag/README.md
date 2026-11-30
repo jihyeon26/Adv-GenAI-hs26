@@ -31,9 +31,15 @@ trustworthy_rag/
 │   ├── G10_cases.csv               # the cases as submitted (question, labels, evidence, validation)
 │   ├── check_contribution.py       # evidence chunks in the shared index, quote found (no LLM)
 │   └── results/
-└── shared_benchmark/               # Step 2: the shared development benchmark
-    ├── data/Development_Benchmark_v1.0.jsonl
-    ├── shared_benchmark.py         # loader: questions only for the system, labels and evidence IDs for scoring
-    ├── evidence_cut.py             # evidence IDs vs. index and qrels; evidence position vs. the 700-character window
-    └── results/
+├── shared_benchmark/               # Steps 2–4: the shared development benchmark
+│   ├── data/Development_Benchmark_v1.0.jsonl
+│   ├── shared_benchmark.py         # loader: questions only for the system, labels and evidence IDs for scoring
+│   ├── evidence_cut.py             # evidence IDs vs. index and qrels; evidence position vs. the 700-character window
+│   ├── retrieval_check.py          # retrieval variants x modes vs. evidence chunk IDs (no LLM)
+│   ├── evaluate_shared.py          # actions (primary / policy-aware), correctness (reference judge), evidence Hit@5
+│   └── results/                    # evidence_cut.*, retrieval_check.*, shared_{reference,full}.*
+└── track_f/                        # Step 3: improvement (Track F)
+    ├── retrieval_f.py              # fixed BM25, cross-encoder reranking, whole-chunk evidence (wraps the reference code)
+    ├── run_track_f.py              # agentic run per variant (reference, full, ...) → runs/<benchmark>/<variant>/
+    └── runs/shared/{reference,full}/  # traces, answers.json, run_summary.json (settings, models, commit, index checksum)
 ```

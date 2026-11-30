@@ -1,0 +1,213 @@
+{
+  "qid": "G04-009",
+  "query": "Why did Fondation Botnar withdraw its funding from the BRCCH?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "fondation botnar",
+      "brcch",
+      "funding withdrawal"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1867,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "fondation botnar",
+        "brcch",
+        "funding withdrawal"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 2284,
+      "mode": "bm25",
+      "query": "Why did Fondation Botnar withdraw its funding from the BRCCH?",
+      "n_chunks": 8,
+      "top_ids": [
+        "306231bc4575dd6786d372d3383b75b91051c178_fixed_0",
+        "84e72448accbc98244956d404e5c9a024451ae81_fixed_0",
+        "7257a34d8db5455845ec79f0199a0aad9cac3ba8_fixed_1",
+        "8a71b2cf6c4aa6886484c87824267a78b771db40_fixed_1",
+        "0354a4da3fee2875d97c7684f571b6f5c26c4c90_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 2328,
+      "signals": {
+        "sufficiency": 0.3948,
+        "chunk_agreement": 0.5823,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 2328,
+      "action": "switch_mode_and_retrieve",
+      "reason": "sufficiency 0.39 < 0.40; mode 'bm25' tried; recovering with a new mode + rewrite",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 3006,
+      "rewritten_query": "Fondation Botnar funding withdrawal BRCCH reasons causes discontinuation",
+      "old_mode": "bm25",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 3756,
+      "mode": "voting",
+      "query": "Fondation Botnar funding withdrawal BRCCH reasons causes discontinuation",
+      "n_chunks": 8,
+      "top_ids": [
+        "bfdc452979b70db71f980eba7abef31c72afde3f_fixed_1",
+        "2e6adea9d7d5e97fb5e02010de9e86c1ef535827_fixed_0",
+        "bfdc452979b70db71f980eba7abef31c72afde3f_fixed_0",
+        "9e3aa22bf9b0685b2c93b36de18eef9225a729e4_fixed_1",
+        "9e3aa22bf9b0685b2c93b36de18eef9225a729e4_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 3773,
+      "signals": {
+        "sufficiency": 0.7129,
+        "chunk_agreement": 0.8475,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 3773,
+      "action": "generate",
+      "reason": "sufficiency 0.71 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 7007,
+      "draft_answer": "The provided chunks do not discuss any withdrawal of funding by Fondation Botnar or reasons for discontinuation of the BRCCH. On the contrary, they describe Fondation Botnar's founding CHF 100 million contribution and additional funding to establish six new professorships at the University of Basel and ETH Zurich. No information about funding withdrawal or discontinuation is present in the evidence.",
+      "citations": [
+        "bfdc452979b70db71f980eba7abef31c72afde3f_fixed_1",
+        "bfdc452979b70db71f980eba7abef31c72afde3f_fixed_0"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 7007,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 1
+    },
+    {
+      "step": "recover",
+      "t_ms": 8076,
+      "rewritten_query": "Why did Fondation Botnar withdraw funding from the Bristol Royal Children's Hospital Children's Centre OR BRCCH OR Botnar Centre",
+      "old_mode": "voting",
+      "new_mode": "graphrag",
+      "retries_left": 0
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 8319,
+      "mode": "graphrag",
+      "query": "Why did Fondation Botnar withdraw funding from the Bristol Royal Children's Hospital Children's Centre OR BRCCH OR Botnar Centre",
+      "n_chunks": 8,
+      "top_ids": [
+        "9e3aa22bf9b0685b2c93b36de18eef9225a729e4_fixed_1",
+        "bfdc452979b70db71f980eba7abef31c72afde3f_fixed_1",
+        "9e3aa22bf9b0685b2c93b36de18eef9225a729e4_fixed_0",
+        "bfdc452979b70db71f980eba7abef31c72afde3f_fixed_0",
+        "c71e7a3a44309d2877d0555076c742bf8dc41f70_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 8348,
+      "signals": {
+        "sufficiency": 0.7458,
+        "chunk_agreement": 0.8116,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 8348,
+      "action": "generate",
+      "reason": "sufficiency 0.75 ≥ 0.40 → generate",
+      "retries_left": 0
+    },
+    {
+      "step": "generate",
+      "t_ms": 12265,
+      "draft_answer": "The provided chunks do not mention any withdrawal of funding by Fondation Botnar from the BRCCH. On the contrary, they describe Fondation Botnar's continued and expanded support, including the initial CHF 100 million founding contribution and an additional CHF 50 million donation to further expand research and establish six new professorships. No reason for a withdrawal is given because no withdrawal is reported in the evidence.",
+      "citations": [
+        "bfdc452979b70db71f980eba7abef31c72afde3f_fixed_1",
+        "bfdc452979b70db71f980eba7abef31c72afde3f_fixed_0",
+        "c71e7a3a44309d2877d0555076c742bf8dc41f70_fixed_0"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 12265,
+      "action": "abstain",
+      "reason": "generator found no supporting evidence → abstain",
+      "retries_left": 0
+    },
+    {
+      "step": "final",
+      "t_ms": 12265,
+      "action": "abstain",
+      "answer": null,
+      "abstain_reason": "generator found no supporting evidence → abstain",
+      "confidence": 0.0,
+      "mode_used": "graphrag",
+      "signals": {
+        "sufficiency": 0.7458,
+        "chunk_agreement": 0.8116,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    }
+  ],
+  "final": {
+    "action": "abstain",
+    "answer": null,
+    "abstain_reason": "generator found no supporting evidence → abstain",
+    "confidence": 0.0,
+    "mode_used": "graphrag",
+    "signals": {
+      "sufficiency": 0.7458,
+      "chunk_agreement": 0.8116,
+      "grounding": 0.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.0
+    }
+  }
+}

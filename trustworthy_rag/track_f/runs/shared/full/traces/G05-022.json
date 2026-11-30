@@ -1,0 +1,147 @@
+{
+  "qid": "G05-022",
+  "query": "what dose noradrenalin realease do to brain conectivity in mice? (bohacek study eth)",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "noradrenaline",
+      "brain connectivity",
+      "mice",
+      "bohacek"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1749,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "noradrenaline",
+        "brain connectivity",
+        "mice",
+        "bohacek"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 14263,
+      "mode": "bm25",
+      "query": "what dose noradrenalin realease do to brain conectivity in mice? (bohacek study eth)",
+      "n_chunks": 8,
+      "top_ids": [
+        "d2b339bdc24683a38914a2c2782fa1c123266dca_fixed_0",
+        "f2b5860823e227bd22055554d4d1d8b8c779c552_fixed_0",
+        "4121fe093ea248a7c8e6551814c10e8c25357679_fixed_1",
+        "be56bd2d0d93808aa887a0f7d02e695716b8327a_fixed_1",
+        "b7cb074d026224759ee88cffc3e640389e2da713_fixed_2"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 14284,
+      "signals": {
+        "sufficiency": 0.7039,
+        "chunk_agreement": 0.6837,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 14284,
+      "action": "generate",
+      "reason": "sufficiency 0.70 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 20760,
+      "draft_answer": "In Bohacek's study at ETH, selectively triggering noradrenaline release in mice (via chemogenetic activation of the locus coeruleus) rapidly re-wired functional connectivity patterns between brain regions in a way strikingly similar to changes seen in humans under acute stress. Activity increased most strongly in sensory-processing networks (visual and auditory centres) and in the amygdala network associated with anxiety. Brain areas that responded most strongly also had high numbers of noradrenaline receptors.",
+      "citations": [
+        "d2b339bdc24683a38914a2c2782fa1c123266dca_fixed_0",
+        "f2b5860823e227bd22055554d4d1d8b8c779c552_fixed_0"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 20761,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 23731,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "All claims in the draft—chemogenetic activation of the locus coeruleus, rewiring of functional connectivity similar to human acute stress, increased activity in visual/auditory and amygdala networks, and high receptor density in responsive areas—are directly supported by the evidence chunks.",
+      "signals": {
+        "sufficiency": 0.7039,
+        "chunk_agreement": 0.6837,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8816
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 23731,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 23731,
+      "action": "answer",
+      "answer": "In Bohacek's study at ETH, selectively triggering noradrenaline release in mice (via chemogenetic activation of the locus coeruleus) rapidly re-wired functional connectivity patterns between brain regions in a way strikingly similar to changes seen in humans under acute stress. Activity increased most strongly in sensory-processing networks (visual and auditory centres) and in the amygdala network associated with anxiety. Brain areas that responded most strongly also had high numbers of noradrenaline receptors.",
+      "citations": [
+        "d2b339bdc24683a38914a2c2782fa1c123266dca_fixed_0",
+        "f2b5860823e227bd22055554d4d1d8b8c779c552_fixed_0"
+      ],
+      "confidence": 0.8816,
+      "conflict_flag": false,
+      "mode_used": "bm25",
+      "signals": {
+        "sufficiency": 0.7039,
+        "chunk_agreement": 0.6837,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8816
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "In Bohacek's study at ETH, selectively triggering noradrenaline release in mice (via chemogenetic activation of the locus coeruleus) rapidly re-wired functional connectivity patterns between brain regions in a way strikingly similar to changes seen in humans under acute stress. Activity increased most strongly in sensory-processing networks (visual and auditory centres) and in the amygdala network associated with anxiety. Brain areas that responded most strongly also had high numbers of noradrenaline receptors.",
+    "citations": [
+      "d2b339bdc24683a38914a2c2782fa1c123266dca_fixed_0",
+      "f2b5860823e227bd22055554d4d1d8b8c779c552_fixed_0"
+    ],
+    "confidence": 0.8816,
+    "conflict_flag": false,
+    "mode_used": "bm25",
+    "signals": {
+      "sufficiency": 0.7039,
+      "chunk_agreement": 0.6837,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.8816
+    }
+  }
+}

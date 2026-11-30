@@ -1,0 +1,224 @@
+{
+  "qid": "G05-011",
+  "query": "What is the chemical structure of macrobrevin, the antibiotic substance that ETH researchers discovered on leaf surfaces?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "macrobrevin",
+      "antibiotic",
+      "eth researchers",
+      "leaf surfaces"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 3128,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "macrobrevin",
+        "antibiotic",
+        "eth researchers",
+        "leaf surfaces"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 5074,
+      "mode": "bm25",
+      "query": "What is the chemical structure of macrobrevin, the antibiotic substance that ETH researchers discovered on leaf surfaces?",
+      "n_chunks": 8,
+      "top_ids": [
+        "5c110e285624a4a58aa9382d4d12f52a5669b81b_fixed_0",
+        "0ee1d147d1fbcc566e134e4bbd0bc007aa9a0d1c_fixed_1",
+        "dff59fc766087e270aaed6f79fd35430aa8c595f_fixed_2",
+        "ad92c3d83762e70b384f73be520742d69e7c1eff_fixed_0",
+        "dff59fc766087e270aaed6f79fd35430aa8c595f_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 6092,
+      "signals": {
+        "sufficiency": 0.4216,
+        "chunk_agreement": 0.634,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 6092,
+      "action": "generate",
+      "reason": "sufficiency 0.42 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 7937,
+      "draft_answer": "The provided chunks do not contain any information about macrobrevin or its chemical structure.",
+      "citations": [],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 7937,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 8763,
+      "rewritten_query": "antibiotic macrobrevin chemical structure leaf surface ETH Zurich discovery compound",
+      "old_mode": "bm25",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 12220,
+      "mode": "voting",
+      "query": "antibiotic macrobrevin chemical structure leaf surface ETH Zurich discovery compound",
+      "n_chunks": 8,
+      "top_ids": [
+        "fecf11056a4dfb65f579dd62e0d0588daf9737ee_fixed_0",
+        "ba6dace3cdccdfd67b63eb9c00ee7b0dc649d0f3_fixed_2",
+        "fa376043edcaa4ef7534f4beead7b304148bf4ae_fixed_1",
+        "78b13d348d7cf45ef56184ffdd1e91f07ba138f6_fixed_2",
+        "ba6dace3cdccdfd67b63eb9c00ee7b0dc649d0f3_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 12239,
+      "signals": {
+        "sufficiency": 0.6147,
+        "chunk_agreement": 0.6525,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 12239,
+      "action": "generate",
+      "reason": "sufficiency 0.61 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 17344,
+      "draft_answer": "The chunks mention that ETH Zurich researchers (Vorholt's group) discovered over 700 antibiotic interactions between microbial strains in a previously unexplored habitat, using bioinformatic methods and lab tests to identify gene groups controlling substance production with antibiotic effects. However, the provided chunks do not specifically mention an antibiotic named 'macrobrevin,' its chemical structure, or details about a leaf surface discovery.",
+      "citations": [
+        "fecf11056a4dfb65f579dd62e0d0588daf9737ee_fixed_0"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 17344,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 1
+    },
+    {
+      "step": "recover",
+      "t_ms": 18166,
+      "rewritten_query": "chemical structure macrobrevin antibiotic leaf surface ETH Zurich researchers discovery biosynthesis molecular formula",
+      "old_mode": "voting",
+      "new_mode": "graphrag",
+      "retries_left": 0
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 22395,
+      "mode": "graphrag",
+      "query": "chemical structure macrobrevin antibiotic leaf surface ETH Zurich researchers discovery biosynthesis molecular formula",
+      "n_chunks": 8,
+      "top_ids": [
+        "fa5b01484d73b85d421b836a740f40ee12bf70d4_fixed_4",
+        "e7f6f873ff214c8a57ae685d9b1d1d6416d40f9f_fixed_0",
+        "1be37e573d4614a7eebd55ce44043fd7bcee4ebb_fixed_2",
+        "21c7f0ab7c4efbe8213d350e2a1a5a5a97d906b5_fixed_0",
+        "2970e25ee98d21d9baf8dda479ddee5c6dabef99_fixed_3"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 22472,
+      "signals": {
+        "sufficiency": 0.5492,
+        "chunk_agreement": 0.6844,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 22472,
+      "action": "generate",
+      "reason": "sufficiency 0.55 ≥ 0.40 → generate",
+      "retries_left": 0
+    },
+    {
+      "step": "generate",
+      "t_ms": 24982,
+      "draft_answer": "The provided chunks do not contain information about macrobrevin, its chemical structure, molecular formula, or its discovery as an antibiotic on leaf surfaces by ETH Zurich researchers.",
+      "citations": [],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 24982,
+      "action": "abstain",
+      "reason": "generator found no supporting evidence → abstain",
+      "retries_left": 0
+    },
+    {
+      "step": "final",
+      "t_ms": 24982,
+      "action": "abstain",
+      "answer": null,
+      "abstain_reason": "generator found no supporting evidence → abstain",
+      "confidence": 0.0,
+      "mode_used": "graphrag",
+      "signals": {
+        "sufficiency": 0.5492,
+        "chunk_agreement": 0.6844,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    }
+  ],
+  "final": {
+    "action": "abstain",
+    "answer": null,
+    "abstain_reason": "generator found no supporting evidence → abstain",
+    "confidence": 0.0,
+    "mode_used": "graphrag",
+    "signals": {
+      "sufficiency": 0.5492,
+      "chunk_agreement": 0.6844,
+      "grounding": 0.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.0
+    }
+  }
+}

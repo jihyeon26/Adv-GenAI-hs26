@@ -1,0 +1,189 @@
+{
+  "qid": "G05-010",
+  "query": "How many proteins did Paola Picotti's team analyse in their study on how proteins collapse when cells overheat?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "paola picotti",
+      "protein",
+      "heat collapse"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1930,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "paola picotti",
+        "protein",
+        "heat collapse"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 2694,
+      "mode": "bm25",
+      "query": "How many proteins did Paola Picotti's team analyse in their study on how proteins collapse when cells overheat?",
+      "n_chunks": 8,
+      "top_ids": [
+        "13583958d9dec94cb1d49020c0d40efcd9dbc213_fixed_0",
+        "094fbcc4b936684543894b61c715e5541f5a52fe_fixed_1",
+        "c48691fe00cc12603c140074929dbc2d91fa5133_fixed_0",
+        "c0a4bab04c98491f1912e887eeb60eacbfab5878_fixed_0",
+        "7ded79ee4bfa617e4748eaf6f57e2dbce0fca115_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 2788,
+      "signals": {
+        "sufficiency": 0.3909,
+        "chunk_agreement": 0.5391,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 2788,
+      "action": "switch_mode_and_retrieve",
+      "reason": "sufficiency 0.39 < 0.40; mode 'bm25' tried; recovering with a new mode + rewrite",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 3627,
+      "rewritten_query": "protein aggregation thermal stress heat shock proteome analysis Paola Picotti mass spectrometry",
+      "old_mode": "bm25",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 4882,
+      "mode": "voting",
+      "query": "protein aggregation thermal stress heat shock proteome analysis Paola Picotti mass spectrometry",
+      "n_chunks": 8,
+      "top_ids": [
+        "cd15685311c2a7f14e1b9d16387a86ee5173c84c_fixed_1",
+        "fc2437de01290612dcccaedd757c69077729934e_fixed_3",
+        "36ca0df322292c9f9656b06b71f1b78aac7aaf8d_fixed_3",
+        "b00d7e2f61fcc835d5a18a681d01765aac3020df_fixed_2",
+        "36ca0df322292c9f9656b06b71f1b78aac7aaf8d_fixed_2"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 4954,
+      "signals": {
+        "sufficiency": 0.5786,
+        "chunk_agreement": 0.6436,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 4954,
+      "action": "generate",
+      "reason": "sufficiency 0.58 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 13869,
+      "draft_answer": "Paola Picotti and colleagues (Leuenberger, Ganscha, Kahraman, Cappelletti, Boersema, von Mering, Claassen, Picotti) conducted the first large-scale study of protein thermal stability across multiple organisms directly in the complex cellular matrix, without isolating or purifying proteins. They lysed cells and measured the stability of all proteins directly in the cell lysate at various temperatures. Findings include: flexibility and stability can be mutually exclusive; the most stable, least misfolding-prone proteins are also the most abundant in cells, which saves the cell energy in reconstruction/disposal. Rare proteins collapse earlier under heat stress. In heat-tolerant bacteria like T. thermophilus, which tolerate temperatures over 70°C, cells preferentially stabilize the more heat-sensitive and functionally essential proteins, partly through adapted protein sequences. This has potential applications for engineering heat-tolerant organisms for industrial processes. The chunks do not explicitly detail the mass spectrometry methodology or heat shock protein (HSP) chaperone analysis specifically.",
+      "citations": [
+        "cd15685311c2a7f14e1b9d16387a86ee5173c84c_fixed_1",
+        "36ca0df322292c9f9656b06b71f1b78aac7aaf8d_fixed_3",
+        "36ca0df322292c9f9656b06b71f1b78aac7aaf8d_fixed_2"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 13869,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 1
+    },
+    {
+      "step": "verify",
+      "t_ms": 17260,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "All claims in the draft are directly supported by the evidence chunks, including the authors list, methodology of measuring stability in cell lysate, findings about flexibility/stability tradeoff, abundance correlation, T. thermophilus adaptation, and industrial applications. The draft also appropriately notes limitations regarding MS methodology and HSP details.",
+      "signals": {
+        "sufficiency": 0.5786,
+        "chunk_agreement": 0.6436,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8314
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 17260,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 1
+    },
+    {
+      "step": "final",
+      "t_ms": 17260,
+      "action": "answer",
+      "answer": "Paola Picotti and colleagues (Leuenberger, Ganscha, Kahraman, Cappelletti, Boersema, von Mering, Claassen, Picotti) conducted the first large-scale study of protein thermal stability across multiple organisms directly in the complex cellular matrix, without isolating or purifying proteins. They lysed cells and measured the stability of all proteins directly in the cell lysate at various temperatures. Findings include: flexibility and stability can be mutually exclusive; the most stable, least misfolding-prone proteins are also the most abundant in cells, which saves the cell energy in reconstruction/disposal. Rare proteins collapse earlier under heat stress. In heat-tolerant bacteria like T. thermophilus, which tolerate temperatures over 70°C, cells preferentially stabilize the more heat-sensitive and functionally essential proteins, partly through adapted protein sequences. This has potential applications for engineering heat-tolerant organisms for industrial processes. The chunks do not explicitly detail the mass spectrometry methodology or heat shock protein (HSP) chaperone analysis specifically.",
+      "citations": [
+        "cd15685311c2a7f14e1b9d16387a86ee5173c84c_fixed_1",
+        "36ca0df322292c9f9656b06b71f1b78aac7aaf8d_fixed_3",
+        "36ca0df322292c9f9656b06b71f1b78aac7aaf8d_fixed_2"
+      ],
+      "confidence": 0.8314,
+      "conflict_flag": false,
+      "mode_used": "voting",
+      "signals": {
+        "sufficiency": 0.5786,
+        "chunk_agreement": 0.6436,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8314
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "Paola Picotti and colleagues (Leuenberger, Ganscha, Kahraman, Cappelletti, Boersema, von Mering, Claassen, Picotti) conducted the first large-scale study of protein thermal stability across multiple organisms directly in the complex cellular matrix, without isolating or purifying proteins. They lysed cells and measured the stability of all proteins directly in the cell lysate at various temperatures. Findings include: flexibility and stability can be mutually exclusive; the most stable, least misfolding-prone proteins are also the most abundant in cells, which saves the cell energy in reconstruction/disposal. Rare proteins collapse earlier under heat stress. In heat-tolerant bacteria like T. thermophilus, which tolerate temperatures over 70°C, cells preferentially stabilize the more heat-sensitive and functionally essential proteins, partly through adapted protein sequences. This has potential applications for engineering heat-tolerant organisms for industrial processes. The chunks do not explicitly detail the mass spectrometry methodology or heat shock protein (HSP) chaperone analysis specifically.",
+    "citations": [
+      "cd15685311c2a7f14e1b9d16387a86ee5173c84c_fixed_1",
+      "36ca0df322292c9f9656b06b71f1b78aac7aaf8d_fixed_3",
+      "36ca0df322292c9f9656b06b71f1b78aac7aaf8d_fixed_2"
+    ],
+    "confidence": 0.8314,
+    "conflict_flag": false,
+    "mode_used": "voting",
+    "signals": {
+      "sufficiency": 0.5786,
+      "chunk_agreement": 0.6436,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.8314
+    }
+  }
+}

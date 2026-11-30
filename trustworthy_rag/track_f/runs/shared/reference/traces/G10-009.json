@@ -1,0 +1,142 @@
+{
+  "qid": "G10-009",
+  "query": "Which architect designed the original ETH Zurich main building?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "eth zurich",
+      "main building",
+      "architect"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1722,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "eth zurich",
+        "main building",
+        "architect"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 2174,
+      "mode": "bm25",
+      "query": "Which architect designed the original ETH Zurich main building?",
+      "n_chunks": 8,
+      "top_ids": [
+        "66f182671a0bbbdd2d44be66feff52c787dab74d_fixed_0",
+        "4ad885db4cc118083a3bce3f382c1a87eb850475_fixed_0",
+        "b660ceebfc81a1b954ed74e4840e50853af16bf1_fixed_0",
+        "896a5b9fbbb6495a5091f82ac3b7d18169bdb285_fixed_1",
+        "bcd570f4e636694930ec376311b9c2cd929b79cd_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 2211,
+      "signals": {
+        "sufficiency": 0.7331,
+        "chunk_agreement": 0.6025,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 2211,
+      "action": "generate",
+      "reason": "sufficiency 0.73 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 5323,
+      "draft_answer": "Gottfried Semper designed the original ETH Zurich main building.",
+      "citations": [
+        "66f182671a0bbbdd2d44be66feff52c787dab74d_fixed_0"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 5323,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 7933,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The first evidence chunk explicitly identifies Gottfried Semper as the architect who designed ETH Zurich's main building, supporting the draft's claim.",
+      "signals": {
+        "sufficiency": 0.7331,
+        "chunk_agreement": 0.6025,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8932
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 7933,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 7933,
+      "action": "answer",
+      "answer": "Gottfried Semper designed the original ETH Zurich main building.",
+      "citations": [
+        "66f182671a0bbbdd2d44be66feff52c787dab74d_fixed_0"
+      ],
+      "confidence": 0.8932,
+      "conflict_flag": false,
+      "mode_used": "bm25",
+      "signals": {
+        "sufficiency": 0.7331,
+        "chunk_agreement": 0.6025,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8932
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "Gottfried Semper designed the original ETH Zurich main building.",
+    "citations": [
+      "66f182671a0bbbdd2d44be66feff52c787dab74d_fixed_0"
+    ],
+    "confidence": 0.8932,
+    "conflict_flag": false,
+    "mode_used": "bm25",
+    "signals": {
+      "sufficiency": 0.7331,
+      "chunk_agreement": 0.6025,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.8932
+    }
+  }
+}

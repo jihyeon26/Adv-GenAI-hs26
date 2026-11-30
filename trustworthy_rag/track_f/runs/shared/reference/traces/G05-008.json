@@ -1,0 +1,226 @@
+{
+  "qid": "G05-008",
+  "query": "What was the deadline for submitting Innovedum focal point projects in 2015?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "innovedum",
+      "focal point projects",
+      "2015"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1259,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "innovedum",
+        "focal point projects",
+        "2015"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 1912,
+      "mode": "bm25",
+      "query": "What was the deadline for submitting Innovedum focal point projects in 2015?",
+      "n_chunks": 8,
+      "top_ids": [
+        "024f152e8199259d7f7829a55fc8f7cb47a1f332_fixed_0",
+        "a6c09a2c21443385806c1779b96537227ddcb365_fixed_1",
+        "6c388ba8ff4eef337a079df9537f713ec0e1c422_fixed_2",
+        "b05d256db05efe88389c92200bbc24689997e33b_fixed_0",
+        "8295129f42c7a0775e93f7b4b233b717f5e49f31_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 2016,
+      "signals": {
+        "sufficiency": 0.4833,
+        "chunk_agreement": 0.5548,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 2016,
+      "action": "generate",
+      "reason": "sufficiency 0.48 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 5549,
+      "draft_answer": "The provided chunks do not state a submission deadline for Innovedum focal point projects in 2015.",
+      "citations": [
+        "024f152e8199259d7f7829a55fc8f7cb47a1f332_fixed_0"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 5549,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 6157,
+      "rewritten_query": "Innovedum focal point projects submission deadline 2015 ETH Zurich",
+      "old_mode": "bm25",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 7045,
+      "mode": "voting",
+      "query": "Innovedum focal point projects submission deadline 2015 ETH Zurich",
+      "n_chunks": 8,
+      "top_ids": [
+        "024f152e8199259d7f7829a55fc8f7cb47a1f332_fixed_0",
+        "735117701d04a1b096686084c643b680365cd254_fixed_0",
+        "5e99b6bc567f1bd0e20064c64abf1325a506ee31_fixed_7",
+        "58ec58bfa3960cd2f4d62f30bff076cc298bc5b0_fixed_0",
+        "dc442f25a14f4ad7e1043d6e2e34bfeca7474188_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 7117,
+      "signals": {
+        "sufficiency": 0.6975,
+        "chunk_agreement": 0.6697,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 7117,
+      "action": "generate",
+      "reason": "sufficiency 0.70 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 10826,
+      "draft_answer": "The provided chunks describe Innovedum's focal point themes (interactive teaching fostering personal responsibility, and interdisciplinary/transdisciplinary teaching projects) but do not state a 2015 submission deadline for Innovedum focal point projects.",
+      "citations": [
+        "024f152e8199259d7f7829a55fc8f7cb47a1f332_fixed_0"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 10826,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 1
+    },
+    {
+      "step": "recover",
+      "t_ms": 11502,
+      "rewritten_query": "Innovedum focal point projects submission deadline 2015 ETH Zurich",
+      "old_mode": "voting",
+      "new_mode": "graphrag",
+      "retries_left": 0
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 11558,
+      "mode": "graphrag",
+      "query": "Innovedum focal point projects submission deadline 2015 ETH Zurich",
+      "n_chunks": 8,
+      "top_ids": [
+        "024f152e8199259d7f7829a55fc8f7cb47a1f332_fixed_0",
+        "0e136e5a2570b0f04c8131c75c1463d687d97ba4_fixed_0",
+        "f68cde8d2b2c9b35e38c172aa715d77e108693fc_fixed_1",
+        "dc442f25a14f4ad7e1043d6e2e34bfeca7474188_fixed_0",
+        "f142f52d9d384135e3b3e1564208abc9f1ebbfaf_fixed_3"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 11585,
+      "signals": {
+        "sufficiency": 0.7006,
+        "chunk_agreement": 0.6641,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 11585,
+      "action": "generate",
+      "reason": "sufficiency 0.70 ≥ 0.40 → generate",
+      "retries_left": 0
+    },
+    {
+      "step": "generate",
+      "t_ms": 15595,
+      "draft_answer": "The provided chunks do not state a submission deadline for Innovedum focal point projects in 2015. The chunk about Innovedum describes the focal point themes (interactive teaching fostering personal responsibility; interdisciplinary and transdisciplinary teaching projects) but does not mention a submission deadline.",
+      "citations": [
+        "024f152e8199259d7f7829a55fc8f7cb47a1f332_fixed_0"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 15595,
+      "action": "abstain",
+      "reason": "generator found no supporting evidence → abstain",
+      "retries_left": 0
+    },
+    {
+      "step": "final",
+      "t_ms": 15596,
+      "action": "abstain",
+      "answer": null,
+      "abstain_reason": "generator found no supporting evidence → abstain",
+      "confidence": 0.0,
+      "mode_used": "graphrag",
+      "signals": {
+        "sufficiency": 0.7006,
+        "chunk_agreement": 0.6641,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    }
+  ],
+  "final": {
+    "action": "abstain",
+    "answer": null,
+    "abstain_reason": "generator found no supporting evidence → abstain",
+    "confidence": 0.0,
+    "mode_used": "graphrag",
+    "signals": {
+      "sufficiency": 0.7006,
+      "chunk_agreement": 0.6641,
+      "grounding": 0.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.0
+    }
+  }
+}

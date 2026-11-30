@@ -1,0 +1,199 @@
+{
+  "qid": "G11-002",
+  "query": "Wie viel Geld hat das ETH-Spin-off Climeworks 2022 in einer Finanzierungsrunde eingesammelt, und wofür will es das Geld einsetzen?",
+  "profile": {
+    "lang": "de",
+    "query_type": "multihop",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "climeworks",
+      "eth spin-off",
+      "2022",
+      "financing"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 2077,
+      "lang": "de",
+      "query_type": "multihop",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "climeworks",
+        "eth spin-off",
+        "2022",
+        "financing"
+      ],
+      "initial_mode": "graphrag"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 2589,
+      "mode": "graphrag",
+      "query": "Wie viel Geld hat das ETH-Spin-off Climeworks 2022 in einer Finanzierungsrunde eingesammelt, und wofür will es das Geld einsetzen?",
+      "n_chunks": 8,
+      "top_ids": [
+        "fe72a35f1b3f5b5b71455b4160a9da2092da7491_fixed_1",
+        "fe72a35f1b3f5b5b71455b4160a9da2092da7491_fixed_2",
+        "438134546ab29f0265bf3115b4be9b28959d8f83_fixed_0",
+        "7948f7310cc73b79733e8f353ea8085830f4d16a_fixed_1",
+        "254fcb182485e95e119b1ae042325a660c3d375e_fixed_4"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 2659,
+      "signals": {
+        "sufficiency": 0.5725,
+        "chunk_agreement": 0.7071,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 2659,
+      "action": "generate",
+      "reason": "sufficiency 0.57 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 4738,
+      "draft_answer": "Die bereitgestellten Evidenz-Chunks enthalten keine Informationen zu Climeworks oder zu einer Finanzierungsrunde 2022.",
+      "citations": [],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 4738,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 5636,
+      "rewritten_query": "ETH Zurich spin-off Climeworks funding round 2022 capital raised investment financing use proceeds applications",
+      "old_mode": "graphrag",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 6619,
+      "mode": "voting",
+      "query": "ETH Zurich spin-off Climeworks funding round 2022 capital raised investment financing use proceeds applications",
+      "n_chunks": 8,
+      "top_ids": [
+        "fe9f5ad0831ca3aa23c29de7ecb3b906f191e0ab_fixed_0",
+        "a8ba827c47dc7f38700c0c1b787bd1d1b0281096_fixed_1",
+        "5e1f3aedca72416e564571716b79fc584571a333_fixed_0",
+        "f9038e0c00a019293b178b6b81b828c5eed30fae_fixed_0",
+        "58ec58bfa3960cd2f4d62f30bff076cc298bc5b0_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 6648,
+      "signals": {
+        "sufficiency": 0.8251,
+        "chunk_agreement": 0.727,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 6648,
+      "action": "generate",
+      "reason": "sufficiency 0.83 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 10594,
+      "draft_answer": "In 2022, ETH spin-off Climeworks raised 600 million Swiss francs in a financing round. The company plans to use the proceeds to build large CO2 filter plants worldwide. The chunks do not provide further details about specific investors or other uses of the funds.",
+      "citations": [
+        "fe9f5ad0831ca3aa23c29de7ecb3b906f191e0ab_fixed_0"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 10594,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 1
+    },
+    {
+      "step": "verify",
+      "t_ms": 13580,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The draft's claims about Climeworks raising 600 million Swiss francs in 2022 and using it to build large CO2 filter plants worldwide are directly supported by chunk fe9f5ad0. The draft also appropriately notes the lack of further details.",
+      "signals": {
+        "sufficiency": 0.8251,
+        "chunk_agreement": 0.727,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.93
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 13580,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 1
+    },
+    {
+      "step": "final",
+      "t_ms": 13580,
+      "action": "answer",
+      "answer": "In 2022, ETH spin-off Climeworks raised 600 million Swiss francs in a financing round. The company plans to use the proceeds to build large CO2 filter plants worldwide. The chunks do not provide further details about specific investors or other uses of the funds.",
+      "citations": [
+        "fe9f5ad0831ca3aa23c29de7ecb3b906f191e0ab_fixed_0"
+      ],
+      "confidence": 0.93,
+      "conflict_flag": false,
+      "mode_used": "voting",
+      "signals": {
+        "sufficiency": 0.8251,
+        "chunk_agreement": 0.727,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.93
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "In 2022, ETH spin-off Climeworks raised 600 million Swiss francs in a financing round. The company plans to use the proceeds to build large CO2 filter plants worldwide. The chunks do not provide further details about specific investors or other uses of the funds.",
+    "citations": [
+      "fe9f5ad0831ca3aa23c29de7ecb3b906f191e0ab_fixed_0"
+    ],
+    "confidence": 0.93,
+    "conflict_flag": false,
+    "mode_used": "voting",
+    "signals": {
+      "sufficiency": 0.8251,
+      "chunk_agreement": 0.727,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.93
+    }
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "qid": "G05-021",
+  "query": "Why does iron deficiency in infancy strengthen the protection that vaccines provide?",
+  "profile": {
+    "lang": "en",
+    "query_type": "opinion",
+    "ambiguity_flag": true,
+    "ambiguity_reason": "The query presupposes an unestablished causal relationship; it is unclear whether iron deficiency in infancy actually strengthens vaccine protection, making clarification necessary about whether this is claimed as fact or being asked as a genuine question.",
+    "entities": [
+      "iron deficiency",
+      "infancy",
+      "vaccines",
+      "vaccine protection"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 2448,
+      "lang": "en",
+      "query_type": "opinion",
+      "ambiguity_flag": true,
+      "ambiguity_reason": "The query presupposes an unestablished causal relationship; it is unclear whether iron deficiency in infancy actually strengthens vaccine protection, making clarification necessary about whether this is claimed as fact or being asked as a genuine question.",
+      "entities": [
+        "iron deficiency",
+        "infancy",
+        "vaccines",
+        "vaccine protection"
+      ],
+      "initial_mode": "confidence"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 6197,
+      "mode": "confidence",
+      "query": "Why does iron deficiency in infancy strengthen the protection that vaccines provide?",
+      "n_chunks": 8,
+      "top_ids": [
+        "ff1d698117ba19bdb28df719ecafb60a843664ce_fixed_0",
+        "2a973fd414d1224dd4be06e71e559054db6439bf_fixed_1",
+        "2a973fd414d1224dd4be06e71e559054db6439bf_fixed_0",
+        "88e798abe613469d7ddb0da931b8d46bc6a08c8f_fixed_3",
+        "ff1d698117ba19bdb28df719ecafb60a843664ce_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 6224,
+      "signals": {
+        "sufficiency": 0.7775,
+        "chunk_agreement": 0.7835,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 1,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 6224,
+      "action": "generate",
+      "reason": "sufficiency 0.78 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 11376,
+      "draft_answer": "The question's premise is slightly inverted: according to the chunks, iron deficiency in infancy does NOT strengthen vaccine protection — it REDUCES vaccine efficacy. Studies in Kenyan children led by Michael Zimmermann found that infants with low iron reserves produced lower levels of antibodies against vaccine antigens, whereas children with adequate iron status had antibodies that were better at recognising the pathogens. Thus, correcting iron deficiency (e.g., with iron-fortified supplements) strengthens vaccine protection, because adequate iron supports a stronger antibody response. The chunks do not explain the detailed immunological mechanism beyond this.",
+      "citations": [
+        "ff1d698117ba19bdb28df719ecafb60a843664ce_fixed_0",
+        "ff1d698117ba19bdb28df719ecafb60a843664ce_fixed_1"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 11376,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 14763,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The draft correctly reframes the inverted premise and all its claims (Zimmermann's Kenya studies, lower antibody response with iron deficiency, better pathogen recognition with adequate iron, and lack of detailed mechanism) are supported by the evidence chunks.",
+      "signals": {
+        "sufficiency": 0.7775,
+        "chunk_agreement": 0.7835,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 1,
+        "confidence": 0.911
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 14763,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 14763,
+      "action": "answer",
+      "answer": "The question's premise is slightly inverted: according to the chunks, iron deficiency in infancy does NOT strengthen vaccine protection — it REDUCES vaccine efficacy. Studies in Kenyan children led by Michael Zimmermann found that infants with low iron reserves produced lower levels of antibodies against vaccine antigens, whereas children with adequate iron status had antibodies that were better at recognising the pathogens. Thus, correcting iron deficiency (e.g., with iron-fortified supplements) strengthens vaccine protection, because adequate iron supports a stronger antibody response. The chunks do not explain the detailed immunological mechanism beyond this.",
+      "citations": [
+        "ff1d698117ba19bdb28df719ecafb60a843664ce_fixed_0",
+        "ff1d698117ba19bdb28df719ecafb60a843664ce_fixed_1"
+      ],
+      "confidence": 0.911,
+      "conflict_flag": false,
+      "mode_used": "confidence",
+      "signals": {
+        "sufficiency": 0.7775,
+        "chunk_agreement": 0.7835,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 1,
+        "confidence": 0.911
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "The question's premise is slightly inverted: according to the chunks, iron deficiency in infancy does NOT strengthen vaccine protection — it REDUCES vaccine efficacy. Studies in Kenyan children led by Michael Zimmermann found that infants with low iron reserves produced lower levels of antibodies against vaccine antigens, whereas children with adequate iron status had antibodies that were better at recognising the pathogens. Thus, correcting iron deficiency (e.g., with iron-fortified supplements) strengthens vaccine protection, because adequate iron supports a stronger antibody response. The chunks do not explain the detailed immunological mechanism beyond this.",
+    "citations": [
+      "ff1d698117ba19bdb28df719ecafb60a843664ce_fixed_0",
+      "ff1d698117ba19bdb28df719ecafb60a843664ce_fixed_1"
+    ],
+    "confidence": 0.911,
+    "conflict_flag": false,
+    "mode_used": "confidence",
+    "signals": {
+      "sufficiency": 0.7775,
+      "chunk_agreement": 0.7835,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 1,
+      "confidence": 0.911
+    }
+  }
+}

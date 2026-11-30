@@ -1,0 +1,145 @@
+{
+  "qid": "G05-012",
+  "query": "Who should I contact if I have a problem at ETH?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": true,
+    "ambiguity_reason": "The query does not specify what type of problem (academic, administrative, technical, health, etc.), so the appropriate contact varies significantly by problem category.",
+    "entities": [
+      "eth",
+      "contact",
+      "problem"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 2302,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": true,
+      "ambiguity_reason": "The query does not specify what type of problem (academic, administrative, technical, health, etc.), so the appropriate contact varies significantly by problem category.",
+      "entities": [
+        "eth",
+        "contact",
+        "problem"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 2650,
+      "mode": "bm25",
+      "query": "Who should I contact if I have a problem at ETH?",
+      "n_chunks": 8,
+      "top_ids": [
+        "6acd19ffbb370e5150580f63dcc1e30c3c9bca8f_fixed_1",
+        "38157c169a8914eb9f245d6a67b0d94fe5866fa6_fixed_1",
+        "06897dc282544022f3a8ba6d38f517d231d22573_fixed_0",
+        "7b6990621c0a2ee24e46b9fa845ec17e2ee08d18_fixed_1",
+        "7257a34d8db5455845ec79f0199a0aad9cac3ba8_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 2697,
+      "signals": {
+        "sufficiency": 0.7241,
+        "chunk_agreement": 0.5912,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 1,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 2697,
+      "action": "generate",
+      "reason": "sufficiency 0.72 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 7684,
+      "draft_answer": "At ETH, if you have a problem you should raise the issue with the appropriate contact person. The first port of call, if possible, is your manager or supervisor — especially if you feel you are being treated unfairly, harassed or threatened. ETH has also expanded its range of contact and advice services, including ombudspersons, who typically respond to inquiries within 24 hours and try to meet with those seeking advice quickly. The evidence does not list all specific contact points or their details.",
+      "citations": [
+        "06897dc282544022f3a8ba6d38f517d231d22573_fixed_0",
+        "38157c169a8914eb9f245d6a67b0d94fe5866fa6_fixed_1"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 7684,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 9853,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The draft's claims about raising issues with the appropriate contact person, speaking to a manager/supervisor first, expanded contact services, and ombudspersons responding within 24 hours are all supported by the evidence chunks.",
+      "signals": {
+        "sufficiency": 0.7241,
+        "chunk_agreement": 0.5912,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 1,
+        "confidence": 0.8896
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 9853,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 9853,
+      "action": "answer",
+      "answer": "At ETH, if you have a problem you should raise the issue with the appropriate contact person. The first port of call, if possible, is your manager or supervisor — especially if you feel you are being treated unfairly, harassed or threatened. ETH has also expanded its range of contact and advice services, including ombudspersons, who typically respond to inquiries within 24 hours and try to meet with those seeking advice quickly. The evidence does not list all specific contact points or their details.",
+      "citations": [
+        "06897dc282544022f3a8ba6d38f517d231d22573_fixed_0",
+        "38157c169a8914eb9f245d6a67b0d94fe5866fa6_fixed_1"
+      ],
+      "confidence": 0.8896,
+      "conflict_flag": false,
+      "mode_used": "bm25",
+      "signals": {
+        "sufficiency": 0.7241,
+        "chunk_agreement": 0.5912,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 1,
+        "confidence": 0.8896
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "At ETH, if you have a problem you should raise the issue with the appropriate contact person. The first port of call, if possible, is your manager or supervisor — especially if you feel you are being treated unfairly, harassed or threatened. ETH has also expanded its range of contact and advice services, including ombudspersons, who typically respond to inquiries within 24 hours and try to meet with those seeking advice quickly. The evidence does not list all specific contact points or their details.",
+    "citations": [
+      "06897dc282544022f3a8ba6d38f517d231d22573_fixed_0",
+      "38157c169a8914eb9f245d6a67b0d94fe5866fa6_fixed_1"
+    ],
+    "confidence": 0.8896,
+    "conflict_flag": false,
+    "mode_used": "bm25",
+    "signals": {
+      "sufficiency": 0.7241,
+      "chunk_agreement": 0.5912,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 1,
+      "confidence": 0.8896
+    }
+  }
+}

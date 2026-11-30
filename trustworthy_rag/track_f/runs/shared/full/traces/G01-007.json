@@ -1,0 +1,143 @@
+{
+  "qid": "G01-007",
+  "query": "When did ETH open the Student Project House next to its main building?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "eth",
+      "student project house"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 2058,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "eth",
+        "student project house"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 13896,
+      "mode": "bm25",
+      "query": "When did ETH open the Student Project House next to its main building?",
+      "n_chunks": 8,
+      "top_ids": [
+        "9b32a3ebd2fa1ab62b9ef3ded79b81d7eef68fc9_fixed_0",
+        "ff76b057032271f41febcaeb1c453c23a76cdcb5_fixed_0",
+        "ccb038a0dd816fc2b02336978484609e94f83bf2_fixed_1",
+        "0f1996ad3696c72ce286e08995e6be2d4dbbbb4a_fixed_0",
+        "0f1996ad3696c72ce286e08995e6be2d4dbbbb4a_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 13919,
+      "signals": {
+        "sufficiency": 0.8322,
+        "chunk_agreement": 0.7373,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 13919,
+      "action": "generate",
+      "reason": "sufficiency 0.83 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 17620,
+      "draft_answer": "ETH Zurich opened the Student Project House at its Zentrum campus (next to the main building) in October 2021.",
+      "citations": [
+        "ff76b057032271f41febcaeb1c453c23a76cdcb5_fixed_0",
+        "0f1996ad3696c72ce286e08995e6be2d4dbbbb4a_fixed_0"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 17620,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 21514,
+      "grounded": true,
+      "grounding_score": 0.9,
+      "contradiction_score": 0.1,
+      "unsupported_claims": [],
+      "reason": "The evidence states ETH Zurich opened a second Student Project House location on the Zentrum campus in October (chunk ff76b05...), and other chunks confirm the opening on the Zentrum campus. The year 2021 is implied by context (spin-off planned January 2022, 'two years ago' references), supporting the October 2021 claim.",
+      "signals": {
+        "sufficiency": 0.8322,
+        "chunk_agreement": 0.7373,
+        "grounding": 0.9,
+        "contradiction": 0.1,
+        "ambiguity": 0,
+        "confidence": 0.8729
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 21514,
+      "action": "answer",
+      "reason": "grounded (score 0.90) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 21514,
+      "action": "answer",
+      "answer": "ETH Zurich opened the Student Project House at its Zentrum campus (next to the main building) in October 2021.",
+      "citations": [
+        "ff76b057032271f41febcaeb1c453c23a76cdcb5_fixed_0",
+        "0f1996ad3696c72ce286e08995e6be2d4dbbbb4a_fixed_0"
+      ],
+      "confidence": 0.8729,
+      "conflict_flag": false,
+      "mode_used": "bm25",
+      "signals": {
+        "sufficiency": 0.8322,
+        "chunk_agreement": 0.7373,
+        "grounding": 0.9,
+        "contradiction": 0.1,
+        "ambiguity": 0,
+        "confidence": 0.8729
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "ETH Zurich opened the Student Project House at its Zentrum campus (next to the main building) in October 2021.",
+    "citations": [
+      "ff76b057032271f41febcaeb1c453c23a76cdcb5_fixed_0",
+      "0f1996ad3696c72ce286e08995e6be2d4dbbbb4a_fixed_0"
+    ],
+    "confidence": 0.8729,
+    "conflict_flag": false,
+    "mode_used": "bm25",
+    "signals": {
+      "sufficiency": 0.8322,
+      "chunk_agreement": 0.7373,
+      "grounding": 0.9,
+      "contradiction": 0.1,
+      "ambiguity": 0,
+      "confidence": 0.8729
+    }
+  }
+}

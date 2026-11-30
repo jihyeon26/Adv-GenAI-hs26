@@ -1,0 +1,250 @@
+{
+  "qid": "G03-002",
+  "query": "Wie viele Forschungsgruppen gehören dem ETH Quantum Center an?",
+  "profile": {
+    "lang": "de",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "ETH Quantum Center",
+      "Forschungsgruppen"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1906,
+      "lang": "de",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "ETH Quantum Center",
+        "Forschungsgruppen"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 2246,
+      "mode": "bm25",
+      "query": "Wie viele Forschungsgruppen gehören dem ETH Quantum Center an?",
+      "n_chunks": 8,
+      "top_ids": [
+        "46e8151ffa6298c9a694b5647d9d23a0069aeebb_fixed_2",
+        "a3afac5273427b7f79eb1e59adf8a1f820f9e823_fixed_0",
+        "2f0bf4f35da1ef1d4d4fa91c851ad36a9e975556_fixed_1",
+        "48f69f2bd413ab5ff515d00b34cf6b376ef5f079_fixed_1",
+        "12939a4e7f39969968a01b40357709a5a11e12ed_fixed_2"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 2294,
+      "signals": {
+        "sufficiency": 0.4106,
+        "chunk_agreement": 0.5388,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 2294,
+      "action": "generate",
+      "reason": "sufficiency 0.41 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 4030,
+      "draft_answer": "Die bereitgestellten Belege enthalten keine Informationen über die Anzahl der Forschungsgruppen des ETH Quantum Center.",
+      "citations": [],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 4030,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 4834,
+      "rewritten_query": "How many research groups are part of the ETH Quantum Center OR members of ETH Quantum Center OR affiliated research groups ETH Quantum Center",
+      "old_mode": "bm25",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 5968,
+      "mode": "voting",
+      "query": "How many research groups are part of the ETH Quantum Center OR members of ETH Quantum Center OR affiliated research groups ETH Quantum Center",
+      "n_chunks": 8,
+      "top_ids": [
+        "08a132040a25d25aef5a5f93813d83af0dd69f20_fixed_3",
+        "7d4587a47a0afe8f596a80177143f7dce66db5bd_fixed_0",
+        "46e8151ffa6298c9a694b5647d9d23a0069aeebb_fixed_2",
+        "75fb3b7d5f85c9a1da3094a208e686aa528ac9dd_fixed_1",
+        "c96982031f99a92b8fdcbfd404248c1303f1f785_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 5981,
+      "signals": {
+        "sufficiency": 0.4851,
+        "chunk_agreement": 0.6716,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 5981,
+      "action": "generate",
+      "reason": "sufficiency 0.49 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 7738,
+      "draft_answer": "The provided chunks do not contain information about the number of research groups in the ETH Quantum Center.",
+      "citations": [],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 7738,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 1
+    },
+    {
+      "step": "recover",
+      "t_ms": 8558,
+      "rewritten_query": "How many research groups are part of the ETH Quantum Center OR ETH Quantum Hub OR Quantum Computing research groups ETH Zurich",
+      "old_mode": "voting",
+      "new_mode": "graphrag",
+      "retries_left": 0
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 8668,
+      "mode": "graphrag",
+      "query": "How many research groups are part of the ETH Quantum Center OR ETH Quantum Hub OR Quantum Computing research groups ETH Zurich",
+      "n_chunks": 8,
+      "top_ids": [
+        "e07ec359f3fad9f6f7eade8ff23bb4f7365dd446_fixed_0",
+        "578ef2f0de2fa87a88edf9ed7a7c3428b830c0fc_fixed_0",
+        "6d22a307dd96051f414547af969788ce17ad7c81_fixed_0",
+        "1330de058828affc7c9bfe922d16a1cd2384fada_fixed_4",
+        "288879e5ad994227d9f59560e9b41464a102535d_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 8704,
+      "signals": {
+        "sufficiency": 0.7054,
+        "chunk_agreement": 0.7749,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 8704,
+      "action": "generate",
+      "reason": "sufficiency 0.71 ≥ 0.40 → generate",
+      "retries_left": 0
+    },
+    {
+      "step": "generate",
+      "t_ms": 12363,
+      "draft_answer": "According to the evidence, the ETH Quantum Center comprises 34 research groups (with over 700 scientists based in six different departments at ETH Zurich and the Paul Scherrer Institute).",
+      "citations": [
+        "e07ec359f3fad9f6f7eade8ff23bb4f7365dd446_fixed_0"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 12363,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 0
+    },
+    {
+      "step": "verify",
+      "t_ms": 14559,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The draft's claims about 34 research groups, 700+ scientists, and six departments at ETH Zurich and PSI are directly supported by the first evidence chunk.",
+      "signals": {
+        "sufficiency": 0.7054,
+        "chunk_agreement": 0.7749,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8822
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 14559,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 0
+    },
+    {
+      "step": "final",
+      "t_ms": 14559,
+      "action": "answer",
+      "answer": "According to the evidence, the ETH Quantum Center comprises 34 research groups (with over 700 scientists based in six different departments at ETH Zurich and the Paul Scherrer Institute).",
+      "citations": [
+        "e07ec359f3fad9f6f7eade8ff23bb4f7365dd446_fixed_0"
+      ],
+      "confidence": 0.8822,
+      "conflict_flag": false,
+      "mode_used": "graphrag",
+      "signals": {
+        "sufficiency": 0.7054,
+        "chunk_agreement": 0.7749,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8822
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "According to the evidence, the ETH Quantum Center comprises 34 research groups (with over 700 scientists based in six different departments at ETH Zurich and the Paul Scherrer Institute).",
+    "citations": [
+      "e07ec359f3fad9f6f7eade8ff23bb4f7365dd446_fixed_0"
+    ],
+    "confidence": 0.8822,
+    "conflict_flag": false,
+    "mode_used": "graphrag",
+    "signals": {
+      "sufficiency": 0.7054,
+      "chunk_agreement": 0.7749,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.8822
+    }
+  }
+}

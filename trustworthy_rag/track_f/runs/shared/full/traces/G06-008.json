@@ -1,0 +1,146 @@
+{
+  "qid": "G06-008",
+  "query": "Which crisps did quiz winners get in the ETH course with virtual tours of Hilti factories?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "eth course",
+      "hilti factories",
+      "virtual tours",
+      "quiz winners",
+      "crisps"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 2071,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "eth course",
+        "hilti factories",
+        "virtual tours",
+        "quiz winners",
+        "crisps"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 13605,
+      "mode": "bm25",
+      "query": "Which crisps did quiz winners get in the ETH course with virtual tours of Hilti factories?",
+      "n_chunks": 8,
+      "top_ids": [
+        "0f9b6bf85272a8397cfd43d760fd42ccece101c3_fixed_0",
+        "69d2073b890341d4a3131737fd1c98583d19ee24_fixed_0",
+        "69d2073b890341d4a3131737fd1c98583d19ee24_fixed_1",
+        "870a872e0f260c2c66c6f83ef8ea3b8826d6b50c_fixed_0",
+        "466c713ef4977671744f10d7d5bf82c6ba8e0680_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 13628,
+      "signals": {
+        "sufficiency": 0.5071,
+        "chunk_agreement": 0.6522,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 13628,
+      "action": "generate",
+      "reason": "sufficiency 0.51 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 17610,
+      "draft_answer": "Quiz winners received a packet of Pom-Bear crisps (along with an ETH merchandise item).",
+      "citations": [
+        "0f9b6bf85272a8397cfd43d760fd42ccece101c3_fixed_0"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 17610,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 19954,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The evidence explicitly states that quiz winners received a packet of Pom-Bear crisps and an ETH merchandise item, which matches the draft answer.",
+      "signals": {
+        "sufficiency": 0.5071,
+        "chunk_agreement": 0.6522,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8028
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 19954,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 19954,
+      "action": "answer",
+      "answer": "Quiz winners received a packet of Pom-Bear crisps (along with an ETH merchandise item).",
+      "citations": [
+        "0f9b6bf85272a8397cfd43d760fd42ccece101c3_fixed_0"
+      ],
+      "confidence": 0.8028,
+      "conflict_flag": false,
+      "mode_used": "bm25",
+      "signals": {
+        "sufficiency": 0.5071,
+        "chunk_agreement": 0.6522,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8028
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "Quiz winners received a packet of Pom-Bear crisps (along with an ETH merchandise item).",
+    "citations": [
+      "0f9b6bf85272a8397cfd43d760fd42ccece101c3_fixed_0"
+    ],
+    "confidence": 0.8028,
+    "conflict_flag": false,
+    "mode_used": "bm25",
+    "signals": {
+      "sufficiency": 0.5071,
+      "chunk_agreement": 0.6522,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.8028
+    }
+  }
+}

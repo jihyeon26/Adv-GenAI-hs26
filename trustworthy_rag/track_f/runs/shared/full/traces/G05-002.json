@@ -1,0 +1,144 @@
+{
+  "qid": "G05-002",
+  "query": "How many members and associated members were engaged at the Center for Learning Systems (CLS) in mid-2020?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "center for learning systems",
+      "cls",
+      "members",
+      "2020"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1850,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "center for learning systems",
+        "cls",
+        "members",
+        "2020"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 13788,
+      "mode": "bm25",
+      "query": "How many members and associated members were engaged at the Center for Learning Systems (CLS) in mid-2020?",
+      "n_chunks": 8,
+      "top_ids": [
+        "114cf28f1305f69a54390da24c9b1da17ff39238_fixed_0",
+        "92a3631236af11477e7f1deea6cd73ecc319c9ee_fixed_1",
+        "0b0b786cd2aab19c95974bd7c83abf0fcf99b7d6_fixed_1",
+        "c96982031f99a92b8fdcbfd404248c1303f1f785_fixed_0",
+        "0b0b786cd2aab19c95974bd7c83abf0fcf99b7d6_fixed_2"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 13814,
+      "signals": {
+        "sufficiency": 0.7814,
+        "chunk_agreement": 0.6828,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 13814,
+      "action": "generate",
+      "reason": "sufficiency 0.78 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 17124,
+      "draft_answer": "51 members and associated members were engaged at the CLS: 35 professors from ETH Zurich and 16 directors and group leaders from the MPI-IS.",
+      "citations": [
+        "114cf28f1305f69a54390da24c9b1da17ff39238_fixed_0"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 17124,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 20087,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.2,
+      "unsupported_claims": [],
+      "reason": "The draft's claim of 51 members (35 ETH professors + 16 MPI-IS directors/group leaders) is directly supported by the first evidence chunk, though another chunk mentions 32 professors, creating a minor inconsistency in the evidence itself.",
+      "signals": {
+        "sufficiency": 0.7814,
+        "chunk_agreement": 0.6828,
+        "grounding": 1.0,
+        "contradiction": 0.2,
+        "ambiguity": 0,
+        "confidence": 0.8726
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 20087,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 20087,
+      "action": "answer",
+      "answer": "51 members and associated members were engaged at the CLS: 35 professors from ETH Zurich and 16 directors and group leaders from the MPI-IS.",
+      "citations": [
+        "114cf28f1305f69a54390da24c9b1da17ff39238_fixed_0"
+      ],
+      "confidence": 0.8726,
+      "conflict_flag": false,
+      "mode_used": "bm25",
+      "signals": {
+        "sufficiency": 0.7814,
+        "chunk_agreement": 0.6828,
+        "grounding": 1.0,
+        "contradiction": 0.2,
+        "ambiguity": 0,
+        "confidence": 0.8726
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "51 members and associated members were engaged at the CLS: 35 professors from ETH Zurich and 16 directors and group leaders from the MPI-IS.",
+    "citations": [
+      "114cf28f1305f69a54390da24c9b1da17ff39238_fixed_0"
+    ],
+    "confidence": 0.8726,
+    "conflict_flag": false,
+    "mode_used": "bm25",
+    "signals": {
+      "sufficiency": 0.7814,
+      "chunk_agreement": 0.6828,
+      "grounding": 1.0,
+      "contradiction": 0.2,
+      "ambiguity": 0,
+      "confidence": 0.8726
+    }
+  }
+}

@@ -1,0 +1,209 @@
+{
+  "qid": "G11-007",
+  "query": "What position does ETH Zurich hold in the QS World University Rankings?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "eth zurich",
+      "qs world university rankings",
+      "ranking position"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1938,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "eth zurich",
+        "qs world university rankings",
+        "ranking position"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 2395,
+      "mode": "bm25",
+      "query": "What position does ETH Zurich hold in the QS World University Rankings?",
+      "n_chunks": 8,
+      "top_ids": [
+        "05cc924770e37901fb9697e709c4691295728be1_fixed_0",
+        "e06a323c6dde5ce58ac0997f76d1122b018c5f62_fixed_0",
+        "b0d054e762de557968a3f46e46d3cf7f726afda9_fixed_0",
+        "3851afbf83374b16cf1f1efc27e6b29225eed6c1_fixed_3",
+        "df2daa30277f15cff7a961773c72d238944df310_fixed_3"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 2451,
+      "signals": {
+        "sufficiency": 0.414,
+        "chunk_agreement": 0.5944,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 2451,
+      "action": "generate",
+      "reason": "sufficiency 0.41 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 3923,
+      "draft_answer": "The provided chunks do not contain information about ETH Zurich's position in the QS World University Rankings.",
+      "citations": [],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 3923,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 4619,
+      "rewritten_query": "ETH Zurich QS World University Rankings position ranking place top universities",
+      "old_mode": "bm25",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 5154,
+      "mode": "voting",
+      "query": "ETH Zurich QS World University Rankings position ranking place top universities",
+      "n_chunks": 8,
+      "top_ids": [
+        "db6c8fc77b9fd0faf324fd02ae309d16d86c6bc4_fixed_1",
+        "d39766cc8107c9878a38ee7c74979275cae35650_fixed_0",
+        "db6c8fc77b9fd0faf324fd02ae309d16d86c6bc4_fixed_0",
+        "b4129e053bdb1b668999605383cc96d7e69d4858_fixed_0",
+        "a42d90a2b0c2c04d037f3110b333579f3a6ba299_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 5179,
+      "signals": {
+        "sufficiency": 0.8131,
+        "chunk_agreement": 0.8511,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 5179,
+      "action": "generate",
+      "reason": "sufficiency 0.81 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 11105,
+      "draft_answer": "According to the evidence, ETH Zurich has been ranked 11th in the overall world rankings (both the 2018/19 overall ranking and the Times Higher Education ranking referenced for 2024). In the QS rankings by subject, ETH Zurich placed among the top five in several subjects (architecture, computer science, environmental sciences, and various engineering disciplines), with nine more subjects in the top 10, and was ranked 9th in engineering and technical sciences. In another QS ranking cited, ETH Zurich took a \"top spot,\" while EPFL ranked 36th and the University of Zurich 91st. The exact current QS World University Rankings overall position for ETH Zurich is not explicitly stated in the chunks.",
+      "citations": [
+        "db6c8fc77b9fd0faf324fd02ae309d16d86c6bc4_fixed_1",
+        "db6c8fc77b9fd0faf324fd02ae309d16d86c6bc4_fixed_0",
+        "d39766cc8107c9878a38ee7c74979275cae35650_fixed_0",
+        "b4129e053bdb1b668999605383cc96d7e69d4858_fixed_0",
+        "a42d90a2b0c2c04d037f3110b333579f3a6ba299_fixed_1"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 11105,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 1
+    },
+    {
+      "step": "verify",
+      "t_ms": 14471,
+      "grounded": true,
+      "grounding_score": 0.95,
+      "contradiction_score": 0.1,
+      "unsupported_claims": [],
+      "reason": "All claims in the draft are supported by the evidence chunks: the 11th place ranking, the top-five subject placements, nine more subjects in the top 10, 9th in engineering, ETH's 'top spot' in a QS ranking, and the EPFL/UZH positions. The draft's acknowledgment that the exact current QS overall position isn't explicitly stated is accurate.",
+      "signals": {
+        "sufficiency": 0.8131,
+        "chunk_agreement": 0.8511,
+        "grounding": 0.95,
+        "contradiction": 0.1,
+        "ambiguity": 0,
+        "confidence": 0.8852
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 14471,
+      "action": "answer",
+      "reason": "grounded (score 0.95) → answer",
+      "retries_left": 1
+    },
+    {
+      "step": "final",
+      "t_ms": 14472,
+      "action": "answer",
+      "answer": "According to the evidence, ETH Zurich has been ranked 11th in the overall world rankings (both the 2018/19 overall ranking and the Times Higher Education ranking referenced for 2024). In the QS rankings by subject, ETH Zurich placed among the top five in several subjects (architecture, computer science, environmental sciences, and various engineering disciplines), with nine more subjects in the top 10, and was ranked 9th in engineering and technical sciences. In another QS ranking cited, ETH Zurich took a \"top spot,\" while EPFL ranked 36th and the University of Zurich 91st. The exact current QS World University Rankings overall position for ETH Zurich is not explicitly stated in the chunks.",
+      "citations": [
+        "db6c8fc77b9fd0faf324fd02ae309d16d86c6bc4_fixed_1",
+        "db6c8fc77b9fd0faf324fd02ae309d16d86c6bc4_fixed_0",
+        "d39766cc8107c9878a38ee7c74979275cae35650_fixed_0",
+        "b4129e053bdb1b668999605383cc96d7e69d4858_fixed_0",
+        "a42d90a2b0c2c04d037f3110b333579f3a6ba299_fixed_1"
+      ],
+      "confidence": 0.8852,
+      "conflict_flag": false,
+      "mode_used": "voting",
+      "signals": {
+        "sufficiency": 0.8131,
+        "chunk_agreement": 0.8511,
+        "grounding": 0.95,
+        "contradiction": 0.1,
+        "ambiguity": 0,
+        "confidence": 0.8852
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "According to the evidence, ETH Zurich has been ranked 11th in the overall world rankings (both the 2018/19 overall ranking and the Times Higher Education ranking referenced for 2024). In the QS rankings by subject, ETH Zurich placed among the top five in several subjects (architecture, computer science, environmental sciences, and various engineering disciplines), with nine more subjects in the top 10, and was ranked 9th in engineering and technical sciences. In another QS ranking cited, ETH Zurich took a \"top spot,\" while EPFL ranked 36th and the University of Zurich 91st. The exact current QS World University Rankings overall position for ETH Zurich is not explicitly stated in the chunks.",
+    "citations": [
+      "db6c8fc77b9fd0faf324fd02ae309d16d86c6bc4_fixed_1",
+      "db6c8fc77b9fd0faf324fd02ae309d16d86c6bc4_fixed_0",
+      "d39766cc8107c9878a38ee7c74979275cae35650_fixed_0",
+      "b4129e053bdb1b668999605383cc96d7e69d4858_fixed_0",
+      "a42d90a2b0c2c04d037f3110b333579f3a6ba299_fixed_1"
+    ],
+    "confidence": 0.8852,
+    "conflict_flag": false,
+    "mode_used": "voting",
+    "signals": {
+      "sufficiency": 0.8131,
+      "chunk_agreement": 0.8511,
+      "grounding": 0.95,
+      "contradiction": 0.1,
+      "ambiguity": 0,
+      "confidence": 0.8852
+    }
+  }
+}

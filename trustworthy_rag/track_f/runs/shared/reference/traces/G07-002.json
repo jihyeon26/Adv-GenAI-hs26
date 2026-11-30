@@ -1,0 +1,142 @@
+{
+  "qid": "G07-002",
+  "query": "Which former head of science at NASA joined ETH Zurich in 2023?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "nasa",
+      "eth zurich",
+      "2023"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1776,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "nasa",
+        "eth zurich",
+        "2023"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 2327,
+      "mode": "bm25",
+      "query": "Which former head of science at NASA joined ETH Zurich in 2023?",
+      "n_chunks": 8,
+      "top_ids": [
+        "fe974c8e3962883630d1ef68fdf19f3c83bae1b4_fixed_0",
+        "0030371d423ef315af9cf93f039ccd692bba2356_fixed_1",
+        "d7a1a08fe1896fc1611adb95cb960ab0d7d44d7e_fixed_0",
+        "5519e355426644c9a9bb93436893bb7e367feaf3_fixed_0",
+        "b0d054e762de557968a3f46e46d3cf7f726afda9_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 2419,
+      "signals": {
+        "sufficiency": 0.766,
+        "chunk_agreement": 0.5967,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 2419,
+      "action": "generate",
+      "reason": "sufficiency 0.77 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 5578,
+      "draft_answer": "The chunk refers to a former NASA science director joining ETH Zurich, but does not state the person's name.",
+      "citations": [
+        "fe974c8e3962883630d1ef68fdf19f3c83bae1b4_fixed_0"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 5578,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 8122,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The draft only states that the evidence mentions a former NASA science director joining ETH Zurich without naming them, which matches chunk fe974c8e exactly.",
+      "signals": {
+        "sufficiency": 0.766,
+        "chunk_agreement": 0.5967,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.9064
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 8122,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 8122,
+      "action": "answer",
+      "answer": "The chunk refers to a former NASA science director joining ETH Zurich, but does not state the person's name.",
+      "citations": [
+        "fe974c8e3962883630d1ef68fdf19f3c83bae1b4_fixed_0"
+      ],
+      "confidence": 0.9064,
+      "conflict_flag": false,
+      "mode_used": "bm25",
+      "signals": {
+        "sufficiency": 0.766,
+        "chunk_agreement": 0.5967,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.9064
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "The chunk refers to a former NASA science director joining ETH Zurich, but does not state the person's name.",
+    "citations": [
+      "fe974c8e3962883630d1ef68fdf19f3c83bae1b4_fixed_0"
+    ],
+    "confidence": 0.9064,
+    "conflict_flag": false,
+    "mode_used": "bm25",
+    "signals": {
+      "sufficiency": 0.766,
+      "chunk_agreement": 0.5967,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.9064
+    }
+  }
+}

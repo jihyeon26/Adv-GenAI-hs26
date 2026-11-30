@@ -1,0 +1,197 @@
+{
+  "qid": "G07-001",
+  "query": "When did Joël Mesot become president of ETH Zurich?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "joël mesot",
+      "eth zurich",
+      "president"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1738,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "joël mesot",
+        "eth zurich",
+        "president"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 2133,
+      "mode": "bm25",
+      "query": "When did Joël Mesot become president of ETH Zurich?",
+      "n_chunks": 8,
+      "top_ids": [
+        "0b523a1c7fc162fc3966c6e54f3ac80272691321_fixed_1",
+        "cb9416089f0acfa60b8b51796a1c1a40c5767ce3_fixed_1",
+        "f590a161f5a8a8f48dd241979c9ded884169b955_fixed_0",
+        "cb9416089f0acfa60b8b51796a1c1a40c5767ce3_fixed_0",
+        "9de7001d1f6adeb787dfd16aa0832f004d6038c5_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 2208,
+      "signals": {
+        "sufficiency": 0.5171,
+        "chunk_agreement": 0.5828,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 2208,
+      "action": "generate",
+      "reason": "sufficiency 0.52 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 3934,
+      "draft_answer": "The provided chunks do not contain information about when Joël Mesot became president of ETH Zurich.",
+      "citations": [],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 3934,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 4565,
+      "rewritten_query": "When did Joël Mesot become president rector ETH Zurich Swiss Federal Institute of Technology",
+      "old_mode": "bm25",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 5505,
+      "mode": "voting",
+      "query": "When did Joël Mesot become president rector ETH Zurich Swiss Federal Institute of Technology",
+      "n_chunks": 8,
+      "top_ids": [
+        "be7a68bb6b23992ff2ae8b4ee7c941d8cc19ba9b_fixed_0",
+        "8ce837c16e7dad4f4db2f57facd68f83f1b8fa6d_fixed_0",
+        "6df21a1874bb1595e8a7fd89e814e68611c05125_fixed_0",
+        "980e651c034073054b4ce14a297d842808a6c3aa_fixed_1",
+        "3d981c3fdfe237c880360977f2a3ff61a25087aa_fixed_2"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 5518,
+      "signals": {
+        "sufficiency": 0.8262,
+        "chunk_agreement": 0.7225,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 5518,
+      "action": "generate",
+      "reason": "sufficiency 0.83 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 7104,
+      "draft_answer": "Joël Mesot became President of ETH Zurich on 1 January 2019.",
+      "citations": [
+        "8ce837c16e7dad4f4db2f57facd68f83f1b8fa6d_fixed_0"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 7104,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 1
+    },
+    {
+      "step": "verify",
+      "t_ms": 9031,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The evidence explicitly states Joël Mesot has been president of ETH Zurich since 1 January 2019, which matches the draft.",
+      "signals": {
+        "sufficiency": 0.8262,
+        "chunk_agreement": 0.7225,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.9305
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 9031,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 1
+    },
+    {
+      "step": "final",
+      "t_ms": 9031,
+      "action": "answer",
+      "answer": "Joël Mesot became President of ETH Zurich on 1 January 2019.",
+      "citations": [
+        "8ce837c16e7dad4f4db2f57facd68f83f1b8fa6d_fixed_0"
+      ],
+      "confidence": 0.9305,
+      "conflict_flag": false,
+      "mode_used": "voting",
+      "signals": {
+        "sufficiency": 0.8262,
+        "chunk_agreement": 0.7225,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.9305
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "Joël Mesot became President of ETH Zurich on 1 January 2019.",
+    "citations": [
+      "8ce837c16e7dad4f4db2f57facd68f83f1b8fa6d_fixed_0"
+    ],
+    "confidence": 0.9305,
+    "conflict_flag": false,
+    "mode_used": "voting",
+    "signals": {
+      "sufficiency": 0.8262,
+      "chunk_agreement": 0.7225,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.9305
+    }
+  }
+}

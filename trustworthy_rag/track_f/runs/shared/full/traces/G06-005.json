@@ -1,0 +1,224 @@
+{
+  "qid": "G06-005",
+  "query": "Why was renewable energy chosen as the main topic of the first ETH Week?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "renewable energy",
+      "eth week"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1862,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "renewable energy",
+        "eth week"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 13892,
+      "mode": "bm25",
+      "query": "Why was renewable energy chosen as the main topic of the first ETH Week?",
+      "n_chunks": 8,
+      "top_ids": [
+        "364c0642c10a2a109a3b6b717df79f1f984c6775_fixed_0",
+        "65bd1e8a0adb4c1d7cf17a765f29e1958c6a928b_fixed_2",
+        "4fb6aa7e2fe3f2d7ac830faf0e00bf1597186046_fixed_1",
+        "3f71f7f4c3365816f94f58118e1132893d611b39_fixed_0",
+        "6d3d151e1c4de30db8f6d37c4a136e9799c770fa_fixed_2"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 13913,
+      "signals": {
+        "sufficiency": 0.7634,
+        "chunk_agreement": 0.6655,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 13913,
+      "action": "generate",
+      "reason": "sufficiency 0.76 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 18827,
+      "draft_answer": "The evidence provided does not indicate that renewable energy was the topic of the first ETH Week. According to the chunks, the first ETH Week focused on food ('Food: Healthy. Fair. Enough for all.'), addressing the state of the global food supply in the 21st century, because it is a complex and relevant topic requiring ecological, agricultural, technical, political, economic, and societal knowledge. No information is given about renewable energy being chosen as a main topic.",
+      "citations": [
+        "364c0642c10a2a109a3b6b717df79f1f984c6775_fixed_0"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 18827,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 19570,
+      "rewritten_query": "Why was renewable energy selected as the primary focus theme for the first ETH Week conference symposium?",
+      "old_mode": "bm25",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 31804,
+      "mode": "voting",
+      "query": "Why was renewable energy selected as the primary focus theme for the first ETH Week conference symposium?",
+      "n_chunks": 8,
+      "top_ids": [
+        "364c0642c10a2a109a3b6b717df79f1f984c6775_fixed_0",
+        "65bd1e8a0adb4c1d7cf17a765f29e1958c6a928b_fixed_2",
+        "6d3d151e1c4de30db8f6d37c4a136e9799c770fa_fixed_2",
+        "3f71f7f4c3365816f94f58118e1132893d611b39_fixed_0",
+        "de36f9e5d7f9667d5c3071fb2d528c81c722b6b4_fixed_2"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 31823,
+      "signals": {
+        "sufficiency": 0.7508,
+        "chunk_agreement": 0.642,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 31823,
+      "action": "generate",
+      "reason": "sufficiency 0.75 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 36290,
+      "draft_answer": "The evidence does not support the premise of the question. According to the chunks, the topic of the first ETH Week was not renewable energy but rather the global food supply in the 21st century ('food: healthy. fair. enough for all.'). The chunks do not explain the rationale for selecting a focus theme for a 'conference symposium' on renewable energy.",
+      "citations": [
+        "364c0642c10a2a109a3b6b717df79f1f984c6775_fixed_0"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 36290,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 1
+    },
+    {
+      "step": "recover",
+      "t_ms": 37066,
+      "rewritten_query": "Why was renewable energy selected as the primary focus theme subject of the inaugural first ETH Week event conference sustainability",
+      "old_mode": "voting",
+      "new_mode": "graphrag",
+      "retries_left": 0
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 47883,
+      "mode": "graphrag",
+      "query": "Why was renewable energy selected as the primary focus theme subject of the inaugural first ETH Week event conference sustainability",
+      "n_chunks": 8,
+      "top_ids": [
+        "c520fe40dffde707863924f9001538bca052dc14_fixed_0",
+        "eb0e19ed9f019b8dce0ad01a0b9d33edbc7420c5_fixed_1",
+        "9a51a92378c750f4f4fb489d5530518c2bbfd19f_fixed_2",
+        "a746594bbdb39ce954e3aa891c4a49f3009cb78e_fixed_0",
+        "fae7eadac20adf0efb53371771daec16f9469088_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 47910,
+      "signals": {
+        "sufficiency": 0.6419,
+        "chunk_agreement": 0.7154,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 47910,
+      "action": "generate",
+      "reason": "sufficiency 0.64 ≥ 0.40 → generate",
+      "retries_left": 0
+    },
+    {
+      "step": "generate",
+      "t_ms": 53175,
+      "draft_answer": "The evidence does not support the premise of the question. According to the chunks, the theme of the first ETH Week was not renewable energy but rather global food/nutrition in the 21st century ('Ernährung: gesund. gerecht. genug für alle.'), chosen because it is complex and relevant, requiring ecological, agricultural and technical knowledge in the context of political, economic and social systems. No reason is given in the chunks for selecting renewable energy as the inaugural theme.",
+      "citations": [
+        "c520fe40dffde707863924f9001538bca052dc14_fixed_0"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 53175,
+      "action": "abstain",
+      "reason": "generator found no supporting evidence → abstain",
+      "retries_left": 0
+    },
+    {
+      "step": "final",
+      "t_ms": 53175,
+      "action": "abstain",
+      "answer": null,
+      "abstain_reason": "generator found no supporting evidence → abstain",
+      "confidence": 0.0,
+      "mode_used": "graphrag",
+      "signals": {
+        "sufficiency": 0.6419,
+        "chunk_agreement": 0.7154,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    }
+  ],
+  "final": {
+    "action": "abstain",
+    "answer": null,
+    "abstain_reason": "generator found no supporting evidence → abstain",
+    "confidence": 0.0,
+    "mode_used": "graphrag",
+    "signals": {
+      "sufficiency": 0.6419,
+      "chunk_agreement": 0.7154,
+      "grounding": 0.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.0
+    }
+  }
+}

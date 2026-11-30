@@ -1,0 +1,222 @@
+{
+  "qid": "G08-002",
+  "query": "Which overall place did ETH Zurich reach in the QS World University Rankings in 2013?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "eth zurich",
+      "qs world university rankings",
+      "2013"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1858,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "eth zurich",
+        "qs world university rankings",
+        "2013"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 2400,
+      "mode": "bm25",
+      "query": "Which overall place did ETH Zurich reach in the QS World University Rankings in 2013?",
+      "n_chunks": 8,
+      "top_ids": [
+        "85a2ef3ed2e1cb74809c700118c15e3cf61e6521_fixed_0",
+        "523ae5f3e151b4620f8eba0efc170cd8cc169635_fixed_0",
+        "f8f9ca5e4158831e7728b5e2bd250b691484c479_fixed_0",
+        "d2e56cef9712ba530473a64ad165bafc04dfd18c_fixed_2",
+        "73afc89edd471ff98176f33babf28b62dccf4ac6_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 2532,
+      "signals": {
+        "sufficiency": 0.5935,
+        "chunk_agreement": 0.5504,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 2532,
+      "action": "generate",
+      "reason": "sufficiency 0.59 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 4514,
+      "draft_answer": "The provided chunks do not contain information about ETH Zurich's placement in the QS World University Rankings in 2013.",
+      "citations": [],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 4514,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 5170,
+      "rewritten_query": "ETH Zurich overall rank position QS World University Rankings 2013",
+      "old_mode": "bm25",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 5664,
+      "mode": "voting",
+      "query": "ETH Zurich overall rank position QS World University Rankings 2013",
+      "n_chunks": 8,
+      "top_ids": [
+        "a42d90a2b0c2c04d037f3110b333579f3a6ba299_fixed_1",
+        "b4129e053bdb1b668999605383cc96d7e69d4858_fixed_0",
+        "db6c8fc77b9fd0faf324fd02ae309d16d86c6bc4_fixed_0",
+        "d39766cc8107c9878a38ee7c74979275cae35650_fixed_0",
+        "a42d90a2b0c2c04d037f3110b333579f3a6ba299_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 5690,
+      "signals": {
+        "sufficiency": 0.8053,
+        "chunk_agreement": 0.8444,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 5690,
+      "action": "generate",
+      "reason": "sufficiency 0.81 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 7172,
+      "draft_answer": "The provided chunks do not state ETH Zurich's overall rank in the QS World University Rankings 2013.",
+      "citations": [],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 7172,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 1
+    },
+    {
+      "step": "recover",
+      "t_ms": 7784,
+      "rewritten_query": "ETH Zurich QS World University Rankings 2013 position ranking place",
+      "old_mode": "voting",
+      "new_mode": "graphrag",
+      "retries_left": 0
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 7847,
+      "mode": "graphrag",
+      "query": "ETH Zurich QS World University Rankings 2013 position ranking place",
+      "n_chunks": 8,
+      "top_ids": [
+        "a42d90a2b0c2c04d037f3110b333579f3a6ba299_fixed_1",
+        "db6c8fc77b9fd0faf324fd02ae309d16d86c6bc4_fixed_1",
+        "b4129e053bdb1b668999605383cc96d7e69d4858_fixed_0",
+        "2685b4529c67f1c76dbf2939d14ea461c6854e1c_fixed_0",
+        "30f8a589ac13aff69406c713b3912178cc8f6fed_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 7874,
+      "signals": {
+        "sufficiency": 0.8109,
+        "chunk_agreement": 0.8707,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 7874,
+      "action": "generate",
+      "reason": "sufficiency 0.81 ≥ 0.40 → generate",
+      "retries_left": 0
+    },
+    {
+      "step": "generate",
+      "t_ms": 10801,
+      "draft_answer": "The chunks do not explicitly state ETH Zurich's QS World University Rankings 2013 position. One chunk notes that in the QS ranking published in September (referenced in a 2014 context), ETH ranked 12th overall, which may refer to the 2013 ranking, but this is not clearly specified as the 2013 position.",
+      "citations": [
+        "30f8a589ac13aff69406c713b3912178cc8f6fed_fixed_0"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 10801,
+      "action": "abstain",
+      "reason": "generator found no supporting evidence → abstain",
+      "retries_left": 0
+    },
+    {
+      "step": "final",
+      "t_ms": 10801,
+      "action": "abstain",
+      "answer": null,
+      "abstain_reason": "generator found no supporting evidence → abstain",
+      "confidence": 0.0,
+      "mode_used": "graphrag",
+      "signals": {
+        "sufficiency": 0.8109,
+        "chunk_agreement": 0.8707,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    }
+  ],
+  "final": {
+    "action": "abstain",
+    "answer": null,
+    "abstain_reason": "generator found no supporting evidence → abstain",
+    "confidence": 0.0,
+    "mode_used": "graphrag",
+    "signals": {
+      "sufficiency": 0.8109,
+      "chunk_agreement": 0.8707,
+      "grounding": 0.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.0
+    }
+  }
+}

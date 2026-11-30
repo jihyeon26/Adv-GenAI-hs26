@@ -1,0 +1,222 @@
+{
+  "qid": "G07-003",
+  "query": "Which ETH researcher was awarded the Marcel Benoist Prize in 2019?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "eth researcher",
+      "marcel benoist prize",
+      "2019"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1705,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "eth researcher",
+        "marcel benoist prize",
+        "2019"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 2191,
+      "mode": "bm25",
+      "query": "Which ETH researcher was awarded the Marcel Benoist Prize in 2019?",
+      "n_chunks": 8,
+      "top_ids": [
+        "731f7aa08b550dc467d692a8ed92d8bcca108eff_fixed_0",
+        "02e33ac9acd4632df4a782b7906d7e4327cfb8a0_fixed_5",
+        "266696d5b9b252d789a7c74415dfbdd28cf7731a_fixed_0",
+        "02e33ac9acd4632df4a782b7906d7e4327cfb8a0_fixed_4",
+        "1f1c15badc1bd5a0f33a328195170b4dc22214dd_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 2236,
+      "signals": {
+        "sufficiency": 0.5029,
+        "chunk_agreement": 0.5764,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 2236,
+      "action": "generate",
+      "reason": "sufficiency 0.50 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 4037,
+      "draft_answer": "The provided chunks do not contain information about the Marcel Benoist Prize or its 2019 recipient.",
+      "citations": [],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 4037,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 4712,
+      "rewritten_query": "Marcel Benoist Prize 2019 ETH Zurich researcher winner recipient laureate",
+      "old_mode": "bm25",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 4897,
+      "mode": "voting",
+      "query": "Marcel Benoist Prize 2019 ETH Zurich researcher winner recipient laureate",
+      "n_chunks": 8,
+      "top_ids": [
+        "0e53274e904256e6f2a1ffb58ba64fdb1f340eeb_fixed_0",
+        "7176e0eb02ff6222b7c1d4b3b48ba0d22eef6e90_fixed_0",
+        "03be73c7d06868ebe19d1fd227d8082b717f77af_fixed_2",
+        "f7f24fc4b9c131b32ea73051b0a7b1e8cdd9be36_fixed_2",
+        "2685b4529c67f1c76dbf2939d14ea461c6854e1c_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 4919,
+      "signals": {
+        "sufficiency": 0.6056,
+        "chunk_agreement": 0.6977,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 4919,
+      "action": "generate",
+      "reason": "sufficiency 0.61 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 6452,
+      "draft_answer": "The provided chunks do not mention the Marcel Benoist Prize 2019 or its recipient.",
+      "citations": [],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 6452,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 1
+    },
+    {
+      "step": "recover",
+      "t_ms": 7156,
+      "rewritten_query": "Marcel Benoist Prize 2019 ETH Zurich researcher winner recipient laureate",
+      "old_mode": "voting",
+      "new_mode": "graphrag",
+      "retries_left": 0
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 7237,
+      "mode": "graphrag",
+      "query": "Marcel Benoist Prize 2019 ETH Zurich researcher winner recipient laureate",
+      "n_chunks": 8,
+      "top_ids": [
+        "fd151eaf1ee625f124570345e58f354775ec0d37_fixed_2",
+        "0e53274e904256e6f2a1ffb58ba64fdb1f340eeb_fixed_0",
+        "fa3e3284b7591caf58351b0e60d20dcae1631034_fixed_0",
+        "f7f24fc4b9c131b32ea73051b0a7b1e8cdd9be36_fixed_2",
+        "be7a68bb6b23992ff2ae8b4ee7c941d8cc19ba9b_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 7267,
+      "signals": {
+        "sufficiency": 0.6462,
+        "chunk_agreement": 0.762,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 7267,
+      "action": "generate",
+      "reason": "sufficiency 0.65 ≥ 0.40 → generate",
+      "retries_left": 0
+    },
+    {
+      "step": "generate",
+      "t_ms": 10131,
+      "draft_answer": "The provided chunks do not mention the Marcel Benoist Prize 2019 or its recipient. They discuss other awards such as the ETH Zurich Latsis Prize (awarded to Randall Platt in 2019), the Dr. J.E. Brandenberger Foundation prize, and the Rössler Prize, but contain no information about the Marcel Benoist Prize.",
+      "citations": [
+        "0e53274e904256e6f2a1ffb58ba64fdb1f340eeb_fixed_0"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 10131,
+      "action": "abstain",
+      "reason": "generator found no supporting evidence → abstain",
+      "retries_left": 0
+    },
+    {
+      "step": "final",
+      "t_ms": 10131,
+      "action": "abstain",
+      "answer": null,
+      "abstain_reason": "generator found no supporting evidence → abstain",
+      "confidence": 0.0,
+      "mode_used": "graphrag",
+      "signals": {
+        "sufficiency": 0.6462,
+        "chunk_agreement": 0.762,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    }
+  ],
+  "final": {
+    "action": "abstain",
+    "answer": null,
+    "abstain_reason": "generator found no supporting evidence → abstain",
+    "confidence": 0.0,
+    "mode_used": "graphrag",
+    "signals": {
+      "sufficiency": 0.6462,
+      "chunk_agreement": 0.762,
+      "grounding": 0.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.0
+    }
+  }
+}

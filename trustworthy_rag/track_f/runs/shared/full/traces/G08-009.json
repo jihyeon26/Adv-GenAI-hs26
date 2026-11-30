@@ -1,0 +1,200 @@
+{
+  "qid": "G08-009",
+  "query": "Wie viele Menschen leben laut Isabel Günther heute in extremer Armut, und wie viele waren es im Jahr 2000?",
+  "profile": {
+    "lang": "de",
+    "query_type": "multihop",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "isabel günther",
+      "extreme armut",
+      "population statistics"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1581,
+      "lang": "de",
+      "query_type": "multihop",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "isabel günther",
+        "extreme armut",
+        "population statistics"
+      ],
+      "initial_mode": "graphrag"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 11745,
+      "mode": "graphrag",
+      "query": "Wie viele Menschen leben laut Isabel Günther heute in extremer Armut, und wie viele waren es im Jahr 2000?",
+      "n_chunks": 8,
+      "top_ids": [
+        "b129697af2fe4b532cd5ca8d8b94a89e33578d25_fixed_1",
+        "b129697af2fe4b532cd5ca8d8b94a89e33578d25_fixed_2",
+        "c76cffe21d85fe2e845580edbbdd8c2a3804d876_fixed_4",
+        "2950c4b9fc3c6a8fc7b1f5d019af77a29c9479c8_fixed_4",
+        "423c9cf6115cc969192143c3275b8b5ddffbd82f_fixed_4"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 11770,
+      "signals": {
+        "sufficiency": 0.4626,
+        "chunk_agreement": 0.6343,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 11770,
+      "action": "generate",
+      "reason": "sufficiency 0.46 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 13967,
+      "draft_answer": "Die bereitgestellten Belege enthalten keine Aussagen von Isabel Günther zu Zahlen über Menschen in extremer Armut heute oder im Jahr 2000.",
+      "citations": [],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 13967,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 14723,
+      "rewritten_query": "Isabel Günther extreme poverty statistics 2000 present day global poor population numbers",
+      "old_mode": "graphrag",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 27026,
+      "mode": "voting",
+      "query": "Isabel Günther extreme poverty statistics 2000 present day global poor population numbers",
+      "n_chunks": 8,
+      "top_ids": [
+        "96f74dff6dc700b45362e012b5000ca573d62d29_fixed_1",
+        "575528c7099b2d30d653e9c7f58d520b3ca1d2e7_fixed_0",
+        "575528c7099b2d30d653e9c7f58d520b3ca1d2e7_fixed_1",
+        "c046e67f5e9d3d833f9a1c2550c06b9ec661badb_fixed_1",
+        "96f74dff6dc700b45362e012b5000ca573d62d29_fixed_2"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 27047,
+      "signals": {
+        "sufficiency": 0.5303,
+        "chunk_agreement": 0.6642,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 27047,
+      "action": "generate",
+      "reason": "sufficiency 0.53 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 31105,
+      "draft_answer": "According to Prof. Isabel Günther, fewer than 800 million people live in extreme poverty today, compared to more than 1.6 billion in 2000. The number of people living on less than $2 per day has fallen by more than half over the past two decades.",
+      "citations": [
+        "575528c7099b2d30d653e9c7f58d520b3ca1d2e7_fixed_0",
+        "96f74dff6dc700b45362e012b5000ca573d62d29_fixed_1"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 31105,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 1
+    },
+    {
+      "step": "verify",
+      "t_ms": 34651,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "All claims in the draft are directly supported by the evidence chunks, which quote Prof. Isabel Günther stating fewer than 800 million people live in extreme poverty today compared to over 1.6 billion in 2000, and that those living on less than $2/day has fallen by more than half in two decades.",
+      "signals": {
+        "sufficiency": 0.5303,
+        "chunk_agreement": 0.6642,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8121
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 34651,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 1
+    },
+    {
+      "step": "final",
+      "t_ms": 34651,
+      "action": "answer",
+      "answer": "According to Prof. Isabel Günther, fewer than 800 million people live in extreme poverty today, compared to more than 1.6 billion in 2000. The number of people living on less than $2 per day has fallen by more than half over the past two decades.",
+      "citations": [
+        "575528c7099b2d30d653e9c7f58d520b3ca1d2e7_fixed_0",
+        "96f74dff6dc700b45362e012b5000ca573d62d29_fixed_1"
+      ],
+      "confidence": 0.8121,
+      "conflict_flag": false,
+      "mode_used": "voting",
+      "signals": {
+        "sufficiency": 0.5303,
+        "chunk_agreement": 0.6642,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8121
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "According to Prof. Isabel Günther, fewer than 800 million people live in extreme poverty today, compared to more than 1.6 billion in 2000. The number of people living on less than $2 per day has fallen by more than half over the past two decades.",
+    "citations": [
+      "575528c7099b2d30d653e9c7f58d520b3ca1d2e7_fixed_0",
+      "96f74dff6dc700b45362e012b5000ca573d62d29_fixed_1"
+    ],
+    "confidence": 0.8121,
+    "conflict_flag": false,
+    "mode_used": "voting",
+    "signals": {
+      "sufficiency": 0.5303,
+      "chunk_agreement": 0.6642,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.8121
+    }
+  }
+}

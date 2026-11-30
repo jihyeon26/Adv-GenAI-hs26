@@ -1,0 +1,195 @@
+{
+  "qid": "G04-006",
+  "query": "When and where did ETH Zurich inaugurate its Euler computer?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "eth zurich",
+      "euler computer"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1092,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "eth zurich",
+        "euler computer"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 1559,
+      "mode": "bm25",
+      "query": "When and where did ETH Zurich inaugurate its Euler computer?",
+      "n_chunks": 8,
+      "top_ids": [
+        "f590a161f5a8a8f48dd241979c9ded884169b955_fixed_0",
+        "0725a78d7a994c9442bd3127c681ff8e1e8e07e9_fixed_0",
+        "b95fc083d4c11d2d4bd7722d290bad6b21ece935_fixed_1",
+        "cc854dfe561af3c91a51ea3ddeb8e3765b474cf5_fixed_3",
+        "c2dd285efff6bd215b7fbb88a33c7ddce2572184_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 1664,
+      "signals": {
+        "sufficiency": 0.5498,
+        "chunk_agreement": 0.5556,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 1664,
+      "action": "generate",
+      "reason": "sufficiency 0.55 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 3345,
+      "draft_answer": "The provided chunks do not contain any information about ETH Zurich's Euler computer or its inauguration.",
+      "citations": [],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 3345,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 4136,
+      "rewritten_query": "When and where did ETH Zurich inaugurate its Euler supercomputer OR computing system",
+      "old_mode": "bm25",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 4785,
+      "mode": "voting",
+      "query": "When and where did ETH Zurich inaugurate its Euler supercomputer OR computing system",
+      "n_chunks": 8,
+      "top_ids": [
+        "f7f24fc4b9c131b32ea73051b0a7b1e8cdd9be36_fixed_2",
+        "5e99b6bc567f1bd0e20064c64abf1325a506ee31_fixed_10",
+        "5e99b6bc567f1bd0e20064c64abf1325a506ee31_fixed_4",
+        "241240f273f85e24dec2c1b63bab40bcc80b5b69_fixed_1",
+        "a775e32ee78c089f62a1c2948223e553c7651ca5_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 4877,
+      "signals": {
+        "sufficiency": 0.633,
+        "chunk_agreement": 0.63,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 4877,
+      "action": "generate",
+      "reason": "sufficiency 0.63 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 6769,
+      "draft_answer": "ETH Zurich inaugurated its Euler supercomputer in 2014 at the CSCS data centre in Lugano.",
+      "citations": [
+        "5e99b6bc567f1bd0e20064c64abf1325a506ee31_fixed_4"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 6769,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 1
+    },
+    {
+      "step": "verify",
+      "t_ms": 9313,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The evidence states ETH Zurich inaugurated the Euler supercomputer at the CSCS data centre in Lugano, mentioned in the 2014 retrospective with a May 2014 news link, supporting both location and year.",
+      "signals": {
+        "sufficiency": 0.633,
+        "chunk_agreement": 0.63,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8532
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 9313,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 1
+    },
+    {
+      "step": "final",
+      "t_ms": 9313,
+      "action": "answer",
+      "answer": "ETH Zurich inaugurated its Euler supercomputer in 2014 at the CSCS data centre in Lugano.",
+      "citations": [
+        "5e99b6bc567f1bd0e20064c64abf1325a506ee31_fixed_4"
+      ],
+      "confidence": 0.8532,
+      "conflict_flag": false,
+      "mode_used": "voting",
+      "signals": {
+        "sufficiency": 0.633,
+        "chunk_agreement": 0.63,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8532
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "ETH Zurich inaugurated its Euler supercomputer in 2014 at the CSCS data centre in Lugano.",
+    "citations": [
+      "5e99b6bc567f1bd0e20064c64abf1325a506ee31_fixed_4"
+    ],
+    "confidence": 0.8532,
+    "conflict_flag": false,
+    "mode_used": "voting",
+    "signals": {
+      "sufficiency": 0.633,
+      "chunk_agreement": 0.63,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.8532
+    }
+  }
+}

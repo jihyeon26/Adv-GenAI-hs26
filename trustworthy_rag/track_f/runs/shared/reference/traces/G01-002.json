@@ -1,0 +1,202 @@
+{
+  "qid": "G01-002",
+  "query": "How much of the muscle power does the Myosuit provide, and who is it meant to help?",
+  "profile": {
+    "lang": "en",
+    "query_type": "multihop",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "myosuit",
+      "muscle power",
+      "assistive technology"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 6497,
+      "lang": "en",
+      "query_type": "multihop",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "myosuit",
+        "muscle power",
+        "assistive technology"
+      ],
+      "initial_mode": "graphrag"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 10505,
+      "mode": "graphrag",
+      "query": "How much of the muscle power does the Myosuit provide, and who is it meant to help?",
+      "n_chunks": 8,
+      "top_ids": [
+        "33aa172b5df320a2a517b716354b16cf89158c44_fixed_0",
+        "0218c66d1a878bcacd05d5bf54b2d5466904c23c_fixed_3",
+        "0218c66d1a878bcacd05d5bf54b2d5466904c23c_fixed_1",
+        "6ea14efa4a9887a13a9093cf3259ce17c2f42ac1_fixed_0",
+        "084aa327c323676bc356a6bb7be91132ec415d62_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 11568,
+      "signals": {
+        "sufficiency": 0.4999,
+        "chunk_agreement": 0.7078,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 11568,
+      "action": "generate",
+      "reason": "sufficiency 0.50 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 16073,
+      "draft_answer": "The provided chunks do not mention the Myosuit or specify how much muscle power it provides or whom it is meant to help. The chunks describe a related device called the MyoShirt (a soft wearable exomuscle for the upper body), but not the Myosuit.",
+      "citations": [
+        "33aa172b5df320a2a517b716354b16cf89158c44_fixed_0"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 16073,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 16989,
+      "rewritten_query": "wearable exoskeleton muscle augmentation assistance power output percentage user application medical rehabilitation",
+      "old_mode": "graphrag",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 21112,
+      "mode": "voting",
+      "query": "wearable exoskeleton muscle augmentation assistance power output percentage user application medical rehabilitation",
+      "n_chunks": 8,
+      "top_ids": [
+        "33aa172b5df320a2a517b716354b16cf89158c44_fixed_1",
+        "602683d7a188ad9a0b25f8fc1bda4b6fdd476277_fixed_3",
+        "33aa172b5df320a2a517b716354b16cf89158c44_fixed_0",
+        "0218c66d1a878bcacd05d5bf54b2d5466904c23c_fixed_3",
+        "0218c66d1a878bcacd05d5bf54b2d5466904c23c_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 21127,
+      "signals": {
+        "sufficiency": 0.5035,
+        "chunk_agreement": 0.7577,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 21127,
+      "action": "generate",
+      "reason": "sufficiency 0.50 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 28408,
+      "draft_answer": "The evidence describes the MyoShirt, a soft wearable exomuscle for the upper body developed at ETH Zurich. It is a vest with upper-arm cuffs plus a small external box containing the technology. Sensors in the fabric detect the wearer's intended movement and required force; a motor then shortens a cable (acting as an artificial tendon) running parallel to the muscles to assist the movement. The assistance is always in tune with the user's movements and can be tailored to individual preferences. ETH is also collaborating with spin-off MyoSwiss AG, which makes a soft exoskeleton suit, and the product is being scaled down to focus on supporting shoulders when lifting arms. Users such as Hagmann are involved in iterative testing, indicating relevance to people who need supportive technologies to remain active. The chunks do not specify a concrete percentage of power output or augmentation, nor do they explicitly frame the application as medical rehabilitation beyond general assistive use.",
+      "citations": [
+        "33aa172b5df320a2a517b716354b16cf89158c44_fixed_0",
+        "33aa172b5df320a2a517b716354b16cf89158c44_fixed_1"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 28408,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 1
+    },
+    {
+      "step": "verify",
+      "t_ms": 32493,
+      "grounded": true,
+      "grounding_score": 0.95,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The draft's claims about MyoShirt, its components, sensors, motor/cable mechanism, MyoSwiss collaboration, and Hagmann's testing are all supported by the chunks. The draft appropriately notes that the evidence lacks a specific power output percentage and explicit medical rehabilitation framing.",
+      "signals": {
+        "sufficiency": 0.5035,
+        "chunk_agreement": 0.7577,
+        "grounding": 0.95,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.7814
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 32493,
+      "action": "answer",
+      "reason": "grounded (score 0.95) → answer",
+      "retries_left": 1
+    },
+    {
+      "step": "final",
+      "t_ms": 32493,
+      "action": "answer",
+      "answer": "The evidence describes the MyoShirt, a soft wearable exomuscle for the upper body developed at ETH Zurich. It is a vest with upper-arm cuffs plus a small external box containing the technology. Sensors in the fabric detect the wearer's intended movement and required force; a motor then shortens a cable (acting as an artificial tendon) running parallel to the muscles to assist the movement. The assistance is always in tune with the user's movements and can be tailored to individual preferences. ETH is also collaborating with spin-off MyoSwiss AG, which makes a soft exoskeleton suit, and the product is being scaled down to focus on supporting shoulders when lifting arms. Users such as Hagmann are involved in iterative testing, indicating relevance to people who need supportive technologies to remain active. The chunks do not specify a concrete percentage of power output or augmentation, nor do they explicitly frame the application as medical rehabilitation beyond general assistive use.",
+      "citations": [
+        "33aa172b5df320a2a517b716354b16cf89158c44_fixed_0",
+        "33aa172b5df320a2a517b716354b16cf89158c44_fixed_1"
+      ],
+      "confidence": 0.7814,
+      "conflict_flag": false,
+      "mode_used": "voting",
+      "signals": {
+        "sufficiency": 0.5035,
+        "chunk_agreement": 0.7577,
+        "grounding": 0.95,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.7814
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "The evidence describes the MyoShirt, a soft wearable exomuscle for the upper body developed at ETH Zurich. It is a vest with upper-arm cuffs plus a small external box containing the technology. Sensors in the fabric detect the wearer's intended movement and required force; a motor then shortens a cable (acting as an artificial tendon) running parallel to the muscles to assist the movement. The assistance is always in tune with the user's movements and can be tailored to individual preferences. ETH is also collaborating with spin-off MyoSwiss AG, which makes a soft exoskeleton suit, and the product is being scaled down to focus on supporting shoulders when lifting arms. Users such as Hagmann are involved in iterative testing, indicating relevance to people who need supportive technologies to remain active. The chunks do not specify a concrete percentage of power output or augmentation, nor do they explicitly frame the application as medical rehabilitation beyond general assistive use.",
+    "citations": [
+      "33aa172b5df320a2a517b716354b16cf89158c44_fixed_0",
+      "33aa172b5df320a2a517b716354b16cf89158c44_fixed_1"
+    ],
+    "confidence": 0.7814,
+    "conflict_flag": false,
+    "mode_used": "voting",
+    "signals": {
+      "sufficiency": 0.5035,
+      "chunk_agreement": 0.7577,
+      "grounding": 0.95,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.7814
+    }
+  }
+}

@@ -1,0 +1,230 @@
+{
+  "qid": "G12-003",
+  "query": "Which 2022/23 ETH student engineering project aimed to inspect vertical metallic infrastructure, and what mechanism enables its robot to climb?",
+  "profile": {
+    "lang": "en",
+    "query_type": "multihop",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "eth student project",
+      "2022/23",
+      "vertical metallic infrastructure",
+      "climbing robot"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 2085,
+      "lang": "en",
+      "query_type": "multihop",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "eth student project",
+        "2022/23",
+        "vertical metallic infrastructure",
+        "climbing robot"
+      ],
+      "initial_mode": "graphrag"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 2165,
+      "mode": "graphrag",
+      "query": "Which 2022/23 ETH student engineering project aimed to inspect vertical metallic infrastructure, and what mechanism enables its robot to climb?",
+      "n_chunks": 8,
+      "top_ids": [
+        "30f9a927412af80265fcdea51d5435f9e521e1ce_fixed_0",
+        "e01b3c3e430f06c48a1ead01b49c40afc9d311c7_fixed_1",
+        "6dfebace089e63df7141199abe5bccc05378fd3b_fixed_1",
+        "16ae1ae070da8a787290e2a80696a5a413fb32e2_fixed_1",
+        "a6ff7d05fd604abccf4cd8baff850f3fcb8e2bc9_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 2192,
+      "signals": {
+        "sufficiency": 0.5284,
+        "chunk_agreement": 0.7357,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 2192,
+      "action": "generate",
+      "reason": "sufficiency 0.53 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 4883,
+      "draft_answer": "The provided chunks do not describe a 2022/23 ETH student engineering project aimed at inspecting vertical metallic infrastructure, nor the climbing mechanism of such a robot. The chunks cover an autonomous excavator building a dry stone wall, micromachines, and the ANYmal legged robot for terrains like sewers and mines, but none match the question.",
+      "citations": [],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 4883,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 5724,
+      "rewritten_query": "ETH student engineering project 2022 2023 vertical metal infrastructure inspection climbing robot mechanism wall-climbing technology",
+      "old_mode": "graphrag",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 6764,
+      "mode": "voting",
+      "query": "ETH student engineering project 2022 2023 vertical metal infrastructure inspection climbing robot mechanism wall-climbing technology",
+      "n_chunks": 8,
+      "top_ids": [
+        "81d79e753f9a5a59100a858fdf352df415ed7122_fixed_0",
+        "2803c3bf47001db7c3f9af3aabc26ca6d619843e_fixed_1",
+        "30f9a927412af80265fcdea51d5435f9e521e1ce_fixed_0",
+        "5f8bde05da3e036f443357079256eb58a4df9cfe_fixed_1",
+        "16ae1ae070da8a787290e2a80696a5a413fb32e2_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 6880,
+      "signals": {
+        "sufficiency": 0.4712,
+        "chunk_agreement": 0.6822,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 6880,
+      "action": "generate",
+      "reason": "sufficiency 0.47 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 14768,
+      "draft_answer": "The provided chunks do not describe an ETH student engineering project from 2022–2023 specifically about a climbing robot for vertical metal infrastructure inspection or wall-climbing technology. The closest related item is the AVERO focus project, a student-built safe inspection drone whose propellers are enclosed in tubes with pivoted nozzles, allowing it to fly closely alongside objects and inspect infrastructures — but it is a drone, not a wall-climbing robot. Other chunks mention an autonomous excavator building a dry stone wall, robotic prefabrication of hanging gardens, and the ANYmal legged robot learning to hike, none of which are wall-climbing metal-inspection robots.",
+      "citations": [
+        "81d79e753f9a5a59100a858fdf352df415ed7122_fixed_0",
+        "16ae1ae070da8a787290e2a80696a5a413fb32e2_fixed_1",
+        "30f9a927412af80265fcdea51d5435f9e521e1ce_fixed_0",
+        "5f8bde05da3e036f443357079256eb58a4df9cfe_fixed_1"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 14768,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 1
+    },
+    {
+      "step": "recover",
+      "t_ms": 15866,
+      "rewritten_query": "Which 2022/23 ETH student engineering project aimed to inspect vertical metallic infrastructure structures, and what mechanism enables its robot to climb walls or structures using magnetic adhesion or climbing technology?",
+      "old_mode": "voting",
+      "new_mode": "confidence",
+      "retries_left": 0
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 18644,
+      "mode": "confidence",
+      "query": "Which 2022/23 ETH student engineering project aimed to inspect vertical metallic infrastructure structures, and what mechanism enables its robot to climb walls or structures using magnetic adhesion or climbing technology?",
+      "n_chunks": 8,
+      "top_ids": [
+        "b75d56cf9fddf38b3b9da3c50449578c84f8fc37_fixed_0",
+        "306a9e6d3dad9f3314ce81b08ef66c080a70ecf7_fixed_0",
+        "81d79e753f9a5a59100a858fdf352df415ed7122_fixed_0",
+        "a6ff7d05fd604abccf4cd8baff850f3fcb8e2bc9_fixed_2",
+        "30f9a927412af80265fcdea51d5435f9e521e1ce_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 18671,
+      "signals": {
+        "sufficiency": 0.556,
+        "chunk_agreement": 0.6677,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 18671,
+      "action": "generate",
+      "reason": "sufficiency 0.56 ≥ 0.40 → generate",
+      "retries_left": 0
+    },
+    {
+      "step": "generate",
+      "t_ms": 23560,
+      "draft_answer": "The provided chunks do not describe a 2022/23 ETH student engineering project specifically aimed at inspecting vertical metallic infrastructure using a magnetic wall-climbing robot. The closest inspection-related project mentioned is AVERO, a safe inspection drone that encloses its propellers in tubes with pivoted nozzles for air-current steering—allowing it to fly closely alongside objects for infrastructure inspection—but this uses ducted-fan propulsion, not magnetic adhesion or climbing technology. No chunk mentions a magnetic climbing robot.",
+      "citations": [
+        "81d79e753f9a5a59100a858fdf352df415ed7122_fixed_0",
+        "306a9e6d3dad9f3314ce81b08ef66c080a70ecf7_fixed_0"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 23560,
+      "action": "abstain",
+      "reason": "generator found no supporting evidence → abstain",
+      "retries_left": 0
+    },
+    {
+      "step": "final",
+      "t_ms": 23560,
+      "action": "abstain",
+      "answer": null,
+      "abstain_reason": "generator found no supporting evidence → abstain",
+      "confidence": 0.0,
+      "mode_used": "confidence",
+      "signals": {
+        "sufficiency": 0.556,
+        "chunk_agreement": 0.6677,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    }
+  ],
+  "final": {
+    "action": "abstain",
+    "answer": null,
+    "abstain_reason": "generator found no supporting evidence → abstain",
+    "confidence": 0.0,
+    "mode_used": "confidence",
+    "signals": {
+      "sufficiency": 0.556,
+      "chunk_agreement": 0.6677,
+      "grounding": 0.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.0
+    }
+  }
+}

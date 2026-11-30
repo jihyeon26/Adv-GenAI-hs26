@@ -1,0 +1,197 @@
+{
+  "qid": "G06-007",
+  "query": "Which single caterer did the ETH Catering Commission ask to improve its services after the survey?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "ETH Catering Commission",
+      "caterer",
+      "survey"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1916,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "ETH Catering Commission",
+        "caterer",
+        "survey"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 2518,
+      "mode": "bm25",
+      "query": "Which single caterer did the ETH Catering Commission ask to improve its services after the survey?",
+      "n_chunks": 8,
+      "top_ids": [
+        "bf8b0648d4654f5fb47e9ae22847b0d7d1d5f8e0_fixed_0",
+        "ac73839d6bea5f7ba25063eff3a2f777ddb1ea4e_fixed_0",
+        "bf8b0648d4654f5fb47e9ae22847b0d7d1d5f8e0_fixed_1",
+        "063834deff4e2d2c8a06d14095ceb2d9ea4ffd81_fixed_2",
+        "0fa8063f21d5e4cf2d9bd66c7995262d05fbdbde_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 2562,
+      "signals": {
+        "sufficiency": 0.4867,
+        "chunk_agreement": 0.5556,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 2562,
+      "action": "generate",
+      "reason": "sufficiency 0.49 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 4451,
+      "draft_answer": "The provided chunks do not mention the ETH Catering Commission or any caterer being asked to improve its services.",
+      "citations": [],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 4451,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 5185,
+      "rewritten_query": "Which single caterer did the ETH Catering Commission request to improve its services following the survey results?",
+      "old_mode": "bm25",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 5979,
+      "mode": "voting",
+      "query": "Which single caterer did the ETH Catering Commission request to improve its services following the survey results?",
+      "n_chunks": 8,
+      "top_ids": [
+        "318a3d6b4767aa4211ef00809f47d0ac45969e50_fixed_1",
+        "6e83ef5f648cfa19e291fc43ca453efac8496801_fixed_0",
+        "5332a42a9964718615782bfa6dccf3eb849575b4_fixed_0",
+        "d06d1f4b7e613f994b1388536a7a3959b0b9027a_fixed_2",
+        "c2a0f54e64dc66d4b7be5556ac81ed893c0952a3_fixed_2"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 5997,
+      "signals": {
+        "sufficiency": 0.7266,
+        "chunk_agreement": 0.7055,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 5997,
+      "action": "generate",
+      "reason": "sufficiency 0.73 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 8190,
+      "draft_answer": "The evidence does not indicate a single caterer. According to the chunk, the ETH Catering Commission asked all three caterers — SV, Compass, and Eldora — to identify and adopt specific improvements following the survey results.",
+      "citations": [
+        "6e83ef5f648cfa19e291fc43ca453efac8496801_fixed_0"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 8190,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 1
+    },
+    {
+      "step": "verify",
+      "t_ms": 11373,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The draft correctly states the evidence does not identify a single caterer and accurately reflects chunk [6e83ef...] which names SV, Compass, and Eldora as the caterers asked to improve.",
+      "signals": {
+        "sufficiency": 0.7266,
+        "chunk_agreement": 0.7055,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8906
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 11373,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 1
+    },
+    {
+      "step": "final",
+      "t_ms": 11373,
+      "action": "answer",
+      "answer": "The evidence does not indicate a single caterer. According to the chunk, the ETH Catering Commission asked all three caterers — SV, Compass, and Eldora — to identify and adopt specific improvements following the survey results.",
+      "citations": [
+        "6e83ef5f648cfa19e291fc43ca453efac8496801_fixed_0"
+      ],
+      "confidence": 0.8906,
+      "conflict_flag": false,
+      "mode_used": "voting",
+      "signals": {
+        "sufficiency": 0.7266,
+        "chunk_agreement": 0.7055,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8906
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "The evidence does not indicate a single caterer. According to the chunk, the ETH Catering Commission asked all three caterers — SV, Compass, and Eldora — to identify and adopt specific improvements following the survey results.",
+    "citations": [
+      "6e83ef5f648cfa19e291fc43ca453efac8496801_fixed_0"
+    ],
+    "confidence": 0.8906,
+    "conflict_flag": false,
+    "mode_used": "voting",
+    "signals": {
+      "sufficiency": 0.7266,
+      "chunk_agreement": 0.7055,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.8906
+    }
+  }
+}

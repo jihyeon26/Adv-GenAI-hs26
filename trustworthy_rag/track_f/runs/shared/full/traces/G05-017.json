@@ -1,0 +1,144 @@
+{
+  "qid": "G05-017",
+  "query": "How many students of the first cohort of ETH's Bachelor in Human Medicine, which started in 2017, had completed their bachelor's degree by 2020?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "eth",
+      "bachelor in human medicine",
+      "2017",
+      "2020"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1925,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "eth",
+        "bachelor in human medicine",
+        "2017",
+        "2020"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 14647,
+      "mode": "bm25",
+      "query": "How many students of the first cohort of ETH's Bachelor in Human Medicine, which started in 2017, had completed their bachelor's degree by 2020?",
+      "n_chunks": 8,
+      "top_ids": [
+        "245fa96d5be0410ba2325d6203a2308e06fb6513_fixed_0",
+        "c6d97a8571c20410874b38e47c5dde9e3236f81a_fixed_0",
+        "5a806b668caec4cf851a5ab15a0459c429e3fe1b_fixed_0",
+        "a775e32ee78c089f62a1c2948223e553c7651ca5_fixed_1",
+        "245fa96d5be0410ba2325d6203a2308e06fb6513_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 14665,
+      "signals": {
+        "sufficiency": 0.6639,
+        "chunk_agreement": 0.6858,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 14665,
+      "action": "generate",
+      "reason": "sufficiency 0.66 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 16876,
+      "draft_answer": "Of the 100 students who started the first cohort in 2017, 77 had completed their bachelor's degree by 2020 (in the minimum time permitted).",
+      "citations": [
+        "245fa96d5be0410ba2325d6203a2308e06fb6513_fixed_0"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 16876,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 19149,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The draft's claims that 100 students started in 2017 and 77 completed their bachelor's degree in the minimum time are directly supported by the first evidence chunk.",
+      "signals": {
+        "sufficiency": 0.6639,
+        "chunk_agreement": 0.6858,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8656
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 19149,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 19150,
+      "action": "answer",
+      "answer": "Of the 100 students who started the first cohort in 2017, 77 had completed their bachelor's degree by 2020 (in the minimum time permitted).",
+      "citations": [
+        "245fa96d5be0410ba2325d6203a2308e06fb6513_fixed_0"
+      ],
+      "confidence": 0.8656,
+      "conflict_flag": false,
+      "mode_used": "bm25",
+      "signals": {
+        "sufficiency": 0.6639,
+        "chunk_agreement": 0.6858,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8656
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "Of the 100 students who started the first cohort in 2017, 77 had completed their bachelor's degree by 2020 (in the minimum time permitted).",
+    "citations": [
+      "245fa96d5be0410ba2325d6203a2308e06fb6513_fixed_0"
+    ],
+    "confidence": 0.8656,
+    "conflict_flag": false,
+    "mode_used": "bm25",
+    "signals": {
+      "sufficiency": 0.6639,
+      "chunk_agreement": 0.6858,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.8656
+    }
+  }
+}

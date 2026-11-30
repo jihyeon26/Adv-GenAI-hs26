@@ -1,0 +1,222 @@
+{
+  "qid": "G01-008",
+  "query": "Who was chosen in 2016 to succeed Markus Stauffacher as the university assemblies' delegate on the ETH Board?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "markus stauffacher",
+      "eth board",
+      "university assemblies",
+      "2016"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1866,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "markus stauffacher",
+        "eth board",
+        "university assemblies",
+        "2016"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 2517,
+      "mode": "bm25",
+      "query": "Who was chosen in 2016 to succeed Markus Stauffacher as the university assemblies' delegate on the ETH Board?",
+      "n_chunks": 8,
+      "top_ids": [
+        "d7a1a08fe1896fc1611adb95cb960ab0d7d44d7e_fixed_0",
+        "22e2e5c5262e11e8785d7709d2c89943a0d964d0_fixed_0",
+        "056245f46dead0c3065954ee8939948cca4488c4_fixed_2",
+        "571494f77a96e36d8f1029e252e0f686f3b7ee8f_fixed_5",
+        "895f0ee03367c481266f464f8365309b60245991_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 2578,
+      "signals": {
+        "sufficiency": 0.5145,
+        "chunk_agreement": 0.6235,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 2578,
+      "action": "generate",
+      "reason": "sufficiency 0.51 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 4524,
+      "draft_answer": "The provided chunks do not contain information about who was chosen in 2016 to succeed Markus Stauffacher as the university assemblies' delegate on the ETH Board.",
+      "citations": [],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 4524,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 5242,
+      "rewritten_query": "Who succeeded Markus Stauffacher in 2016 as the university assembly delegate representative on the ETH Zurich Board",
+      "old_mode": "bm25",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 5909,
+      "mode": "voting",
+      "query": "Who succeeded Markus Stauffacher in 2016 as the university assembly delegate representative on the ETH Zurich Board",
+      "n_chunks": 8,
+      "top_ids": [
+        "29bcc28aca13b6cfae2c22da53d6e4865c1ffc8d_fixed_0",
+        "afdc13575972b93840ae5ad9cb374de679c46fa4_fixed_1",
+        "e38adeeda690093e8f33e7ae48608dacb8107ac8_fixed_0",
+        "e31abd58569b82ea1b3ce8c7158f1d827e604180_fixed_2",
+        "606b9b05ea83230166cb5dc96fffcb8f0a200eaa_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 5930,
+      "signals": {
+        "sufficiency": 0.595,
+        "chunk_agreement": 0.7367,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 5930,
+      "action": "generate",
+      "reason": "sufficiency 0.59 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 7806,
+      "draft_answer": "The provided chunks do not identify who succeeded Markus Stauffacher in 2016 as the university assembly delegate representative on the ETH Zurich Board.",
+      "citations": [],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 7806,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 1
+    },
+    {
+      "step": "recover",
+      "t_ms": 8724,
+      "rewritten_query": "Who was selected appointed chosen 2016 successor replace Markus Stauffacher university assembly delegate ETH Board",
+      "old_mode": "voting",
+      "new_mode": "graphrag",
+      "retries_left": 0
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 9053,
+      "mode": "graphrag",
+      "query": "Who was selected appointed chosen 2016 successor replace Markus Stauffacher university assembly delegate ETH Board",
+      "n_chunks": 8,
+      "top_ids": [
+        "06fcc05a6d53b58f25f39928c259f6b5ba43e441_fixed_0",
+        "29bcc28aca13b6cfae2c22da53d6e4865c1ffc8d_fixed_0",
+        "c206dd340adff6b11587dcb971e6d8a7f11da9f6_fixed_0",
+        "92a3631236af11477e7f1deea6cd73ecc319c9ee_fixed_0",
+        "afdc13575972b93840ae5ad9cb374de679c46fa4_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 9133,
+      "signals": {
+        "sufficiency": 0.6773,
+        "chunk_agreement": 0.7776,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 9133,
+      "action": "generate",
+      "reason": "sufficiency 0.68 ≥ 0.40 → generate",
+      "retries_left": 0
+    },
+    {
+      "step": "generate",
+      "t_ms": 11011,
+      "draft_answer": "The provided chunks do not identify who was selected in 2016 to succeed Markus Stauffacher as the University Assembly's delegate to the ETH Board.",
+      "citations": [],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 11011,
+      "action": "abstain",
+      "reason": "generator found no supporting evidence → abstain",
+      "retries_left": 0
+    },
+    {
+      "step": "final",
+      "t_ms": 11011,
+      "action": "abstain",
+      "answer": null,
+      "abstain_reason": "generator found no supporting evidence → abstain",
+      "confidence": 0.0,
+      "mode_used": "graphrag",
+      "signals": {
+        "sufficiency": 0.6773,
+        "chunk_agreement": 0.7776,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    }
+  ],
+  "final": {
+    "action": "abstain",
+    "answer": null,
+    "abstain_reason": "generator found no supporting evidence → abstain",
+    "confidence": 0.0,
+    "mode_used": "graphrag",
+    "signals": {
+      "sufficiency": 0.6773,
+      "chunk_agreement": 0.7776,
+      "grounding": 0.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.0
+    }
+  }
+}

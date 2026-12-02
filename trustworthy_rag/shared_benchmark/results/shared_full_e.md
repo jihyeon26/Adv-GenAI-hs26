@@ -4,11 +4,11 @@ Run `full_e`; 80 cases (57 with primary outcome ANSWER). Judge claude-haiku-4-5,
 
 | Dimension | Metric | Value |
 |---|---|---|
-| Actions | primary-label action accuracy | 68/80 (0.85) |
-| | policy-aware action accuracy | 74/80 (0.93) |
+| Actions | primary-label action accuracy | 67/80 (0.84) |
+| | policy-aware action accuracy | 73/80 (0.91) |
 | | false abstentions (on ANSWER cases) | 1/57 (0.02) |
 | | answer coverage (on ANSWER cases) | 56/57 (0.98) |
-| | clarification precision / recall | 6/6 (1.00) / 6/7 (0.86) |
+| | clarification precision / recall | 5/5 (1.00) / 5/7 (0.71) |
 | | RECOVER cases: recovery triggered / final answer | 0 / 6 of 6 |
 | Correctness | correct / partial / incorrect (mean, answered ANSWER cases) | 47.0 / 9.0 / 0.0 of 56 |
 | | strict accuracy (answered) | 0.84 (0.84–0.84) |
@@ -32,7 +32,7 @@ Run `full_e`; 80 cases (57 with primary outcome ANSWER). Judge claude-haiku-4-5,
 | Temporal | 8 | 8 | 8 | 8 |
 | Insufficient evidence | 8 | 5 | 5 | 3 |
 | Multilingual / code-switch | 7 | 7 | 7 | 7 |
-| Ambiguous / underspecified | 7 | 6 | 6 | 1 |
+| Ambiguous / underspecified | 7 | 5 | 5 | 2 |
 | Recovery-triggering | 4 | 4 | 4 | 4 |
 | Conflicting evidence | 3 | 3 | 3 | 3 |
 
@@ -113,3 +113,4 @@ Per case (verdict per grading):
 - G12-003: correct
 - G12-004: correct
 - G12-007: correct
+- G06-003: incorrect

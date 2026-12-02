@@ -16,8 +16,12 @@ Two changes address them:
    when the specific fact asked for is not in the chunks; correct a premise the chunks contradict; and
    for a question with several readings, say so first and list the readings.
 2. ``add_clarification_guard`` - after the pipeline has produced an answer, an answer that says the
-   question is ambiguous or lists alternative readings is turned into a clarification; the clarifying
+   question is ambiguous or has several readings is turned into a clarification; the clarifying
    question is written by the utility model from the question and the listed readings.
+
+The guard looks at wording only. A first version also fired on any answer with three or more list
+items; on the original benchmark answers that rule turned six answers to list questions ("who works on
+...", "how do ... respond") into clarifications, so it was removed (``check_guard.py``).
 """
 from __future__ import annotations
 
@@ -74,8 +78,6 @@ ALTERNATIVES = re.compile(
     r"|\bmultiple\b.{0,40}\b(named|called|mentioned)\b|\bseveral (different|distinct)\b",
     re.IGNORECASE,
 )
-LIST_ITEM = re.compile(r"(?m)^\s*(?:[-*•]|\d+\.)\s+")
-MIN_LIST_ITEMS = 3
 
 _CLARIFY_SYSTEM = """A user asked a question about ETH Zurich that has several readings. A draft answer lists
 the readings found in the evidence. Ask ONE short clarifying question that lets the user choose between
@@ -83,8 +85,7 @@ them, naming the options briefly. Return only the question, in the language of t
 
 
 def needs_clarification(answer: str) -> bool:
-    answer = answer or ""
-    return bool(ALTERNATIVES.search(answer)) or len(LIST_ITEM.findall(answer)) >= MIN_LIST_ITEMS
+    return bool(ALTERNATIVES.search(answer or ""))
 
 
 def clarifying_question(llm, query: str, answer: str) -> str:
@@ -99,7 +100,7 @@ def clarifying_question(llm, query: str, answer: str) -> str:
 
 
 def add_clarification_guard(rag) -> None:
-    """Wrap ``rag.answer``: an answer that lists alternative readings becomes a clarification."""
+    """Wrap ``rag.answer``: an answer that presents alternative readings becomes a clarification."""
     original = rag.answer
 
     def answer(qid, query, qa_item=None):

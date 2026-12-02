@@ -37,13 +37,15 @@ trustworthy_rag/
 │   ├── evidence_cut.py             # evidence IDs vs. index and qrels; evidence position vs. the 700-character window
 │   ├── retrieval_check.py          # retrieval variants x modes vs. evidence chunk IDs (no LLM)
 │   ├── evaluate_shared.py          # actions (primary / policy-aware), correctness (reference judge), evidence Hit@5
-│   └── results/                    # evidence_cut.*, retrieval_check.*, shared_{reference,full}.*
+│   └── results/                    # evidence_cut.*, retrieval_check.*, shared_{reference,full,full_e}.*
 ├── track_a/                        # Step 3: improvement (Track A)
 │   ├── features.py                 # answer-level features from a trace (+ cross-encoder score of the cited chunk)
 │   ├── calibrate.py                # calibrated confidence (out-of-fold), threshold sweep as abstention rule (no LLM)
 │   └── results/                    # calibration.{json,md}, calibrator.json, ce_scores.json
 ├── track_e/                        # Step 3: improvement (Track E)
-│   └── answer_handling.py          # generator rules (missing fact, false premise, ambiguity) + clarification guard
+│   ├── answer_handling.py          # generator rules (missing fact, false premise, ambiguity) + clarification guard
+│   ├── check_guard.py              # clarification guard on the original benchmark answers (no LLM)
+│   └── results/                    # guard_check.{json,md}
 └── track_f/                        # Step 3: improvement (Track F)
     ├── retrieval_f.py              # fixed BM25, cross-encoder reranking, whole-chunk evidence (wraps the reference code)
     ├── run_track_f.py              # agentic run per variant (reference, full, full_e, ...) → runs/<benchmark>/<variant>/

@@ -7,14 +7,14 @@
   "repeats": 1,
   "actions": {
     "primary_accuracy": {
-      "n": 68,
+      "n": 67,
       "of": 80,
-      "rate": 0.85
+      "rate": 0.838
     },
     "policy_aware_accuracy": {
-      "n": 74,
+      "n": 73,
       "of": 80,
-      "rate": 0.925
+      "rate": 0.912
     },
     "false_abstentions": {
       "n": 1,
@@ -37,8 +37,8 @@
           "answer": 10
         },
         "clarify": {
-          "clarify": 6,
-          "answer": 1
+          "clarify": 5,
+          "answer": 2
         }
       },
       "abstention": {
@@ -49,8 +49,8 @@
         "false_rate": 0.143
       },
       "clarification": {
-        "total": 6,
-        "correct": 6,
+        "total": 5,
+        "correct": 5,
         "false": 0,
         "correct_rate": 1.0
       },
@@ -99,9 +99,9 @@
       },
       "Ambiguous / underspecified": {
         "n": 7,
-        "primary": 6,
-        "policy": 6,
-        "answered": 1
+        "primary": 5,
+        "policy": 5,
+        "answered": 2
       },
       "Recovery-triggering": {
         "n": 4,
@@ -117,14 +117,14 @@
       }
     },
     "clarification_precision": {
-      "n": 6,
-      "of": 6,
+      "n": 5,
+      "of": 5,
       "rate": 1.0
     },
     "clarification_recall": {
-      "n": 6,
+      "n": 5,
       "of": 7,
-      "rate": 0.857
+      "rate": 0.714
     },
     "recover_cases": {
       "n": 6,
@@ -154,7 +154,7 @@
     }
   },
   "groundedness": {
-    "n_answers": 67,
+    "n_answers": 68,
     "grounded_answer_rate": 1.0,
     "mean_grounding_score": 0.996,
     "mean_unsupported_claims": 0.0
@@ -235,6 +235,9 @@
       ],
       "G12-007": [
         "correct"
+      ],
+      "G06-003": [
+        "incorrect"
       ]
     },
     "per_case_runs": {
@@ -438,6 +441,9 @@
       ],
       "G12-007": [
         "correct"
+      ],
+      "G06-003": [
+        "incorrect"
       ]
     }
   },

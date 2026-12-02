@@ -406,9 +406,8 @@
   },
   "G06-003": {
     "question": "Where should I go for my 2015 ETH flu shot?",
-    "action": "clarify",
-    "answer": null,
-    "clarifying_question": "Which location is most convenient for you: **Zentrum (central campus)**, **Hönggerberg (north campus)**, or **Basel**?",
+    "action": "answer",
+    "answer": "For the 2015 ETH flu vaccination, you can go to one of these locations (registration is compulsory, open from mid-September, ETH members only):\n\n- ETH Zurich, Zentrum, GEP Pavilion: 20 October 2015, 13:30–16:30 or 16 November 2015, 08:30–11:30\n- ETH Zurich, D-BSSE, Basel: 29 October 2015, 15:00–17:00\n- ETH Zürich, Hönggerberg, HIT Building, E 51: 10 November 2015, 13:30–16:30 or 24 November 2015, 08:30–11:30",
     "confidence": 0.8731,
     "mode_used": "bm25",
     "latency_s": 27.67

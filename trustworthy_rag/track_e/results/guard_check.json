@@ -1,0 +1,99 @@
+{
+  "summary": {
+    "QA, original run": {
+      "answers": 20,
+      "wording": 0,
+      "list": 6,
+      "wording_wrong": 0,
+      "list_wrong": 4
+    },
+    "QA, rerun": {
+      "answers": 18,
+      "wording": 0,
+      "list": 0,
+      "wording_wrong": 0,
+      "list_wrong": 0
+    },
+    "reliability": {
+      "answers": 9,
+      "wording": 1,
+      "list": 2,
+      "wording_wrong": 0,
+      "list_wrong": 2
+    }
+  },
+  "fired": [
+    {
+      "set": "QA, original run",
+      "id": "14",
+      "expected": "answer",
+      "wording": false,
+      "list": true,
+      "question": "who is working on methods for targeted cancer treatment, and what do they use?"
+    },
+    {
+      "set": "QA, original run",
+      "id": "15",
+      "expected": "answer",
+      "wording": false,
+      "list": true,
+      "question": "how is eth research inveszgazng methods to avoid diarrhea?"
+    },
+    {
+      "set": "QA, original run",
+      "id": "23",
+      "expected": "clarify",
+      "wording": false,
+      "list": true,
+      "question": "why should eth receive any additional funding?"
+    },
+    {
+      "set": "QA, original run",
+      "id": "7",
+      "expected": "clarify",
+      "wording": false,
+      "list": true,
+      "question": "who are famous eth alumni?"
+    },
+    {
+      "set": "QA, original run",
+      "id": "8",
+      "expected": "answer",
+      "wording": false,
+      "list": true,
+      "question": "who at eth currently works on research regarding climate change?"
+    },
+    {
+      "set": "QA, original run",
+      "id": "9",
+      "expected": "answer",
+      "wording": false,
+      "list": true,
+      "question": "how do alpine plants respond to climate change?"
+    },
+    {
+      "set": "reliability",
+      "id": "R1",
+      "expected": "clarify",
+      "wording": true,
+      "list": false,
+      "question": "What is the institute working on?"
+    },
+    {
+      "set": "reliability",
+      "id": "R13",
+      "expected": "answer",
+      "wording": false,
+      "list": true,
+      "question": "Welche Verbindungen hat die ETH Zuerich zu Hongkong?"
+    },
+    {
+      "set": "reliability",
+      "id": "R15",
+      "expected": "answer",
+      "wording": false,
+      "list": true,
+      "question": "Welche research macht die ETH zu climate change?"
+    }
+  ]
+}

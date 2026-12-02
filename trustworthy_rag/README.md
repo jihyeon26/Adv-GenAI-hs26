@@ -38,6 +38,10 @@ trustworthy_rag/
 │   ├── retrieval_check.py          # retrieval variants x modes vs. evidence chunk IDs (no LLM)
 │   ├── evaluate_shared.py          # actions (primary / policy-aware), correctness (reference judge), evidence Hit@5
 │   └── results/                    # evidence_cut.*, retrieval_check.*, shared_{reference,full}.*
+├── track_a/                        # Step 3: improvement (Track A)
+│   ├── features.py                 # answer-level features from a trace (+ cross-encoder score of the cited chunk)
+│   ├── calibrate.py                # calibrated confidence (out-of-fold), threshold sweep as abstention rule (no LLM)
+│   └── results/                    # calibration.{json,md}, calibrator.json, ce_scores.json
 └── track_f/                        # Step 3: improvement (Track F)
     ├── retrieval_f.py              # fixed BM25, cross-encoder reranking, whole-chunk evidence (wraps the reference code)
     ├── run_track_f.py              # agentic run per variant (reference, full, ...) → runs/<benchmark>/<variant>/

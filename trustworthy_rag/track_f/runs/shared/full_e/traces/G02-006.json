@@ -1,0 +1,231 @@
+{
+  "qid": "G02-006",
+  "query": "What was the acceptance rate for ETH Zurich's Master's programme in Data Science in 2023?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "eth zurich",
+      "master's programme",
+      "data science",
+      "acceptance rate",
+      "2023"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1926,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "eth zurich",
+        "master's programme",
+        "data science",
+        "acceptance rate",
+        "2023"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 18792,
+      "mode": "bm25",
+      "query": "What was the acceptance rate for ETH Zurich's Master's programme in Data Science in 2023?",
+      "n_chunks": 8,
+      "top_ids": [
+        "4c761210fd8d34dcb24b971c5bfadae511d8cbb3_fixed_1",
+        "8cfe466a5fd2a16093c7710e8bfa3c5fa7fa2bab_fixed_1",
+        "8cfe466a5fd2a16093c7710e8bfa3c5fa7fa2bab_fixed_0",
+        "64c935f290d940cd1af272807fc88107dbcaefd8_fixed_1",
+        "8adacd9ad5e2ee98d5e97dfe98c7b2587a0694ba_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 18819,
+      "signals": {
+        "sufficiency": 0.6799,
+        "chunk_agreement": 0.7046,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 18819,
+      "action": "generate",
+      "reason": "sufficiency 0.68 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 23001,
+      "draft_answer": "The provided chunks do not state the acceptance rate for ETH Zurich's Master's programme in Data Science in 2023. They mention enrolment growth (22 students in 2017; 176 students in 2022) and new programme regulations from 2023, but no acceptance rate figure.",
+      "citations": [
+        "4c761210fd8d34dcb24b971c5bfadae511d8cbb3_fixed_1"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 23001,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 23705,
+      "rewritten_query": "ETH Zurich Master Data Science admission acceptance rate 2023 enrollment statistics",
+      "old_mode": "bm25",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 41542,
+      "mode": "voting",
+      "query": "ETH Zurich Master Data Science admission acceptance rate 2023 enrollment statistics",
+      "n_chunks": 8,
+      "top_ids": [
+        "db6c8fc77b9fd0faf324fd02ae309d16d86c6bc4_fixed_0",
+        "eda4721174a1ff5dc324b87b20686cd916e7997b_fixed_0",
+        "614469fe185f26c02c01008e4f3ae10b3314881b_fixed_0",
+        "4c761210fd8d34dcb24b971c5bfadae511d8cbb3_fixed_1",
+        "6af37a5d24c787016f746ab4797012fcaf97d605_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 41573,
+      "signals": {
+        "sufficiency": 0.6677,
+        "chunk_agreement": 0.6677,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 41573,
+      "action": "generate",
+      "reason": "sufficiency 0.67 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 47433,
+      "draft_answer": "The chunks do not provide an acceptance rate or specific 2023 enrollment statistics for the ETH Zurich Master in Data Science programme. They only mention that the programme (offered jointly by D-INFK, D-ITET and D-MATH, with D-INFK leading) has grown from 22 students in 2017 to 176 students in 2022, and that new programme regulations took effect in 2023. No admission acceptance rate or 2023 enrollment figure for this specific master's programme is given.",
+      "citations": [
+        "4c761210fd8d34dcb24b971c5bfadae511d8cbb3_fixed_1"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 47433,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 1
+    },
+    {
+      "step": "recover",
+      "t_ms": 48099,
+      "rewritten_query": "Master's programme Data Science ETH Zurich acceptance rate admission rate 2023",
+      "old_mode": "voting",
+      "new_mode": "graphrag",
+      "retries_left": 0
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 62757,
+      "mode": "graphrag",
+      "query": "Master's programme Data Science ETH Zurich acceptance rate admission rate 2023",
+      "n_chunks": 8,
+      "top_ids": [
+        "db6c8fc77b9fd0faf324fd02ae309d16d86c6bc4_fixed_0",
+        "8adacd9ad5e2ee98d5e97dfe98c7b2587a0694ba_fixed_0",
+        "6af37a5d24c787016f746ab4797012fcaf97d605_fixed_0",
+        "eda4721174a1ff5dc324b87b20686cd916e7997b_fixed_0",
+        "ccb038a0dd816fc2b02336978484609e94f83bf2_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 62785,
+      "signals": {
+        "sufficiency": 0.6961,
+        "chunk_agreement": 0.7312,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 62785,
+      "action": "generate",
+      "reason": "sufficiency 0.70 ≥ 0.40 → generate",
+      "retries_left": 0
+    },
+    {
+      "step": "generate",
+      "t_ms": 67619,
+      "draft_answer": "The provided chunks do not state an acceptance or admission rate for the Master's programme in Data Science at ETH Zurich in 2023. They mention that applicant numbers have risen sharply in subjects like computer science and that the Data Science master's programme was launched in autumn 2017, but no admission rate figure is given.",
+      "citations": [
+        "ccb038a0dd816fc2b02336978484609e94f83bf2_fixed_1",
+        "8adacd9ad5e2ee98d5e97dfe98c7b2587a0694ba_fixed_0"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 67619,
+      "action": "abstain",
+      "reason": "generator found no supporting evidence → abstain",
+      "retries_left": 0
+    },
+    {
+      "step": "final",
+      "t_ms": 67619,
+      "action": "abstain",
+      "answer": null,
+      "abstain_reason": "generator found no supporting evidence → abstain",
+      "confidence": 0.0,
+      "mode_used": "graphrag",
+      "signals": {
+        "sufficiency": 0.6961,
+        "chunk_agreement": 0.7312,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    }
+  ],
+  "final": {
+    "action": "abstain",
+    "answer": null,
+    "abstain_reason": "generator found no supporting evidence → abstain",
+    "confidence": 0.0,
+    "mode_used": "graphrag",
+    "signals": {
+      "sufficiency": 0.6961,
+      "chunk_agreement": 0.7312,
+      "grounding": 0.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.0
+    }
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "qid": "G05-010",
+  "query": "How many proteins did Paola Picotti's team analyse in their study on how proteins collapse when cells overheat?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "paola picotti",
+      "proteins",
+      "cell heat stress"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1827,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "paola picotti",
+        "proteins",
+        "cell heat stress"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 17605,
+      "mode": "bm25",
+      "query": "How many proteins did Paola Picotti's team analyse in their study on how proteins collapse when cells overheat?",
+      "n_chunks": 8,
+      "top_ids": [
+        "cd15685311c2a7f14e1b9d16387a86ee5173c84c_fixed_0",
+        "36ca0df322292c9f9656b06b71f1b78aac7aaf8d_fixed_0",
+        "36ca0df322292c9f9656b06b71f1b78aac7aaf8d_fixed_1",
+        "cd15685311c2a7f14e1b9d16387a86ee5173c84c_fixed_1",
+        "36ca0df322292c9f9656b06b71f1b78aac7aaf8d_fixed_2"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 17630,
+      "signals": {
+        "sufficiency": 0.7433,
+        "chunk_agreement": 0.8106,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 17630,
+      "action": "generate",
+      "reason": "sufficiency 0.74 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 21389,
+      "draft_answer": "Paola Picotti's team analysed 8,000 proteins in their study.",
+      "citations": [
+        "cd15685311c2a7f14e1b9d16387a86ee5173c84c_fixed_0",
+        "36ca0df322292c9f9656b06b71f1b78aac7aaf8d_fixed_0"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 21389,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 23365,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The evidence explicitly states the researchers analysed 8,000 proteins, matching the draft.",
+      "signals": {
+        "sufficiency": 0.7433,
+        "chunk_agreement": 0.8106,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8973
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 23365,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 23365,
+      "action": "answer",
+      "answer": "Paola Picotti's team analysed 8,000 proteins in their study.",
+      "citations": [
+        "cd15685311c2a7f14e1b9d16387a86ee5173c84c_fixed_0",
+        "36ca0df322292c9f9656b06b71f1b78aac7aaf8d_fixed_0"
+      ],
+      "confidence": 0.8973,
+      "conflict_flag": false,
+      "mode_used": "bm25",
+      "signals": {
+        "sufficiency": 0.7433,
+        "chunk_agreement": 0.8106,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8973
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "Paola Picotti's team analysed 8,000 proteins in their study.",
+    "citations": [
+      "cd15685311c2a7f14e1b9d16387a86ee5173c84c_fixed_0",
+      "36ca0df322292c9f9656b06b71f1b78aac7aaf8d_fixed_0"
+    ],
+    "confidence": 0.8973,
+    "conflict_flag": false,
+    "mode_used": "bm25",
+    "signals": {
+      "sufficiency": 0.7433,
+      "chunk_agreement": 0.8106,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.8973
+    }
+  }
+}

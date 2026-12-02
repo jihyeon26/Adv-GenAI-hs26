@@ -42,8 +42,10 @@ trustworthy_rag/
 │   ├── features.py                 # answer-level features from a trace (+ cross-encoder score of the cited chunk)
 │   ├── calibrate.py                # calibrated confidence (out-of-fold), threshold sweep as abstention rule (no LLM)
 │   └── results/                    # calibration.{json,md}, calibrator.json, ce_scores.json
+├── track_e/                        # Step 3: improvement (Track E)
+│   └── answer_handling.py          # generator rules (missing fact, false premise, ambiguity) + clarification guard
 └── track_f/                        # Step 3: improvement (Track F)
     ├── retrieval_f.py              # fixed BM25, cross-encoder reranking, whole-chunk evidence (wraps the reference code)
-    ├── run_track_f.py              # agentic run per variant (reference, full, ...) → runs/<benchmark>/<variant>/
-    └── runs/shared/{reference,full}/  # traces, answers.json, run_summary.json (settings, models, commit, index checksum)
+    ├── run_track_f.py              # agentic run per variant (reference, full, full_e, ...) → runs/<benchmark>/<variant>/
+    └── runs/shared/{reference,full,full_e}/  # traces, answers.json, run_summary.json (settings, models, commit, index checksum)
 ```

@@ -1,0 +1,145 @@
+{
+  "qid": "G05-021",
+  "query": "Why does iron deficiency in infancy strengthen the protection that vaccines provide?",
+  "profile": {
+    "lang": "en",
+    "query_type": "multihop",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "iron deficiency",
+      "infancy",
+      "vaccines"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1783,
+      "lang": "en",
+      "query_type": "multihop",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "iron deficiency",
+        "infancy",
+        "vaccines"
+      ],
+      "initial_mode": "graphrag"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 20607,
+      "mode": "graphrag",
+      "query": "Why does iron deficiency in infancy strengthen the protection that vaccines provide?",
+      "n_chunks": 8,
+      "top_ids": [
+        "ff1d698117ba19bdb28df719ecafb60a843664ce_fixed_1",
+        "ff1d698117ba19bdb28df719ecafb60a843664ce_fixed_0",
+        "2a973fd414d1224dd4be06e71e559054db6439bf_fixed_0",
+        "2a973fd414d1224dd4be06e71e559054db6439bf_fixed_1",
+        "88e798abe613469d7ddb0da931b8d46bc6a08c8f_fixed_3"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 20639,
+      "signals": {
+        "sufficiency": 0.857,
+        "chunk_agreement": 0.792,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 20639,
+      "action": "generate",
+      "reason": "sufficiency 0.86 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 26329,
+      "draft_answer": "The premise of the question is not supported by the chunks. According to the research, iron deficiency in infancy does NOT strengthen vaccine protection — it reduces vaccine efficacy. Studies in Kenyan children showed that anaemic infants were more than twice as likely to lack protective antibodies against diphtheria, pneumococci and other pathogens at 18 months. Conversely, infants given iron supplements developed a stronger immune response to the measles vaccine, with more antibodies and better pathogen recognition. Thus it is iron sufficiency (via supplementation), not deficiency, that improves vaccine protection.",
+      "citations": [
+        "ff1d698117ba19bdb28df719ecafb60a843664ce_fixed_0",
+        "ff1d698117ba19bdb28df719ecafb60a843664ce_fixed_1"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 26329,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 29682,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The draft correctly rejects the false premise and all its factual claims (Kenyan study, >2x risk of lacking antibodies against diphtheria/pneumococci at 18 months, iron supplementation improving measles vaccine response) are directly supported by the evidence chunks.",
+      "signals": {
+        "sufficiency": 0.857,
+        "chunk_agreement": 0.792,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.9428
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 29682,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 29682,
+      "action": "answer",
+      "answer": "The premise of the question is not supported by the chunks. According to the research, iron deficiency in infancy does NOT strengthen vaccine protection — it reduces vaccine efficacy. Studies in Kenyan children showed that anaemic infants were more than twice as likely to lack protective antibodies against diphtheria, pneumococci and other pathogens at 18 months. Conversely, infants given iron supplements developed a stronger immune response to the measles vaccine, with more antibodies and better pathogen recognition. Thus it is iron sufficiency (via supplementation), not deficiency, that improves vaccine protection.",
+      "citations": [
+        "ff1d698117ba19bdb28df719ecafb60a843664ce_fixed_0",
+        "ff1d698117ba19bdb28df719ecafb60a843664ce_fixed_1"
+      ],
+      "confidence": 0.9428,
+      "conflict_flag": false,
+      "mode_used": "graphrag",
+      "signals": {
+        "sufficiency": 0.857,
+        "chunk_agreement": 0.792,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.9428
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "The premise of the question is not supported by the chunks. According to the research, iron deficiency in infancy does NOT strengthen vaccine protection — it reduces vaccine efficacy. Studies in Kenyan children showed that anaemic infants were more than twice as likely to lack protective antibodies against diphtheria, pneumococci and other pathogens at 18 months. Conversely, infants given iron supplements developed a stronger immune response to the measles vaccine, with more antibodies and better pathogen recognition. Thus it is iron sufficiency (via supplementation), not deficiency, that improves vaccine protection.",
+    "citations": [
+      "ff1d698117ba19bdb28df719ecafb60a843664ce_fixed_0",
+      "ff1d698117ba19bdb28df719ecafb60a843664ce_fixed_1"
+    ],
+    "confidence": 0.9428,
+    "conflict_flag": false,
+    "mode_used": "graphrag",
+    "signals": {
+      "sufficiency": 0.857,
+      "chunk_agreement": 0.792,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.9428
+    }
+  }
+}

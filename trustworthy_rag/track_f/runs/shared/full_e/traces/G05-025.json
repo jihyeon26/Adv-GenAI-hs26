@@ -1,0 +1,144 @@
+{
+  "qid": "G05-025",
+  "query": "Where did the ETH researchers run the simulations for their new theory of semiconductors made of nanocrystals?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "ETH",
+      "semiconductors",
+      "nanocrystals",
+      "simulations"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1925,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "ETH",
+        "semiconductors",
+        "nanocrystals",
+        "simulations"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 19456,
+      "mode": "bm25",
+      "query": "Where did the ETH researchers run the simulations for their new theory of semiconductors made of nanocrystals?",
+      "n_chunks": 8,
+      "top_ids": [
+        "d40fd10013e008f0b539b4ed7cad1ff2fbfb29e3_fixed_1",
+        "d40fd10013e008f0b539b4ed7cad1ff2fbfb29e3_fixed_0",
+        "1438012fdea89cac9bb71d0bf45e6965acf4f250_fixed_0",
+        "add82cd39c8a8ca675ce03297b1d5b88035062a0_fixed_9",
+        "17398e5af1c8640137d223f2ac077f1e6bc3fda6_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 19484,
+      "signals": {
+        "sufficiency": 0.8053,
+        "chunk_agreement": 0.6661,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 19484,
+      "action": "generate",
+      "reason": "sufficiency 0.81 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 23009,
+      "draft_answer": "The simulations were run at the Swiss National Supercomputing Centre (CSCS) in Lugano.",
+      "citations": [
+        "d40fd10013e008f0b539b4ed7cad1ff2fbfb29e3_fixed_0"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 23009,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 26738,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The draft's claim that simulations were run at the Swiss National Supercomputing Centre (CSCS) in Lugano is directly supported by chunk d40fd10013e008f0b539b4ed7cad1ff2fbfb29e3_fixed_0.",
+      "signals": {
+        "sufficiency": 0.8053,
+        "chunk_agreement": 0.6661,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.9221
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 26738,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 26738,
+      "action": "answer",
+      "answer": "The simulations were run at the Swiss National Supercomputing Centre (CSCS) in Lugano.",
+      "citations": [
+        "d40fd10013e008f0b539b4ed7cad1ff2fbfb29e3_fixed_0"
+      ],
+      "confidence": 0.9221,
+      "conflict_flag": false,
+      "mode_used": "bm25",
+      "signals": {
+        "sufficiency": 0.8053,
+        "chunk_agreement": 0.6661,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.9221
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "The simulations were run at the Swiss National Supercomputing Centre (CSCS) in Lugano.",
+    "citations": [
+      "d40fd10013e008f0b539b4ed7cad1ff2fbfb29e3_fixed_0"
+    ],
+    "confidence": 0.9221,
+    "conflict_flag": false,
+    "mode_used": "bm25",
+    "signals": {
+      "sufficiency": 0.8053,
+      "chunk_agreement": 0.6661,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.9221
+    }
+  }
+}

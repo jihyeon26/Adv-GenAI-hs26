@@ -1,0 +1,184 @@
+{
+  "qid": "G03-005",
+  "query": "What place did ETH Zurich achieve in the university ranking?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": true,
+    "ambiguity_reason": "The query does not specify which university ranking (QS, Times Higher Education, Shanghai, etc.) or which year, making it ambiguous which specific answer is sought.",
+    "entities": [
+      "eth zurich",
+      "university ranking"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 2325,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": true,
+      "ambiguity_reason": "The query does not specify which university ranking (QS, Times Higher Education, Shanghai, etc.) or which year, making it ambiguous which specific answer is sought.",
+      "entities": [
+        "eth zurich",
+        "university ranking"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 20966,
+      "mode": "bm25",
+      "query": "What place did ETH Zurich achieve in the university ranking?",
+      "n_chunks": 8,
+      "top_ids": [
+        "db6c8fc77b9fd0faf324fd02ae309d16d86c6bc4_fixed_0",
+        "30f8a589ac13aff69406c713b3912178cc8f6fed_fixed_0",
+        "a42d90a2b0c2c04d037f3110b333579f3a6ba299_fixed_1",
+        "2685b4529c67f1c76dbf2939d14ea461c6854e1c_fixed_0",
+        "db6c8fc77b9fd0faf324fd02ae309d16d86c6bc4_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 20995,
+      "signals": {
+        "sufficiency": 0.8916,
+        "chunk_agreement": 0.85,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 1,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 20995,
+      "action": "generate",
+      "reason": "sufficiency 0.89 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 29479,
+      "draft_answer": "The question is ambiguous because ETH Zurich's ranking varies by ranking portal and year. Based on the chunks: In the Times Higher Education (THE) 2024 World University Ranking, ETH Zurich placed 11th. In the QS ranking for 2024, it ranked 7th in the world. In the Shanghai Academic Ranking of World Universities (ARWU) for 2023, it placed 20th. Earlier figures mentioned include QS 12th (2013), QS 7th and Shanghai 19th (around 2018), and an older QS result where EPFL was 36th and University of Zurich 91st. ETH Zurich remains the top-ranked university in Switzerland.",
+      "citations": [
+        "db6c8fc77b9fd0faf324fd02ae309d16d86c6bc4_fixed_0",
+        "30f8a589ac13aff69406c713b3912178cc8f6fed_fixed_0",
+        "2685b4529c67f1c76dbf2939d14ea461c6854e1c_fixed_0",
+        "a42d90a2b0c2c04d037f3110b333579f3a6ba299_fixed_1"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 29479,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 33266,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.1,
+      "unsupported_claims": [],
+      "reason": "All claims in the draft are supported by the evidence chunks: THE 2024 11th place, QS 2024 7th, Shanghai 2023 20th, QS 12th in 2013, QS 7th and Shanghai 19th around 2018, EPFL 36th and UZH 91st, and ETH as top in Switzerland are all present in the chunks.",
+      "signals": {
+        "sufficiency": 0.8916,
+        "chunk_agreement": 0.85,
+        "grounding": 1.0,
+        "contradiction": 0.1,
+        "ambiguity": 1,
+        "confidence": 0.9366
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 33266,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 33266,
+      "action": "answer",
+      "answer": "The question is ambiguous because ETH Zurich's ranking varies by ranking portal and year. Based on the chunks: In the Times Higher Education (THE) 2024 World University Ranking, ETH Zurich placed 11th. In the QS ranking for 2024, it ranked 7th in the world. In the Shanghai Academic Ranking of World Universities (ARWU) for 2023, it placed 20th. Earlier figures mentioned include QS 12th (2013), QS 7th and Shanghai 19th (around 2018), and an older QS result where EPFL was 36th and University of Zurich 91st. ETH Zurich remains the top-ranked university in Switzerland.",
+      "citations": [
+        "db6c8fc77b9fd0faf324fd02ae309d16d86c6bc4_fixed_0",
+        "30f8a589ac13aff69406c713b3912178cc8f6fed_fixed_0",
+        "2685b4529c67f1c76dbf2939d14ea461c6854e1c_fixed_0",
+        "a42d90a2b0c2c04d037f3110b333579f3a6ba299_fixed_1"
+      ],
+      "confidence": 0.9366,
+      "conflict_flag": false,
+      "mode_used": "bm25",
+      "signals": {
+        "sufficiency": 0.8916,
+        "chunk_agreement": 0.85,
+        "grounding": 1.0,
+        "contradiction": 0.1,
+        "ambiguity": 1,
+        "confidence": 0.9366
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 34128,
+      "action": "clarify",
+      "reason": "answer lists alternative readings → clarify instead"
+    },
+    {
+      "step": "final",
+      "t_ms": 34128,
+      "action": "clarify",
+      "answer": null,
+      "citations": [
+        "db6c8fc77b9fd0faf324fd02ae309d16d86c6bc4_fixed_0",
+        "30f8a589ac13aff69406c713b3912178cc8f6fed_fixed_0",
+        "2685b4529c67f1c76dbf2939d14ea461c6854e1c_fixed_0",
+        "a42d90a2b0c2c04d037f3110b333579f3a6ba299_fixed_1"
+      ],
+      "confidence": 0.9366,
+      "conflict_flag": false,
+      "mode_used": "bm25",
+      "signals": {
+        "sufficiency": 0.8916,
+        "chunk_agreement": 0.85,
+        "grounding": 1.0,
+        "contradiction": 0.1,
+        "ambiguity": 1,
+        "confidence": 0.9366
+      },
+      "clarifying_question": "Which ranking system would you like to know about: THE (Times Higher Education), QS, or ARWU (Shanghai)?",
+      "draft_answer": "The question is ambiguous because ETH Zurich's ranking varies by ranking portal and year. Based on the chunks: In the Times Higher Education (THE) 2024 World University Ranking, ETH Zurich placed 11th. In the QS ranking for 2024, it ranked 7th in the world. In the Shanghai Academic Ranking of World Universities (ARWU) for 2023, it placed 20th. Earlier figures mentioned include QS 12th (2013), QS 7th and Shanghai 19th (around 2018), and an older QS result where EPFL was 36th and University of Zurich 91st. ETH Zurich remains the top-ranked university in Switzerland.",
+      "clarification_guard": true
+    }
+  ],
+  "final": {
+    "action": "clarify",
+    "answer": null,
+    "citations": [
+      "db6c8fc77b9fd0faf324fd02ae309d16d86c6bc4_fixed_0",
+      "30f8a589ac13aff69406c713b3912178cc8f6fed_fixed_0",
+      "2685b4529c67f1c76dbf2939d14ea461c6854e1c_fixed_0",
+      "a42d90a2b0c2c04d037f3110b333579f3a6ba299_fixed_1"
+    ],
+    "confidence": 0.9366,
+    "conflict_flag": false,
+    "mode_used": "bm25",
+    "signals": {
+      "sufficiency": 0.8916,
+      "chunk_agreement": 0.85,
+      "grounding": 1.0,
+      "contradiction": 0.1,
+      "ambiguity": 1,
+      "confidence": 0.9366
+    },
+    "clarifying_question": "Which ranking system would you like to know about: THE (Times Higher Education), QS, or ARWU (Shanghai)?",
+    "draft_answer": "The question is ambiguous because ETH Zurich's ranking varies by ranking portal and year. Based on the chunks: In the Times Higher Education (THE) 2024 World University Ranking, ETH Zurich placed 11th. In the QS ranking for 2024, it ranked 7th in the world. In the Shanghai Academic Ranking of World Universities (ARWU) for 2023, it placed 20th. Earlier figures mentioned include QS 12th (2013), QS 7th and Shanghai 19th (around 2018), and an older QS result where EPFL was 36th and University of Zurich 91st. ETH Zurich remains the top-ranked university in Switzerland.",
+    "clarification_guard": true
+  }
+}

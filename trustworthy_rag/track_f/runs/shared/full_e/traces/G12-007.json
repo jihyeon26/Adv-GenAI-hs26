@@ -1,0 +1,202 @@
+{
+  "qid": "G12-007",
+  "query": "How much of Marcel Schuck's CHF 150,000 Pioneer Fellowship was spent specifically on the acoustic robot gripper development kit?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "marcel schuck",
+      "pioneer fellowship",
+      "acoustic robot gripper"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1798,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "marcel schuck",
+        "pioneer fellowship",
+        "acoustic robot gripper"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 13802,
+      "mode": "bm25",
+      "query": "How much of Marcel Schuck's CHF 150,000 Pioneer Fellowship was spent specifically on the acoustic robot gripper development kit?",
+      "n_chunks": 8,
+      "top_ids": [
+        "985cc3bfa3651976031e287dfc5285c219c32b23_fixed_0",
+        "b43bb9ff5e66ebe394f92926c7c42ce1f6a039da_fixed_1",
+        "a977290ecb08de697b49a5a20dbdc0ef1073793c_fixed_2",
+        "a8ba827c47dc7f38700c0c1b787bd1d1b0281096_fixed_1",
+        "773a06203aa208331ee7544a8e44d69d6060a103_fixed_3"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 13822,
+      "signals": {
+        "sufficiency": 0.5604,
+        "chunk_agreement": 0.6317,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 13822,
+      "action": "generate",
+      "reason": "sufficiency 0.56 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 18204,
+      "draft_answer": "The chunks do not state a specific amount spent on the development kit. They only say Schuck is using \"some of the 150,000 Swiss francs\" from the fellowship to create a development kit, without specifying how much.",
+      "citations": [
+        "985cc3bfa3651976031e287dfc5285c219c32b23_fixed_0"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 18204,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 18975,
+      "rewritten_query": "Marcel Schuck Pioneer Fellowship funding allocation acoustic robot gripper development kit CHF 150000 spending breakdown",
+      "old_mode": "bm25",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 33043,
+      "mode": "voting",
+      "query": "Marcel Schuck Pioneer Fellowship funding allocation acoustic robot gripper development kit CHF 150000 spending breakdown",
+      "n_chunks": 8,
+      "top_ids": [
+        "985cc3bfa3651976031e287dfc5285c219c32b23_fixed_0",
+        "b43bb9ff5e66ebe394f92926c7c42ce1f6a039da_fixed_1",
+        "773a06203aa208331ee7544a8e44d69d6060a103_fixed_3",
+        "b1107227245c7daacb1c32bd976f6829282d5653_fixed_1",
+        "985cc3bfa3651976031e287dfc5285c219c32b23_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 33062,
+      "signals": {
+        "sufficiency": 0.5637,
+        "chunk_agreement": 0.6206,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 33062,
+      "action": "generate",
+      "reason": "sufficiency 0.56 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 38384,
+      "draft_answer": "The chunks state that Schuck received CHF 150,000 from his ETH Pioneer Fellowship. The intended use is described in two parts: (1) initially, he wants to use the funding to determine how robot grippers are deployed in practice, with the main aim of exploring potential fields of application and opening doors within industry; and (2) he is using some of the CHF 150,000 to create a 'development kit' for potential clients, containing a robot gripper, control software, and instructions. The chunks do not provide a more detailed numerical breakdown of how the CHF 150,000 is split between these activities.",
+      "citations": [
+        "985cc3bfa3651976031e287dfc5285c219c32b23_fixed_0",
+        "985cc3bfa3651976031e287dfc5285c219c32b23_fixed_1"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 38384,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 1
+    },
+    {
+      "step": "verify",
+      "t_ms": 41058,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "All claims in the draft are directly supported by chunk 985cc3bfa3651976031e287dfc5285c219c32b23_fixed_0, including the CHF 150,000 amount, the two uses of funds, and the acknowledgment that no detailed numerical breakdown is provided.",
+      "signals": {
+        "sufficiency": 0.5637,
+        "chunk_agreement": 0.6206,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8255
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 41058,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 1
+    },
+    {
+      "step": "final",
+      "t_ms": 41058,
+      "action": "answer",
+      "answer": "The chunks state that Schuck received CHF 150,000 from his ETH Pioneer Fellowship. The intended use is described in two parts: (1) initially, he wants to use the funding to determine how robot grippers are deployed in practice, with the main aim of exploring potential fields of application and opening doors within industry; and (2) he is using some of the CHF 150,000 to create a 'development kit' for potential clients, containing a robot gripper, control software, and instructions. The chunks do not provide a more detailed numerical breakdown of how the CHF 150,000 is split between these activities.",
+      "citations": [
+        "985cc3bfa3651976031e287dfc5285c219c32b23_fixed_0",
+        "985cc3bfa3651976031e287dfc5285c219c32b23_fixed_1"
+      ],
+      "confidence": 0.8255,
+      "conflict_flag": false,
+      "mode_used": "voting",
+      "signals": {
+        "sufficiency": 0.5637,
+        "chunk_agreement": 0.6206,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8255
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "The chunks state that Schuck received CHF 150,000 from his ETH Pioneer Fellowship. The intended use is described in two parts: (1) initially, he wants to use the funding to determine how robot grippers are deployed in practice, with the main aim of exploring potential fields of application and opening doors within industry; and (2) he is using some of the CHF 150,000 to create a 'development kit' for potential clients, containing a robot gripper, control software, and instructions. The chunks do not provide a more detailed numerical breakdown of how the CHF 150,000 is split between these activities.",
+    "citations": [
+      "985cc3bfa3651976031e287dfc5285c219c32b23_fixed_0",
+      "985cc3bfa3651976031e287dfc5285c219c32b23_fixed_1"
+    ],
+    "confidence": 0.8255,
+    "conflict_flag": false,
+    "mode_used": "voting",
+    "signals": {
+      "sufficiency": 0.5637,
+      "chunk_agreement": 0.6206,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.8255
+    }
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "qid": "G03-010",
+  "query": "What did Lino Guzela anounce in May 2018?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "lino guzela",
+      "may 2018"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1834,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "lino guzela",
+        "may 2018"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 16741,
+      "mode": "bm25",
+      "query": "What did Lino Guzela anounce in May 2018?",
+      "n_chunks": 8,
+      "top_ids": [
+        "be7a68bb6b23992ff2ae8b4ee7c941d8cc19ba9b_fixed_0",
+        "a9b8cfc6363e7f235d2f621f8e1f6ddd2dd06b39_fixed_1",
+        "9df0273879d392f2fa05e135697cca2b90624ae3_fixed_0",
+        "e38adeeda690093e8f33e7ae48608dacb8107ac8_fixed_0",
+        "0b523a1c7fc162fc3966c6e54f3ac80272691321_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 16767,
+      "signals": {
+        "sufficiency": 0.5589,
+        "chunk_agreement": 0.6787,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 16767,
+      "action": "generate",
+      "reason": "sufficiency 0.56 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 19703,
+      "draft_answer": "In May 2018, Lino Guzzella announced that he would not be standing for a second term of office as ETH president.",
+      "citations": [
+        "be7a68bb6b23992ff2ae8b4ee7c941d8cc19ba9b_fixed_0"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 19703,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 22205,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The draft's claim is directly supported by chunk be7a68bb, which states 'back in may 2018 lino guzzella announced he would not be standing for a second term of office.'",
+      "signals": {
+        "sufficiency": 0.5589,
+        "chunk_agreement": 0.6787,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8236
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 22205,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 22205,
+      "action": "answer",
+      "answer": "In May 2018, Lino Guzzella announced that he would not be standing for a second term of office as ETH president.",
+      "citations": [
+        "be7a68bb6b23992ff2ae8b4ee7c941d8cc19ba9b_fixed_0"
+      ],
+      "confidence": 0.8236,
+      "conflict_flag": false,
+      "mode_used": "bm25",
+      "signals": {
+        "sufficiency": 0.5589,
+        "chunk_agreement": 0.6787,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8236
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "In May 2018, Lino Guzzella announced that he would not be standing for a second term of office as ETH president.",
+    "citations": [
+      "be7a68bb6b23992ff2ae8b4ee7c941d8cc19ba9b_fixed_0"
+    ],
+    "confidence": 0.8236,
+    "conflict_flag": false,
+    "mode_used": "bm25",
+    "signals": {
+      "sufficiency": 0.5589,
+      "chunk_agreement": 0.6787,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.8236
+    }
+  }
+}

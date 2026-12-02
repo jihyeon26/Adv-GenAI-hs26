@@ -1,0 +1,147 @@
+{
+  "qid": "G05-009",
+  "query": "Welchen competition hat das ETH team mit den drei ANYmal robots gewonnen?",
+  "profile": {
+    "lang": "de",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "eth",
+      "anymal",
+      "robots",
+      "competition"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1840,
+      "lang": "de",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "eth",
+        "anymal",
+        "robots",
+        "competition"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 17261,
+      "mode": "bm25",
+      "query": "Welchen competition hat das ETH team mit den drei ANYmal robots gewonnen?",
+      "n_chunks": 8,
+      "top_ids": [
+        "c839b40fbe1db6e8809208ea8bc93acd58a5f40d_fixed_0",
+        "dc833a71019a6afc8625621789530bb82cba7bee_fixed_0",
+        "16ae1ae070da8a787290e2a80696a5a413fb32e2_fixed_1",
+        "b75d56cf9fddf38b3b9da3c50449578c84f8fc37_fixed_0",
+        "126a5467948a2a9ac7e09cbd8b9c3395f4086f0d_fixed_3"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 17285,
+      "signals": {
+        "sufficiency": 0.8,
+        "chunk_agreement": 0.7337,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 17285,
+      "action": "generate",
+      "reason": "sufficiency 0.80 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 22446,
+      "draft_answer": "Das ETH-Team hat mit den drei ANYmal-Robotern die European Space Resources Challenge in Luxemburg gewonnen.",
+      "citations": [
+        "c839b40fbe1db6e8809208ea8bc93acd58a5f40d_fixed_0",
+        "dc833a71019a6afc8625621789530bb82cba7bee_fixed_0"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 22446,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 24983,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The draft's claim that the ETH team won the European Space Resources Challenge in Luxembourg with the three ANYmal robots is directly supported by the first two evidence chunks.",
+      "signals": {
+        "sufficiency": 0.8,
+        "chunk_agreement": 0.7337,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.92
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 24983,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 24983,
+      "action": "answer",
+      "answer": "Das ETH-Team hat mit den drei ANYmal-Robotern die European Space Resources Challenge in Luxemburg gewonnen.",
+      "citations": [
+        "c839b40fbe1db6e8809208ea8bc93acd58a5f40d_fixed_0",
+        "dc833a71019a6afc8625621789530bb82cba7bee_fixed_0"
+      ],
+      "confidence": 0.92,
+      "conflict_flag": false,
+      "mode_used": "bm25",
+      "signals": {
+        "sufficiency": 0.8,
+        "chunk_agreement": 0.7337,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.92
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "Das ETH-Team hat mit den drei ANYmal-Robotern die European Space Resources Challenge in Luxemburg gewonnen.",
+    "citations": [
+      "c839b40fbe1db6e8809208ea8bc93acd58a5f40d_fixed_0",
+      "dc833a71019a6afc8625621789530bb82cba7bee_fixed_0"
+    ],
+    "confidence": 0.92,
+    "conflict_flag": false,
+    "mode_used": "bm25",
+    "signals": {
+      "sufficiency": 0.8,
+      "chunk_agreement": 0.7337,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.92
+    }
+  }
+}

@@ -117,6 +117,16 @@
         "answered": 3
       }
     },
+    "clarification_precision": {
+      "n": 1,
+      "of": 2,
+      "rate": 0.5
+    },
+    "clarification_recall": {
+      "n": 1,
+      "of": 7,
+      "rate": 0.143
+    },
     "recover_cases": {
       "n": 6,
       "recovery_triggered": 4,

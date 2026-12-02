@@ -1,0 +1,142 @@
+{
+  "qid": "G07-003",
+  "query": "Which ETH researcher was awarded the Marcel Benoist Prize in 2019?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "eth",
+      "marcel benoist prize",
+      "2019"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1718,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "eth",
+        "marcel benoist prize",
+        "2019"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 20639,
+      "mode": "bm25",
+      "query": "Which ETH researcher was awarded the Marcel Benoist Prize in 2019?",
+      "n_chunks": 8,
+      "top_ids": [
+        "a54e3c793854faafd91670b8105b1db5f0a1bfee_fixed_4",
+        "080c78bc9f2d2a95f48efa16ab7dc6b169fe08bd_fixed_4",
+        "145c2b58f73f22de50cfc1a138371683c2ba8fad_fixed_2",
+        "a54e3c793854faafd91670b8105b1db5f0a1bfee_fixed_0",
+        "747e3339e4b715411ddd16fddff19e304add730d_fixed_3"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 20669,
+      "signals": {
+        "sufficiency": 0.7456,
+        "chunk_agreement": 0.6352,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 20669,
+      "action": "generate",
+      "reason": "sufficiency 0.75 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 23920,
+      "draft_answer": "Material researcher Nicola Spaldin was awarded the Marcel Benoist Prize in 2019.",
+      "citations": [
+        "a54e3c793854faafd91670b8105b1db5f0a1bfee_fixed_4"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 23924,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 26193,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The evidence explicitly states that material researcher Nicola Spaldin was awarded the Marcel Benoist Prize in 2019, matching the draft.",
+      "signals": {
+        "sufficiency": 0.7456,
+        "chunk_agreement": 0.6352,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8982
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 26193,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 26193,
+      "action": "answer",
+      "answer": "Material researcher Nicola Spaldin was awarded the Marcel Benoist Prize in 2019.",
+      "citations": [
+        "a54e3c793854faafd91670b8105b1db5f0a1bfee_fixed_4"
+      ],
+      "confidence": 0.8982,
+      "conflict_flag": false,
+      "mode_used": "bm25",
+      "signals": {
+        "sufficiency": 0.7456,
+        "chunk_agreement": 0.6352,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8982
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "Material researcher Nicola Spaldin was awarded the Marcel Benoist Prize in 2019.",
+    "citations": [
+      "a54e3c793854faafd91670b8105b1db5f0a1bfee_fixed_4"
+    ],
+    "confidence": 0.8982,
+    "conflict_flag": false,
+    "mode_used": "bm25",
+    "signals": {
+      "sufficiency": 0.7456,
+      "chunk_agreement": 0.6352,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.8982
+    }
+  }
+}

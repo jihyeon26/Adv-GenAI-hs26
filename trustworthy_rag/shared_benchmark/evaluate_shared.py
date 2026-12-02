@@ -118,6 +118,8 @@ def main() -> int:
         c["primary"] += act[q] == l["expected_behavior"]
         c["policy"] += bool(pol[q])
         c["answered"] += act[q] == "answer"
+    clarify_cases = [q for q, l in labs.items() if l["expected_behavior"] == "clarify"]
+    clarified = [q for q in labs if act[q] == "clarify"]
     recover = [q for q, l in labs.items() if l["expected_action"] == "recover"]
     recovered = {q for q in labs if any(s.get("step") == "recover" for s in traces[q].get("timeline", []))}
 
@@ -131,6 +133,8 @@ def main() -> int:
             "answer_coverage": frac(sum(act[q] == "answer" for q in answer_cases), len(answer_cases)),
             "reference_behaviour": behaviour_metrics(traces, labs),
             "by_category": {k: dict(v) for k, v in by_cat.items()},
+            "clarification_precision": frac(sum(q in clarify_cases for q in clarified), len(clarified)),
+            "clarification_recall": frac(sum(act[q] == "clarify" for q in clarify_cases), len(clarify_cases)),
             "recover_cases": {"n": len(recover), "recovery_triggered": len(recovered & set(recover)),
                               "final_answer": sum(act[q] == "answer" for q in recover)},
         },
@@ -181,7 +185,7 @@ def main() -> int:
     (OUT / f"shared_{args.tag}.json").write_text(json.dumps(res, indent=2, ensure_ascii=False), encoding="utf-8")
 
     a, rv = res["actions"], res["retrieval_vs_evidence"]
-    f = lambda d: "–" if d is None else f"{d['n']}/{d['of']} ({d['rate']:.2f})"  # noqa: E731
+    f = lambda d: "–" if d is None else f"{d['n']}/{d['of']}" + ("" if d["rate"] is None else f" ({d['rate']:.2f})")  # noqa: E731
     L = [f"# Shared development benchmark v{VERSION}: {args.tag}", "",
          f"Run `{run_dir.name}`; {len(labs)} cases ({len(answer_cases)} with primary outcome ANSWER). "
          + (f"Judge {config.AGENT_MODEL_UTILITY}, mean of {len(runs)} gradings (range in brackets)." if runs else
@@ -191,6 +195,7 @@ def main() -> int:
          f"| | policy-aware action accuracy | {f(a['policy_aware_accuracy'])} |",
          f"| | false abstentions (on ANSWER cases) | {f(a['false_abstentions'])} |",
          f"| | answer coverage (on ANSWER cases) | {f(a['answer_coverage'])} |",
+         f"| | clarification precision / recall | {f(a['clarification_precision'])} / {f(a['clarification_recall'])} |",
          f"| | RECOVER cases: recovery triggered / final answer | {a['recover_cases']['recovery_triggered']} / "
          f"{a['recover_cases']['final_answer']} of {a['recover_cases']['n']} |"]
     if runs:

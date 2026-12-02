@@ -10,6 +10,10 @@ Variants (one process each, so the retrievers are loaded once per run):
 * ``full``      - the Track F system: ``retrieval`` plus whole-chunk evidence for
                   the LLM steps (instead of the first 700 characters).
 
+* ``full_e``    - ``full`` plus the Track E answer handling (``../track_e/answer_handling.py``):
+                  generator rules for missing facts, false premises and ambiguous questions,
+                  and a clarification guard on answers that list alternative readings.
+
 ``full`` vs. ``reference`` is the Track F result; ``retrieval`` separates the
 retrieval changes from the evidence window (ablation). The two retrieval changes
 are separated without the LLM in ``../shared_benchmark/retrieval_check.py``;
@@ -50,16 +54,19 @@ from collections import Counter
 _HERE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(_HERE))
 sys.path.insert(0, str(_HERE.parent / "shared_benchmark"))
+sys.path.insert(0, str(_HERE.parent / "track_e"))
 sys.path.insert(0, str(_HERE.parents[1] / "baseline" / "src" / "scripts"))
 
 from retrieval_f import RERANK_MODEL, build_rag, widen_evidence  # noqa: E402  (sets up the import paths)
 from baseline import config  # noqa: E402
 from run_agentic import load_benchmark  # noqa: E402
 import shared_benchmark  # noqa: E402
+from answer_handling import RuledGenerator, add_clarification_guard  # noqa: E402
 
-# variant: (BM25 fixes, reranking, whole-chunk evidence)
-VARIANTS = {"reference": (False, False, False), "retrieval": (True, True, False), "full": (True, True, True),
-            "bm25_fixed": (True, False, False), "rerank": (False, True, False)}
+# variant: (BM25 fixes, reranking, whole-chunk evidence, Track E answer handling)
+VARIANTS = {"reference": (False, False, False, False), "retrieval": (True, True, False, False),
+            "full": (True, True, True, False), "full_e": (True, True, True, True),
+            "bm25_fixed": (True, False, False, False), "rerank": (False, True, False, False)}
 
 
 def sha256(path: pathlib.Path) -> str:
@@ -130,6 +137,7 @@ def main() -> int:
     ap.add_argument("--variant", choices=list(VARIANTS), required=True)
     ap.add_argument("--benchmark", choices=["original", "shared"], default="original")
     ap.add_argument("--limit", type=int, default=None)
+    ap.add_argument("--cases", default=None, help="comma-separated case ids (smoke tests)")
     ap.add_argument("--pool", type=int, default=100)
     ap.add_argument("--out", default=None)
     args = ap.parse_args()
@@ -137,17 +145,23 @@ def main() -> int:
     if not config.have_anthropic_key():
         print("no usable ANTHROPIC_API_KEY in baseline/.env")
         return 1
-    fix_bm25, rerank, whole_chunks = VARIANTS[args.variant]
+    fix_bm25, rerank, whole_chunks, track_e = VARIANTS[args.variant]
     name = args.variant
     out = pathlib.Path(args.out) if args.out else _HERE / "runs" / args.benchmark / name
     print(f"{args.benchmark}/{name} (bm25 fixed={fix_bm25}, rerank={rerank}, pool={args.pool}, "
-          f"whole-chunk evidence={whole_chunks}) -> {out}")
+          f"whole-chunk evidence={whole_chunks}, Track E={track_e}) -> {out}")
 
     if whole_chunks:
         widen_evidence()
     rag = build_rag(fix_bm25, rerank, pool=args.pool)
+    if track_e:
+        rag.generator = RuledGenerator(rag.llm, k=rag.generator.k)
+        add_clarification_guard(rag)
     qa = shared_benchmark.questions() if args.benchmark == "shared" else load_benchmark("original")
     qa = qa[: args.limit] if args.limit else qa
+    if args.cases:
+        keep = set(args.cases.split(","))
+        qa = [i for i in qa if str(i["id"]) in keep]
     summary = run_resumable(rag, qa, out, name)
 
     commit = subprocess.run(["git", "rev-parse", "HEAD"], cwd=_HERE, capture_output=True, text=True).stdout.strip()
@@ -156,7 +170,7 @@ def main() -> int:
     summary["track_f"] = {
         "variant": args.variant, "bm25_fixed": fix_bm25, "rerank": rerank,
         "pool": args.pool if rerank else None, "rerank_model": RERANK_MODEL if rerank else None,
-        "whole_chunk_evidence": whole_chunks,
+        "whole_chunk_evidence": whole_chunks, "track_e": track_e,
         "benchmark": args.benchmark,
         "benchmark_version": shared_benchmark.VERSION if args.benchmark == "shared" else None,
         "n_questions": len(qa),

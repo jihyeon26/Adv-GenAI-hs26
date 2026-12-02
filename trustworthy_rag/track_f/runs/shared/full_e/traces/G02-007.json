@@ -1,0 +1,224 @@
+{
+  "qid": "G02-007",
+  "query": "What did the 2019 ETH Zurich study conclude about 5G radiation causing bee deaths?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "eth zurich",
+      "5g radiation",
+      "bee deaths",
+      "2019"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 2008,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "eth zurich",
+        "5g radiation",
+        "bee deaths",
+        "2019"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 19532,
+      "mode": "bm25",
+      "query": "What did the 2019 ETH Zurich study conclude about 5G radiation causing bee deaths?",
+      "n_chunks": 8,
+      "top_ids": [
+        "0f7148418e5ea89f8314d70b3f71fda2dd2fe932_fixed_0",
+        "add82cd39c8a8ca675ce03297b1d5b88035062a0_fixed_0",
+        "6d3d151e1c4de30db8f6d37c4a136e9799c770fa_fixed_0",
+        "6d3d151e1c4de30db8f6d37c4a136e9799c770fa_fixed_1",
+        "0c5605ca4f653c54d3d3ae5f59ae8444d864e725_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 19559,
+      "signals": {
+        "sufficiency": 0.5836,
+        "chunk_agreement": 0.6261,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 19559,
+      "action": "generate",
+      "reason": "sufficiency 0.58 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 21629,
+      "draft_answer": "The provided chunks do not contain any information about a 2019 ETH Zurich study on 5G radiation and bee deaths.",
+      "citations": [],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 21629,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 22501,
+      "rewritten_query": "ETH Zurich radiofrequency electromagnetic radiation fifth generation wireless bee colony collapse mortality toxicity effects study 2019",
+      "old_mode": "bm25",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 40273,
+      "mode": "voting",
+      "query": "ETH Zurich radiofrequency electromagnetic radiation fifth generation wireless bee colony collapse mortality toxicity effects study 2019",
+      "n_chunks": 8,
+      "top_ids": [
+        "add82cd39c8a8ca675ce03297b1d5b88035062a0_fixed_0",
+        "145c2b58f73f22de50cfc1a138371683c2ba8fad_fixed_3",
+        "a54e3c793854faafd91670b8105b1db5f0a1bfee_fixed_5",
+        "a54e3c793854faafd91670b8105b1db5f0a1bfee_fixed_1",
+        "0d32e1ac459f90cea613c4d3a5a2309f844eb4ab_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 40305,
+      "signals": {
+        "sufficiency": 0.5596,
+        "chunk_agreement": 0.6112,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 40305,
+      "action": "generate",
+      "reason": "sufficiency 0.56 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 45694,
+      "draft_answer": "The provided chunks contain no information about an ETH Zurich study on radiofrequency electromagnetic radiation, 5G, or its effects on bee colony collapse or mortality.",
+      "citations": [],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 45694,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 1
+    },
+    {
+      "step": "recover",
+      "t_ms": 46451,
+      "rewritten_query": "5G electromagnetic radiation mobile network bees mortality decline health effects study",
+      "old_mode": "voting",
+      "new_mode": "graphrag",
+      "retries_left": 0
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 63845,
+      "mode": "graphrag",
+      "query": "5G electromagnetic radiation mobile network bees mortality decline health effects study",
+      "n_chunks": 8,
+      "top_ids": [
+        "6d3d151e1c4de30db8f6d37c4a136e9799c770fa_fixed_1",
+        "9ab12877c5808c797792f8cbb78523f9737c4bc5_fixed_1",
+        "1dbaa81039d1601235f08044127ed0f7c43af4cb_fixed_4",
+        "1dbaa81039d1601235f08044127ed0f7c43af4cb_fixed_5",
+        "a6241943430a3099c7ee0e99a5eae2b89fcd1c6b_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 63884,
+      "signals": {
+        "sufficiency": 0.4195,
+        "chunk_agreement": 0.5974,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 63884,
+      "action": "generate",
+      "reason": "sufficiency 0.42 ≥ 0.40 → generate",
+      "retries_left": 0
+    },
+    {
+      "step": "generate",
+      "t_ms": 68639,
+      "draft_answer": "The provided chunks do not contain any study or information about 5G electromagnetic radiation and its effects on bee mortality or health. One chunk briefly mentions bee deaths (Bienensterben) as a topic that concerned researchers in 2013 and references honeybees as pollinators, but says nothing about 5G, mobile networks, or electromagnetic radiation.",
+      "citations": [
+        "6d3d151e1c4de30db8f6d37c4a136e9799c770fa_fixed_1"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 68639,
+      "action": "abstain",
+      "reason": "generator found no supporting evidence → abstain",
+      "retries_left": 0
+    },
+    {
+      "step": "final",
+      "t_ms": 68639,
+      "action": "abstain",
+      "answer": null,
+      "abstain_reason": "generator found no supporting evidence → abstain",
+      "confidence": 0.0,
+      "mode_used": "graphrag",
+      "signals": {
+        "sufficiency": 0.4195,
+        "chunk_agreement": 0.5974,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    }
+  ],
+  "final": {
+    "action": "abstain",
+    "answer": null,
+    "abstain_reason": "generator found no supporting evidence → abstain",
+    "confidence": 0.0,
+    "mode_used": "graphrag",
+    "signals": {
+      "sufficiency": 0.4195,
+      "chunk_agreement": 0.5974,
+      "grounding": 0.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.0
+    }
+  }
+}

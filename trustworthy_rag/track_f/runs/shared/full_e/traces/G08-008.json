@@ -1,0 +1,144 @@
+{
+  "qid": "G08-008",
+  "query": "Why did Joël Mesot resign as President of ETH Zurich in 2018?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "joël mesot",
+      "eth zurich",
+      "president",
+      "2018"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1839,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "joël mesot",
+        "eth zurich",
+        "president",
+        "2018"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 24679,
+      "mode": "bm25",
+      "query": "Why did Joël Mesot resign as President of ETH Zurich in 2018?",
+      "n_chunks": 8,
+      "top_ids": [
+        "b129697af2fe4b532cd5ca8d8b94a89e33578d25_fixed_0",
+        "b129697af2fe4b532cd5ca8d8b94a89e33578d25_fixed_1",
+        "be7a68bb6b23992ff2ae8b4ee7c941d8cc19ba9b_fixed_0",
+        "5ea98d151f579d366f4792478dce959af1bf84a4_fixed_0",
+        "5ea98d151f579d366f4792478dce959af1bf84a4_fixed_2"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 24719,
+      "signals": {
+        "sufficiency": 0.7925,
+        "chunk_agreement": 0.6877,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 24719,
+      "action": "generate",
+      "reason": "sufficiency 0.79 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 29332,
+      "draft_answer": "The premise is not supported by the chunks. Joël Mesot did not resign as President of ETH Zurich in 2018; rather, he was appointed as the new President, taking over from Lino Guzzella, who announced in May 2018 that he would not stand for a second term. The chunks do not mention any resignation by Mesot.",
+      "citations": [
+        "be7a68bb6b23992ff2ae8b4ee7c941d8cc19ba9b_fixed_0"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 29332,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 32162,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The draft correctly rejects the false premise. Evidence confirms Mesot was appointed as new president, and Guzzella announced in May 2018 he would not seek a second term.",
+      "signals": {
+        "sufficiency": 0.7925,
+        "chunk_agreement": 0.6877,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.917
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 32162,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 32162,
+      "action": "answer",
+      "answer": "The premise is not supported by the chunks. Joël Mesot did not resign as President of ETH Zurich in 2018; rather, he was appointed as the new President, taking over from Lino Guzzella, who announced in May 2018 that he would not stand for a second term. The chunks do not mention any resignation by Mesot.",
+      "citations": [
+        "be7a68bb6b23992ff2ae8b4ee7c941d8cc19ba9b_fixed_0"
+      ],
+      "confidence": 0.917,
+      "conflict_flag": false,
+      "mode_used": "bm25",
+      "signals": {
+        "sufficiency": 0.7925,
+        "chunk_agreement": 0.6877,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.917
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "The premise is not supported by the chunks. Joël Mesot did not resign as President of ETH Zurich in 2018; rather, he was appointed as the new President, taking over from Lino Guzzella, who announced in May 2018 that he would not stand for a second term. The chunks do not mention any resignation by Mesot.",
+    "citations": [
+      "be7a68bb6b23992ff2ae8b4ee7c941d8cc19ba9b_fixed_0"
+    ],
+    "confidence": 0.917,
+    "conflict_flag": false,
+    "mode_used": "bm25",
+    "signals": {
+      "sufficiency": 0.7925,
+      "chunk_agreement": 0.6877,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.917
+    }
+  }
+}

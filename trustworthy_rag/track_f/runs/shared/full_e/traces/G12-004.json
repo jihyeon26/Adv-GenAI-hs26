@@ -1,0 +1,147 @@
+{
+  "qid": "G12-004",
+  "query": "Under the ETH Library access rules effective from 3 January 2022, which two locations were external visitors instructed to select when ordering media for collection?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "eth library",
+      "access rules",
+      "external visitors",
+      "2022"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1900,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "eth library",
+        "access rules",
+        "external visitors",
+        "2022"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 33536,
+      "mode": "bm25",
+      "query": "Under the ETH Library access rules effective from 3 January 2022, which two locations were external visitors instructed to select when ordering media for collection?",
+      "n_chunks": 8,
+      "top_ids": [
+        "ce3587b11a2e1bf5e2d0633633569f14cb79bed9_fixed_0",
+        "f3594f5de31560e13be25ff8cd266c34d6041693_fixed_0",
+        "f3594f5de31560e13be25ff8cd266c34d6041693_fixed_1",
+        "ce3587b11a2e1bf5e2d0633633569f14cb79bed9_fixed_1",
+        "667b135e6bb865be87d0d44706252ec390bff417_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 33597,
+      "signals": {
+        "sufficiency": 0.736,
+        "chunk_agreement": 0.767,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 33597,
+      "action": "generate",
+      "reason": "sufficiency 0.74 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 38410,
+      "draft_answer": "External visitors were instructed to select the Architecture and Civil Engineering Library or the InfoCenter as pick-up locations when ordering their media.",
+      "citations": [
+        "ce3587b11a2e1bf5e2d0633633569f14cb79bed9_fixed_0",
+        "f3594f5de31560e13be25ff8cd266c34d6041693_fixed_0"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 38410,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 40402,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The draft's claim matches the evidence exactly: external visitors were asked to select the Architecture and Civil Engineering Library or the InfoCenter as pick-up locations.",
+      "signals": {
+        "sufficiency": 0.736,
+        "chunk_agreement": 0.767,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8944
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 40402,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 40402,
+      "action": "answer",
+      "answer": "External visitors were instructed to select the Architecture and Civil Engineering Library or the InfoCenter as pick-up locations when ordering their media.",
+      "citations": [
+        "ce3587b11a2e1bf5e2d0633633569f14cb79bed9_fixed_0",
+        "f3594f5de31560e13be25ff8cd266c34d6041693_fixed_0"
+      ],
+      "confidence": 0.8944,
+      "conflict_flag": false,
+      "mode_used": "bm25",
+      "signals": {
+        "sufficiency": 0.736,
+        "chunk_agreement": 0.767,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8944
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "External visitors were instructed to select the Architecture and Civil Engineering Library or the InfoCenter as pick-up locations when ordering their media.",
+    "citations": [
+      "ce3587b11a2e1bf5e2d0633633569f14cb79bed9_fixed_0",
+      "f3594f5de31560e13be25ff8cd266c34d6041693_fixed_0"
+    ],
+    "confidence": 0.8944,
+    "conflict_flag": false,
+    "mode_used": "bm25",
+    "signals": {
+      "sufficiency": 0.736,
+      "chunk_agreement": 0.767,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.8944
+    }
+  }
+}

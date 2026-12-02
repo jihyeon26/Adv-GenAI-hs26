@@ -1,0 +1,150 @@
+{
+  "qid": "G06-017",
+  "query": "Was sagt Estefania Tapias über die Zukunft von Frauen und deren Wahlmöglichkeiten zwischen persönlichen und beruflichen Zielen? (What does Estefania Tapias say about the future for women and their options for choosing between personal and professional goals?)",
+  "profile": {
+    "lang": "de",
+    "query_type": "opinion",
+    "ambiguity_flag": true,
+    "ambiguity_reason": "The query asks what Tapias 'says' about women's future choices, but it is unclear whether this seeks a direct quote/statement, a paraphrased position, or an interpretation of her views, and 'the future' and 'options' are open-ended framings.",
+    "entities": [
+      "estefania tapias",
+      "women",
+      "career",
+      "personal goals"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 2638,
+      "lang": "de",
+      "query_type": "opinion",
+      "ambiguity_flag": true,
+      "ambiguity_reason": "The query asks what Tapias 'says' about women's future choices, but it is unclear whether this seeks a direct quote/statement, a paraphrased position, or an interpretation of her views, and 'the future' and 'options' are open-ended framings.",
+      "entities": [
+        "estefania tapias",
+        "women",
+        "career",
+        "personal goals"
+      ],
+      "initial_mode": "confidence"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 27847,
+      "mode": "confidence",
+      "query": "Was sagt Estefania Tapias über die Zukunft von Frauen und deren Wahlmöglichkeiten zwischen persönlichen und beruflichen Zielen? (What does Estefania Tapias say about the future for women and their options for choosing between personal and professional goals?)",
+      "n_chunks": 8,
+      "top_ids": [
+        "dd4dcd474a0016676be235ad6435d9d29843d184_fixed_3",
+        "dd4dcd474a0016676be235ad6435d9d29843d184_fixed_2",
+        "dd4dcd474a0016676be235ad6435d9d29843d184_fixed_0",
+        "85de6cd844c8ca8b02402cb4bc9de21143e7a5aa_fixed_2",
+        "9d0ce0331dbf7358823ed59f6bc473de4431a8d5_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 27881,
+      "signals": {
+        "sufficiency": 0.7615,
+        "chunk_agreement": 0.6535,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 1,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 27881,
+      "action": "generate",
+      "reason": "sufficiency 0.76 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 33961,
+      "draft_answer": "Estefania Tapias sagt, dass sie – inspiriert von ihrer Mutter, die stets zwischen ihrer Arbeit am Bildungsinstitut und der Fürsorge für ihre Töchter hin- und hergerissen war – nicht möchte, dass Frauen in Zukunft wählen müssen. Vielmehr sollen sie in ihrem Leben beides verfolgen können: persönliche und berufliche Ziele. Aus diesem Grund möchte sie in ihrer Freizeit eine Initiative für Frauen gründen.",
+      "citations": [
+        "dd4dcd474a0016676be235ad6435d9d29843d184_fixed_3",
+        "dd4dcd474a0016676be235ad6435d9d29843d184_fixed_2",
+        "9d0ce0331dbf7358823ed59f6bc473de4431a8d5_fixed_1"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 33961,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 36472,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "All claims in the draft are directly supported by the evidence chunks, including the inspiration from her mother, her wish that women should not have to choose, and her plan to start an initiative for women in her spare time.",
+      "signals": {
+        "sufficiency": 0.7615,
+        "chunk_agreement": 0.6535,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 1,
+        "confidence": 0.9046
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 36472,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 36472,
+      "action": "answer",
+      "answer": "Estefania Tapias sagt, dass sie – inspiriert von ihrer Mutter, die stets zwischen ihrer Arbeit am Bildungsinstitut und der Fürsorge für ihre Töchter hin- und hergerissen war – nicht möchte, dass Frauen in Zukunft wählen müssen. Vielmehr sollen sie in ihrem Leben beides verfolgen können: persönliche und berufliche Ziele. Aus diesem Grund möchte sie in ihrer Freizeit eine Initiative für Frauen gründen.",
+      "citations": [
+        "dd4dcd474a0016676be235ad6435d9d29843d184_fixed_3",
+        "dd4dcd474a0016676be235ad6435d9d29843d184_fixed_2",
+        "9d0ce0331dbf7358823ed59f6bc473de4431a8d5_fixed_1"
+      ],
+      "confidence": 0.9046,
+      "conflict_flag": false,
+      "mode_used": "confidence",
+      "signals": {
+        "sufficiency": 0.7615,
+        "chunk_agreement": 0.6535,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 1,
+        "confidence": 0.9046
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "Estefania Tapias sagt, dass sie – inspiriert von ihrer Mutter, die stets zwischen ihrer Arbeit am Bildungsinstitut und der Fürsorge für ihre Töchter hin- und hergerissen war – nicht möchte, dass Frauen in Zukunft wählen müssen. Vielmehr sollen sie in ihrem Leben beides verfolgen können: persönliche und berufliche Ziele. Aus diesem Grund möchte sie in ihrer Freizeit eine Initiative für Frauen gründen.",
+    "citations": [
+      "dd4dcd474a0016676be235ad6435d9d29843d184_fixed_3",
+      "dd4dcd474a0016676be235ad6435d9d29843d184_fixed_2",
+      "9d0ce0331dbf7358823ed59f6bc473de4431a8d5_fixed_1"
+    ],
+    "confidence": 0.9046,
+    "conflict_flag": false,
+    "mode_used": "confidence",
+    "signals": {
+      "sufficiency": 0.7615,
+      "chunk_agreement": 0.6535,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 1,
+      "confidence": 0.9046
+    }
+  }
+}

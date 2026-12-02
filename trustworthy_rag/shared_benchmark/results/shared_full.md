@@ -8,6 +8,7 @@ Run `full`; 80 cases (57 with primary outcome ANSWER). Judge claude-haiku-4-5, m
 | | policy-aware action accuracy | 66/80 (0.82) |
 | | false abstentions (on ANSWER cases) | 3/57 (0.05) |
 | | answer coverage (on ANSWER cases) | 54/57 (0.95) |
+| | clarification precision / recall | 0/0 / 0/7 (0.00) |
 | | RECOVER cases: recovery triggered / final answer | 0 / 6 of 6 |
 | Correctness | correct / partial / incorrect (mean, answered ANSWER cases) | 45.0 / 9.0 / 0.0 of 54 |
 | | strict accuracy (answered) | 0.83 (0.83–0.83) |

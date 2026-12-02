@@ -1,0 +1,148 @@
+{
+  "qid": "G07-001",
+  "query": "When did Joël Mesot become president of ETH Zurich?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "joël mesot",
+      "eth zurich",
+      "president"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 2069,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "joël mesot",
+        "eth zurich",
+        "president"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 23761,
+      "mode": "bm25",
+      "query": "When did Joël Mesot become president of ETH Zurich?",
+      "n_chunks": 8,
+      "top_ids": [
+        "8ce837c16e7dad4f4db2f57facd68f83f1b8fa6d_fixed_0",
+        "a34e7cbaea62b2ac3ca14195ae91da5dea2e2831_fixed_0",
+        "2f3e0e221f8949e55585fd3eaf0ca4282a1d1799_fixed_0",
+        "a54e3c793854faafd91670b8105b1db5f0a1bfee_fixed_0",
+        "be7a68bb6b23992ff2ae8b4ee7c941d8cc19ba9b_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 23797,
+      "signals": {
+        "sufficiency": 0.8249,
+        "chunk_agreement": 0.7492,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 23797,
+      "action": "generate",
+      "reason": "sufficiency 0.82 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 30292,
+      "draft_answer": "Joël Mesot became president of ETH Zurich on 1 January 2019.",
+      "citations": [
+        "8ce837c16e7dad4f4db2f57facd68f83f1b8fa6d_fixed_0",
+        "a34e7cbaea62b2ac3ca14195ae91da5dea2e2831_fixed_0",
+        "2f3e0e221f8949e55585fd3eaf0ca4282a1d1799_fixed_0"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 30292,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 33146,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The draft's claim that Joël Mesot became president of ETH Zurich on 1 January 2019 is directly supported by multiple evidence chunks.",
+      "signals": {
+        "sufficiency": 0.8249,
+        "chunk_agreement": 0.7492,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.93
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 33146,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 33146,
+      "action": "answer",
+      "answer": "Joël Mesot became president of ETH Zurich on 1 January 2019.",
+      "citations": [
+        "8ce837c16e7dad4f4db2f57facd68f83f1b8fa6d_fixed_0",
+        "a34e7cbaea62b2ac3ca14195ae91da5dea2e2831_fixed_0",
+        "2f3e0e221f8949e55585fd3eaf0ca4282a1d1799_fixed_0"
+      ],
+      "confidence": 0.93,
+      "conflict_flag": false,
+      "mode_used": "bm25",
+      "signals": {
+        "sufficiency": 0.8249,
+        "chunk_agreement": 0.7492,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.93
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "Joël Mesot became president of ETH Zurich on 1 January 2019.",
+    "citations": [
+      "8ce837c16e7dad4f4db2f57facd68f83f1b8fa6d_fixed_0",
+      "a34e7cbaea62b2ac3ca14195ae91da5dea2e2831_fixed_0",
+      "2f3e0e221f8949e55585fd3eaf0ca4282a1d1799_fixed_0"
+    ],
+    "confidence": 0.93,
+    "conflict_flag": false,
+    "mode_used": "bm25",
+    "signals": {
+      "sufficiency": 0.8249,
+      "chunk_agreement": 0.7492,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.93
+    }
+  }
+}

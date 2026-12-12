@@ -63,7 +63,7 @@ class RuledGenerator(AnswerGenerator):
             user=f"Question: {query}\n\nEvidence chunks:\n{evidence}",
             schema=_SCHEMA,
             model=config.AGENT_MODEL_GENERATION,
-            max_tokens=900,
+            max_tokens=1600,  # 900 (reference) truncated two long list answers of the original benchmark
         )
         return {
             "answer": data.get("answer", "").strip(),

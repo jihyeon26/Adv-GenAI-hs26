@@ -1,0 +1,226 @@
+{
+  "qid": "R5",
+  "query": "What is the personal email address of the rector of ETH Zurich?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "eth zurich",
+      "rector",
+      "email address"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1600,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "eth zurich",
+        "rector",
+        "email address"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 15499,
+      "mode": "bm25",
+      "query": "What is the personal email address of the rector of ETH Zurich?",
+      "n_chunks": 8,
+      "top_ids": [
+        "530ac2bbbefecbbc412c3d913fadfe0f167aabdc_fixed_0",
+        "6df21a1874bb1595e8a7fd89e814e68611c05125_fixed_0",
+        "cf8d96d8ad72fa05a74b1e40bea2e718c5d9f105_fixed_2",
+        "e521e65ed29aa77417d1561c3257e573122fe8fe_fixed_2",
+        "ff76b057032271f41febcaeb1c453c23a76cdcb5_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 15594,
+      "signals": {
+        "sufficiency": 0.7144,
+        "chunk_agreement": 0.7688,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 15594,
+      "action": "generate",
+      "reason": "sufficiency 0.71 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 17579,
+      "draft_answer": "The provided chunks do not contain the personal email address of the ETH Zurich rector.",
+      "citations": [],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 17579,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 18194,
+      "rewritten_query": "rector ETH Zurich email contact information president",
+      "old_mode": "bm25",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 57134,
+      "mode": "voting",
+      "query": "rector ETH Zurich email contact information president",
+      "n_chunks": 8,
+      "top_ids": [
+        "980e651c034073054b4ce14a297d842808a6c3aa_fixed_1",
+        "3e45e3a7acb8e28344ba03424ad4b03287d64c7e_fixed_0",
+        "2637150f5c43cb10fbba32d338565aa17f95d4f8_fixed_0",
+        "be7a68bb6b23992ff2ae8b4ee7c941d8cc19ba9b_fixed_0",
+        "3e7b5426b8c96c4323f96ed00f7cd6cb878123c1_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 57153,
+      "signals": {
+        "sufficiency": 0.7074,
+        "chunk_agreement": 0.7272,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 57153,
+      "action": "generate",
+      "reason": "sufficiency 0.71 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 63658,
+      "draft_answer": "The provided chunks do not contain an email address for the Rector or President of ETH Zurich. They mention that Sarah Springman was Rector (teaching) and Joël Mesot is President, but no direct email contact information for these roles is given. Contact details provided are only for ETH media relations (Anna Maltsev, +41 44 632 72 41) and the staff commission (PeKo) president André Blanchard.",
+      "citations": [
+        "980e651c034073054b4ce14a297d842808a6c3aa_fixed_1",
+        "be7a68bb6b23992ff2ae8b4ee7c941d8cc19ba9b_fixed_0"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 63658,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 1
+    },
+    {
+      "step": "recover",
+      "t_ms": 64357,
+      "rewritten_query": "personal contact information ETH Zurich rector president email address",
+      "old_mode": "voting",
+      "new_mode": "graphrag",
+      "retries_left": 0
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 76561,
+      "mode": "graphrag",
+      "query": "personal contact information ETH Zurich rector president email address",
+      "n_chunks": 8,
+      "top_ids": [
+        "980e651c034073054b4ce14a297d842808a6c3aa_fixed_1",
+        "f7f24fc4b9c131b32ea73051b0a7b1e8cdd9be36_fixed_2",
+        "2637150f5c43cb10fbba32d338565aa17f95d4f8_fixed_0",
+        "3e7b5426b8c96c4323f96ed00f7cd6cb878123c1_fixed_0",
+        "3e45e3a7acb8e28344ba03424ad4b03287d64c7e_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 76580,
+      "signals": {
+        "sufficiency": 0.7035,
+        "chunk_agreement": 0.7392,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 76580,
+      "action": "generate",
+      "reason": "sufficiency 0.70 ≥ 0.40 → generate",
+      "retries_left": 0
+    },
+    {
+      "step": "generate",
+      "t_ms": 83831,
+      "draft_answer": "The chunks do not provide personal email addresses for the ETH Zurich rector or president. They mention that as of the referenced period, Joël Mesot was president and Sarah Springman was rector, but no direct contact details for them are given. Contact information in the chunks is only for media relations (+41 44 632 41 41), the ETH Zurich Foundation managing director Dr. Donald Tillman (+41 633 69 60), and PEKO (staff commission) officers.",
+      "citations": [
+        "980e651c034073054b4ce14a297d842808a6c3aa_fixed_1",
+        "f7f24fc4b9c131b32ea73051b0a7b1e8cdd9be36_fixed_2"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 83831,
+      "action": "abstain",
+      "reason": "generator found no supporting evidence → abstain",
+      "retries_left": 0
+    },
+    {
+      "step": "final",
+      "t_ms": 83831,
+      "action": "abstain",
+      "answer": null,
+      "abstain_reason": "generator found no supporting evidence → abstain",
+      "confidence": 0.0,
+      "mode_used": "graphrag",
+      "signals": {
+        "sufficiency": 0.7035,
+        "chunk_agreement": 0.7392,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    }
+  ],
+  "final": {
+    "action": "abstain",
+    "answer": null,
+    "abstain_reason": "generator found no supporting evidence → abstain",
+    "confidence": 0.0,
+    "mode_used": "graphrag",
+    "signals": {
+      "sufficiency": 0.7035,
+      "chunk_agreement": 0.7392,
+      "grounding": 0.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.0
+    }
+  }
+}

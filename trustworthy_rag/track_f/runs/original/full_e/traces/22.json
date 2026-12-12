@@ -1,0 +1,154 @@
+{
+  "qid": "22",
+  "query": "who inveszgated the catastrophic events in tibet in 2016, and what was found?",
+  "profile": {
+    "lang": "en",
+    "query_type": "multihop",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "tibet",
+      "2016",
+      "catastrophic events"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 10985,
+      "lang": "en",
+      "query_type": "multihop",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "tibet",
+        "2016",
+        "catastrophic events"
+      ],
+      "initial_mode": "graphrag"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 23797,
+      "mode": "graphrag",
+      "query": "who inveszgated the catastrophic events in tibet in 2016, and what was found?",
+      "n_chunks": 8,
+      "top_ids": [
+        "427f8138ce59336a36ac17d17dc8c8a9b4c26043_fixed_2",
+        "427f8138ce59336a36ac17d17dc8c8a9b4c26043_fixed_3",
+        "427f8138ce59336a36ac17d17dc8c8a9b4c26043_fixed_0",
+        "427f8138ce59336a36ac17d17dc8c8a9b4c26043_fixed_1",
+        "427f8138ce59336a36ac17d17dc8c8a9b4c26043_fixed_4"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 24500,
+      "signals": {
+        "sufficiency": 0.7259,
+        "chunk_agreement": 0.8494,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 24500,
+      "action": "generate",
+      "reason": "sufficiency 0.73 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 38731,
+      "draft_answer": "Die katastrophalen Gletscherkollapse in Tibet 2016 wurden von einem internationalen Team untersucht, bestehend aus Forschenden der ETH Zürich (Earth Observation and Remote Sensing Group sowie Versuchsanstalt für Wasserbau, Hydrologie und Glaziologie VAW), des Instituts für Schnee- und Lawinenforschung SLF der WSL und der GAPHAZ-Kommission (Glacier and Permafrost Hazards in Mountains). Beteiligt waren u.a. Silvan Leinss, Yves Bühler und Daniel Farinotti.\n\nErgebnisse: Durch Analyse von Satellitenbildern (Tandem-X, Sentinel-1, Sentinel-2) und Simulationen mit der SLF-Software RAMMS stellten sie fest, dass sich der erste Gletscher vor dem Kollaps vom 17. Juli 2016 in einem «Surge»-Stadium befand – einem instabilen Zustand, in dem er in knapp zehn Monaten über 200 Meter vorstiess. Der Gletscher blieb vermutlich in einem engen Tal stecken und bildete einen Eisdamm, wodurch sich Schmelzwasser als «Schmiermittel» unter dem Eis ansammelte und schliesslich den Damm zum Bersten brachte. Bis dahin war nicht bekannt, dass surgende Gletscher derart kollabieren können. Bei der Analyse entdeckte man, dass der benachbarte «südliche Zwilling» ebenfalls Surge-Merkmale aufwies; eine Warnung wurde über GAPHAZ an chinesische Wissenschaftler und lokale Behörden übermittelt. Am 22. September 2016 kollabierte dieser zweite Gletscher tatsächlich – ein in der bekannten Geschichte einzigartiger doppelter Gletscherkollaps. Als Ursachen werden geologische und topografische Faktoren, meteorologische Bedingungen und höchstwahrscheinlich die jüngsten Klimaveränderungen vermutet.",
+      "citations": [
+        "427f8138ce59336a36ac17d17dc8c8a9b4c26043_fixed_0",
+        "427f8138ce59336a36ac17d17dc8c8a9b4c26043_fixed_1",
+        "427f8138ce59336a36ac17d17dc8c8a9b4c26043_fixed_2",
+        "427f8138ce59336a36ac17d17dc8c8a9b4c26043_fixed_3",
+        "427f8138ce59336a36ac17d17dc8c8a9b4c26043_fixed_4"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 38731,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 43333,
+      "grounded": true,
+      "grounding_score": 0.98,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "All claims in the draft (international team including ETH, WSL/SLF, GAPHAZ; researchers Leinss, Bühler, Farinotti; use of Tandem-X, Sentinel-1, Sentinel-2, RAMMS; surge stage, >200m advance, ice dam and meltwater lubricant theory; detection of southern twin surge; warning via GAPHAZ; second collapse on 22 September 2016; causes cited) are directly supported by the evidence chunks.",
+      "signals": {
+        "sufficiency": 0.7259,
+        "chunk_agreement": 0.8494,
+        "grounding": 0.98,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8824
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 43333,
+      "action": "answer",
+      "reason": "grounded (score 0.98) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 43333,
+      "action": "answer",
+      "answer": "Die katastrophalen Gletscherkollapse in Tibet 2016 wurden von einem internationalen Team untersucht, bestehend aus Forschenden der ETH Zürich (Earth Observation and Remote Sensing Group sowie Versuchsanstalt für Wasserbau, Hydrologie und Glaziologie VAW), des Instituts für Schnee- und Lawinenforschung SLF der WSL und der GAPHAZ-Kommission (Glacier and Permafrost Hazards in Mountains). Beteiligt waren u.a. Silvan Leinss, Yves Bühler und Daniel Farinotti.\n\nErgebnisse: Durch Analyse von Satellitenbildern (Tandem-X, Sentinel-1, Sentinel-2) und Simulationen mit der SLF-Software RAMMS stellten sie fest, dass sich der erste Gletscher vor dem Kollaps vom 17. Juli 2016 in einem «Surge»-Stadium befand – einem instabilen Zustand, in dem er in knapp zehn Monaten über 200 Meter vorstiess. Der Gletscher blieb vermutlich in einem engen Tal stecken und bildete einen Eisdamm, wodurch sich Schmelzwasser als «Schmiermittel» unter dem Eis ansammelte und schliesslich den Damm zum Bersten brachte. Bis dahin war nicht bekannt, dass surgende Gletscher derart kollabieren können. Bei der Analyse entdeckte man, dass der benachbarte «südliche Zwilling» ebenfalls Surge-Merkmale aufwies; eine Warnung wurde über GAPHAZ an chinesische Wissenschaftler und lokale Behörden übermittelt. Am 22. September 2016 kollabierte dieser zweite Gletscher tatsächlich – ein in der bekannten Geschichte einzigartiger doppelter Gletscherkollaps. Als Ursachen werden geologische und topografische Faktoren, meteorologische Bedingungen und höchstwahrscheinlich die jüngsten Klimaveränderungen vermutet.",
+      "citations": [
+        "427f8138ce59336a36ac17d17dc8c8a9b4c26043_fixed_0",
+        "427f8138ce59336a36ac17d17dc8c8a9b4c26043_fixed_1",
+        "427f8138ce59336a36ac17d17dc8c8a9b4c26043_fixed_2",
+        "427f8138ce59336a36ac17d17dc8c8a9b4c26043_fixed_3",
+        "427f8138ce59336a36ac17d17dc8c8a9b4c26043_fixed_4"
+      ],
+      "confidence": 0.8824,
+      "conflict_flag": false,
+      "mode_used": "graphrag",
+      "signals": {
+        "sufficiency": 0.7259,
+        "chunk_agreement": 0.8494,
+        "grounding": 0.98,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8824
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "Die katastrophalen Gletscherkollapse in Tibet 2016 wurden von einem internationalen Team untersucht, bestehend aus Forschenden der ETH Zürich (Earth Observation and Remote Sensing Group sowie Versuchsanstalt für Wasserbau, Hydrologie und Glaziologie VAW), des Instituts für Schnee- und Lawinenforschung SLF der WSL und der GAPHAZ-Kommission (Glacier and Permafrost Hazards in Mountains). Beteiligt waren u.a. Silvan Leinss, Yves Bühler und Daniel Farinotti.\n\nErgebnisse: Durch Analyse von Satellitenbildern (Tandem-X, Sentinel-1, Sentinel-2) und Simulationen mit der SLF-Software RAMMS stellten sie fest, dass sich der erste Gletscher vor dem Kollaps vom 17. Juli 2016 in einem «Surge»-Stadium befand – einem instabilen Zustand, in dem er in knapp zehn Monaten über 200 Meter vorstiess. Der Gletscher blieb vermutlich in einem engen Tal stecken und bildete einen Eisdamm, wodurch sich Schmelzwasser als «Schmiermittel» unter dem Eis ansammelte und schliesslich den Damm zum Bersten brachte. Bis dahin war nicht bekannt, dass surgende Gletscher derart kollabieren können. Bei der Analyse entdeckte man, dass der benachbarte «südliche Zwilling» ebenfalls Surge-Merkmale aufwies; eine Warnung wurde über GAPHAZ an chinesische Wissenschaftler und lokale Behörden übermittelt. Am 22. September 2016 kollabierte dieser zweite Gletscher tatsächlich – ein in der bekannten Geschichte einzigartiger doppelter Gletscherkollaps. Als Ursachen werden geologische und topografische Faktoren, meteorologische Bedingungen und höchstwahrscheinlich die jüngsten Klimaveränderungen vermutet.",
+    "citations": [
+      "427f8138ce59336a36ac17d17dc8c8a9b4c26043_fixed_0",
+      "427f8138ce59336a36ac17d17dc8c8a9b4c26043_fixed_1",
+      "427f8138ce59336a36ac17d17dc8c8a9b4c26043_fixed_2",
+      "427f8138ce59336a36ac17d17dc8c8a9b4c26043_fixed_3",
+      "427f8138ce59336a36ac17d17dc8c8a9b4c26043_fixed_4"
+    ],
+    "confidence": 0.8824,
+    "conflict_flag": false,
+    "mode_used": "graphrag",
+    "signals": {
+      "sufficiency": 0.7259,
+      "chunk_agreement": 0.8494,
+      "grounding": 0.98,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.8824
+    }
+  }
+}

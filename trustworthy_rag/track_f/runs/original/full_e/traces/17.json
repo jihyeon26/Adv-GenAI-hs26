@@ -1,0 +1,209 @@
+{
+  "qid": "17",
+  "query": "how do birds learn new songs?",
+  "profile": {
+    "lang": "en",
+    "query_type": "definition",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "birds",
+      "song learning"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1528,
+      "lang": "en",
+      "query_type": "definition",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "birds",
+        "song learning"
+      ],
+      "initial_mode": "dense"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 9271,
+      "mode": "dense",
+      "query": "how do birds learn new songs?",
+      "n_chunks": 8,
+      "top_ids": [
+        "afef12ad3f6321c43b65d045e2b1273cd1303ed9_fixed_1",
+        "4c479c0f0e58f92d3990dff49bf9ed49da537ff5_fixed_2",
+        "be0be6dd86e21c2651c802ddcef675fa2e6fd016_fixed_1",
+        "bf050ba052d9b0b58cff1a9495dc19bc36b9f48e_fixed_2",
+        "d1da23d2ec86c7df9611e1a5424990a888c1568a_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 9294,
+      "signals": {
+        "sufficiency": 0.5964,
+        "chunk_agreement": 0.5937,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 9294,
+      "action": "generate",
+      "reason": "sufficiency 0.60 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 13614,
+      "draft_answer": "The provided chunks do not explain how birds learn new songs. They mention bird songs only in the context of machine-learning algorithms being trained to distinguish between different bird songs from recordings, not how birds themselves acquire songs.",
+      "citations": [
+        "afef12ad3f6321c43b65d045e2b1273cd1303ed9_fixed_1",
+        "bf050ba052d9b0b58cff1a9495dc19bc36b9f48e_fixed_2"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 13614,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 14352,
+      "rewritten_query": "avian vocal learning mechanisms songbird song acquisition development training apprenticeship",
+      "old_mode": "dense",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 24070,
+      "mode": "voting",
+      "query": "avian vocal learning mechanisms songbird song acquisition development training apprenticeship",
+      "n_chunks": 8,
+      "top_ids": [
+        "ad629f57266c510baf52aa8e54c1cb4c98b5181c_fixed_0",
+        "3eb0d3655b05551d44f1f8ecade49a11f317681b_fixed_2",
+        "3eb0d3655b05551d44f1f8ecade49a11f317681b_fixed_1",
+        "afef12ad3f6321c43b65d045e2b1273cd1303ed9_fixed_1",
+        "d5c14c3a6113983b691eb70a66c4fbce949b1bc2_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 24089,
+      "signals": {
+        "sufficiency": 0.4441,
+        "chunk_agreement": 0.6683,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 24089,
+      "action": "generate",
+      "reason": "sufficiency 0.44 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 29894,
+      "draft_answer": "The provided chunks do not discuss avian vocal learning mechanisms or how songbirds acquire songs. The only mention of bird songs is in the context of a machine-learning study by Olga Fink's team, which used recordings of bird songs to test an unsupervised learning algorithm's ability to distinguish between different species' songs — but this concerns AI pattern recognition, not the biological mechanisms of song acquisition in birds. The other chunks are about apprenticeship and vocational training at ETH Zurich, which is unrelated to songbird learning.",
+      "citations": [
+        "afef12ad3f6321c43b65d045e2b1273cd1303ed9_fixed_1"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 29894,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 1
+    },
+    {
+      "step": "recover",
+      "t_ms": 30714,
+      "rewritten_query": "how do birds acquire learn develop new songs vocalizations bird song learning vocal learning",
+      "old_mode": "voting",
+      "new_mode": "graphrag",
+      "retries_left": 0
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 41090,
+      "mode": "graphrag",
+      "query": "how do birds acquire learn develop new songs vocalizations bird song learning vocal learning",
+      "n_chunks": 8,
+      "top_ids": [
+        "9955af99ab82a0413d1a00256b3edeced886a7d9_fixed_0",
+        "4009f6118daa06544247a325a37e9d324423809f_fixed_2",
+        "1f43786adf85d4bb2b32bd23772454a7038d2b72_fixed_2",
+        "59428b3122525b8f870baa99d72d19cda3fc0bde_fixed_6",
+        "cc854dfe561af3c91a51ea3ddeb8e3765b474cf5_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 41109,
+      "signals": {
+        "sufficiency": 0.3877,
+        "chunk_agreement": 0.5658,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 41109,
+      "action": "abstain",
+      "reason": "sufficiency 0.39 < 0.40 and no retries left → abstain",
+      "retries_left": 0
+    },
+    {
+      "step": "final",
+      "t_ms": 41109,
+      "action": "abstain",
+      "answer": null,
+      "abstain_reason": "sufficiency 0.39 < 0.40 and no retries left → abstain",
+      "confidence": 0.0,
+      "mode_used": "graphrag",
+      "signals": {
+        "sufficiency": 0.3877,
+        "chunk_agreement": 0.5658,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    }
+  ],
+  "final": {
+    "action": "abstain",
+    "answer": null,
+    "abstain_reason": "sufficiency 0.39 < 0.40 and no retries left → abstain",
+    "confidence": 0.0,
+    "mode_used": "graphrag",
+    "signals": {
+      "sufficiency": 0.3877,
+      "chunk_agreement": 0.5658,
+      "grounding": 0.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.0
+    }
+  }
+}

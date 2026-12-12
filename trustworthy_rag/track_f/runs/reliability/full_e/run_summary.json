@@ -1,0 +1,46 @@
+{
+  "ablation": "full_e",
+  "n_questions": 15,
+  "action_counts": {
+    "clarify": 3,
+    "answer": 8,
+    "abstain": 4
+  },
+  "latency_avg_s": 41.18,
+  "latency_max_s": 101.92,
+  "models": {
+    "generation": "claude-opus-4-7",
+    "verifier": "claude-opus-4-7",
+    "utility": "claude-haiku-4-5"
+  },
+  "llm_usage": {
+    "calls": 56,
+    "input_tokens": 140751,
+    "output_tokens": 8374,
+    "cost_usd": 0.8364,
+    "est_cost_usd": 0.8364
+  },
+  "n_with_usage": 15,
+  "errors": [],
+  "retried": [],
+  "track_f": {
+    "variant": "full_e",
+    "bm25_fixed": true,
+    "rerank": true,
+    "pool": 100,
+    "rerank_model": "BAAI/bge-reranker-v2-m3",
+    "whole_chunk_evidence": true,
+    "track_e": true,
+    "benchmark": "reliability",
+    "benchmark_version": null,
+    "n_questions": 15,
+    "models": {
+      "generation": "claude-opus-4-7",
+      "verifier": "claude-opus-4-7",
+      "utility": "claude-haiku-4-5"
+    },
+    "index_sha256": "8c1a6fffeab33335b56e8bf332791261342ff69caa52ceff70dc893ad676225f",
+    "code_commit": "70fdf17a595e3a21b69d4677b767443c2ec8c841+uncommitted",
+    "run_date": "2026-12-12"
+  }
+}

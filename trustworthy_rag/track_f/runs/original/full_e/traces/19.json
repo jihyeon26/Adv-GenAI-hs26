@@ -1,0 +1,204 @@
+{
+  "qid": "19",
+  "query": "for how many years has eth done research on quantum compuzng?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "eth",
+      "quantum computing"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1526,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "eth",
+        "quantum computing"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 12668,
+      "mode": "bm25",
+      "query": "for how many years has eth done research on quantum compuzng?",
+      "n_chunks": 8,
+      "top_ids": [
+        "8a46d4438c5cf6f50d06b031ffc1dfc6da72ce8f_fixed_5",
+        "46e8151ffa6298c9a694b5647d9d23a0069aeebb_fixed_1",
+        "e07ec359f3fad9f6f7eade8ff23bb4f7365dd446_fixed_0",
+        "6d22a307dd96051f414547af969788ce17ad7c81_fixed_0",
+        "75fb3b7d5f85c9a1da3094a208e686aa528ac9dd_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 12687,
+      "signals": {
+        "sufficiency": 0.8137,
+        "chunk_agreement": 0.7282,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 12687,
+      "action": "generate",
+      "reason": "sufficiency 0.81 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 19554,
+      "draft_answer": "The chunks do not state a specific number of years that ETH Zurich has been doing research on quantum computing. They mention that ETH recognized the potential of quantum science early and promoted it with a long-term perspective, and that the Quantum Center was recently established, but no duration in years is given.",
+      "citations": [
+        "e07ec359f3fad9f6f7eade8ff23bb4f7365dd446_fixed_0",
+        "6d22a307dd96051f414547af969788ce17ad7c81_fixed_0"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 19554,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 20267,
+      "rewritten_query": "quantum computing research ETH Zurich history years duration",
+      "old_mode": "bm25",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 31196,
+      "mode": "voting",
+      "query": "quantum computing research ETH Zurich history years duration",
+      "n_chunks": 8,
+      "top_ids": [
+        "46e8151ffa6298c9a694b5647d9d23a0069aeebb_fixed_1",
+        "8a46d4438c5cf6f50d06b031ffc1dfc6da72ce8f_fixed_5",
+        "6d22a307dd96051f414547af969788ce17ad7c81_fixed_0",
+        "672573e71b0c5bf52a8af0af66ab465f4e4cb364_fixed_0",
+        "4f96f542fbf531822b80751202c2a2b5cde91d2b_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 31215,
+      "signals": {
+        "sufficiency": 0.7958,
+        "chunk_agreement": 0.6871,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 31215,
+      "action": "generate",
+      "reason": "sufficiency 0.80 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 42592,
+      "draft_answer": "The chunks do not give a single start date for quantum computing research at ETH Zurich or its total duration in years. They do provide these partial facts:\n\n- ETH Zurich decided to invest in quantum science even before applying for the NCCR QSIT (Quantum Science and Technology), and NCCRs run for twelve years with funding up to CHF 40 million. QSIT is described as an \"ongoing\" NCCR at the time of the interview.\n- A Quantum Center was \"recently established\" at ETH Zurich, with Andreas Wallraff as founding director; ETH Zurich teamed up with the Paul Scherrer Institute (PSI) on a quantum computing hub, and this is referenced in the 21/03 (2021) issue of Globe.\n- In 2021, ETH Zurich researchers achieved a breakthrough in continuously and quickly correcting errors in digital quantum systems.\n\nThe chunks do not state when quantum computing research at ETH began overall or how many years it has been conducted.",
+      "citations": [
+        "46e8151ffa6298c9a694b5647d9d23a0069aeebb_fixed_1",
+        "6d22a307dd96051f414547af969788ce17ad7c81_fixed_0",
+        "8a46d4438c5cf6f50d06b031ffc1dfc6da72ce8f_fixed_5"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 42592,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 1
+    },
+    {
+      "step": "verify",
+      "t_ms": 46686,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "All claims in the draft are directly supported by the evidence chunks, including the NCCR details, the Quantum Center establishment with Wallraff as founding director, the PSI partnership, the 21/03 Globe reference, and the 2021 error correction breakthrough. The draft correctly notes the chunks do not provide an overall start date or duration.",
+      "signals": {
+        "sufficiency": 0.7958,
+        "chunk_agreement": 0.6871,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.9183
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 46686,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 1
+    },
+    {
+      "step": "final",
+      "t_ms": 46686,
+      "action": "answer",
+      "answer": "The chunks do not give a single start date for quantum computing research at ETH Zurich or its total duration in years. They do provide these partial facts:\n\n- ETH Zurich decided to invest in quantum science even before applying for the NCCR QSIT (Quantum Science and Technology), and NCCRs run for twelve years with funding up to CHF 40 million. QSIT is described as an \"ongoing\" NCCR at the time of the interview.\n- A Quantum Center was \"recently established\" at ETH Zurich, with Andreas Wallraff as founding director; ETH Zurich teamed up with the Paul Scherrer Institute (PSI) on a quantum computing hub, and this is referenced in the 21/03 (2021) issue of Globe.\n- In 2021, ETH Zurich researchers achieved a breakthrough in continuously and quickly correcting errors in digital quantum systems.\n\nThe chunks do not state when quantum computing research at ETH began overall or how many years it has been conducted.",
+      "citations": [
+        "46e8151ffa6298c9a694b5647d9d23a0069aeebb_fixed_1",
+        "6d22a307dd96051f414547af969788ce17ad7c81_fixed_0",
+        "8a46d4438c5cf6f50d06b031ffc1dfc6da72ce8f_fixed_5"
+      ],
+      "confidence": 0.9183,
+      "conflict_flag": false,
+      "mode_used": "voting",
+      "signals": {
+        "sufficiency": 0.7958,
+        "chunk_agreement": 0.6871,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.9183
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "The chunks do not give a single start date for quantum computing research at ETH Zurich or its total duration in years. They do provide these partial facts:\n\n- ETH Zurich decided to invest in quantum science even before applying for the NCCR QSIT (Quantum Science and Technology), and NCCRs run for twelve years with funding up to CHF 40 million. QSIT is described as an \"ongoing\" NCCR at the time of the interview.\n- A Quantum Center was \"recently established\" at ETH Zurich, with Andreas Wallraff as founding director; ETH Zurich teamed up with the Paul Scherrer Institute (PSI) on a quantum computing hub, and this is referenced in the 21/03 (2021) issue of Globe.\n- In 2021, ETH Zurich researchers achieved a breakthrough in continuously and quickly correcting errors in digital quantum systems.\n\nThe chunks do not state when quantum computing research at ETH began overall or how many years it has been conducted.",
+    "citations": [
+      "46e8151ffa6298c9a694b5647d9d23a0069aeebb_fixed_1",
+      "6d22a307dd96051f414547af969788ce17ad7c81_fixed_0",
+      "8a46d4438c5cf6f50d06b031ffc1dfc6da72ce8f_fixed_5"
+    ],
+    "confidence": 0.9183,
+    "conflict_flag": false,
+    "mode_used": "voting",
+    "signals": {
+      "sufficiency": 0.7958,
+      "chunk_agreement": 0.6871,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.9183
+    }
+  }
+}

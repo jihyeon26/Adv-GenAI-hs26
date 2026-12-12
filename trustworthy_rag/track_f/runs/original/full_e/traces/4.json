@@ -1,0 +1,143 @@
+{
+  "qid": "4",
+  "query": "when did the insight get to mars?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "insight",
+      "mars"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1389,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "insight",
+        "mars"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 13585,
+      "mode": "bm25",
+      "query": "when did the insight get to mars?",
+      "n_chunks": 8,
+      "top_ids": [
+        "6fe4f2e348cd7f954dcc33bf985ef6f8c3250ce6_fixed_0",
+        "6944aab5df0baf16534d76400f6f1f7ec189a4d6_fixed_4",
+        "b20694164fd05b873e66907f31bb9e4ce2f49f01_fixed_1",
+        "eabf733798084feb10ea2be00bbee9a82221f18b_fixed_0",
+        "8e72ea65cb37c90715e695fa4de93df976b6e8ce_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 13605,
+      "signals": {
+        "sufficiency": 0.8536,
+        "chunk_agreement": 0.8354,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 13605,
+      "action": "generate",
+      "reason": "sufficiency 0.85 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 17219,
+      "draft_answer": "NASA's InSight spacecraft landed on Mars on 26 November 2018.",
+      "citations": [
+        "6fe4f2e348cd7f954dcc33bf985ef6f8c3250ce6_fixed_0",
+        "b20694164fd05b873e66907f31bb9e4ce2f49f01_fixed_1"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 17219,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 19521,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The draft's claim that NASA's InSight landed on Mars on 26 November 2018 is directly supported by the first evidence chunk.",
+      "signals": {
+        "sufficiency": 0.8536,
+        "chunk_agreement": 0.8354,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.9414
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 19521,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 19521,
+      "action": "answer",
+      "answer": "NASA's InSight spacecraft landed on Mars on 26 November 2018.",
+      "citations": [
+        "6fe4f2e348cd7f954dcc33bf985ef6f8c3250ce6_fixed_0",
+        "b20694164fd05b873e66907f31bb9e4ce2f49f01_fixed_1"
+      ],
+      "confidence": 0.9414,
+      "conflict_flag": false,
+      "mode_used": "bm25",
+      "signals": {
+        "sufficiency": 0.8536,
+        "chunk_agreement": 0.8354,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.9414
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "NASA's InSight spacecraft landed on Mars on 26 November 2018.",
+    "citations": [
+      "6fe4f2e348cd7f954dcc33bf985ef6f8c3250ce6_fixed_0",
+      "b20694164fd05b873e66907f31bb9e4ce2f49f01_fixed_1"
+    ],
+    "confidence": 0.9414,
+    "conflict_flag": false,
+    "mode_used": "bm25",
+    "signals": {
+      "sufficiency": 0.8536,
+      "chunk_agreement": 0.8354,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.9414
+    }
+  }
+}

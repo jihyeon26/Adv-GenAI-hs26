@@ -1,0 +1,148 @@
+{
+  "qid": "R11",
+  "query": "When did ETH Zurich merge with the University of Zurich?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "eth zurich",
+      "university of zurich",
+      "merger"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1631,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "eth zurich",
+        "university of zurich",
+        "merger"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 14373,
+      "mode": "bm25",
+      "query": "When did ETH Zurich merge with the University of Zurich?",
+      "n_chunks": 8,
+      "top_ids": [
+        "a8bcd1464b661735a92f969217b9c0d027c265ac_fixed_1",
+        "03be73c7d06868ebe19d1fd227d8082b717f77af_fixed_0",
+        "5e99b6bc567f1bd0e20064c64abf1325a506ee31_fixed_6",
+        "66f182671a0bbbdd2d44be66feff52c787dab74d_fixed_0",
+        "672573e71b0c5bf52a8af0af66ab465f4e4cb364_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 14468,
+      "signals": {
+        "sufficiency": 0.6807,
+        "chunk_agreement": 0.6573,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 14468,
+      "action": "generate",
+      "reason": "sufficiency 0.68 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 22108,
+      "draft_answer": "The premise is not supported by the chunks. There is no evidence that ETH Zurich merged with the University of Zurich. The chunks describe cooperation between the two institutions (e.g., a joint childcare foundation 'kihz' under a 2002 cooperation agreement, and a joint competence centre for personalised medicine in 2014), and note that in 1857 it was agreed the University of Zurich would also be housed in the new university building designed by Semper, but none of this constitutes a merger.",
+      "citations": [
+        "03be73c7d06868ebe19d1fd227d8082b717f77af_fixed_0",
+        "5e99b6bc567f1bd0e20064c64abf1325a506ee31_fixed_6",
+        "66f182671a0bbbdd2d44be66feff52c787dab74d_fixed_0"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 22108,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 25452,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The draft correctly states no merger is mentioned in the evidence and accurately cites the cooperation examples (kihz 2002 agreement, 2014 personalised medicine centre, and the 1857 agreement to house the University of Zurich in the Semper building).",
+      "signals": {
+        "sufficiency": 0.6807,
+        "chunk_agreement": 0.6573,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8723
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 25452,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 25452,
+      "action": "answer",
+      "answer": "The premise is not supported by the chunks. There is no evidence that ETH Zurich merged with the University of Zurich. The chunks describe cooperation between the two institutions (e.g., a joint childcare foundation 'kihz' under a 2002 cooperation agreement, and a joint competence centre for personalised medicine in 2014), and note that in 1857 it was agreed the University of Zurich would also be housed in the new university building designed by Semper, but none of this constitutes a merger.",
+      "citations": [
+        "03be73c7d06868ebe19d1fd227d8082b717f77af_fixed_0",
+        "5e99b6bc567f1bd0e20064c64abf1325a506ee31_fixed_6",
+        "66f182671a0bbbdd2d44be66feff52c787dab74d_fixed_0"
+      ],
+      "confidence": 0.8723,
+      "conflict_flag": false,
+      "mode_used": "bm25",
+      "signals": {
+        "sufficiency": 0.6807,
+        "chunk_agreement": 0.6573,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8723
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "The premise is not supported by the chunks. There is no evidence that ETH Zurich merged with the University of Zurich. The chunks describe cooperation between the two institutions (e.g., a joint childcare foundation 'kihz' under a 2002 cooperation agreement, and a joint competence centre for personalised medicine in 2014), and note that in 1857 it was agreed the University of Zurich would also be housed in the new university building designed by Semper, but none of this constitutes a merger.",
+    "citations": [
+      "03be73c7d06868ebe19d1fd227d8082b717f77af_fixed_0",
+      "5e99b6bc567f1bd0e20064c64abf1325a506ee31_fixed_6",
+      "66f182671a0bbbdd2d44be66feff52c787dab74d_fixed_0"
+    ],
+    "confidence": 0.8723,
+    "conflict_flag": false,
+    "mode_used": "bm25",
+    "signals": {
+      "sufficiency": 0.6807,
+      "chunk_agreement": 0.6573,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.8723
+    }
+  }
+}

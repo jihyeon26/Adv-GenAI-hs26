@@ -1,0 +1,149 @@
+{
+  "qid": "9",
+  "query": "how do alpine plants respond to climate change?",
+  "profile": {
+    "lang": "en",
+    "query_type": "definition",
+    "ambiguity_flag": true,
+    "ambiguity_reason": "The query asks for a general biological/ecological phenomenon rather than a specific fact, person, project, or answer about ETH; it is open-ended and could be answered many ways depending on scope and emphasis.",
+    "entities": [
+      "alpine plants",
+      "climate change"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1529,
+      "lang": "en",
+      "query_type": "definition",
+      "ambiguity_flag": true,
+      "ambiguity_reason": "The query asks for a general biological/ecological phenomenon rather than a specific fact, person, project, or answer about ETH; it is open-ended and could be answered many ways depending on scope and emphasis.",
+      "entities": [
+        "alpine plants",
+        "climate change"
+      ],
+      "initial_mode": "dense"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 22106,
+      "mode": "dense",
+      "query": "how do alpine plants respond to climate change?",
+      "n_chunks": 8,
+      "top_ids": [
+        "25f2e4c15dc8a630784eb1d377c4f27466542312_fixed_1",
+        "25f2e4c15dc8a630784eb1d377c4f27466542312_fixed_0",
+        "25f2e4c15dc8a630784eb1d377c4f27466542312_fixed_2",
+        "73b3c47e0f280f88dd19d897f54fc90310ab4658_fixed_1",
+        "25f2e4c15dc8a630784eb1d377c4f27466542312_fixed_3"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 22222,
+      "signals": {
+        "sufficiency": 0.9113,
+        "chunk_agreement": 0.8548,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 1,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 22222,
+      "action": "generate",
+      "reason": "sufficiency 0.91 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 33507,
+      "draft_answer": "According to the ETH research, alpine plants respond to climate change in several ways:\n\n1. **Upward migration and new competition**: As temperatures rise, plant species from lower elevations move upward into alpine and subalpine zones. These lowland plants are typically bigger and grow faster, giving them a competitive edge and threatening to displace smaller alpine species by literally leaving them in the shadows.\n\n2. **Shifts in community composition**: New species bring new interactions, leading to changes in the species composition of alpine and subalpine plant communities. At the tree line, newcomers initially struggle against dense, long-established vegetation, but as warming continues they gain a competitive advantage.\n\n3. **Loss of resource competition**: Experiments transplanting alpine plants from 2,000 m down to 1,400 m (simulating future climate) showed that some alpine species (e.g., lady's mantle/Alchemilla) cope well, while others have already lost the battle for resources against competitors better adapted to warm, drier temperatures.\n\n4. **Slow dispersal as a limiting factor**: The upward conquest by lowland plants is slower than expected, partly due to poor seed dispersal — many rely on animals (e.g., cows, and possibly deer and chamois) to carry their seeds.\n\n5. **Indirect effects via new trophic interactions**: Mobile herbivorous insects move upslope faster than sedentary plants, so alpine plants face new herbivores they are not prepared to defend against, reorganising competitive interactions among alpine species and restructuring the community.\n\nOverall, change in alpine flora appears inevitable, with shifts in both species composition and ecological interactions.",
+      "citations": [
+        "25f2e4c15dc8a630784eb1d377c4f27466542312_fixed_0",
+        "25f2e4c15dc8a630784eb1d377c4f27466542312_fixed_1",
+        "25f2e4c15dc8a630784eb1d377c4f27466542312_fixed_2",
+        "73b3c47e0f280f88dd19d897f54fc90310ab4658_fixed_1"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 33507,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 38399,
+      "grounded": true,
+      "grounding_score": 0.98,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "All claims in the draft are supported by the evidence chunks, including upward migration, competitive displacement, the Alchemilla/lady's mantle example, slow dispersal via animals like cows (and the planned deer/chamois study), and the indirect trophic effects from herbivorous insects moving upslope faster than plants.",
+      "signals": {
+        "sufficiency": 0.9113,
+        "chunk_agreement": 0.8548,
+        "grounding": 0.98,
+        "contradiction": 0.0,
+        "ambiguity": 1,
+        "confidence": 0.9565
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 38399,
+      "action": "answer",
+      "reason": "grounded (score 0.98) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 38399,
+      "action": "answer",
+      "answer": "According to the ETH research, alpine plants respond to climate change in several ways:\n\n1. **Upward migration and new competition**: As temperatures rise, plant species from lower elevations move upward into alpine and subalpine zones. These lowland plants are typically bigger and grow faster, giving them a competitive edge and threatening to displace smaller alpine species by literally leaving them in the shadows.\n\n2. **Shifts in community composition**: New species bring new interactions, leading to changes in the species composition of alpine and subalpine plant communities. At the tree line, newcomers initially struggle against dense, long-established vegetation, but as warming continues they gain a competitive advantage.\n\n3. **Loss of resource competition**: Experiments transplanting alpine plants from 2,000 m down to 1,400 m (simulating future climate) showed that some alpine species (e.g., lady's mantle/Alchemilla) cope well, while others have already lost the battle for resources against competitors better adapted to warm, drier temperatures.\n\n4. **Slow dispersal as a limiting factor**: The upward conquest by lowland plants is slower than expected, partly due to poor seed dispersal — many rely on animals (e.g., cows, and possibly deer and chamois) to carry their seeds.\n\n5. **Indirect effects via new trophic interactions**: Mobile herbivorous insects move upslope faster than sedentary plants, so alpine plants face new herbivores they are not prepared to defend against, reorganising competitive interactions among alpine species and restructuring the community.\n\nOverall, change in alpine flora appears inevitable, with shifts in both species composition and ecological interactions.",
+      "citations": [
+        "25f2e4c15dc8a630784eb1d377c4f27466542312_fixed_0",
+        "25f2e4c15dc8a630784eb1d377c4f27466542312_fixed_1",
+        "25f2e4c15dc8a630784eb1d377c4f27466542312_fixed_2",
+        "73b3c47e0f280f88dd19d897f54fc90310ab4658_fixed_1"
+      ],
+      "confidence": 0.9565,
+      "conflict_flag": false,
+      "mode_used": "dense",
+      "signals": {
+        "sufficiency": 0.9113,
+        "chunk_agreement": 0.8548,
+        "grounding": 0.98,
+        "contradiction": 0.0,
+        "ambiguity": 1,
+        "confidence": 0.9565
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "According to the ETH research, alpine plants respond to climate change in several ways:\n\n1. **Upward migration and new competition**: As temperatures rise, plant species from lower elevations move upward into alpine and subalpine zones. These lowland plants are typically bigger and grow faster, giving them a competitive edge and threatening to displace smaller alpine species by literally leaving them in the shadows.\n\n2. **Shifts in community composition**: New species bring new interactions, leading to changes in the species composition of alpine and subalpine plant communities. At the tree line, newcomers initially struggle against dense, long-established vegetation, but as warming continues they gain a competitive advantage.\n\n3. **Loss of resource competition**: Experiments transplanting alpine plants from 2,000 m down to 1,400 m (simulating future climate) showed that some alpine species (e.g., lady's mantle/Alchemilla) cope well, while others have already lost the battle for resources against competitors better adapted to warm, drier temperatures.\n\n4. **Slow dispersal as a limiting factor**: The upward conquest by lowland plants is slower than expected, partly due to poor seed dispersal — many rely on animals (e.g., cows, and possibly deer and chamois) to carry their seeds.\n\n5. **Indirect effects via new trophic interactions**: Mobile herbivorous insects move upslope faster than sedentary plants, so alpine plants face new herbivores they are not prepared to defend against, reorganising competitive interactions among alpine species and restructuring the community.\n\nOverall, change in alpine flora appears inevitable, with shifts in both species composition and ecological interactions.",
+    "citations": [
+      "25f2e4c15dc8a630784eb1d377c4f27466542312_fixed_0",
+      "25f2e4c15dc8a630784eb1d377c4f27466542312_fixed_1",
+      "25f2e4c15dc8a630784eb1d377c4f27466542312_fixed_2",
+      "73b3c47e0f280f88dd19d897f54fc90310ab4658_fixed_1"
+    ],
+    "confidence": 0.9565,
+    "conflict_flag": false,
+    "mode_used": "dense",
+    "signals": {
+      "sufficiency": 0.9113,
+      "chunk_agreement": 0.8548,
+      "grounding": 0.98,
+      "contradiction": 0.0,
+      "ambiguity": 1,
+      "confidence": 0.9565
+    }
+  }
+}

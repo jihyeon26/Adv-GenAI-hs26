@@ -1,0 +1,152 @@
+{
+  "qid": "25",
+  "query": "does eth organize any competitions?",
+  "profile": {
+    "lang": "en",
+    "query_type": "list",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "eth",
+      "competitions"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1326,
+      "lang": "en",
+      "query_type": "list",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "eth",
+        "competitions"
+      ],
+      "initial_mode": "voting"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 9776,
+      "mode": "voting",
+      "query": "does eth organize any competitions?",
+      "n_chunks": 8,
+      "top_ids": [
+        "eb0e19ed9f019b8dce0ad01a0b9d33edbc7420c5_fixed_1",
+        "37de755d6ea3edff6ae42f04b5be29642204cf6f_fixed_2",
+        "1840dc4d43aa5cba4095f8ff76637cab4be6b1c6_fixed_0",
+        "5d6d1fdfbdbdeab5ca6f23ed05e53319449c3213_fixed_0",
+        "d1492264050da44cf302fb1b787381508ba4b4ac_fixed_2"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 9794,
+      "signals": {
+        "sufficiency": 0.7896,
+        "chunk_agreement": 0.6658,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 9794,
+      "action": "generate",
+      "reason": "sufficiency 0.79 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 19767,
+      "draft_answer": "Yes. ETH Zurich organises or co-organises several competitions, including: the Energy Efficiency Challenge for employees and students; the Venture start-up competition, run by the Venture Foundation in cooperation with ETH Zurich, McKinsey & Company, Knecht Holding, Innosuisse and EPFL; a photo competition on the Hönggerberg campus run by Real Estate Management, Services and Corporate Communications; the PEKO staff commission's ideas competition; and upcoming architectural competitions related to the university district development.",
+      "citations": [
+        "eb0e19ed9f019b8dce0ad01a0b9d33edbc7420c5_fixed_1",
+        "37de755d6ea3edff6ae42f04b5be29642204cf6f_fixed_2",
+        "5d6d1fdfbdbdeab5ca6f23ed05e53319449c3213_fixed_0",
+        "d1492264050da44cf302fb1b787381508ba4b4ac_fixed_2",
+        "1840dc4d43aa5cba4095f8ff76637cab4be6b1c6_fixed_0"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 19767,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 22795,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "All competitions mentioned in the draft (Energy Efficiency Challenge, Venture, Hönggerberg photo competition, PEKO ideas competition, upcoming architectural competitions) are directly supported by the evidence chunks.",
+      "signals": {
+        "sufficiency": 0.7896,
+        "chunk_agreement": 0.6658,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.9158
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 22795,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 22795,
+      "action": "answer",
+      "answer": "Yes. ETH Zurich organises or co-organises several competitions, including: the Energy Efficiency Challenge for employees and students; the Venture start-up competition, run by the Venture Foundation in cooperation with ETH Zurich, McKinsey & Company, Knecht Holding, Innosuisse and EPFL; a photo competition on the Hönggerberg campus run by Real Estate Management, Services and Corporate Communications; the PEKO staff commission's ideas competition; and upcoming architectural competitions related to the university district development.",
+      "citations": [
+        "eb0e19ed9f019b8dce0ad01a0b9d33edbc7420c5_fixed_1",
+        "37de755d6ea3edff6ae42f04b5be29642204cf6f_fixed_2",
+        "5d6d1fdfbdbdeab5ca6f23ed05e53319449c3213_fixed_0",
+        "d1492264050da44cf302fb1b787381508ba4b4ac_fixed_2",
+        "1840dc4d43aa5cba4095f8ff76637cab4be6b1c6_fixed_0"
+      ],
+      "confidence": 0.9158,
+      "conflict_flag": false,
+      "mode_used": "voting",
+      "signals": {
+        "sufficiency": 0.7896,
+        "chunk_agreement": 0.6658,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.9158
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "Yes. ETH Zurich organises or co-organises several competitions, including: the Energy Efficiency Challenge for employees and students; the Venture start-up competition, run by the Venture Foundation in cooperation with ETH Zurich, McKinsey & Company, Knecht Holding, Innosuisse and EPFL; a photo competition on the Hönggerberg campus run by Real Estate Management, Services and Corporate Communications; the PEKO staff commission's ideas competition; and upcoming architectural competitions related to the university district development.",
+    "citations": [
+      "eb0e19ed9f019b8dce0ad01a0b9d33edbc7420c5_fixed_1",
+      "37de755d6ea3edff6ae42f04b5be29642204cf6f_fixed_2",
+      "5d6d1fdfbdbdeab5ca6f23ed05e53319449c3213_fixed_0",
+      "d1492264050da44cf302fb1b787381508ba4b4ac_fixed_2",
+      "1840dc4d43aa5cba4095f8ff76637cab4be6b1c6_fixed_0"
+    ],
+    "confidence": 0.9158,
+    "conflict_flag": false,
+    "mode_used": "voting",
+    "signals": {
+      "sufficiency": 0.7896,
+      "chunk_agreement": 0.6658,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.9158
+    }
+  }
+}

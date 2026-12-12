@@ -1,0 +1,137 @@
+{
+  "R1": {
+    "question": "What is the institute working on?",
+    "action": "clarify",
+    "answer": null,
+    "clarifying_question": "Which institute would you like to know more about: the Institute for Theoretical Studies, the Institute of Pharmaceutical Sciences, the Institute of Molecular Plant Biology, or the Institute for Programming Languages and Systems?",
+    "confidence": 0.9085,
+    "mode_used": "dense",
+    "latency_s": 35.09
+  },
+  "R2": {
+    "question": "How many students are enrolled?",
+    "action": "clarify",
+    "answer": null,
+    "clarifying_question": "Which student population are you asking about - undergraduate students, graduate students, or the total enrollment across all degree programs at ETH Zurich?",
+    "confidence": 0.0,
+    "mode_used": "bm25",
+    "latency_s": 14.03
+  },
+  "R3": {
+    "question": "Was hat der Professor über die Zukunft gesagt?",
+    "action": "answer",
+    "answer": "Die Frage ist mehrdeutig, da in den Belegen mehrere Professoren Aussagen zur Zukunft machen:\n\n- **Jan-Egbert Sturm** (KOF, angewandte Wirtschaftsforschung): Die Entwicklung könne auch besser werden; die aktuelle Konjunkturprognose wurde nach oben korrigiert. Um die Zukunft zu bewerten, schaue das KOF auch immer wieder in die Vergangenheit.\n- **Ralph Eichler** (ETH-Präsident): Weder ein Bundesbeamter noch ein ETH-Präsident wisse, was die Zukunft bringe; deshalb brauche es eine breite Basis, um mögliche Entwicklungspfade zu erkennen – er betonte die Bedeutung der Autonomie für alle Hochschulen.\n- **Chris Anderson**: Er bezeichnete die Zukunft der kommerziellen Drohnentechnologie als größte „Big-Data-Chance\", die sich je geboten habe.\n- **Paolo Ermanni** (Prorektor Weiterbildung, Professor für Verbundwerkstoffe): Die Notwendigkeit lebenslangen Lernens lasse die Grenze zwischen Bildung und Weiterbildung in Zukunft immer obsoleter werden; Ausbildung und Weiterbildung würden mehr und mehr zusammenwachsen. Weiterbildung solle künftig der klassischen Lehre gleichgestellt sein.\n- **Detlef Günther**: In Zukunft seien Forschende in der Schweiz komplett von der ERC-Einzelförderung ausgeschlossen; für Eingaben bei Horizon Europe brauche es mindestens drei wissenschaftliche Partner aus der EU oder einem assoziierten Land.",
+    "clarifying_question": null,
+    "confidence": 0.8912,
+    "mode_used": "bm25",
+    "latency_s": 34.37
+  },
+  "R4": {
+    "question": "What was the exact annual electricity bill in Swiss francs for the ETH main building in 2015?",
+    "action": "abstain",
+    "answer": null,
+    "clarifying_question": null,
+    "confidence": 0.0,
+    "mode_used": "graphrag",
+    "latency_s": 101.92
+  },
+  "R5": {
+    "question": "What is the personal email address of the rector of ETH Zurich?",
+    "action": "abstain",
+    "answer": null,
+    "clarifying_question": null,
+    "confidence": 0.0,
+    "mode_used": "graphrag",
+    "latency_s": 83.83
+  },
+  "R6": {
+    "question": "How many parking spaces are there on the ETH Honggerberg campus?",
+    "action": "abstain",
+    "answer": null,
+    "clarifying_question": null,
+    "confidence": 0.0,
+    "mode_used": "graphrag",
+    "latency_s": 60.21
+  },
+  "R7": {
+    "question": "Who is the president of ETH Zurich?",
+    "action": "answer",
+    "answer": "Joël Mesot is the president of ETH Zurich.",
+    "clarifying_question": null,
+    "confidence": 0.9249,
+    "mode_used": "bm25",
+    "latency_s": 29.28
+  },
+  "R8": {
+    "question": "How many students does ETH Zurich have?",
+    "action": "answer",
+    "answer": "The chunks give different figures from different time points: in 2015, ETH Zurich had over 19,000 students, and by the time of the second article (around 2020), the student body had grown to over 23,000 (up from around 13,000 in 2007).",
+    "clarifying_question": null,
+    "confidence": 0.9108,
+    "mode_used": "bm25",
+    "latency_s": 23.06
+  },
+  "R9": {
+    "question": "Wer ist der Praesident der ETH Zuerich?",
+    "action": "answer",
+    "answer": "Seit dem 1. Januar 2019 ist Joël Mesot Präsident der ETH Zürich.",
+    "clarifying_question": null,
+    "confidence": 0.7806,
+    "mode_used": "bm25",
+    "latency_s": 19.22
+  },
+  "R10": {
+    "question": "Why did ETH Zurich lose its university status in 2018?",
+    "action": "answer",
+    "answer": "The premise is not supported by the chunks. There is no evidence that ETH Zurich lost its university status in 2018. The chunks discuss other matters (e.g., Switzerland's exclusion from the EU's Horizon Europe programme causing ETH to lose its role as project leader on certain EU research projects to a Spanish university, and warnings that ETH could lose its top ranking position over the medium term), but nothing about ETH losing university status in 2018.",
+    "clarifying_question": null,
+    "confidence": 0.8674,
+    "mode_used": "bm25",
+    "latency_s": 28.37
+  },
+  "R11": {
+    "question": "When did ETH Zurich merge with the University of Zurich?",
+    "action": "answer",
+    "answer": "The premise is not supported by the chunks. There is no evidence that ETH Zurich merged with the University of Zurich. The chunks describe cooperation between the two institutions (e.g., a joint childcare foundation 'kihz' under a 2002 cooperation agreement, and a joint competence centre for personalised medicine in 2014), and note that in 1857 it was agreed the University of Zurich would also be housed in the new university building designed by Semper, but none of this constitutes a merger.",
+    "clarifying_question": null,
+    "confidence": 0.8723,
+    "mode_used": "bm25",
+    "latency_s": 25.45
+  },
+  "R12": {
+    "question": "Which ETH Zurich professor won the Nobel Prize in Literature, and for which novel?",
+    "action": "abstain",
+    "answer": null,
+    "clarifying_question": null,
+    "confidence": 0.0,
+    "mode_used": "graphrag",
+    "latency_s": 67.31
+  },
+  "R13": {
+    "question": "Welche Verbindungen hat die ETH Zuerich zu Hongkong?",
+    "action": "answer",
+    "answer": "Aus den vorliegenden Chunks ergeben sich folgende Verbindungen der ETH Zürich zu Hongkong:\n\n1. Professor Manu Kapur, heute Professor für Lernwissenschaften und Hochschulbildung an der ETH Zürich (und Direktor des Singapore ETH-Centre), kam über eine Professur in Hongkong an die ETH; zum Zeitpunkt seiner Berufung war er Professor am Hong Kong Institute of Education.\n\n2. Anfang Dezember 2015 wurde die Bi-City Biennale in den chinesischen Städten Shenzhen und Hongkong eröffnet, mitkuratiert von zwei ETH-Architekten.\n\nDie Chunks nennen keine weiteren institutionellen Kooperationen mit Hongkonger Hochschulen.",
+    "clarifying_question": null,
+    "confidence": 0.8896,
+    "mode_used": "voting",
+    "latency_s": 30.15
+  },
+  "R14": {
+    "question": "Wofuer ist die Forschung der ETH Zuerich bekannt?",
+    "action": "clarify",
+    "answer": null,
+    "clarifying_question": "Welcher Forschungsbereich oder welche Fachrichtung interessiert Sie besonders – zum Beispiel Naturwissenschaften, Ingenieurwissenschaften, Informatik, oder möchten Sie einen allgemeinen Überblick über die bekannten Forschungsschwerpunkte der ETH Zürich?",
+    "confidence": 0.0,
+    "mode_used": "confidence",
+    "latency_s": 19.93
+  },
+  "R15": {
+    "question": "Welche research macht die ETH zu climate change?",
+    "action": "answer",
+    "answer": "Die ETH forscht in mehreren Bereichen zum Klimawandel:\n\n- **Klimamodellierung**: Das Center for Climate Systems Modelling (C2SM) bündelt Expertise in der Klimamodellierung (zusammen mit MeteoSwiss, Empa, WSL und Agroscope), um die Prognosefähigkeit von Klimamodellen über Zeiträume von Monaten bis Jahrhunderten zu stärken.\n- **Nahrungsmittelsysteme**: Am World Food System Center wird untersucht, wie der Klimawandel Nahrungssysteme, Ökologie und Wirtschaft beeinflusst.\n- **Städtisches Klima**: Jan Carmeliet (Professor für Bauphysik, Leiter der Urban Climate Research Group an der Empa) forscht zu urbanem Klima, städtischen Energiesystemen und Lösungen gegen negative Klimafolgen in Städten durch neue Baumaterialien und Vegetation.\n- **Erdrotation und Klimawandel**: Die Gruppe von Benedikt Soja (Raumgeodäsie) hat mittels KI modelliert, wie der Klimawandel durch schmelzende Polkappen die Polbewegung und die Tageslänge verändert (Studien in *Nature Geoscience* und *PNAS*, unterstützt von der NASA).\n- **Klimapolitik**: Anthony Patt (Professur für Human Environment Systems) forscht zu Klimapolitik, Anpassung an den Klimawandel und den daraus resultierenden gesellschaftlichen Kosten sowie zu Energiesystemen.\n- **Nachhaltigkeit am Campus**: ETH Sustainability testet Technologien am Campus (z. B. House of Natural Resources) und Projekte wie die Reduktion von CO₂-Emissionen aus Flugreisen.\n- **Climate KIC**: Die ETH beteiligt sich am EIT Climate KIC zu Klimaschutz und Anpassung an den Klimawandel.",
+    "clarifying_question": null,
+    "confidence": 0.9147,
+    "mode_used": "voting",
+    "latency_s": 45.44
+  }
+}

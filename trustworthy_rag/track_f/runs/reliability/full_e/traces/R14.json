@@ -1,0 +1,94 @@
+{
+  "qid": "R14",
+  "query": "Wofuer ist die Forschung der ETH Zuerich bekannt?",
+  "profile": {
+    "lang": "de",
+    "query_type": "opinion",
+    "ambiguity_flag": true,
+    "ambiguity_reason": "The query asks what ETH Zurich research is 'known for', which is subjective and open-ended without a criterion for what counts as the main areas of recognition.",
+    "entities": [
+      "eth zurich",
+      "research"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 2033,
+      "lang": "de",
+      "query_type": "opinion",
+      "ambiguity_flag": true,
+      "ambiguity_reason": "The query asks what ETH Zurich research is 'known for', which is subjective and open-ended without a criterion for what counts as the main areas of recognition.",
+      "entities": [
+        "eth zurich",
+        "research"
+      ],
+      "initial_mode": "confidence"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 18668,
+      "mode": "confidence",
+      "query": "Wofuer ist die Forschung der ETH Zuerich bekannt?",
+      "n_chunks": 8,
+      "top_ids": [
+        "82cdaaa8ad800684c51279b0d520fd34be1cc14b_fixed_2",
+        "a59dd4c1769d81bfbf9c557b84de8be8c3c6836e_fixed_0",
+        "7de604d9d054a685a8923a355359116bc9f4e8d3_fixed_1",
+        "44e264d4387ea6e18b5b54f8d13eca28c6acf8f2_fixed_0",
+        "9fcda5d0772d3551a362171fd55f8bea36470d07_fixed_2"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 18687,
+      "signals": {
+        "sufficiency": 0.6012,
+        "chunk_agreement": 0.649,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 1,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 18687,
+      "action": "clarify",
+      "reason": "ambiguity flag set (The query asks what ETH Zurich research is 'known for', which is subjective and open-ended without a criterion for what counts as the main areas of recognition.); evidence not strong (sufficiency 0.60 < 0.65) → clarify instead of answering",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 19928,
+      "action": "clarify",
+      "answer": null,
+      "clarifying_question": "Welcher Forschungsbereich oder welche Fachrichtung interessiert Sie besonders – zum Beispiel Naturwissenschaften, Ingenieurwissenschaften, Informatik, oder möchten Sie einen allgemeinen Überblick über die bekannten Forschungsschwerpunkte der ETH Zürich?",
+      "confidence": 0.0,
+      "mode_used": "confidence",
+      "signals": {
+        "sufficiency": 0.6012,
+        "chunk_agreement": 0.649,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 1,
+        "confidence": 0.0
+      }
+    }
+  ],
+  "final": {
+    "action": "clarify",
+    "answer": null,
+    "clarifying_question": "Welcher Forschungsbereich oder welche Fachrichtung interessiert Sie besonders – zum Beispiel Naturwissenschaften, Ingenieurwissenschaften, Informatik, oder möchten Sie einen allgemeinen Überblick über die bekannten Forschungsschwerpunkte der ETH Zürich?",
+    "confidence": 0.0,
+    "mode_used": "confidence",
+    "signals": {
+      "sufficiency": 0.6012,
+      "chunk_agreement": 0.649,
+      "grounding": 0.0,
+      "contradiction": 0.0,
+      "ambiguity": 1,
+      "confidence": 0.0
+    }
+  }
+}

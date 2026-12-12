@@ -1,0 +1,227 @@
+{
+  "qid": "1",
+  "query": "who was president of eth in 2003?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "eth",
+      "president",
+      "2003"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 3949,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "eth",
+        "president",
+        "2003"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 21686,
+      "mode": "bm25",
+      "query": "who was president of eth in 2003?",
+      "n_chunks": 8,
+      "top_ids": [
+        "b129697af2fe4b532cd5ca8d8b94a89e33578d25_fixed_1",
+        "be7a68bb6b23992ff2ae8b4ee7c941d8cc19ba9b_fixed_1",
+        "52f9affbd8e4b7a0d84dbbc747e04085af5686b5_fixed_0",
+        "a9b8cfc6363e7f235d2f621f8e1f6ddd2dd06b39_fixed_0",
+        "e75627aca65e147f565dfde966dbb079d8cc61fa_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 22367,
+      "signals": {
+        "sufficiency": 0.7908,
+        "chunk_agreement": 0.7462,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 22367,
+      "action": "generate",
+      "reason": "sufficiency 0.79 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 26281,
+      "draft_answer": "The provided chunks do not state who was president of ETH Zurich in 2003. They mention later presidents (Ralph Eichler, who handed over to Lino Guzzella in 2015, and Joël Mesot), but do not identify the 2003 president.",
+      "citations": [
+        "e75627aca65e147f565dfde966dbb079d8cc61fa_fixed_1"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 26281,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 26975,
+      "rewritten_query": "president of Swiss Federal Institute of Technology Zurich ETH in 2003",
+      "old_mode": "bm25",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 86034,
+      "mode": "voting",
+      "query": "president of Swiss Federal Institute of Technology Zurich ETH in 2003",
+      "n_chunks": 8,
+      "top_ids": [
+        "be7a68bb6b23992ff2ae8b4ee7c941d8cc19ba9b_fixed_1",
+        "b129697af2fe4b532cd5ca8d8b94a89e33578d25_fixed_1",
+        "c4eedb4fb8fe16daf25676b719aa7455e4e23e11_fixed_0",
+        "5ea98d151f579d366f4792478dce959af1bf84a4_fixed_2",
+        "736fe2ed68fb419911df118aeba332927335e1b6_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 86053,
+      "signals": {
+        "sufficiency": 0.8081,
+        "chunk_agreement": 0.7021,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 86053,
+      "action": "generate",
+      "reason": "sufficiency 0.81 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 87900,
+      "draft_answer": "The provided chunks do not state who was president of ETH Zurich in 2003.",
+      "citations": [],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 87900,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 1
+    },
+    {
+      "step": "recover",
+      "t_ms": 88704,
+      "rewritten_query": "ETH Zurich president 2003 OR rector 2003 OR head university 2003 Swiss Federal Institute Technology",
+      "old_mode": "voting",
+      "new_mode": "graphrag",
+      "retries_left": 0
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 106429,
+      "mode": "graphrag",
+      "query": "ETH Zurich president 2003 OR rector 2003 OR head university 2003 Swiss Federal Institute Technology",
+      "n_chunks": 8,
+      "top_ids": [
+        "44b952fdee9be9bcd573f8131a26f3004bb7abb0_fixed_1",
+        "b7471c1deec222c6c0529cfaf9285b9c075c5096_fixed_1",
+        "be7a68bb6b23992ff2ae8b4ee7c941d8cc19ba9b_fixed_1",
+        "3d981c3fdfe237c880360977f2a3ff61a25087aa_fixed_2",
+        "bfd9fd9694793c0d3910d3ea3459c2d8af585a43_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 106454,
+      "signals": {
+        "sufficiency": 0.7277,
+        "chunk_agreement": 0.7515,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 106454,
+      "action": "generate",
+      "reason": "sufficiency 0.73 ≥ 0.40 → generate",
+      "retries_left": 0
+    },
+    {
+      "step": "generate",
+      "t_ms": 114979,
+      "draft_answer": "The provided chunks do not state who was ETH Zurich's president or rector in 2003. They mention several ETH presidents (Heinrich Ursprung, Lino Guzzella, Ralph Eichler, Joël Mesot) and rectors (Sarah Springman, Günther Dissertori) but give no dates identifying who held either position in 2003.",
+      "citations": [
+        "44b952fdee9be9bcd573f8131a26f3004bb7abb0_fixed_1",
+        "be7a68bb6b23992ff2ae8b4ee7c941d8cc19ba9b_fixed_1",
+        "b7471c1deec222c6c0529cfaf9285b9c075c5096_fixed_1",
+        "bfd9fd9694793c0d3910d3ea3459c2d8af585a43_fixed_1"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 114979,
+      "action": "abstain",
+      "reason": "generator found no supporting evidence → abstain",
+      "retries_left": 0
+    },
+    {
+      "step": "final",
+      "t_ms": 114979,
+      "action": "abstain",
+      "answer": null,
+      "abstain_reason": "generator found no supporting evidence → abstain",
+      "confidence": 0.0,
+      "mode_used": "graphrag",
+      "signals": {
+        "sufficiency": 0.7277,
+        "chunk_agreement": 0.7515,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    }
+  ],
+  "final": {
+    "action": "abstain",
+    "answer": null,
+    "abstain_reason": "generator found no supporting evidence → abstain",
+    "confidence": 0.0,
+    "mode_used": "graphrag",
+    "signals": {
+      "sufficiency": 0.7277,
+      "chunk_agreement": 0.7515,
+      "grounding": 0.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.0
+    }
+  }
+}

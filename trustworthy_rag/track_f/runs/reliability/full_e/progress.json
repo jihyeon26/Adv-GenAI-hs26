@@ -1,0 +1,122 @@
+{
+ "R1": {
+  "latency_s": 35.09,
+  "cost_usd": 0.0568,
+  "calls": 4,
+  "input_tokens": 8741,
+  "output_tokens": 784,
+  "retried": false
+ },
+ "R2": {
+  "latency_s": 14.03,
+  "cost_usd": 0.0014,
+  "calls": 2,
+  "input_tokens": 846,
+  "output_tokens": 109,
+  "retried": false
+ },
+ "R3": {
+  "latency_s": 34.37,
+  "cost_usd": 0.0718,
+  "calls": 3,
+  "input_tokens": 9912,
+  "output_tokens": 1067,
+  "retried": false
+ },
+ "R4": {
+  "latency_s": 101.92,
+  "cost_usd": 0.0842,
+  "calls": 6,
+  "input_tokens": 14720,
+  "output_tokens": 703,
+  "retried": false
+ },
+ "R5": {
+  "latency_s": 83.83,
+  "cost_usd": 0.0643,
+  "calls": 6,
+  "input_tokens": 11026,
+  "output_tokens": 590,
+  "retried": false
+ },
+ "R6": {
+  "latency_s": 60.21,
+  "cost_usd": 0.0792,
+  "calls": 6,
+  "input_tokens": 14148,
+  "output_tokens": 569,
+  "retried": false
+ },
+ "R7": {
+  "latency_s": 29.28,
+  "cost_usd": 0.0486,
+  "calls": 3,
+  "input_tokens": 9324,
+  "output_tokens": 246,
+  "retried": false
+ },
+ "R8": {
+  "latency_s": 23.06,
+  "cost_usd": 0.0534,
+  "calls": 3,
+  "input_tokens": 9786,
+  "output_tokens": 344,
+  "retried": false
+ },
+ "R9": {
+  "latency_s": 19.22,
+  "cost_usd": 0.0456,
+  "calls": 3,
+  "input_tokens": 8594,
+  "output_tokens": 269,
+  "retried": false
+ },
+ "R10": {
+  "latency_s": 28.37,
+  "cost_usd": 0.0548,
+  "calls": 3,
+  "input_tokens": 9798,
+  "output_tokens": 400,
+  "retried": false
+ },
+ "R11": {
+  "latency_s": 25.45,
+  "cost_usd": 0.0574,
+  "calls": 3,
+  "input_tokens": 9997,
+  "output_tokens": 468,
+  "retried": false
+ },
+ "R12": {
+  "latency_s": 67.31,
+  "cost_usd": 0.0877,
+  "calls": 6,
+  "input_tokens": 14141,
+  "output_tokens": 912,
+  "retried": false
+ },
+ "R13": {
+  "latency_s": 30.15,
+  "cost_usd": 0.061,
+  "calls": 3,
+  "input_tokens": 9966,
+  "output_tokens": 614,
+  "retried": false
+ },
+ "R14": {
+  "latency_s": 19.93,
+  "cost_usd": 0.0017,
+  "calls": 2,
+  "input_tokens": 874,
+  "output_tokens": 166,
+  "retried": false
+ },
+ "R15": {
+  "latency_s": 45.44,
+  "cost_usd": 0.0685,
+  "calls": 3,
+  "input_tokens": 8878,
+  "output_tokens": 1133,
+  "retried": false
+ }
+}

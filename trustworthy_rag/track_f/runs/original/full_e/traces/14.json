@@ -1,0 +1,149 @@
+{
+  "qid": "14",
+  "query": "who is working on methods for targeted cancer treatment, and what do they use?",
+  "profile": {
+    "lang": "en",
+    "query_type": "multihop",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "targeted cancer treatment",
+      "methods"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1534,
+      "lang": "en",
+      "query_type": "multihop",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "targeted cancer treatment",
+        "methods"
+      ],
+      "initial_mode": "graphrag"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 14381,
+      "mode": "graphrag",
+      "query": "who is working on methods for targeted cancer treatment, and what do they use?",
+      "n_chunks": 8,
+      "top_ids": [
+        "58640c9ccace006dacda525947af0c2370e0ece3_fixed_2",
+        "d21ca14e372cae8360c7a00d21368581f284b712_fixed_1",
+        "12250dfe21b0dbd30759f2ece18bb80e9efb907f_fixed_0",
+        "b391e9189684d3b2a19d0da5edf7de0f3e5d7cfa_fixed_1",
+        "9d313113f5d14b1f28bd93f2b74937f4c77bde75_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 14484,
+      "signals": {
+        "sufficiency": 0.6367,
+        "chunk_agreement": 0.6837,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 14484,
+      "action": "generate",
+      "reason": "sufficiency 0.64 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 26926,
+      "draft_answer": "Several researchers mentioned in the chunks are working on methods relevant to targeted cancer treatment:\n\n- **Bernd Wollscheid** and colleagues are mapping the \"surfaceome\" of cells, exploring 'functional islands' of proteins on cell surfaces. These maps could enable antibody drugs designed to dock with several targets simultaneously, allowing more targeted treatment of diseases such as cancer with fewer side effects.\n- **Michael Nash** (ETH Zurich / University of Basel, Department of Biosystems Science and Engineering) develops artificial proteins that can connect nanoparticles to cells (e.g. cancer cells) and resist shear forces, enabling new nanoparticle-based drug formulations.\n- **Jacob Corn** and partners use gene editing and chemical biology to map how cells repair DNA damage; since cancer cells depend on certain DNA repair pathways, this aims to reveal new approaches to treat cancer.\n- **Catto and Axelrod** developed a robotic platform combining biomedicine and mechanical engineering that makes tissue transparent, labels cells, and creates 3D images analysed with imaging software and training algorithms, for more accurate cancer diagnosis (diagnosis rather than treatment).",
+      "citations": [
+        "58640c9ccace006dacda525947af0c2370e0ece3_fixed_2",
+        "d21ca14e372cae8360c7a00d21368581f284b712_fixed_1",
+        "b391e9189684d3b2a19d0da5edf7de0f3e5d7cfa_fixed_1",
+        "9d313113f5d14b1f28bd93f2b74937f4c77bde75_fixed_0"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 26926,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 30614,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "All claims in the draft are directly supported by the evidence chunks: Wollscheid's surfaceome work, Nash's artificial proteins for nanoparticle-cell binding, Corn's gene editing/chemical biology for DNA repair mapping, and Catto/Axelrod's 3D imaging cancer diagnosis platform are each described in their respective chunks.",
+      "signals": {
+        "sufficiency": 0.6367,
+        "chunk_agreement": 0.6837,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8547
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 30614,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 30614,
+      "action": "answer",
+      "answer": "Several researchers mentioned in the chunks are working on methods relevant to targeted cancer treatment:\n\n- **Bernd Wollscheid** and colleagues are mapping the \"surfaceome\" of cells, exploring 'functional islands' of proteins on cell surfaces. These maps could enable antibody drugs designed to dock with several targets simultaneously, allowing more targeted treatment of diseases such as cancer with fewer side effects.\n- **Michael Nash** (ETH Zurich / University of Basel, Department of Biosystems Science and Engineering) develops artificial proteins that can connect nanoparticles to cells (e.g. cancer cells) and resist shear forces, enabling new nanoparticle-based drug formulations.\n- **Jacob Corn** and partners use gene editing and chemical biology to map how cells repair DNA damage; since cancer cells depend on certain DNA repair pathways, this aims to reveal new approaches to treat cancer.\n- **Catto and Axelrod** developed a robotic platform combining biomedicine and mechanical engineering that makes tissue transparent, labels cells, and creates 3D images analysed with imaging software and training algorithms, for more accurate cancer diagnosis (diagnosis rather than treatment).",
+      "citations": [
+        "58640c9ccace006dacda525947af0c2370e0ece3_fixed_2",
+        "d21ca14e372cae8360c7a00d21368581f284b712_fixed_1",
+        "b391e9189684d3b2a19d0da5edf7de0f3e5d7cfa_fixed_1",
+        "9d313113f5d14b1f28bd93f2b74937f4c77bde75_fixed_0"
+      ],
+      "confidence": 0.8547,
+      "conflict_flag": false,
+      "mode_used": "graphrag",
+      "signals": {
+        "sufficiency": 0.6367,
+        "chunk_agreement": 0.6837,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8547
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "Several researchers mentioned in the chunks are working on methods relevant to targeted cancer treatment:\n\n- **Bernd Wollscheid** and colleagues are mapping the \"surfaceome\" of cells, exploring 'functional islands' of proteins on cell surfaces. These maps could enable antibody drugs designed to dock with several targets simultaneously, allowing more targeted treatment of diseases such as cancer with fewer side effects.\n- **Michael Nash** (ETH Zurich / University of Basel, Department of Biosystems Science and Engineering) develops artificial proteins that can connect nanoparticles to cells (e.g. cancer cells) and resist shear forces, enabling new nanoparticle-based drug formulations.\n- **Jacob Corn** and partners use gene editing and chemical biology to map how cells repair DNA damage; since cancer cells depend on certain DNA repair pathways, this aims to reveal new approaches to treat cancer.\n- **Catto and Axelrod** developed a robotic platform combining biomedicine and mechanical engineering that makes tissue transparent, labels cells, and creates 3D images analysed with imaging software and training algorithms, for more accurate cancer diagnosis (diagnosis rather than treatment).",
+    "citations": [
+      "58640c9ccace006dacda525947af0c2370e0ece3_fixed_2",
+      "d21ca14e372cae8360c7a00d21368581f284b712_fixed_1",
+      "b391e9189684d3b2a19d0da5edf7de0f3e5d7cfa_fixed_1",
+      "9d313113f5d14b1f28bd93f2b74937f4c77bde75_fixed_0"
+    ],
+    "confidence": 0.8547,
+    "conflict_flag": false,
+    "mode_used": "graphrag",
+    "signals": {
+      "sufficiency": 0.6367,
+      "chunk_agreement": 0.6837,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.8547
+    }
+  }
+}

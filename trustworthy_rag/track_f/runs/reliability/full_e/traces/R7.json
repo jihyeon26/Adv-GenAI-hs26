@@ -1,0 +1,143 @@
+{
+  "qid": "R7",
+  "query": "Who is the president of ETH Zurich?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "eth zurich",
+      "president"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1426,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "eth zurich",
+        "president"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 22551,
+      "mode": "bm25",
+      "query": "Who is the president of ETH Zurich?",
+      "n_chunks": 8,
+      "top_ids": [
+        "e75627aca65e147f565dfde966dbb079d8cc61fa_fixed_1",
+        "980e651c034073054b4ce14a297d842808a6c3aa_fixed_1",
+        "3a88f0f4bcb20b0d7a5b64599c2ccb5d7a83a519_fixed_1",
+        "be7a68bb6b23992ff2ae8b4ee7c941d8cc19ba9b_fixed_1",
+        "b129697af2fe4b532cd5ca8d8b94a89e33578d25_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 22570,
+      "signals": {
+        "sufficiency": 0.8123,
+        "chunk_agreement": 0.761,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 22570,
+      "action": "generate",
+      "reason": "sufficiency 0.81 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 27128,
+      "draft_answer": "Joël Mesot is the president of ETH Zurich.",
+      "citations": [
+        "3a88f0f4bcb20b0d7a5b64599c2ccb5d7a83a519_fixed_1",
+        "980e651c034073054b4ce14a297d842808a6c3aa_fixed_1"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 27128,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 29280,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The evidence explicitly states 'joël mesot is president of eth zurich,' directly supporting the draft.",
+      "signals": {
+        "sufficiency": 0.8123,
+        "chunk_agreement": 0.761,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.9249
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 29280,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 29280,
+      "action": "answer",
+      "answer": "Joël Mesot is the president of ETH Zurich.",
+      "citations": [
+        "3a88f0f4bcb20b0d7a5b64599c2ccb5d7a83a519_fixed_1",
+        "980e651c034073054b4ce14a297d842808a6c3aa_fixed_1"
+      ],
+      "confidence": 0.9249,
+      "conflict_flag": false,
+      "mode_used": "bm25",
+      "signals": {
+        "sufficiency": 0.8123,
+        "chunk_agreement": 0.761,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.9249
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "Joël Mesot is the president of ETH Zurich.",
+    "citations": [
+      "3a88f0f4bcb20b0d7a5b64599c2ccb5d7a83a519_fixed_1",
+      "980e651c034073054b4ce14a297d842808a6c3aa_fixed_1"
+    ],
+    "confidence": 0.9249,
+    "conflict_flag": false,
+    "mode_used": "bm25",
+    "signals": {
+      "sufficiency": 0.8123,
+      "chunk_agreement": 0.761,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.9249
+    }
+  }
+}

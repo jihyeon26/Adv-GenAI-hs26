@@ -1,0 +1,145 @@
+{
+  "qid": "R10",
+  "query": "Why did ETH Zurich lose its university status in 2018?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "eth zurich",
+      "university status",
+      "2018"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1024,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "eth zurich",
+        "university status",
+        "2018"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 19817,
+      "mode": "bm25",
+      "query": "Why did ETH Zurich lose its university status in 2018?",
+      "n_chunks": 8,
+      "top_ids": [
+        "1a5d2a21ec9382d53c6056651dc7674c60309fc8_fixed_2",
+        "1a5d2a21ec9382d53c6056651dc7674c60309fc8_fixed_1",
+        "8a46d4438c5cf6f50d06b031ffc1dfc6da72ce8f_fixed_5",
+        "67bd551831c795537161c9a49b160e27945079d3_fixed_3",
+        "0b3a0280840308eec90fc7180a26fd66456e2c99_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 19837,
+      "signals": {
+        "sufficiency": 0.6686,
+        "chunk_agreement": 0.6386,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 19837,
+      "action": "generate",
+      "reason": "sufficiency 0.67 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 25300,
+      "draft_answer": "The premise is not supported by the chunks. There is no evidence that ETH Zurich lost its university status in 2018. The chunks discuss other matters (e.g., Switzerland's exclusion from the EU's Horizon Europe programme causing ETH to lose its role as project leader on certain EU research projects to a Spanish university, and warnings that ETH could lose its top ranking position over the medium term), but nothing about ETH losing university status in 2018.",
+      "citations": [
+        "1a5d2a21ec9382d53c6056651dc7674c60309fc8_fixed_1",
+        "1a5d2a21ec9382d53c6056651dc7674c60309fc8_fixed_2"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 25300,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 28370,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The draft correctly states the premise is unsupported and accurately summarizes what the chunks do mention (loss of project leader role to a Spanish university, risk of losing top ranking).",
+      "signals": {
+        "sufficiency": 0.6686,
+        "chunk_agreement": 0.6386,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8674
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 28370,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 28370,
+      "action": "answer",
+      "answer": "The premise is not supported by the chunks. There is no evidence that ETH Zurich lost its university status in 2018. The chunks discuss other matters (e.g., Switzerland's exclusion from the EU's Horizon Europe programme causing ETH to lose its role as project leader on certain EU research projects to a Spanish university, and warnings that ETH could lose its top ranking position over the medium term), but nothing about ETH losing university status in 2018.",
+      "citations": [
+        "1a5d2a21ec9382d53c6056651dc7674c60309fc8_fixed_1",
+        "1a5d2a21ec9382d53c6056651dc7674c60309fc8_fixed_2"
+      ],
+      "confidence": 0.8674,
+      "conflict_flag": false,
+      "mode_used": "bm25",
+      "signals": {
+        "sufficiency": 0.6686,
+        "chunk_agreement": 0.6386,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8674
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "The premise is not supported by the chunks. There is no evidence that ETH Zurich lost its university status in 2018. The chunks discuss other matters (e.g., Switzerland's exclusion from the EU's Horizon Europe programme causing ETH to lose its role as project leader on certain EU research projects to a Spanish university, and warnings that ETH could lose its top ranking position over the medium term), but nothing about ETH losing university status in 2018.",
+    "citations": [
+      "1a5d2a21ec9382d53c6056651dc7674c60309fc8_fixed_1",
+      "1a5d2a21ec9382d53c6056651dc7674c60309fc8_fixed_2"
+    ],
+    "confidence": 0.8674,
+    "conflict_flag": false,
+    "mode_used": "bm25",
+    "signals": {
+      "sufficiency": 0.6686,
+      "chunk_agreement": 0.6386,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.8674
+    }
+  }
+}

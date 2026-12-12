@@ -1,0 +1,146 @@
+{
+  "qid": "R13",
+  "query": "Welche Verbindungen hat die ETH Zuerich zu Hongkong?",
+  "profile": {
+    "lang": "de",
+    "query_type": "list",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "eth zurich",
+      "hongkong"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1400,
+      "lang": "de",
+      "query_type": "list",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "eth zurich",
+        "hongkong"
+      ],
+      "initial_mode": "voting"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 18165,
+      "mode": "voting",
+      "query": "Welche Verbindungen hat die ETH Zuerich zu Hongkong?",
+      "n_chunks": 8,
+      "top_ids": [
+        "cc854dfe561af3c91a51ea3ddeb8e3765b474cf5_fixed_3",
+        "ede695ab03381bf8b9aa35f708143fc2376aa78d_fixed_2",
+        "bfd4627117054f01814619cd5b93a5f03f645a8b_fixed_1",
+        "edc6ab2831d2e306d6bbb30d601d4c673d298c89_fixed_14",
+        "9a700b156ef66cd8db2d5f6fe3a9068c61926e46_fixed_14"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 18187,
+      "signals": {
+        "sufficiency": 0.7239,
+        "chunk_agreement": 0.6278,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 18187,
+      "action": "generate",
+      "reason": "sufficiency 0.72 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 27545,
+      "draft_answer": "Aus den vorliegenden Chunks ergeben sich folgende Verbindungen der ETH Zürich zu Hongkong:\n\n1. Professor Manu Kapur, heute Professor für Lernwissenschaften und Hochschulbildung an der ETH Zürich (und Direktor des Singapore ETH-Centre), kam über eine Professur in Hongkong an die ETH; zum Zeitpunkt seiner Berufung war er Professor am Hong Kong Institute of Education.\n\n2. Anfang Dezember 2015 wurde die Bi-City Biennale in den chinesischen Städten Shenzhen und Hongkong eröffnet, mitkuratiert von zwei ETH-Architekten.\n\nDie Chunks nennen keine weiteren institutionellen Kooperationen mit Hongkonger Hochschulen.",
+      "citations": [
+        "cc854dfe561af3c91a51ea3ddeb8e3765b474cf5_fixed_3",
+        "ede695ab03381bf8b9aa35f708143fc2376aa78d_fixed_2",
+        "edc6ab2831d2e306d6bbb30d601d4c673d298c89_fixed_14"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 27545,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 30145,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "Both claims in the draft are directly supported by the evidence: Manu Kapur's professorship at Hong Kong Institute of Education and the Bi-City Biennale in Shenzhen and Hongkong co-curated by ETH architects are explicitly mentioned in the chunks.",
+      "signals": {
+        "sufficiency": 0.7239,
+        "chunk_agreement": 0.6278,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8896
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 30145,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 30145,
+      "action": "answer",
+      "answer": "Aus den vorliegenden Chunks ergeben sich folgende Verbindungen der ETH Zürich zu Hongkong:\n\n1. Professor Manu Kapur, heute Professor für Lernwissenschaften und Hochschulbildung an der ETH Zürich (und Direktor des Singapore ETH-Centre), kam über eine Professur in Hongkong an die ETH; zum Zeitpunkt seiner Berufung war er Professor am Hong Kong Institute of Education.\n\n2. Anfang Dezember 2015 wurde die Bi-City Biennale in den chinesischen Städten Shenzhen und Hongkong eröffnet, mitkuratiert von zwei ETH-Architekten.\n\nDie Chunks nennen keine weiteren institutionellen Kooperationen mit Hongkonger Hochschulen.",
+      "citations": [
+        "cc854dfe561af3c91a51ea3ddeb8e3765b474cf5_fixed_3",
+        "ede695ab03381bf8b9aa35f708143fc2376aa78d_fixed_2",
+        "edc6ab2831d2e306d6bbb30d601d4c673d298c89_fixed_14"
+      ],
+      "confidence": 0.8896,
+      "conflict_flag": false,
+      "mode_used": "voting",
+      "signals": {
+        "sufficiency": 0.7239,
+        "chunk_agreement": 0.6278,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8896
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "Aus den vorliegenden Chunks ergeben sich folgende Verbindungen der ETH Zürich zu Hongkong:\n\n1. Professor Manu Kapur, heute Professor für Lernwissenschaften und Hochschulbildung an der ETH Zürich (und Direktor des Singapore ETH-Centre), kam über eine Professur in Hongkong an die ETH; zum Zeitpunkt seiner Berufung war er Professor am Hong Kong Institute of Education.\n\n2. Anfang Dezember 2015 wurde die Bi-City Biennale in den chinesischen Städten Shenzhen und Hongkong eröffnet, mitkuratiert von zwei ETH-Architekten.\n\nDie Chunks nennen keine weiteren institutionellen Kooperationen mit Hongkonger Hochschulen.",
+    "citations": [
+      "cc854dfe561af3c91a51ea3ddeb8e3765b474cf5_fixed_3",
+      "ede695ab03381bf8b9aa35f708143fc2376aa78d_fixed_2",
+      "edc6ab2831d2e306d6bbb30d601d4c673d298c89_fixed_14"
+    ],
+    "confidence": 0.8896,
+    "conflict_flag": false,
+    "mode_used": "voting",
+    "signals": {
+      "sufficiency": 0.7239,
+      "chunk_agreement": 0.6278,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.8896
+    }
+  }
+}

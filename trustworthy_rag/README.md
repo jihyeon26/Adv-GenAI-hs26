@@ -17,7 +17,7 @@ trustworthy_rag/
 │   ├── audit_gold_evidence.py      # gold-answer facts in the index / raw corpus, qrels on topic (no LLM)
 │   ├── labels_corpus.json          # corrected starting benchmark: the baseline for later comparisons
 │   ├── evaluate_corrected.py       # evaluate a run on the corrected benchmark (reference judge, 3 gradings)
-│   └── results/                    # gold_evidence_review.md: manual check of the "not in corpus" cases
+│   └── results/                    # gold_evidence_review.md (manual check of "not in corpus"), corrected_<run>.*
 ├── trace_audit/
 │   ├── resolve_traces.py           # chunk IDs in the decision traces → chunk text and qrels label
 │   └── results/{b0,rerun_20261114}/Q*.md  # one file per question: reference run, 14 Nov rerun
@@ -37,7 +37,7 @@ trustworthy_rag/
 │   ├── evidence_cut.py             # evidence IDs vs. index and qrels; evidence position vs. the 700-character window
 │   ├── retrieval_check.py          # retrieval variants x modes vs. evidence chunk IDs (no LLM)
 │   ├── evaluate_shared.py          # actions (primary / policy-aware), correctness (reference judge), evidence Hit@5
-│   └── results/                    # evidence_cut.*, retrieval_check.*, shared_{reference,full,full_e}.*
+│   └── results/                    # evidence_cut.*, retrieval_check.*, shared_<variant>.*
 ├── track_a/                        # Step 3: improvement (Track A)
 │   ├── features.py                 # answer-level features from a trace (+ cross-encoder score of the cited chunk)
 │   ├── calibrate.py                # calibrated confidence (out-of-fold), threshold sweep as abstention rule (no LLM)
@@ -45,9 +45,11 @@ trustworthy_rag/
 ├── track_e/                        # Step 3: improvement (Track E)
 │   ├── answer_handling.py          # generator rules (missing fact, false premise, ambiguity) + clarification guard
 │   ├── check_guard.py              # clarification guard on the original benchmark answers (no LLM)
-│   └── results/                    # guard_check.{json,md}
+│   ├── sufficient_context.py       # sufficient-context gate, applied offline to a run (tested, not adopted)
+│   ├── heldout_check.py            # Track E and the gate on the original 25 + 15 reliability cases (no LLM)
+│   └── results/                    # guard_check, sufficiency_*, heldout_check
 └── track_f/                        # Step 3: improvement (Track F)
     ├── retrieval_f.py              # fixed BM25, cross-encoder reranking, whole-chunk evidence (wraps the reference code)
-    ├── run_track_f.py              # agentic run per variant (reference, full, full_e, ...) → runs/<benchmark>/<variant>/
-    └── runs/shared/{reference,full,full_e}/  # traces, answers.json, run_summary.json (settings, models, commit, index checksum)
+    ├── run_track_f.py              # agentic run per variant → runs/{shared,original,reliability}/<variant>/
+    └── runs/<benchmark>/<variant>/  # traces, answers.json, run_summary.json (settings, models, commit, index checksum)
 ```

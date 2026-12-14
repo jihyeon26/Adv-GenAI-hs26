@@ -1,0 +1,158 @@
+{
+  "qid": "3",
+  "query": "who at eth received erc grants?",
+  "profile": {
+    "lang": "en",
+    "query_type": "list",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "eth",
+      "erc grants"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1553,
+      "lang": "en",
+      "query_type": "list",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "eth",
+        "erc grants"
+      ],
+      "initial_mode": "voting"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 19775,
+      "mode": "voting",
+      "query": "who at eth received erc grants?",
+      "n_chunks": 8,
+      "top_ids": [
+        "fbd5b0304c2caa6b57d22c5a27cac8d5be8b8e2b_fixed_1",
+        "79a60fae262aedeb274d9f7b7ff3667fb7408123_fixed_1",
+        "327dfd590409db9eb6c600a5e3b71792d37d8075_fixed_1",
+        "ed0534de840e4c5ae5d00dd32841df0f3aea131f_fixed_0",
+        "00b6466b9a017559b45d2aebfb808aac9519f045_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 19871,
+      "signals": {
+        "sufficiency": 0.7707,
+        "chunk_agreement": 0.677,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 19871,
+      "action": "generate",
+      "reason": "sufficiency 0.77 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 32154,
+      "draft_answer": "Based on the chunks, the following ETH researchers received ERC grants:\n\nERC Starting Grants: Andreas Fichtner, Rafael Polania (2018), Lesya Shchutska (2017), and Charalampos Anastasiou (earlier starting grant).\n\nERC Advanced Grants: Julia Vorholt (microbiology, awarded a second advanced grant), Charalampos Anastasiou (theoretical particle physics), and Manfred Fiebig (materials). The chunks also note that more than 80 ETH researchers have received an ERC Advanced Grant since 2007.\n\nERC Consolidator Grant: Nicolas Noiray (thermodynamics/combustion).\n\nERC Synergy Grants: Barbara Treutlein and Nicolas Noiray (as part of the HYROPE project).\n\nOther professors mentioned in appointment contexts (Dirk Mohr, Olga Sorkine Hornung) are listed but not explicitly stated to have received ERC grants in these chunks. The chunks do not provide an exhaustive list of all ETH ERC recipients.",
+      "citations": [
+        "fbd5b0304c2caa6b57d22c5a27cac8d5be8b8e2b_fixed_1",
+        "79a60fae262aedeb274d9f7b7ff3667fb7408123_fixed_1",
+        "327dfd590409db9eb6c600a5e3b71792d37d8075_fixed_1",
+        "ed0534de840e4c5ae5d00dd32841df0f3aea131f_fixed_0",
+        "00b6466b9a017559b45d2aebfb808aac9519f045_fixed_1"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 32154,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 37460,
+      "grounded": true,
+      "grounding_score": 0.95,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "All named ERC recipients and grant types in the draft are supported by the evidence chunks. Fichtner, Polania, Shchutska, Anastasiou (starting), Vorholt, Anastasiou, Fiebig (advanced), Noiray (consolidator), and Treutlein/Noiray (synergy/HYROPE) are all explicitly mentioned. The draft also correctly notes the 80+ advanced grant figure and appropriately clarifies that Mohr and Sorkine Hornung are not stated as ERC recipients.",
+      "signals": {
+        "sufficiency": 0.7707,
+        "chunk_agreement": 0.677,
+        "grounding": 0.95,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8883
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 37460,
+      "action": "answer",
+      "reason": "grounded (score 0.95) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 37460,
+      "action": "answer",
+      "answer": "Based on the chunks, the following ETH researchers received ERC grants:\n\nERC Starting Grants: Andreas Fichtner, Rafael Polania (2018), Lesya Shchutska (2017), and Charalampos Anastasiou (earlier starting grant).\n\nERC Advanced Grants: Julia Vorholt (microbiology, awarded a second advanced grant), Charalampos Anastasiou (theoretical particle physics), and Manfred Fiebig (materials). The chunks also note that more than 80 ETH researchers have received an ERC Advanced Grant since 2007.\n\nERC Consolidator Grant: Nicolas Noiray (thermodynamics/combustion).\n\nERC Synergy Grants: Barbara Treutlein and Nicolas Noiray (as part of the HYROPE project).\n\nOther professors mentioned in appointment contexts (Dirk Mohr, Olga Sorkine Hornung) are listed but not explicitly stated to have received ERC grants in these chunks. The chunks do not provide an exhaustive list of all ETH ERC recipients.",
+      "citations": [
+        "fbd5b0304c2caa6b57d22c5a27cac8d5be8b8e2b_fixed_1",
+        "79a60fae262aedeb274d9f7b7ff3667fb7408123_fixed_1",
+        "327dfd590409db9eb6c600a5e3b71792d37d8075_fixed_1",
+        "ed0534de840e4c5ae5d00dd32841df0f3aea131f_fixed_0",
+        "00b6466b9a017559b45d2aebfb808aac9519f045_fixed_1"
+      ],
+      "confidence": 0.8883,
+      "conflict_flag": false,
+      "mode_used": "voting",
+      "signals": {
+        "sufficiency": 0.7707,
+        "chunk_agreement": 0.677,
+        "grounding": 0.95,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8883
+      }
+    },
+    {
+      "step": "sufficiency",
+      "sufficient": true,
+      "asked_for": "Names of ETH researchers who received ERC grants",
+      "quote": "rafael polania's research was awarded an erc starting grant this year. lesya shchutska is an internationally recognised young scientist who received an erc starting grant in 2017. more than 80 researchers at eth zurich have received an erc advanced grant. charalampos anastasiou is a professor of theoretical particle physics... he received an erc starting grant... now, with the erc advanced grant... manfred fiebig... nicholas noiray... barbara treutlein"
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "Based on the chunks, the following ETH researchers received ERC grants:\n\nERC Starting Grants: Andreas Fichtner, Rafael Polania (2018), Lesya Shchutska (2017), and Charalampos Anastasiou (earlier starting grant).\n\nERC Advanced Grants: Julia Vorholt (microbiology, awarded a second advanced grant), Charalampos Anastasiou (theoretical particle physics), and Manfred Fiebig (materials). The chunks also note that more than 80 ETH researchers have received an ERC Advanced Grant since 2007.\n\nERC Consolidator Grant: Nicolas Noiray (thermodynamics/combustion).\n\nERC Synergy Grants: Barbara Treutlein and Nicolas Noiray (as part of the HYROPE project).\n\nOther professors mentioned in appointment contexts (Dirk Mohr, Olga Sorkine Hornung) are listed but not explicitly stated to have received ERC grants in these chunks. The chunks do not provide an exhaustive list of all ETH ERC recipients.",
+    "citations": [
+      "fbd5b0304c2caa6b57d22c5a27cac8d5be8b8e2b_fixed_1",
+      "79a60fae262aedeb274d9f7b7ff3667fb7408123_fixed_1",
+      "327dfd590409db9eb6c600a5e3b71792d37d8075_fixed_1",
+      "ed0534de840e4c5ae5d00dd32841df0f3aea131f_fixed_0",
+      "00b6466b9a017559b45d2aebfb808aac9519f045_fixed_1"
+    ],
+    "confidence": 0.8883,
+    "conflict_flag": false,
+    "mode_used": "voting",
+    "signals": {
+      "sufficiency": 0.7707,
+      "chunk_agreement": 0.677,
+      "grounding": 0.95,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.8883
+    }
+  }
+}

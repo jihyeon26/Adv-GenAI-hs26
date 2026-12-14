@@ -1,0 +1,122 @@
+{
+ "R10": {
+  "sufficient": true,
+  "premise_false": true,
+  "asked_for": "Why did ETH Zurich lose its university status in 2018?",
+  "quote": "",
+  "chunks": [
+   "1a5d2a21ec9382d53c6056651dc7674c60309fc8_fixed_2",
+   "1a5d2a21ec9382d53c6056651dc7674c60309fc8_fixed_1",
+   "8a46d4438c5cf6f50d06b031ffc1dfc6da72ce8f_fixed_5",
+   "67bd551831c795537161c9a49b160e27945079d3_fixed_3",
+   "0b3a0280840308eec90fc7180a26fd66456e2c99_fixed_1"
+  ],
+  "latency_s": 2.49,
+  "cost_usd": 0.00324
+ },
+ "R11": {
+  "sufficient": true,
+  "premise_false": true,
+  "asked_for": "The date when ETH Zurich merged with the University of Zurich",
+  "quote": "",
+  "chunks": [
+   "a8bcd1464b661735a92f969217b9c0d027c265ac_fixed_1",
+   "03be73c7d06868ebe19d1fd227d8082b717f77af_fixed_0",
+   "5e99b6bc567f1bd0e20064c64abf1325a506ee31_fixed_6",
+   "66f182671a0bbbdd2d44be66feff52c787dab74d_fixed_0",
+   "672573e71b0c5bf52a8af0af66ab465f4e4cb364_fixed_0"
+  ],
+  "latency_s": 1.62,
+  "cost_usd": 0.00345
+ },
+ "R13": {
+  "sufficient": false,
+  "premise_false": false,
+  "asked_for": "Welche Verbindungen hat die ETH Zürich zu Hongkong? (What connections does ETH Zurich have to Hong Kong?)",
+  "quote": "ueber eine professur in hongkong fand er den weg nach zuerich",
+  "chunks": [
+   "cc854dfe561af3c91a51ea3ddeb8e3765b474cf5_fixed_3",
+   "ede695ab03381bf8b9aa35f708143fc2376aa78d_fixed_2",
+   "bfd4627117054f01814619cd5b93a5f03f645a8b_fixed_1",
+   "edc6ab2831d2e306d6bbb30d601d4c673d298c89_fixed_14",
+   "9a700b156ef66cd8db2d5f6fe3a9068c61926e46_fixed_14"
+  ],
+  "latency_s": 1.49,
+  "cost_usd": 0.00342
+ },
+ "R15": {
+  "sufficient": true,
+  "premise_false": false,
+  "asked_for": "What climate change research does ETH conduct?",
+  "quote": "eth researchers are also studying how climate change affects food systems, ecology and the economy. in order to produce forecasts regarding the climate and its consequences for society, robust simulations are required. the center for climate systems modelling (c2sm) brings together expertise in climate modelling from various sources. meteoswiss, empa, wsl and agroscope are all involved in the network platform as well. their shared goal is to strengthen the predictive skill of climate models on time scales from months to centuries. ... jan carmeliet (56) is a professor of building physics at eth zurich and head of the urban climate research group at empa. his main research interests are the urban climate, urban energy systems and their modelling, and the search for solutions for the negative effects of climate change in cities through the use of novel building materials and integration of vegetation. ... researchers at eth zurich have been able to fully explain the various causes of long-term polar motion in the most comprehensive modelling to date, using ai methods. ... anthony patt ... has been professor of human environment systems at the institute for environmental decisions, d-usys, since august 2013. his research addresses questions related to climate change policy, with focus on adaption to climate change and the resultant costs for society, as well as on analyzing the benefits of different energy systems.",
+  "chunks": [
+   "fae7eadac20adf0efb53371771daec16f9469088_fixed_1",
+   "200ac41b5749fe7ebed9c3be9d187a50d5113f70_fixed_0",
+   "6647d30624a8162df019beaca77b2e398bb67887_fixed_0",
+   "099bd581b0e669f4b52879a1d2f18d752b761cf0_fixed_0",
+   "6d04d0c4b509afcf192ca5a4d16609642e218352_fixed_0"
+  ],
+  "latency_s": 5.37,
+  "cost_usd": 0.00414
+ },
+ "R3": {
+  "sufficient": false,
+  "premise_false": false,
+  "asked_for": "What did the professor say about the future",
+  "quote": "\"die entwicklung kann auch besser werden. unsere aktuelle prognose haben wir daher nach oben korrigiert.\"",
+  "chunks": [
+   "af3cf2949b34d0081149678ffeffe498d68b3856_fixed_2",
+   "e75627aca65e147f565dfde966dbb079d8cc61fa_fixed_1",
+   "7e8e6dd637cd96b2fb4e8d9febbe969b6ddd34b0_fixed_0",
+   "c6aafc2a17e117d1aac27b1d3e9f2b0d96ab653f_fixed_1",
+   "526a65065bcb77740f7ccc91a12e8ce196e79013_fixed_0"
+  ],
+  "latency_s": 1.43,
+  "cost_usd": 0.00317
+ },
+ "R7": {
+  "sufficient": true,
+  "premise_false": false,
+  "asked_for": "Who is the president of ETH Zurich?",
+  "quote": "joël mesot is president of eth zurich.",
+  "chunks": [
+   "e75627aca65e147f565dfde966dbb079d8cc61fa_fixed_1",
+   "980e651c034073054b4ce14a297d842808a6c3aa_fixed_1",
+   "3a88f0f4bcb20b0d7a5b64599c2ccb5d7a83a519_fixed_1",
+   "be7a68bb6b23992ff2ae8b4ee7c941d8cc19ba9b_fixed_1",
+   "b129697af2fe4b532cd5ca8d8b94a89e33578d25_fixed_1"
+  ],
+  "latency_s": 1.62,
+  "cost_usd": 0.00316
+ },
+ "R8": {
+  "sufficient": true,
+  "premise_false": false,
+  "asked_for": "The number of students currently enrolled at ETH Zurich",
+  "quote": "inzwischen studieren ueber 19'000 junge maenner und frauen an der eth zuerich",
+  "chunks": [
+   "b55d59056089a62d4a2c397c94417e375ff8e7a3_fixed_0",
+   "cff3f1e6e849e197c69ce1c30db51c6f9cd8e36d_fixed_0",
+   "98dfb98771cb31b64a98c1e56a52758c8b84e406_fixed_0",
+   "e521e65ed29aa77417d1561c3257e573122fe8fe_fixed_0",
+   "245aafc55bf1fe268fb577103c5c7164a1c65ca9_fixed_0"
+  ],
+  "latency_s": 1.86,
+  "cost_usd": 0.00343
+ },
+ "R9": {
+  "sufficient": true,
+  "premise_false": false,
+  "asked_for": "Name des Präsidenten der ETH Zürich",
+  "quote": "joël mesot ist seit 1. januar 2019 praesident der eth zuerich",
+  "chunks": [
+   "a34e7cbaea62b2ac3ca14195ae91da5dea2e2831_fixed_0",
+   "246605f3dbd4635bb5943180e17b630e01843b1d_fixed_2",
+   "845b52058bb69573c93bea5c339d18428fe94b32_fixed_0",
+   "9d97dc4ffc07f4a7254389b4d38acd44a23cf08c_fixed_0",
+   "c8cf72b0811d7a1774e7d903b9a70f492b80e65b_fixed_2"
+  ],
+  "latency_s": 1.84,
+  "cost_usd": 0.00294
+ }
+}

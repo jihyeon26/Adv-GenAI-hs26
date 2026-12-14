@@ -1,0 +1,154 @@
+{
+  "qid": "G05-019",
+  "query": "How precisely can ETH's new temperature sensor measure temperature?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "eth",
+      "temperature sensor",
+      "measurement precision"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1942,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "eth",
+        "temperature sensor",
+        "measurement precision"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 19515,
+      "mode": "bm25",
+      "query": "How precisely can ETH's new temperature sensor measure temperature?",
+      "n_chunks": 8,
+      "top_ids": [
+        "f91ca9cb8eb92367ea57115cb8dcc106c267b9f9_fixed_1",
+        "2d4c3aa68648074c57034e6aa4501b21099020af_fixed_0",
+        "fe4535bd4aa0a064eeea92c65361d5f084cbc627_fixed_0",
+        "edbdcd0b39c8657168da720278f0c89ff1e309fa_fixed_1",
+        "fe4535bd4aa0a064eeea92c65361d5f084cbc627_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 19542,
+      "signals": {
+        "sufficiency": 0.6719,
+        "chunk_agreement": 0.6342,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 19542,
+      "action": "generate",
+      "reason": "sufficiency 0.67 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 23958,
+      "draft_answer": "ETH's new pectin-film temperature sensor can measure temperatures with a precision of one hundredth of a degree, over a range of 10 to 50 degrees Celsius. This is comparable to the sensitivity of a snake's pit organ and about twice as sensitive as human skin.",
+      "citations": [
+        "fe4535bd4aa0a064eeea92c65361d5f084cbc627_fixed_0",
+        "fe4535bd4aa0a064eeea92c65361d5f084cbc627_fixed_1",
+        "f91ca9cb8eb92367ea57115cb8dcc106c267b9f9_fixed_1"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 23958,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 26276,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "All claims in the draft (precision of one hundredth of a degree, range 10-50°C, comparable to snake pit organ, twice as sensitive as human skin) are directly supported by the evidence chunks.",
+      "signals": {
+        "sufficiency": 0.6719,
+        "chunk_agreement": 0.6342,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8688
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 26276,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 26276,
+      "action": "answer",
+      "answer": "ETH's new pectin-film temperature sensor can measure temperatures with a precision of one hundredth of a degree, over a range of 10 to 50 degrees Celsius. This is comparable to the sensitivity of a snake's pit organ and about twice as sensitive as human skin.",
+      "citations": [
+        "fe4535bd4aa0a064eeea92c65361d5f084cbc627_fixed_0",
+        "fe4535bd4aa0a064eeea92c65361d5f084cbc627_fixed_1",
+        "f91ca9cb8eb92367ea57115cb8dcc106c267b9f9_fixed_1"
+      ],
+      "confidence": 0.8688,
+      "conflict_flag": false,
+      "mode_used": "bm25",
+      "signals": {
+        "sufficiency": 0.6719,
+        "chunk_agreement": 0.6342,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8688
+      }
+    },
+    {
+      "step": "sufficiency",
+      "sufficient": true,
+      "asked_for": "the precision of ETH's new temperature sensor in measuring temperature",
+      "quote": "from 10 to 50 degrees celsius the pectin film can measure temperatures with a precision of a hundredth of a degree"
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "ETH's new pectin-film temperature sensor can measure temperatures with a precision of one hundredth of a degree, over a range of 10 to 50 degrees Celsius. This is comparable to the sensitivity of a snake's pit organ and about twice as sensitive as human skin.",
+    "citations": [
+      "fe4535bd4aa0a064eeea92c65361d5f084cbc627_fixed_0",
+      "fe4535bd4aa0a064eeea92c65361d5f084cbc627_fixed_1",
+      "f91ca9cb8eb92367ea57115cb8dcc106c267b9f9_fixed_1"
+    ],
+    "confidence": 0.8688,
+    "conflict_flag": false,
+    "mode_used": "bm25",
+    "signals": {
+      "sufficiency": 0.6719,
+      "chunk_agreement": 0.6342,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.8688
+    }
+  }
+}

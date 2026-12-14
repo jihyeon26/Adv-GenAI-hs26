@@ -1,0 +1,213 @@
+{
+  "qid": "13",
+  "query": "what are pseudocereals and who does research on them?",
+  "profile": {
+    "lang": "en",
+    "query_type": "multihop",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "pseudocereals",
+      "research"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1411,
+      "lang": "en",
+      "query_type": "multihop",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "pseudocereals",
+        "research"
+      ],
+      "initial_mode": "graphrag"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 17815,
+      "mode": "graphrag",
+      "query": "what are pseudocereals and who does research on them?",
+      "n_chunks": 8,
+      "top_ids": [
+        "794ea0ef3191b7990c70096c7d4a5e34e7b73d7d_fixed_0",
+        "a48634b93de19e9b881f6b20c7716004ab61c19e_fixed_0",
+        "45d07568d643d6801beedfa2ed843bef0b313581_fixed_1",
+        "80d265ead179e022166601d5b37200de981f948e_fixed_2",
+        "84e72448accbc98244956d404e5c9a024451ae81_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 17906,
+      "signals": {
+        "sufficiency": 0.5839,
+        "chunk_agreement": 0.6378,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 17906,
+      "action": "generate",
+      "reason": "sufficiency 0.58 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 21987,
+      "draft_answer": "The provided chunks do not define pseudocereals or identify researchers working on them. They discuss duckweed as an alternative/superfood (researched by Achim Walter and students Hess and Binggeli at ETH Zurich), organoids, bacteriophages, and ERC Advanced Grant projects, but nothing specifically about pseudocereals.",
+      "citations": [],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 21987,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 22722,
+      "rewritten_query": "pseudocereals alternative crops buckwheat quinoa amaranth research ETH Zurich",
+      "old_mode": "graphrag",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 35249,
+      "mode": "voting",
+      "query": "pseudocereals alternative crops buckwheat quinoa amaranth research ETH Zurich",
+      "n_chunks": 8,
+      "top_ids": [
+        "233856c75f67cd73167fb583a78741c5c3d887e2_fixed_1",
+        "fc70e14f148c69067afc104b4109779b140fbebc_fixed_1",
+        "404ddf5a025166647069160ce6fd2f1776d6f73b_fixed_0",
+        "794ea0ef3191b7990c70096c7d4a5e34e7b73d7d_fixed_0",
+        "9775780ec2f112b389f0a606ce7bbcee0b859361_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 35277,
+      "signals": {
+        "sufficiency": 0.7889,
+        "chunk_agreement": 0.6803,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 35277,
+      "action": "generate",
+      "reason": "sufficiency 0.79 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 49576,
+      "draft_answer": "ETH Zurich researchers are studying pseudocereals — buckwheat, quinoa, and amaranth — as alternative crops that can diversify agriculture. These three are the most important pseudocereals, all of which can be grown in Switzerland (quinoa and amaranth originate from South America; buckwheat from Asia). Because they are unrelated to conventional cereals like wheat, corn, or rice, they appeal to a different pest spectrum and are interesting for food security and biodiversity. Buckwheat is also gluten-free, making it valuable for people with celiac disease.\n\nA specific buckwheat research project was selected and funded (around CHF 250,000 over two to three years) through the World Food System Center (WFSC), an ETH centre of competence founded in 2011 that brings together 34 professors from six departments. The project was chosen via a panel after workshops with researchers and partners from the retail and food sectors. A major research goal is to breed varieties that ripen synchronously, since buckwheat's uneven ripening currently causes large harvest losses and limits yield. ETH researchers have also contributed by examining existing diversity, carrying out taste tests, and beginning to describe the genomic diversity of these crops. Prof. Achim Walter (crop science at ETH) also teaches on alternative crops and promotes them as part of a sustainable world food system.",
+      "citations": [
+        "233856c75f67cd73167fb583a78741c5c3d887e2_fixed_1",
+        "fc70e14f148c69067afc104b4109779b140fbebc_fixed_1",
+        "404ddf5a025166647069160ce6fd2f1776d6f73b_fixed_0",
+        "9775780ec2f112b389f0a606ce7bbcee0b859361_fixed_0",
+        "794ea0ef3191b7990c70096c7d4a5e34e7b73d7d_fixed_0"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 49576,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 1
+    },
+    {
+      "step": "verify",
+      "t_ms": 53958,
+      "grounded": true,
+      "grounding_score": 0.95,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "All major claims in the draft are supported by the evidence chunks, including the identification of the three pseudocereals, their origins, the buckwheat research project funded through WFSC (~CHF 250,000 over 2-3 years), the synchronous ripening breeding goal, the WFSC founding in 2011 with 34 professors from six departments, and Prof. Achim Walter's role teaching alternative crops.",
+      "signals": {
+        "sufficiency": 0.7889,
+        "chunk_agreement": 0.6803,
+        "grounding": 0.95,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8956
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 53958,
+      "action": "answer",
+      "reason": "grounded (score 0.95) → answer",
+      "retries_left": 1
+    },
+    {
+      "step": "final",
+      "t_ms": 53958,
+      "action": "answer",
+      "answer": "ETH Zurich researchers are studying pseudocereals — buckwheat, quinoa, and amaranth — as alternative crops that can diversify agriculture. These three are the most important pseudocereals, all of which can be grown in Switzerland (quinoa and amaranth originate from South America; buckwheat from Asia). Because they are unrelated to conventional cereals like wheat, corn, or rice, they appeal to a different pest spectrum and are interesting for food security and biodiversity. Buckwheat is also gluten-free, making it valuable for people with celiac disease.\n\nA specific buckwheat research project was selected and funded (around CHF 250,000 over two to three years) through the World Food System Center (WFSC), an ETH centre of competence founded in 2011 that brings together 34 professors from six departments. The project was chosen via a panel after workshops with researchers and partners from the retail and food sectors. A major research goal is to breed varieties that ripen synchronously, since buckwheat's uneven ripening currently causes large harvest losses and limits yield. ETH researchers have also contributed by examining existing diversity, carrying out taste tests, and beginning to describe the genomic diversity of these crops. Prof. Achim Walter (crop science at ETH) also teaches on alternative crops and promotes them as part of a sustainable world food system.",
+      "citations": [
+        "233856c75f67cd73167fb583a78741c5c3d887e2_fixed_1",
+        "fc70e14f148c69067afc104b4109779b140fbebc_fixed_1",
+        "404ddf5a025166647069160ce6fd2f1776d6f73b_fixed_0",
+        "9775780ec2f112b389f0a606ce7bbcee0b859361_fixed_0",
+        "794ea0ef3191b7990c70096c7d4a5e34e7b73d7d_fixed_0"
+      ],
+      "confidence": 0.8956,
+      "conflict_flag": false,
+      "mode_used": "voting",
+      "signals": {
+        "sufficiency": 0.7889,
+        "chunk_agreement": 0.6803,
+        "grounding": 0.95,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8956
+      }
+    },
+    {
+      "step": "sufficiency",
+      "sufficient": true,
+      "asked_for": "What are pseudocereals and who does research on them?",
+      "quote": "pseudogetreide. das sind pflanzen, die wir wie getreide anbauen koennen und die lagerfaehige koerner mit aehnlichen produkteigenschaften wie getreide hervorbringen, die aber nicht mit unseren getreiden verwandt sind und daher ein anderes spektrum von schaderregern ansprechen. ... die drei wichtigsten pseudogetreide sind buchweizen, quinoa und amaranth. ... we researchers have made our small contribution by examining the existing diversity, carrying out taste tests and starting to describe the genomic diversity"
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "ETH Zurich researchers are studying pseudocereals — buckwheat, quinoa, and amaranth — as alternative crops that can diversify agriculture. These three are the most important pseudocereals, all of which can be grown in Switzerland (quinoa and amaranth originate from South America; buckwheat from Asia). Because they are unrelated to conventional cereals like wheat, corn, or rice, they appeal to a different pest spectrum and are interesting for food security and biodiversity. Buckwheat is also gluten-free, making it valuable for people with celiac disease.\n\nA specific buckwheat research project was selected and funded (around CHF 250,000 over two to three years) through the World Food System Center (WFSC), an ETH centre of competence founded in 2011 that brings together 34 professors from six departments. The project was chosen via a panel after workshops with researchers and partners from the retail and food sectors. A major research goal is to breed varieties that ripen synchronously, since buckwheat's uneven ripening currently causes large harvest losses and limits yield. ETH researchers have also contributed by examining existing diversity, carrying out taste tests, and beginning to describe the genomic diversity of these crops. Prof. Achim Walter (crop science at ETH) also teaches on alternative crops and promotes them as part of a sustainable world food system.",
+    "citations": [
+      "233856c75f67cd73167fb583a78741c5c3d887e2_fixed_1",
+      "fc70e14f148c69067afc104b4109779b140fbebc_fixed_1",
+      "404ddf5a025166647069160ce6fd2f1776d6f73b_fixed_0",
+      "9775780ec2f112b389f0a606ce7bbcee0b859361_fixed_0",
+      "794ea0ef3191b7990c70096c7d4a5e34e7b73d7d_fixed_0"
+    ],
+    "confidence": 0.8956,
+    "conflict_flag": false,
+    "mode_used": "voting",
+    "signals": {
+      "sufficiency": 0.7889,
+      "chunk_agreement": 0.6803,
+      "grounding": 0.95,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.8956
+    }
+  }
+}

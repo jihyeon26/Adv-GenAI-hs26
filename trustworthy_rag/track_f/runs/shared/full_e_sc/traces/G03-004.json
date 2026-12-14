@@ -1,0 +1,148 @@
+{
+  "qid": "G03-004",
+  "query": "Wie viele Professorinnen und Professoren der ETH sind Mitglied des ETH AI Center?",
+  "profile": {
+    "lang": "de",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "eth",
+      "eth ai center",
+      "professors"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1916,
+      "lang": "de",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "eth",
+        "eth ai center",
+        "professors"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 22896,
+      "mode": "bm25",
+      "query": "Wie viele Professorinnen und Professoren der ETH sind Mitglied des ETH AI Center?",
+      "n_chunks": 8,
+      "top_ids": [
+        "7d4587a47a0afe8f596a80177143f7dce66db5bd_fixed_0",
+        "114cf28f1305f69a54390da24c9b1da17ff39238_fixed_0",
+        "205c0a7ca13f4191b6f6b3262b55f9e3bcf07865_fixed_1",
+        "f9c2b44bbb3afa24e91a3d82823f577da427940b_fixed_9",
+        "5ac72b920a2626cebfbd6ce47c45c738ff418c79_fixed_2"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 22932,
+      "signals": {
+        "sufficiency": 0.758,
+        "chunk_agreement": 0.6701,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 22932,
+      "action": "generate",
+      "reason": "sufficiency 0.76 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 27165,
+      "draft_answer": "Laut den Chunks umfasst das ETH AI Center 102 Professorinnen und Professoren – das entspricht fast einem Fünftel aller ETH-Professuren. Zum Start waren es 29 Professuren.",
+      "citations": [
+        "7d4587a47a0afe8f596a80177143f7dce66db5bd_fixed_0"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 27165,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 29512,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The draft's claims (102 professors, almost a fifth of all ETH professorships, 29 at the start) are all directly supported by chunk 7d4587a4.",
+      "signals": {
+        "sufficiency": 0.758,
+        "chunk_agreement": 0.6701,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.9032
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 29512,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 29512,
+      "action": "answer",
+      "answer": "Laut den Chunks umfasst das ETH AI Center 102 Professorinnen und Professoren – das entspricht fast einem Fünftel aller ETH-Professuren. Zum Start waren es 29 Professuren.",
+      "citations": [
+        "7d4587a47a0afe8f596a80177143f7dce66db5bd_fixed_0"
+      ],
+      "confidence": 0.9032,
+      "conflict_flag": false,
+      "mode_used": "bm25",
+      "signals": {
+        "sufficiency": 0.758,
+        "chunk_agreement": 0.6701,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.9032
+      }
+    },
+    {
+      "step": "sufficiency",
+      "sufficient": true,
+      "asked_for": "Number of professors at ETH who are members of the ETH AI Center",
+      "quote": "the research centre now comprises 102 professors - almost a fifth of all eth professorships - as of last week"
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "Laut den Chunks umfasst das ETH AI Center 102 Professorinnen und Professoren – das entspricht fast einem Fünftel aller ETH-Professuren. Zum Start waren es 29 Professuren.",
+    "citations": [
+      "7d4587a47a0afe8f596a80177143f7dce66db5bd_fixed_0"
+    ],
+    "confidence": 0.9032,
+    "conflict_flag": false,
+    "mode_used": "bm25",
+    "signals": {
+      "sufficiency": 0.758,
+      "chunk_agreement": 0.6701,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.9032
+    }
+  }
+}

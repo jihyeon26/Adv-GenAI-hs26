@@ -1,0 +1,155 @@
+{
+  "qid": "G12-001",
+  "query": "What was the maximum daily charge for hiring an Urban Connect e-bike through ETH Zurich's mobility pilot in May 2022?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "urban connect",
+      "e-bike",
+      "eth zurich",
+      "mobility pilot",
+      "may 2022"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1816,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "urban connect",
+        "e-bike",
+        "eth zurich",
+        "mobility pilot",
+        "may 2022"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 28085,
+      "mode": "bm25",
+      "query": "What was the maximum daily charge for hiring an Urban Connect e-bike through ETH Zurich's mobility pilot in May 2022?",
+      "n_chunks": 8,
+      "top_ids": [
+        "38d7f75ae71c0dbbc3df13f370d03aca0e60c967_fixed_0",
+        "769efae5e1b3c7b9dac3d81e8f3838bcb05c3962_fixed_0",
+        "fb0fd7784854091f072037b1352feb30034722d8_fixed_1",
+        "fb0fd7784854091f072037b1352feb30034722d8_fixed_0",
+        "769efae5e1b3c7b9dac3d81e8f3838bcb05c3962_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 28128,
+      "signals": {
+        "sufficiency": 0.7354,
+        "chunk_agreement": 0.7795,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 28128,
+      "action": "generate",
+      "reason": "sufficiency 0.74 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 31339,
+      "draft_answer": "A maximum of 3 Swiss francs per day (24 hours).",
+      "citations": [
+        "38d7f75ae71c0dbbc3df13f370d03aca0e60c967_fixed_0",
+        "769efae5e1b3c7b9dac3d81e8f3838bcb05c3962_fixed_0"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 31339,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 33604,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The draft's claim of 3 Swiss francs maximum per day (24 hours) is directly supported by the evidence chunks.",
+      "signals": {
+        "sufficiency": 0.7354,
+        "chunk_agreement": 0.7795,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8942
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 33604,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 33604,
+      "action": "answer",
+      "answer": "A maximum of 3 Swiss francs per day (24 hours).",
+      "citations": [
+        "38d7f75ae71c0dbbc3df13f370d03aca0e60c967_fixed_0",
+        "769efae5e1b3c7b9dac3d81e8f3838bcb05c3962_fixed_0"
+      ],
+      "confidence": 0.8942,
+      "conflict_flag": false,
+      "mode_used": "bm25",
+      "signals": {
+        "sufficiency": 0.7354,
+        "chunk_agreement": 0.7795,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8942
+      }
+    },
+    {
+      "step": "sufficiency",
+      "sufficient": true,
+      "asked_for": "maximum daily charge for hiring an Urban Connect e-bike through ETH Zurich's mobility pilot in May 2022",
+      "quote": "the bikes cost 50 swiss centimes per hour and a maximum of 3 swiss francs per day (24 hours)"
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "A maximum of 3 Swiss francs per day (24 hours).",
+    "citations": [
+      "38d7f75ae71c0dbbc3df13f370d03aca0e60c967_fixed_0",
+      "769efae5e1b3c7b9dac3d81e8f3838bcb05c3962_fixed_0"
+    ],
+    "confidence": 0.8942,
+    "conflict_flag": false,
+    "mode_used": "bm25",
+    "signals": {
+      "sufficiency": 0.7354,
+      "chunk_agreement": 0.7795,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.8942
+    }
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "qid": "G06-002",
+  "query": "In which years was the organiser of the 1979 Zurich bridge symposium’s scientific programme ETH Zurich’s rector?",
+  "profile": {
+    "lang": "en",
+    "query_type": "multihop",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "zurich bridge symposium",
+      "1979",
+      "eth zurich",
+      "rector"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1941,
+      "lang": "en",
+      "query_type": "multihop",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "zurich bridge symposium",
+        "1979",
+        "eth zurich",
+        "rector"
+      ],
+      "initial_mode": "graphrag"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 18331,
+      "mode": "graphrag",
+      "query": "In which years was the organiser of the 1979 Zurich bridge symposium’s scientific programme ETH Zurich’s rector?",
+      "n_chunks": 8,
+      "top_ids": [
+        "b860db85f5846dee97097973bdf7ed5d7515adfa_fixed_0",
+        "fc97eaa221330c753314b1345964480760be6806_fixed_0",
+        "cf8d96d8ad72fa05a74b1e40bea2e718c5d9f105_fixed_2",
+        "3d981c3fdfe237c880360977f2a3ff61a25087aa_fixed_2",
+        "5e99b6bc567f1bd0e20064c64abf1325a506ee31_fixed_12"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 18374,
+      "signals": {
+        "sufficiency": 0.7423,
+        "chunk_agreement": 0.7204,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 18374,
+      "action": "generate",
+      "reason": "sufficiency 0.74 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 22930,
+      "draft_answer": "Hans von Gunten, who organised the scientific programme for the 1979 IABSE bridge symposium in Zurich, served as rector of ETH Zurich from 1983 to 1995.",
+      "citations": [
+        "b860db85f5846dee97097973bdf7ed5d7515adfa_fixed_0"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 22930,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 25973,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The evidence chunk explicitly states Hans von Gunten was in charge of the scientific programme for the IABSE symposium on bridges in Zurich in 1979 and held the office of rector of ETH Zurich from 1983 to 1995, supporting all claims in the draft.",
+      "signals": {
+        "sufficiency": 0.7423,
+        "chunk_agreement": 0.7204,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8969
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 25973,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 25973,
+      "action": "answer",
+      "answer": "Hans von Gunten, who organised the scientific programme for the 1979 IABSE bridge symposium in Zurich, served as rector of ETH Zurich from 1983 to 1995.",
+      "citations": [
+        "b860db85f5846dee97097973bdf7ed5d7515adfa_fixed_0"
+      ],
+      "confidence": 0.8969,
+      "conflict_flag": false,
+      "mode_used": "graphrag",
+      "signals": {
+        "sufficiency": 0.7423,
+        "chunk_agreement": 0.7204,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8969
+      }
+    },
+    {
+      "step": "sufficiency",
+      "sufficient": true,
+      "asked_for": "Years when Hans von Günten (organiser of the 1979 Zurich bridge symposium's scientific programme) was ETH Zurich's rector",
+      "quote": "he held the office of rector of eth zurich from 1983 to 1995"
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "Hans von Gunten, who organised the scientific programme for the 1979 IABSE bridge symposium in Zurich, served as rector of ETH Zurich from 1983 to 1995.",
+    "citations": [
+      "b860db85f5846dee97097973bdf7ed5d7515adfa_fixed_0"
+    ],
+    "confidence": 0.8969,
+    "conflict_flag": false,
+    "mode_used": "graphrag",
+    "signals": {
+      "sufficiency": 0.7423,
+      "chunk_agreement": 0.7204,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.8969
+    }
+  }
+}

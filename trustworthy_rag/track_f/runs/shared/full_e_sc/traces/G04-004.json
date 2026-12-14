@@ -1,0 +1,233 @@
+{
+  "qid": "G04-004",
+  "query": "Wie viel Startkapital hat das ETH-Spin-off Auterion 2018 erhalten, und wer hat es gegründet?",
+  "profile": {
+    "lang": "de",
+    "query_type": "multihop",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "auterion",
+      "eth spin-off",
+      "2018",
+      "funding"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1858,
+      "lang": "de",
+      "query_type": "multihop",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "auterion",
+        "eth spin-off",
+        "2018",
+        "funding"
+      ],
+      "initial_mode": "graphrag"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 14878,
+      "mode": "graphrag",
+      "query": "Wie viel Startkapital hat das ETH-Spin-off Auterion 2018 erhalten, und wer hat es gegründet?",
+      "n_chunks": 8,
+      "top_ids": [
+        "8284591111f2ff809bb78940e96bc77d643e60b5_fixed_0",
+        "db746e21e0320563c91208ca5f547c10b17f74f7_fixed_1",
+        "4cc532235bc31917970ad90f24077b99b0774bbb_fixed_1",
+        "f060bc1893e0d4528e6151bca9c8235c8e169c0b_fixed_1",
+        "edc6ab2831d2e306d6bbb30d601d4c673d298c89_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 14906,
+      "signals": {
+        "sufficiency": 0.4838,
+        "chunk_agreement": 0.728,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 14906,
+      "action": "generate",
+      "reason": "sufficiency 0.48 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 17274,
+      "draft_answer": "Die bereitgestellten Textabschnitte enthalten keine Informationen zum ETH-Spin-off Auterion, seinem Startkapital 2018 oder seinen Gründern.",
+      "citations": [],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 17274,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 18053,
+      "rewritten_query": "ETH Zurich spin-off startup Auterion 2018 funding capital raised founders founding team",
+      "old_mode": "graphrag",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 33065,
+      "mode": "voting",
+      "query": "ETH Zurich spin-off startup Auterion 2018 funding capital raised founders founding team",
+      "n_chunks": 8,
+      "top_ids": [
+        "f3a43e5af7420050a268094bcb2b23ff2c7db818_fixed_0",
+        "966be9dc309a718fef3a85c1fa7d239830ffb3eb_fixed_1",
+        "5e1f3aedca72416e564571716b79fc584571a333_fixed_0",
+        "8817fcc77493a2c59d985adcc55fa1a57b875da9_fixed_0",
+        "953665ea12d3d38267930b84d87915f8be724507_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 33091,
+      "signals": {
+        "sufficiency": 0.7727,
+        "chunk_agreement": 0.6623,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 33091,
+      "action": "generate",
+      "reason": "sufficiency 0.77 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 39357,
+      "draft_answer": "The chunks mention that Auterion received seed round funding from Lakestar, Mosaic Ventures, Costanoa Ventures, and Tectonic Ventures, and name Meier and Sartori as the individuals leading the company. The headline refers to 10 million for Auterion, suggesting the seed round was around 10 million, though the exact currency/amount is not explicitly stated in the chunk text. The chunks do not provide further details about the full founding team beyond Meier and Sartori.",
+      "citations": [
+        "966be9dc309a718fef3a85c1fa7d239830ffb3eb_fixed_1"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 39357,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 1
+    },
+    {
+      "step": "verify",
+      "t_ms": 43512,
+      "grounded": true,
+      "grounding_score": 0.9,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The draft's claims about seed funding investors (Lakestar, Mosaic, Costanoa, Tectonic) and the mention of Meier and Sartori are supported by chunk 966be9dc. The headline '10 Millionen fuer Auterion' is also present, and the draft appropriately hedges on the exact amount/currency.",
+      "signals": {
+        "sufficiency": 0.7727,
+        "chunk_agreement": 0.6623,
+        "grounding": 0.9,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8691
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 43512,
+      "action": "answer",
+      "reason": "grounded (score 0.90) → answer",
+      "retries_left": 1
+    },
+    {
+      "step": "final",
+      "t_ms": 43512,
+      "action": "answer",
+      "answer": "The chunks mention that Auterion received seed round funding from Lakestar, Mosaic Ventures, Costanoa Ventures, and Tectonic Ventures, and name Meier and Sartori as the individuals leading the company. The headline refers to 10 million for Auterion, suggesting the seed round was around 10 million, though the exact currency/amount is not explicitly stated in the chunk text. The chunks do not provide further details about the full founding team beyond Meier and Sartori.",
+      "citations": [
+        "966be9dc309a718fef3a85c1fa7d239830ffb3eb_fixed_1"
+      ],
+      "confidence": 0.8691,
+      "conflict_flag": false,
+      "mode_used": "voting",
+      "signals": {
+        "sufficiency": 0.7727,
+        "chunk_agreement": 0.6623,
+        "grounding": 0.9,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8691
+      }
+    },
+    {
+      "step": "sufficiency",
+      "sufficient": false,
+      "asked_for": "Startkapital und Gründer von Auterion 2018",
+      "quote": "they accepted seed round funding from lakestar, mosaic ventures, costanoa ventures, and tectonic ventures"
+    },
+    {
+      "step": "decide",
+      "action": "abstain",
+      "reason": "context rated insufficient → abstain"
+    },
+    {
+      "step": "final",
+      "action": "abstain",
+      "answer": null,
+      "citations": [
+        "966be9dc309a718fef3a85c1fa7d239830ffb3eb_fixed_1"
+      ],
+      "confidence": 0.0,
+      "conflict_flag": false,
+      "mode_used": "voting",
+      "signals": {
+        "sufficiency": 0.7727,
+        "chunk_agreement": 0.6623,
+        "grounding": 0.9,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8691
+      },
+      "draft_answer": "The chunks mention that Auterion received seed round funding from Lakestar, Mosaic Ventures, Costanoa Ventures, and Tectonic Ventures, and name Meier and Sartori as the individuals leading the company. The headline refers to 10 million for Auterion, suggesting the seed round was around 10 million, though the exact currency/amount is not explicitly stated in the chunk text. The chunks do not provide further details about the full founding team beyond Meier and Sartori.",
+      "sufficiency_gate": true
+    }
+  ],
+  "final": {
+    "action": "abstain",
+    "answer": null,
+    "citations": [
+      "966be9dc309a718fef3a85c1fa7d239830ffb3eb_fixed_1"
+    ],
+    "confidence": 0.0,
+    "conflict_flag": false,
+    "mode_used": "voting",
+    "signals": {
+      "sufficiency": 0.7727,
+      "chunk_agreement": 0.6623,
+      "grounding": 0.9,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.8691
+    },
+    "draft_answer": "The chunks mention that Auterion received seed round funding from Lakestar, Mosaic Ventures, Costanoa Ventures, and Tectonic Ventures, and name Meier and Sartori as the individuals leading the company. The headline refers to 10 million for Auterion, suggesting the seed round was around 10 million, though the exact currency/amount is not explicitly stated in the chunk text. The chunks do not provide further details about the full founding team beyond Meier and Sartori.",
+    "sufficiency_gate": true
+  }
+}

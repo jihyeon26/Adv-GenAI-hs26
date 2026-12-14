@@ -1,0 +1,153 @@
+{
+  "qid": "G05-023",
+  "query": "How many stable whirlpools off the southern tip of Africa, which carried the same water for almost a year, did the ETH mathematicians identify?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "eth",
+      "mathematicians",
+      "whirlpools",
+      "africa"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1818,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "eth",
+        "mathematicians",
+        "whirlpools",
+        "africa"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 20208,
+      "mode": "bm25",
+      "query": "How many stable whirlpools off the southern tip of Africa, which carried the same water for almost a year, did the ETH mathematicians identify?",
+      "n_chunks": 8,
+      "top_ids": [
+        "368c46cc7cce95d500fb4502e169603b7fc69495_fixed_0",
+        "9122245b5e73c3905e29cfccf515f50d19633cb5_fixed_1",
+        "245aafc55bf1fe268fb577103c5c7164a1c65ca9_fixed_0",
+        "a0ac91a09880d0c195b6e2081060dd29be1548e5_fixed_0",
+        "867192fbdf16805e098ca4bed700458aaf21796b_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 20238,
+      "signals": {
+        "sufficiency": 0.6465,
+        "chunk_agreement": 0.5749,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 20238,
+      "action": "generate",
+      "reason": "sufficiency 0.65 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 24853,
+      "draft_answer": "Seven Agulhas rings.",
+      "citations": [
+        "368c46cc7cce95d500fb4502e169603b7fc69495_fixed_0",
+        "9122245b5e73c3905e29cfccf515f50d19633cb5_fixed_1"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 24853,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 27529,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The evidence explicitly states that researchers identified seven Agulhas rings that transported the same water for almost a year, matching the draft answer.",
+      "signals": {
+        "sufficiency": 0.6465,
+        "chunk_agreement": 0.5749,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8586
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 27529,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 27529,
+      "action": "answer",
+      "answer": "Seven Agulhas rings.",
+      "citations": [
+        "368c46cc7cce95d500fb4502e169603b7fc69495_fixed_0",
+        "9122245b5e73c3905e29cfccf515f50d19633cb5_fixed_1"
+      ],
+      "confidence": 0.8586,
+      "conflict_flag": false,
+      "mode_used": "bm25",
+      "signals": {
+        "sufficiency": 0.6465,
+        "chunk_agreement": 0.5749,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8586
+      }
+    },
+    {
+      "step": "sufficiency",
+      "sufficient": true,
+      "asked_for": "How many stable whirlpools (Agulhas rings) off the southern tip of Africa carried the same water for almost a year and were identified by ETH mathematicians?",
+      "quote": "the researchers identified seven agulhas rings of the black-hole type, which transported the same body of water without leaking for almost a year"
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "Seven Agulhas rings.",
+    "citations": [
+      "368c46cc7cce95d500fb4502e169603b7fc69495_fixed_0",
+      "9122245b5e73c3905e29cfccf515f50d19633cb5_fixed_1"
+    ],
+    "confidence": 0.8586,
+    "conflict_flag": false,
+    "mode_used": "bm25",
+    "signals": {
+      "sufficiency": 0.6465,
+      "chunk_agreement": 0.5749,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.8586
+    }
+  }
+}

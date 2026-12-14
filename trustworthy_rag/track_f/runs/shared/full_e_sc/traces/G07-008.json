@@ -1,0 +1,233 @@
+{
+  "qid": "G07-008",
+  "query": "Who will succeed Joël Mesot as president of ETH Zurich?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "joël mesot",
+      "eth zurich",
+      "president"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1817,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "joël mesot",
+        "eth zurich",
+        "president"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 25705,
+      "mode": "bm25",
+      "query": "Who will succeed Joël Mesot as president of ETH Zurich?",
+      "n_chunks": 8,
+      "top_ids": [
+        "b129697af2fe4b532cd5ca8d8b94a89e33578d25_fixed_1",
+        "980e651c034073054b4ce14a297d842808a6c3aa_fixed_1",
+        "20aed32900c864b6d99d046fa3706c8dec5194d6_fixed_0",
+        "be7a68bb6b23992ff2ae8b4ee7c941d8cc19ba9b_fixed_0",
+        "9d97dc4ffc07f4a7254389b4d38acd44a23cf08c_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 25740,
+      "signals": {
+        "sufficiency": 0.8138,
+        "chunk_agreement": 0.7037,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 25740,
+      "action": "generate",
+      "reason": "sufficiency 0.81 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 37031,
+      "draft_answer": "The provided chunks do not state who will succeed Joël Mesot as president of ETH Zurich. They mention successions for other roles (e.g., Günther Dissertori succeeding Rector Sarah Springman, and a search for a successor to Vice President Detlef Günther), and they describe Mesot's own appointment as president succeeding Lino Guzzella, but nothing about a successor to Mesot himself.",
+      "citations": [
+        "b129697af2fe4b532cd5ca8d8b94a89e33578d25_fixed_1",
+        "20aed32900c864b6d99d046fa3706c8dec5194d6_fixed_0",
+        "be7a68bb6b23992ff2ae8b4ee7c941d8cc19ba9b_fixed_0"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 37031,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 37843,
+      "rewritten_query": "Who is the successor to Joël Mesot as president of Swiss Federal Institute of Technology Zurich ETH?",
+      "old_mode": "bm25",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 60334,
+      "mode": "voting",
+      "query": "Who is the successor to Joël Mesot as president of Swiss Federal Institute of Technology Zurich ETH?",
+      "n_chunks": 8,
+      "top_ids": [
+        "b129697af2fe4b532cd5ca8d8b94a89e33578d25_fixed_1",
+        "20aed32900c864b6d99d046fa3706c8dec5194d6_fixed_0",
+        "e75627aca65e147f565dfde966dbb079d8cc61fa_fixed_1",
+        "be7a68bb6b23992ff2ae8b4ee7c941d8cc19ba9b_fixed_0",
+        "9d97dc4ffc07f4a7254389b4d38acd44a23cf08c_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 60367,
+      "signals": {
+        "sufficiency": 0.8145,
+        "chunk_agreement": 0.6849,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 60367,
+      "action": "generate",
+      "reason": "sufficiency 0.81 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 68691,
+      "draft_answer": "The provided chunks do not name a successor to Joël Mesot as president of ETH Zurich. They discuss Mesot's appointment as ETH president and other successions (e.g., Günther Dissertori succeeding Rector Sarah Springman, and a search for a successor to Vice President for Research Detlef Günther), but not a successor to Mesot himself.",
+      "citations": [
+        "be7a68bb6b23992ff2ae8b4ee7c941d8cc19ba9b_fixed_0",
+        "20aed32900c864b6d99d046fa3706c8dec5194d6_fixed_0",
+        "b129697af2fe4b532cd5ca8d8b94a89e33578d25_fixed_1"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 68691,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 1
+    },
+    {
+      "step": "recover",
+      "t_ms": 69455,
+      "rewritten_query": "ETH Zurich president successor Joël Mesot replacement new president after Mesot",
+      "old_mode": "voting",
+      "new_mode": "graphrag",
+      "retries_left": 0
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 89772,
+      "mode": "graphrag",
+      "query": "ETH Zurich president successor Joël Mesot replacement new president after Mesot",
+      "n_chunks": 8,
+      "top_ids": [
+        "be7a68bb6b23992ff2ae8b4ee7c941d8cc19ba9b_fixed_0",
+        "b129697af2fe4b532cd5ca8d8b94a89e33578d25_fixed_1",
+        "980e651c034073054b4ce14a297d842808a6c3aa_fixed_1",
+        "20aed32900c864b6d99d046fa3706c8dec5194d6_fixed_0",
+        "a54e3c793854faafd91670b8105b1db5f0a1bfee_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 89807,
+      "signals": {
+        "sufficiency": 0.8332,
+        "chunk_agreement": 0.7939,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 89807,
+      "action": "generate",
+      "reason": "sufficiency 0.83 ≥ 0.40 → generate",
+      "retries_left": 0
+    },
+    {
+      "step": "generate",
+      "t_ms": 98541,
+      "draft_answer": "The provided chunks do not name a successor to Joël Mesot as president of ETH Zurich. They describe Mesot taking over from Lino Guzzella in 2019 and discuss successors for other roles (e.g., Günther Dissertori succeeding Rector Sarah Springman, and a search for a successor to Vice President Detlef Günther), but nothing about who would replace Mesot as president.",
+      "citations": [
+        "be7a68bb6b23992ff2ae8b4ee7c941d8cc19ba9b_fixed_0",
+        "a54e3c793854faafd91670b8105b1db5f0a1bfee_fixed_0",
+        "20aed32900c864b6d99d046fa3706c8dec5194d6_fixed_0",
+        "b129697af2fe4b532cd5ca8d8b94a89e33578d25_fixed_1"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 98541,
+      "action": "abstain",
+      "reason": "generator found no supporting evidence → abstain",
+      "retries_left": 0
+    },
+    {
+      "step": "final",
+      "t_ms": 98541,
+      "action": "abstain",
+      "answer": null,
+      "abstain_reason": "generator found no supporting evidence → abstain",
+      "confidence": 0.0,
+      "mode_used": "graphrag",
+      "signals": {
+        "sufficiency": 0.8332,
+        "chunk_agreement": 0.7939,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    }
+  ],
+  "final": {
+    "action": "abstain",
+    "answer": null,
+    "abstain_reason": "generator found no supporting evidence → abstain",
+    "confidence": 0.0,
+    "mode_used": "graphrag",
+    "signals": {
+      "sufficiency": 0.8332,
+      "chunk_agreement": 0.7939,
+      "grounding": 0.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.0
+    }
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "qid": "16",
+  "query": "what is eth plus?",
+  "profile": {
+    "lang": "en",
+    "query_type": "definition",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "eth plus"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1430,
+      "lang": "en",
+      "query_type": "definition",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "eth plus"
+      ],
+      "initial_mode": "dense"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 9342,
+      "mode": "dense",
+      "query": "what is eth plus?",
+      "n_chunks": 8,
+      "top_ids": [
+        "37d93ce96a3556d3bf8df1c30199f44f0ba6081a_fixed_1",
+        "36fec229a515a2a353dd740b38d7d1daa5248c47_fixed_1",
+        "37d93ce96a3556d3bf8df1c30199f44f0ba6081a_fixed_0",
+        "36fec229a515a2a353dd740b38d7d1daa5248c47_fixed_0",
+        "8cfe466a5fd2a16093c7710e8bfa3c5fa7fa2bab_fixed_2"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 9361,
+      "signals": {
+        "sufficiency": 0.829,
+        "chunk_agreement": 0.7866,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 9361,
+      "action": "generate",
+      "reason": "sufficiency 0.83 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 18224,
+      "draft_answer": "ETH+ is a funding instrument launched in 2017 by the Executive Board of ETH Zurich. It supports the university's efforts to develop new strategic topics on an interdisciplinary and interdepartmental basis, building up additional capacity for unconventional approaches in research, teaching, and knowledge and technology transfer, while strengthening collaboration across the ETH domain. Proposals come bottom-up from the ETH community (departments, administrative units, student and staff associations), are evaluated on originality, interdisciplinarity and complementary interfaces, and selected initiatives are funded from ETH reserves plus contributions from the professorships/departments involved and third-party sources. ETH+ grants can provide up to CHF 3 million for three to four years, covering three quarters of project costs, and require at least three researchers from different ETH departments or groups.",
+      "citations": [
+        "37d93ce96a3556d3bf8df1c30199f44f0ba6081a_fixed_1",
+        "36fec229a515a2a353dd740b38d7d1daa5248c47_fixed_0",
+        "36fec229a515a2a353dd740b38d7d1daa5248c47_fixed_1",
+        "8cfe466a5fd2a16093c7710e8bfa3c5fa7fa2bab_fixed_2"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 18224,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 22218,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "All claims in the draft are supported by the evidence chunks: the 2017 launch by the Executive Board, the purpose of interdisciplinary strategic topics, the bottom-up proposal process with the listed submitters, evaluation criteria (originality, interdisciplinarity, complementary interfaces), funding from ETH reserves plus professorships/departments and third-party sources, and the grant details (up to CHF 3 million, 3-4 years, three quarters of costs, minimum three researchers from different departments/groups).",
+      "signals": {
+        "sufficiency": 0.829,
+        "chunk_agreement": 0.7866,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.9316
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 22218,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 22218,
+      "action": "answer",
+      "answer": "ETH+ is a funding instrument launched in 2017 by the Executive Board of ETH Zurich. It supports the university's efforts to develop new strategic topics on an interdisciplinary and interdepartmental basis, building up additional capacity for unconventional approaches in research, teaching, and knowledge and technology transfer, while strengthening collaboration across the ETH domain. Proposals come bottom-up from the ETH community (departments, administrative units, student and staff associations), are evaluated on originality, interdisciplinarity and complementary interfaces, and selected initiatives are funded from ETH reserves plus contributions from the professorships/departments involved and third-party sources. ETH+ grants can provide up to CHF 3 million for three to four years, covering three quarters of project costs, and require at least three researchers from different ETH departments or groups.",
+      "citations": [
+        "37d93ce96a3556d3bf8df1c30199f44f0ba6081a_fixed_1",
+        "36fec229a515a2a353dd740b38d7d1daa5248c47_fixed_0",
+        "36fec229a515a2a353dd740b38d7d1daa5248c47_fixed_1",
+        "8cfe466a5fd2a16093c7710e8bfa3c5fa7fa2bab_fixed_2"
+      ],
+      "confidence": 0.9316,
+      "conflict_flag": false,
+      "mode_used": "dense",
+      "signals": {
+        "sufficiency": 0.829,
+        "chunk_agreement": 0.7866,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.9316
+      }
+    },
+    {
+      "step": "sufficiency",
+      "sufficient": true,
+      "asked_for": "What is ETH Plus (eth+)?",
+      "quote": "eth+ was launched in 2017 by the executive board of eth zurich. this instrument supports the university's efforts to develop new strategic topics on an interdisciplinary and interdepartmental basis under its own steam."
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "ETH+ is a funding instrument launched in 2017 by the Executive Board of ETH Zurich. It supports the university's efforts to develop new strategic topics on an interdisciplinary and interdepartmental basis, building up additional capacity for unconventional approaches in research, teaching, and knowledge and technology transfer, while strengthening collaboration across the ETH domain. Proposals come bottom-up from the ETH community (departments, administrative units, student and staff associations), are evaluated on originality, interdisciplinarity and complementary interfaces, and selected initiatives are funded from ETH reserves plus contributions from the professorships/departments involved and third-party sources. ETH+ grants can provide up to CHF 3 million for three to four years, covering three quarters of project costs, and require at least three researchers from different ETH departments or groups.",
+    "citations": [
+      "37d93ce96a3556d3bf8df1c30199f44f0ba6081a_fixed_1",
+      "36fec229a515a2a353dd740b38d7d1daa5248c47_fixed_0",
+      "36fec229a515a2a353dd740b38d7d1daa5248c47_fixed_1",
+      "8cfe466a5fd2a16093c7710e8bfa3c5fa7fa2bab_fixed_2"
+    ],
+    "confidence": 0.9316,
+    "conflict_flag": false,
+    "mode_used": "dense",
+    "signals": {
+      "sufficiency": 0.829,
+      "chunk_agreement": 0.7866,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.9316
+    }
+  }
+}

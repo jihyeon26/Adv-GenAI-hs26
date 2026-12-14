@@ -1,0 +1,153 @@
+{
+  "qid": "G03-007",
+  "query": "Why did the Federal Council dismiss Lino Guzzella as ETH President in 2018?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "lino guzzella",
+      "eth president",
+      "federal council",
+      "2018"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 2019,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "lino guzzella",
+        "eth president",
+        "federal council",
+        "2018"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 18595,
+      "mode": "bm25",
+      "query": "Why did the Federal Council dismiss Lino Guzzella as ETH President in 2018?",
+      "n_chunks": 8,
+      "top_ids": [
+        "be7a68bb6b23992ff2ae8b4ee7c941d8cc19ba9b_fixed_0",
+        "be7a68bb6b23992ff2ae8b4ee7c941d8cc19ba9b_fixed_1",
+        "a9b8cfc6363e7f235d2f621f8e1f6ddd2dd06b39_fixed_0",
+        "2624ad5ddef4ceb5d800061b96ff04843c190bdc_fixed_0",
+        "ae5b830c9cab4ca4e9e224525d7202e8c45858d7_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 18623,
+      "signals": {
+        "sufficiency": 0.7596,
+        "chunk_agreement": 0.7154,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 18623,
+      "action": "generate",
+      "reason": "sufficiency 0.76 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 23729,
+      "draft_answer": "The premise is not supported by the chunks. The Federal Council did not dismiss Lino Guzzella; according to the chunks, Guzzella himself announced in May 2018 that he would not stand for a second term of office, and the Federal Council thanked him for his service. Joël Mesot was then appointed as his successor.",
+      "citations": [
+        "be7a68bb6b23992ff2ae8b4ee7c941d8cc19ba9b_fixed_0",
+        "be7a68bb6b23992ff2ae8b4ee7c941d8cc19ba9b_fixed_1"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 23729,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 26574,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The draft correctly refutes the false premise, stating Guzzella announced in May 2018 he would not stand for a second term and that Mesot was appointed successor, both directly supported by the evidence.",
+      "signals": {
+        "sufficiency": 0.7596,
+        "chunk_agreement": 0.7154,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.9038
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 26574,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 26574,
+      "action": "answer",
+      "answer": "The premise is not supported by the chunks. The Federal Council did not dismiss Lino Guzzella; according to the chunks, Guzzella himself announced in May 2018 that he would not stand for a second term of office, and the Federal Council thanked him for his service. Joël Mesot was then appointed as his successor.",
+      "citations": [
+        "be7a68bb6b23992ff2ae8b4ee7c941d8cc19ba9b_fixed_0",
+        "be7a68bb6b23992ff2ae8b4ee7c941d8cc19ba9b_fixed_1"
+      ],
+      "confidence": 0.9038,
+      "conflict_flag": false,
+      "mode_used": "bm25",
+      "signals": {
+        "sufficiency": 0.7596,
+        "chunk_agreement": 0.7154,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.9038
+      }
+    },
+    {
+      "step": "sufficiency",
+      "sufficient": true,
+      "asked_for": "The reason why the Federal Council dismissed Lino Guzzella as ETH President in 2018",
+      "quote": ""
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "The premise is not supported by the chunks. The Federal Council did not dismiss Lino Guzzella; according to the chunks, Guzzella himself announced in May 2018 that he would not stand for a second term of office, and the Federal Council thanked him for his service. Joël Mesot was then appointed as his successor.",
+    "citations": [
+      "be7a68bb6b23992ff2ae8b4ee7c941d8cc19ba9b_fixed_0",
+      "be7a68bb6b23992ff2ae8b4ee7c941d8cc19ba9b_fixed_1"
+    ],
+    "confidence": 0.9038,
+    "conflict_flag": false,
+    "mode_used": "bm25",
+    "signals": {
+      "sufficiency": 0.7596,
+      "chunk_agreement": 0.7154,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.9038
+    }
+  }
+}

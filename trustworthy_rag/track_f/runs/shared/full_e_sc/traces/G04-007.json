@@ -1,0 +1,190 @@
+{
+  "qid": "G04-007",
+  "query": "How much does ETH's new building cost?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "eth",
+      "building",
+      "cost"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1771,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "eth",
+        "building",
+        "cost"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 18260,
+      "mode": "bm25",
+      "query": "How much does ETH's new building cost?",
+      "n_chunks": 8,
+      "top_ids": [
+        "c6d97a8571c20410874b38e47c5dde9e3236f81a_fixed_0",
+        "00859327fafc62821b53b9ad083e2a244c1b4470_fixed_1",
+        "d11f01149aae548806860e33ac86dd9d3cef89c0_fixed_2",
+        "c0d16a470fdd3c376ecaa6eff0cbb7a726562b79_fixed_0",
+        "0f1996ad3696c72ce286e08995e6be2d4dbbbb4a_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 18289,
+      "signals": {
+        "sufficiency": 0.752,
+        "chunk_agreement": 0.6618,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 18289,
+      "action": "generate",
+      "reason": "sufficiency 0.75 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 29586,
+      "draft_answer": "The question is ambiguous — the chunks describe several different new/renovated ETH buildings with different costs:\n- The second KSB Partnerhaus (Baden), where ETH will be the main tenant: CHF 20 million.\n- Phase 1 (\"overhaul and structural preservation\") of the ETH main building renovation: about CHF 64 million (±30%).\n- Equipping the new D-BSSE building in Basel: CHF 17.4 million from ETH reserves, plus CHF 2.4 million from D-BSSE.\n- Rosengarten student residence: total superstructure cost CHF 28 million (ETH contributed CHF 4 million).\n- Renovation of the former district heating power plant / machinery laboratory housing the Student Project House: about CHF 120 million.",
+      "citations": [
+        "c6d97a8571c20410874b38e47c5dde9e3236f81a_fixed_0",
+        "00859327fafc62821b53b9ad083e2a244c1b4470_fixed_1",
+        "d11f01149aae548806860e33ac86dd9d3cef89c0_fixed_2",
+        "c0d16a470fdd3c376ecaa6eff0cbb7a726562b79_fixed_0",
+        "0f1996ad3696c72ce286e08995e6be2d4dbbbb4a_fixed_0"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 29586,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 33214,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "All cost figures listed in the draft (CHF 20 million KSB Partnerhaus, CHF 64 million ±30% main building phase 1, CHF 17.4M + CHF 2.4M D-BSSE, CHF 28M Rosengarten with CHF 4M ETH contribution, CHF 120M renovation for Student Project House building) are directly supported by the evidence chunks.",
+      "signals": {
+        "sufficiency": 0.752,
+        "chunk_agreement": 0.6618,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.9008
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 33214,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 33214,
+      "action": "answer",
+      "answer": "The question is ambiguous — the chunks describe several different new/renovated ETH buildings with different costs:\n- The second KSB Partnerhaus (Baden), where ETH will be the main tenant: CHF 20 million.\n- Phase 1 (\"overhaul and structural preservation\") of the ETH main building renovation: about CHF 64 million (±30%).\n- Equipping the new D-BSSE building in Basel: CHF 17.4 million from ETH reserves, plus CHF 2.4 million from D-BSSE.\n- Rosengarten student residence: total superstructure cost CHF 28 million (ETH contributed CHF 4 million).\n- Renovation of the former district heating power plant / machinery laboratory housing the Student Project House: about CHF 120 million.",
+      "citations": [
+        "c6d97a8571c20410874b38e47c5dde9e3236f81a_fixed_0",
+        "00859327fafc62821b53b9ad083e2a244c1b4470_fixed_1",
+        "d11f01149aae548806860e33ac86dd9d3cef89c0_fixed_2",
+        "c0d16a470fdd3c376ecaa6eff0cbb7a726562b79_fixed_0",
+        "0f1996ad3696c72ce286e08995e6be2d4dbbbb4a_fixed_0"
+      ],
+      "confidence": 0.9008,
+      "conflict_flag": false,
+      "mode_used": "bm25",
+      "signals": {
+        "sufficiency": 0.752,
+        "chunk_agreement": 0.6618,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.9008
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 34145,
+      "action": "clarify",
+      "reason": "answer lists alternative readings → clarify instead"
+    },
+    {
+      "step": "final",
+      "t_ms": 34145,
+      "action": "clarify",
+      "answer": null,
+      "citations": [
+        "c6d97a8571c20410874b38e47c5dde9e3236f81a_fixed_0",
+        "00859327fafc62821b53b9ad083e2a244c1b4470_fixed_1",
+        "d11f01149aae548806860e33ac86dd9d3cef89c0_fixed_2",
+        "c0d16a470fdd3c376ecaa6eff0cbb7a726562b79_fixed_0",
+        "0f1996ad3696c72ce286e08995e6be2d4dbbbb4a_fixed_0"
+      ],
+      "confidence": 0.9008,
+      "conflict_flag": false,
+      "mode_used": "bm25",
+      "signals": {
+        "sufficiency": 0.752,
+        "chunk_agreement": 0.6618,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.9008
+      },
+      "clarifying_question": "Which ETH building are you asking about: the KSB Partnerhaus in Baden, the main building renovation, the D-BSSE building in Basel, the Rosengarten student residence, or the Student Project House?",
+      "draft_answer": "The question is ambiguous — the chunks describe several different new/renovated ETH buildings with different costs:\n- The second KSB Partnerhaus (Baden), where ETH will be the main tenant: CHF 20 million.\n- Phase 1 (\"overhaul and structural preservation\") of the ETH main building renovation: about CHF 64 million (±30%).\n- Equipping the new D-BSSE building in Basel: CHF 17.4 million from ETH reserves, plus CHF 2.4 million from D-BSSE.\n- Rosengarten student residence: total superstructure cost CHF 28 million (ETH contributed CHF 4 million).\n- Renovation of the former district heating power plant / machinery laboratory housing the Student Project House: about CHF 120 million.",
+      "clarification_guard": true
+    }
+  ],
+  "final": {
+    "action": "clarify",
+    "answer": null,
+    "citations": [
+      "c6d97a8571c20410874b38e47c5dde9e3236f81a_fixed_0",
+      "00859327fafc62821b53b9ad083e2a244c1b4470_fixed_1",
+      "d11f01149aae548806860e33ac86dd9d3cef89c0_fixed_2",
+      "c0d16a470fdd3c376ecaa6eff0cbb7a726562b79_fixed_0",
+      "0f1996ad3696c72ce286e08995e6be2d4dbbbb4a_fixed_0"
+    ],
+    "confidence": 0.9008,
+    "conflict_flag": false,
+    "mode_used": "bm25",
+    "signals": {
+      "sufficiency": 0.752,
+      "chunk_agreement": 0.6618,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.9008
+    },
+    "clarifying_question": "Which ETH building are you asking about: the KSB Partnerhaus in Baden, the main building renovation, the D-BSSE building in Basel, the Rosengarten student residence, or the Student Project House?",
+    "draft_answer": "The question is ambiguous — the chunks describe several different new/renovated ETH buildings with different costs:\n- The second KSB Partnerhaus (Baden), where ETH will be the main tenant: CHF 20 million.\n- Phase 1 (\"overhaul and structural preservation\") of the ETH main building renovation: about CHF 64 million (±30%).\n- Equipping the new D-BSSE building in Basel: CHF 17.4 million from ETH reserves, plus CHF 2.4 million from D-BSSE.\n- Rosengarten student residence: total superstructure cost CHF 28 million (ETH contributed CHF 4 million).\n- Renovation of the former district heating power plant / machinery laboratory housing the Student Project House: about CHF 120 million.",
+    "clarification_guard": true
+  }
+}

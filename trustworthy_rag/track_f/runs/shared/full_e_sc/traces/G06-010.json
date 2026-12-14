@@ -1,0 +1,151 @@
+{
+  "qid": "G06-010",
+  "query": "Why did the SNSF set aside half its 2017–2020 budget for academic careers?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "snsf",
+      "academic careers",
+      "2017-2020 budget"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1845,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "snsf",
+        "academic careers",
+        "2017-2020 budget"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 21949,
+      "mode": "bm25",
+      "query": "Why did the SNSF set aside half its 2017–2020 budget for academic careers?",
+      "n_chunks": 8,
+      "top_ids": [
+        "76bd3bd79a452a4165fc77cf96acc90af370596a_fixed_0",
+        "363b328ecc3f13a7d35749fa12c41cee7e368cea_fixed_0",
+        "58ec58bfa3960cd2f4d62f30bff076cc298bc5b0_fixed_1",
+        "a86d79b280e314239b5b96d2b87e3da6afad613b_fixed_2",
+        "dbf25900ab567c33c85747b42517855a6d268f26_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 21995,
+      "signals": {
+        "sufficiency": 0.7144,
+        "chunk_agreement": 0.7524,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 21995,
+      "action": "generate",
+      "reason": "sufficiency 0.71 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 28358,
+      "draft_answer": "The premise of the question is not supported by the chunks. According to the SNSF's 2017–2020 multi-year programme, the SNSF earmarked about one-fifth (not half) of its total budgeted funds for measures to facilitate academic careers, not half. The reason given was that the SNSF identified a strong need for action to support academic careers: to sustainably promote research excellence, talented young researchers in Switzerland must be offered clearer and more appealing career prospects, in agreement with its partners.",
+      "citations": [
+        "76bd3bd79a452a4165fc77cf96acc90af370596a_fixed_0",
+        "363b328ecc3f13a7d35749fa12c41cee7e368cea_fixed_0"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 28358,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 31710,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The draft correctly refutes the premise, noting that the SNSF earmarked about one-fifth (not half) of its budget, which is directly supported by the first two chunks. The reasons given about supporting academic careers and offering clearer career prospects are also supported.",
+      "signals": {
+        "sufficiency": 0.7144,
+        "chunk_agreement": 0.7524,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8858
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 31710,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 31710,
+      "action": "answer",
+      "answer": "The premise of the question is not supported by the chunks. According to the SNSF's 2017–2020 multi-year programme, the SNSF earmarked about one-fifth (not half) of its total budgeted funds for measures to facilitate academic careers, not half. The reason given was that the SNSF identified a strong need for action to support academic careers: to sustainably promote research excellence, talented young researchers in Switzerland must be offered clearer and more appealing career prospects, in agreement with its partners.",
+      "citations": [
+        "76bd3bd79a452a4165fc77cf96acc90af370596a_fixed_0",
+        "363b328ecc3f13a7d35749fa12c41cee7e368cea_fixed_0"
+      ],
+      "confidence": 0.8858,
+      "conflict_flag": false,
+      "mode_used": "bm25",
+      "signals": {
+        "sufficiency": 0.7144,
+        "chunk_agreement": 0.7524,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8858
+      }
+    },
+    {
+      "step": "sufficiency",
+      "sufficient": true,
+      "asked_for": "the reason why the SNSF set aside half its 2017–2020 budget for academic careers",
+      "quote": "the snsf and its partners agree that talented researchers in switzerland must be offered clearer and more appealing career prospects"
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "The premise of the question is not supported by the chunks. According to the SNSF's 2017–2020 multi-year programme, the SNSF earmarked about one-fifth (not half) of its total budgeted funds for measures to facilitate academic careers, not half. The reason given was that the SNSF identified a strong need for action to support academic careers: to sustainably promote research excellence, talented young researchers in Switzerland must be offered clearer and more appealing career prospects, in agreement with its partners.",
+    "citations": [
+      "76bd3bd79a452a4165fc77cf96acc90af370596a_fixed_0",
+      "363b328ecc3f13a7d35749fa12c41cee7e368cea_fixed_0"
+    ],
+    "confidence": 0.8858,
+    "conflict_flag": false,
+    "mode_used": "bm25",
+    "signals": {
+      "sufficiency": 0.7144,
+      "chunk_agreement": 0.7524,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.8858
+    }
+  }
+}

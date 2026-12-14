@@ -1,0 +1,150 @@
+{
+  "qid": "G04-005",
+  "query": "According to ETH Zurich's April 2024 announcement, for how much was the district heating network to be sold to the City of Zurich, and when was the transfer planned?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "eth zurich",
+      "district heating network",
+      "city of zurich",
+      "april 2024"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 2019,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "eth zurich",
+        "district heating network",
+        "city of zurich",
+        "april 2024"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 19360,
+      "mode": "bm25",
+      "query": "According to ETH Zurich's April 2024 announcement, for how much was the district heating network to be sold to the City of Zurich, and when was the transfer planned?",
+      "n_chunks": 8,
+      "top_ids": [
+        "909f502856d02d57f4db4882665e1fa5e84a9399_fixed_0",
+        "3d506aac78b2447a36f5778b37216af92a3a5047_fixed_1",
+        "64c935f290d940cd1af272807fc88107dbcaefd8_fixed_0",
+        "0f1996ad3696c72ce286e08995e6be2d4dbbbb4a_fixed_0",
+        "db6c8fc77b9fd0faf324fd02ae309d16d86c6bc4_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 19389,
+      "signals": {
+        "sufficiency": 0.6113,
+        "chunk_agreement": 0.6482,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 19389,
+      "action": "generate",
+      "reason": "sufficiency 0.61 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 23494,
+      "draft_answer": "According to the announcement, ETH Zurich's district heating infrastructure and supply contracts were to be sold to the City of Zurich (via ERZ) for approximately 8.5 million Swiss francs (excl. VAT), with the transfer planned for 1 January 2025 (subject to approval by the Gemeinderat).",
+      "citations": [
+        "909f502856d02d57f4db4882665e1fa5e84a9399_fixed_0"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 23494,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 27817,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The draft's claims about the sale price (~8.5 million CHF excl. VAT), the buyer (City of Zurich via ERZ), the planned transfer date (1 January 2025), and the condition of Gemeinderat approval are all directly supported by chunk 909f502856d02d57f4db4882665e1fa5e84a9399_fixed_0.",
+      "signals": {
+        "sufficiency": 0.6113,
+        "chunk_agreement": 0.6482,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8445
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 27817,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 27818,
+      "action": "answer",
+      "answer": "According to the announcement, ETH Zurich's district heating infrastructure and supply contracts were to be sold to the City of Zurich (via ERZ) for approximately 8.5 million Swiss francs (excl. VAT), with the transfer planned for 1 January 2025 (subject to approval by the Gemeinderat).",
+      "citations": [
+        "909f502856d02d57f4db4882665e1fa5e84a9399_fixed_0"
+      ],
+      "confidence": 0.8445,
+      "conflict_flag": false,
+      "mode_used": "bm25",
+      "signals": {
+        "sufficiency": 0.6113,
+        "chunk_agreement": 0.6482,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8445
+      }
+    },
+    {
+      "step": "sufficiency",
+      "sufficient": true,
+      "asked_for": "The sale price of the district heating network to the City of Zurich and the planned transfer date according to ETH Zurich's April 2024 announcement",
+      "quote": "der stadtrat beantragt dem gemeinderat, infrastruktur und liefervertraege der eth zuerich fuer rund 8,5 millionen schweizer franken (exkl. mehrwertsteuer) zu uebernehmen. stimmt der gemeinderat dem geschaeft zu, erfolgt der uebertrag auf den 1. januar 2025."
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "According to the announcement, ETH Zurich's district heating infrastructure and supply contracts were to be sold to the City of Zurich (via ERZ) for approximately 8.5 million Swiss francs (excl. VAT), with the transfer planned for 1 January 2025 (subject to approval by the Gemeinderat).",
+    "citations": [
+      "909f502856d02d57f4db4882665e1fa5e84a9399_fixed_0"
+    ],
+    "confidence": 0.8445,
+    "conflict_flag": false,
+    "mode_used": "bm25",
+    "signals": {
+      "sufficiency": 0.6113,
+      "chunk_agreement": 0.6482,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.8445
+    }
+  }
+}

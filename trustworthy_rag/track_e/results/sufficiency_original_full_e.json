@@ -1,0 +1,317 @@
+{
+ "10": {
+  "sufficient": false,
+  "premise_false": false,
+  "asked_for": "Methods or processes for making fertilizer without carbon emissions",
+  "quote": "all carbon-neutral methods of producing nitrogen fertiliser are more energy intensive than the current method of using fossil fuels. at the very least, electrification via renewables or the use of biomass would reduce the dependence on natural gas imports.",
+  "chunks": [
+   "d32d9fd00769184389effe72c2a06a53abcc30a9_fixed_1",
+   "d32d9fd00769184389effe72c2a06a53abcc30a9_fixed_0",
+   "2746df51b33d37570283d04dda376dae9f058aa4_fixed_0",
+   "b4b121286ee9103482da7586511c101cd7f3bca9_fixed_1",
+   "7ec014e731c0d33cec3589aa96bb1cb0c0847c64_fixed_1"
+  ],
+  "latency_s": 2.87,
+  "cost_usd": 0.00307
+ },
+ "11": {
+  "sufficient": false,
+  "premise_false": false,
+  "asked_for": "What research is ETH famous for (general reputation)",
+  "quote": "ETH zurich is one of the leading international universities for technology and natural sciences. It is well-known for its excellent education, ground-breaking fundamental research and for putting its new findings directly into practice.",
+  "chunks": [
+   "d8c824c527ac848cad8ef5b3329db5fcaa869be4_fixed_2",
+   "f7f24fc4b9c131b32ea73051b0a7b1e8cdd9be36_fixed_2",
+   "8a46d4438c5cf6f50d06b031ffc1dfc6da72ce8f_fixed_3",
+   "5e99b6bc567f1bd0e20064c64abf1325a506ee31_fixed_5",
+   "a54e3c793854faafd91670b8105b1db5f0a1bfee_fixed_1"
+  ],
+  "latency_s": 2.14,
+  "cost_usd": 0.00341
+ },
+ "12": {
+  "sufficient": false,
+  "premise_false": false,
+  "asked_for": "The proportion of ETH's electricity consumption due to computing and how it developed over the years",
+  "quote": "",
+  "chunks": [
+   "3d506aac78b2447a36f5778b37216af92a3a5047_fixed_0",
+   "2e90226c334b9623aa8052462bdf0c2c9b1eb9d2_fixed_0",
+   "3d506aac78b2447a36f5778b37216af92a3a5047_fixed_1",
+   "3d506aac78b2447a36f5778b37216af92a3a5047_fixed_2",
+   "17b050935915547d96a8aadbc3d08500908eb38e_fixed_2"
+  ],
+  "latency_s": 1.82,
+  "cost_usd": 0.00324
+ },
+ "13": {
+  "sufficient": true,
+  "premise_false": false,
+  "asked_for": "What are pseudocereals and who does research on them?",
+  "quote": "pseudogetreide. das sind pflanzen, die wir wie getreide anbauen koennen und die lagerfaehige koerner mit aehnlichen produkteigenschaften wie getreide hervorbringen, die aber nicht mit unseren getreiden verwandt sind und daher ein anderes spektrum von schaderregern ansprechen. ... die drei wichtigsten pseudogetreide sind buchweizen, quinoa und amaranth. ... we researchers have made our small contribution by examining the existing diversity, carrying out taste tests and starting to describe the genomic diversity",
+  "chunks": [
+   "233856c75f67cd73167fb583a78741c5c3d887e2_fixed_1",
+   "fc70e14f148c69067afc104b4109779b140fbebc_fixed_1",
+   "404ddf5a025166647069160ce6fd2f1776d6f73b_fixed_0",
+   "794ea0ef3191b7990c70096c7d4a5e34e7b73d7d_fixed_0",
+   "9775780ec2f112b389f0a606ce7bbcee0b859361_fixed_0"
+  ],
+  "latency_s": 3.09,
+  "cost_usd": 0.00401
+ },
+ "14": {
+  "sufficient": true,
+  "premise_false": false,
+  "asked_for": "Who is working on methods for targeted cancer treatment, and what do they use?",
+  "quote": "michael nash, a professor at the department of biosystems science and engineering at eth zurich in basel and at the university of basel, works in the field of molecular engineering. he develops artificial proteins and studies their function. in his project, he will develop artificial proteins that can be used to connect nanoparticles to cells and that resist shear forces. these should enable new formulations of nanoparticle-based drugs.",
+  "chunks": [
+   "58640c9ccace006dacda525947af0c2370e0ece3_fixed_2",
+   "d21ca14e372cae8360c7a00d21368581f284b712_fixed_1",
+   "12250dfe21b0dbd30759f2ece18bb80e9efb907f_fixed_0",
+   "b391e9189684d3b2a19d0da5edf7de0f3e5d7cfa_fixed_1",
+   "9d313113f5d14b1f28bd93f2b74937f4c77bde75_fixed_0"
+  ],
+  "latency_s": 2.46,
+  "cost_usd": 0.00351
+ },
+ "15": {
+  "sufficient": true,
+  "premise_false": false,
+  "asked_for": "Methods ETH Zurich is investigating to avoid/prevent diarrhea",
+  "quote": "lacroix teamed up with michael zimmermann's human nutrition research group at eth zurich to look for ways to make the source of iron safer for women and children in africa, who often suffer from iron deficiency... they were able to demonstrate that iron is also a key factor in the production of butyrate in the intestinal flora... a combined strategy should guarantee the necessary source of iron while boosting \"good\" microorganisms that keep the pathogens in check and are able to stabilise the intestinal flora, such as bifidus bacteria... selected probiotic bacterial strains could also be useful to prevent or treat other illnesses... researchers used oral vaccines made from killed salmonella and e. coli bacteria... this strategy could also be used against the pathogens of other intestinal diseases such as shigella or listeria",
+  "chunks": [
+   "88e798abe613469d7ddb0da931b8d46bc6a08c8f_fixed_3",
+   "5e73b93718d1e9512d52864ed7e4e6e9f7dec087_fixed_1",
+   "fae7eadac20adf0efb53371771daec16f9469088_fixed_1",
+   "add82cd39c8a8ca675ce03297b1d5b88035062a0_fixed_10",
+   "241240f273f85e24dec2c1b63bab40bcc80b5b69_fixed_0"
+  ],
+  "latency_s": 4.49,
+  "cost_usd": 0.00399
+ },
+ "16": {
+  "sufficient": true,
+  "premise_false": false,
+  "asked_for": "What is ETH Plus (eth+)?",
+  "quote": "eth+ was launched in 2017 by the executive board of eth zurich. this instrument supports the university's efforts to develop new strategic topics on an interdisciplinary and interdepartmental basis under its own steam.",
+  "chunks": [
+   "37d93ce96a3556d3bf8df1c30199f44f0ba6081a_fixed_1",
+   "36fec229a515a2a353dd740b38d7d1daa5248c47_fixed_1",
+   "37d93ce96a3556d3bf8df1c30199f44f0ba6081a_fixed_0",
+   "36fec229a515a2a353dd740b38d7d1daa5248c47_fixed_0",
+   "8cfe466a5fd2a16093c7710e8bfa3c5fa7fa2bab_fixed_2"
+  ],
+  "latency_s": 2.36,
+  "cost_usd": 0.00283
+ },
+ "18": {
+  "sufficient": true,
+  "premise_false": false,
+  "asked_for": "connections that ETH Zurich has to Hong Kong",
+  "quote": "Professor manu kapur (*1974), currently professor at hong kong institute of education, china, as full professor of learning sciences and higher education. manu kapur will promote the higher stem education research field and optimise teaching at eth zurich in partnership with the other academic staff, building on current scientific knowledge.",
+  "chunks": [
+   "ede695ab03381bf8b9aa35f708143fc2376aa78d_fixed_2",
+   "f4fad8224ceea68348f5ffee6c2d567c61c715ea_fixed_0",
+   "050c5e55e2b9852bf0aacaf31f1d2c5388330cce_fixed_2",
+   "03fea4f0ddeec2afe5822586559306bfbac96628_fixed_0",
+   "3ea87b4ba49860bfd122a78dc1a176fdd88b931e_fixed_2"
+  ],
+  "latency_s": 2.01,
+  "cost_usd": 0.00305
+ },
+ "19": {
+  "sufficient": false,
+  "premise_false": false,
+  "asked_for": "the number of years ETH Zurich has conducted research on quantum computing",
+  "quote": "",
+  "chunks": [
+   "46e8151ffa6298c9a694b5647d9d23a0069aeebb_fixed_1",
+   "8a46d4438c5cf6f50d06b031ffc1dfc6da72ce8f_fixed_5",
+   "6d22a307dd96051f414547af969788ce17ad7c81_fixed_0",
+   "672573e71b0c5bf52a8af0af66ab465f4e4cb364_fixed_0",
+   "4f96f542fbf531822b80751202c2a2b5cde91d2b_fixed_0"
+  ],
+  "latency_s": 1.01,
+  "cost_usd": 0.00335
+ },
+ "2": {
+  "sufficient": false,
+  "premise_false": false,
+  "asked_for": "names of ETH rectors between 2017 and 2022",
+  "quote": "sarah springman...rector of eth zurich until the end of january 2022\" and \"günther dissertori, again via video: with the \"magic baton\" in hand, it was dissertori's turn to enter the scene. the particle physics professor, who will take on the role of rector in february 2022\"",
+  "chunks": [
+   "52f9affbd8e4b7a0d84dbbc747e04085af5686b5_fixed_0",
+   "73afc89edd471ff98176f33babf28b62dccf4ac6_fixed_2",
+   "00859327fafc62821b53b9ad083e2a244c1b4470_fixed_2",
+   "52f9affbd8e4b7a0d84dbbc747e04085af5686b5_fixed_1",
+   "0f1996ad3696c72ce286e08995e6be2d4dbbbb4a_fixed_1"
+  ],
+  "latency_s": 2.1,
+  "cost_usd": 0.00297
+ },
+ "20": {
+  "sufficient": false,
+  "premise_false": false,
+  "asked_for": "current projections for student numbers at ETH",
+  "quote": "eth zurich is aware of the financial constraints the federal government is facing and is prepared to play its part in helping to address the budget deficits. in response, it plans to meet the additional savings targets imposed for 2024 and 2025",
+  "chunks": [
+   "6af37a5d24c787016f746ab4797012fcaf97d605_fixed_0",
+   "2f103eab4183480cacc9a157e84002a2f2271487_fixed_2",
+   "eda4721174a1ff5dc324b87b20686cd916e7997b_fixed_0",
+   "245fa96d5be0410ba2325d6203a2308e06fb6513_fixed_0",
+   "b81f23edf3e83f72efe4881f062aeb0036ec491b_fixed_0"
+  ],
+  "latency_s": 2.35,
+  "cost_usd": 0.00319
+ },
+ "21": {
+  "sufficient": true,
+  "premise_false": false,
+  "asked_for": "Reasons why one should study at ETH",
+  "quote": "a solid theoretical foundation is absolutely indispensable in my view, and we are the only institution in switzerland - together with epfl - that can provide it. much is done to incorporate practical experience into the course of study and to allow our students to work on real problems... it is primarily our profound knowledge in mathematics and the natural sciences which allows us to maintain such a high profile in the exceptionally specialised swiss education system - and to keep pace with the best universities around the world. variety as part of education is enriching, not only in the social, but also in the scientific context... the variety of and openness towards other opinions and solutions, which we learn in our studies at eth, prepares us to find our way around the global, interconnected world.",
+  "chunks": [
+   "1300e79d48d9340df44fb81799b26ffd76df9af2_fixed_1",
+   "c202bc813e4a50b398381476822361019bb1b02d_fixed_0",
+   "fae7eadac20adf0efb53371771daec16f9469088_fixed_1",
+   "245fa96d5be0410ba2325d6203a2308e06fb6513_fixed_2",
+   "f7f24fc4b9c131b32ea73051b0a7b1e8cdd9be36_fixed_2"
+  ],
+  "latency_s": 4.2,
+  "cost_usd": 0.00334
+ },
+ "22": {
+  "sufficient": true,
+  "premise_false": false,
+  "asked_for": "Who investigated the catastrophic events in Tibet in 2016, and what was found?",
+  "quote": "ein internationales team von forschenden der eth, der wsl (slf) sowie der gaphaz-kommission (glacier and permafrost hazards in mountains) - begonnen, die dem kollaps vorrangehende entwicklung des gletschers zu untersuchen... dabei stiessen wir auf eindeutige hinweise, dass sich der gletscher vor dem kollaps in einem sogenannten «surge»-stadium befunden hat... der gletscher nahm dadurch massiv an geschwindigkeit auf und stiess in knapp zehn monaten um mehr als 200 meter vor... vermuten, dass sich hierdurch viel wasser unter dem gletscher ansammeln konnte, wo es mangels abflussmoeglichkeit als «schmiermittel» wirkte und schliesslich den stuetzenden damm zum bersten brachte",
+  "chunks": [
+   "427f8138ce59336a36ac17d17dc8c8a9b4c26043_fixed_2",
+   "427f8138ce59336a36ac17d17dc8c8a9b4c26043_fixed_3",
+   "427f8138ce59336a36ac17d17dc8c8a9b4c26043_fixed_0",
+   "427f8138ce59336a36ac17d17dc8c8a9b4c26043_fixed_1",
+   "427f8138ce59336a36ac17d17dc8c8a9b4c26043_fixed_4"
+  ],
+  "latency_s": 3.69,
+  "cost_usd": 0.004
+ },
+ "23": {
+  "sufficient": false,
+  "premise_false": false,
+  "asked_for": "reasons why ETH should receive additional funding",
+  "quote": "donations play a vital role in starting new initiatives, addressing pressing research questions and launching bold projects",
+  "chunks": [
+   "cff3f1e6e849e197c69ce1c30db51c6f9cd8e36d_fixed_2",
+   "cff3f1e6e849e197c69ce1c30db51c6f9cd8e36d_fixed_1",
+   "f9038e0c00a019293b178b6b81b828c5eed30fae_fixed_0",
+   "3a8b84ca5324d355c3811d27f029514a4d264200_fixed_1",
+   "455c5e6fa03aaf70b745bcec98f92048a0fdd3d1_fixed_0"
+  ],
+  "latency_s": 1.43,
+  "cost_usd": 0.00335
+ },
+ "24": {
+  "sufficient": true,
+  "premise_false": false,
+  "asked_for": "Whether ETH is doing anything for people with disabilities",
+  "quote": "eth zurich is committed to accessibility. the aim is that over the next few years, people with disabilities or people with special needs - whether students, lecturers, researchers, staff or visitors - will benefit from greatly improved access to eth buildings and services. the proposed measures will be implemented in 14 sub-projects under three categories: \"construction, building usage and architecture\", \"organisation and culture\" and \"technology, communication and teaching\".",
+  "chunks": [
+   "e4f85861f404ecd289acccd13196b4aa27be6459_fixed_1",
+   "f578759a0a41a00a6ee45abd96b40cfc0f03e709_fixed_0",
+   "0259fbffa340083506e906b9bfcebf5a09d2062f_fixed_1",
+   "b0be5755df8811203352f5b5135187d2942f90a0_fixed_0",
+   "a82e44a4413ffb83b00848cfc679e6abf0783f26_fixed_1"
+  ],
+  "latency_s": 1.94,
+  "cost_usd": 0.00293
+ },
+ "25": {
+  "sufficient": true,
+  "premise_false": false,
+  "asked_for": "whether ETH organizes any competitions",
+  "quote": "in addition to several competitions for students, the start-up also organised competitions for companies such as wwf switzerland, amstein + walthert and axa winterthur for the first time last year. on behalf of the eth safety, security, health and environment staff unit (sshe), an initial energy efficiency challenge for employees of eth zurich will now be held in 2014.",
+  "chunks": [
+   "eb0e19ed9f019b8dce0ad01a0b9d33edbc7420c5_fixed_1",
+   "37de755d6ea3edff6ae42f04b5be29642204cf6f_fixed_2",
+   "1840dc4d43aa5cba4095f8ff76637cab4be6b1c6_fixed_0",
+   "5d6d1fdfbdbdeab5ca6f23ed05e53319449c3213_fixed_0",
+   "d1492264050da44cf302fb1b787381508ba4b4ac_fixed_2"
+  ],
+  "latency_s": 3.07,
+  "cost_usd": 0.00329
+ },
+ "3": {
+  "sufficient": true,
+  "premise_false": false,
+  "asked_for": "Names of ETH researchers who received ERC grants",
+  "quote": "rafael polania's research was awarded an erc starting grant this year. lesya shchutska is an internationally recognised young scientist who received an erc starting grant in 2017. more than 80 researchers at eth zurich have received an erc advanced grant. charalampos anastasiou is a professor of theoretical particle physics... he received an erc starting grant... now, with the erc advanced grant... manfred fiebig... nicholas noiray... barbara treutlein",
+  "chunks": [
+   "fbd5b0304c2caa6b57d22c5a27cac8d5be8b8e2b_fixed_1",
+   "79a60fae262aedeb274d9f7b7ff3667fb7408123_fixed_1",
+   "327dfd590409db9eb6c600a5e3b71792d37d8075_fixed_1",
+   "ed0534de840e4c5ae5d00dd32841df0f3aea131f_fixed_0",
+   "00b6466b9a017559b45d2aebfb808aac9519f045_fixed_1"
+  ],
+  "latency_s": 2.35,
+  "cost_usd": 0.00354
+ },
+ "4": {
+  "sufficient": true,
+  "premise_false": false,
+  "asked_for": "The date when the Insight spacecraft landed on Mars",
+  "quote": "on 26 november 2018, the us space agency nasa successfully landed its insight spacecraft on mars",
+  "chunks": [
+   "6fe4f2e348cd7f954dcc33bf985ef6f8c3250ce6_fixed_0",
+   "6944aab5df0baf16534d76400f6f1f7ec189a4d6_fixed_4",
+   "b20694164fd05b873e66907f31bb9e4ce2f49f01_fixed_1",
+   "eabf733798084feb10ea2be00bbee9a82221f18b_fixed_0",
+   "8e72ea65cb37c90715e695fa4de93df976b6e8ce_fixed_0"
+  ],
+  "latency_s": 1.95,
+  "cost_usd": 0.00256
+ },
+ "7": {
+  "sufficient": false,
+  "premise_false": false,
+  "asked_for": "names of famous ETH alumni",
+  "quote": "albert einstein...one of eth zurich's most famous alumni",
+  "chunks": [
+   "646be11ecbd09c2397cfc230b55f3f0a26d842b4_fixed_0",
+   "a82e44a4413ffb83b00848cfc679e6abf0783f26_fixed_0",
+   "20aed32900c864b6d99d046fa3706c8dec5194d6_fixed_2",
+   "18260261dec442c857b4292cbf931247cbb246c9_fixed_0",
+   "8a46d4438c5cf6f50d06b031ffc1dfc6da72ce8f_fixed_3"
+  ],
+  "latency_s": 1.63,
+  "cost_usd": 0.00304
+ },
+ "8": {
+  "sufficient": true,
+  "premise_false": false,
+  "asked_for": "names of researchers at ETH Zurich currently working on climate change research",
+  "quote": "professor reto knutti (*1973), currently associate professor at eth zurich, as full professor of climate physics. reto knutti is a world-renowned scientist. his research focuses on changes in the global climate system caused by rising emissions of greenhouse gases such as co 2... dr daniel farinotti (*1982)... daniel farinotti addresses questions at the interface of climate science, hydrology and glaciology... jan carmeliet (56) is a professor of building physics at eth zurich and head of the urban climate research group at empa. his main research interests are the urban climate, urban energy systems and their modelling, and the search for solutions for the negative effects of climate change in cities... dr thomas ward crowther (*1986)... thomas crowther's research focuses on forest ecosystems... he has a particular interest in the regulation of the forest carbon cycle by microbes in forest soils, and the effects of these mechanisms on the global carbon balance and long-term climate change.",
+  "chunks": [
+   "ce7c6f1b3ea4ae23ec8a26d9923f384a62eff652_fixed_0",
+   "437cba79144cc72595780cde5087f93e6b093194_fixed_4",
+   "200ac41b5749fe7ebed9c3be9d187a50d5113f70_fixed_0",
+   "db4243fca79af881c2862b04d1f3044fd408f182_fixed_1",
+   "ede695ab03381bf8b9aa35f708143fc2376aa78d_fixed_1"
+  ],
+  "latency_s": 4.21,
+  "cost_usd": 0.00427
+ },
+ "9": {
+  "sufficient": true,
+  "premise_false": false,
+  "asked_for": "How alpine plants respond to climate change",
+  "quote": "new species mean new interactions - and because plants from the lowlands are bigger and grow faster, they are literally leaving smaller alpine species in the shadows. 'a warmer climate gives them a competitive edge, and they're threatening to displace alpine species'... species that migrate to the summits generally face less competition for space, light, water and nutrients because vegetation tends to be sparser at such high elevations... as the climate gets hotter, they will gain a competitive edge - and, as plant species from the lowlands establish themselves, they will cause a shift in both the composition and myriad interactions of the original plant community.",
+  "chunks": [
+   "25f2e4c15dc8a630784eb1d377c4f27466542312_fixed_1",
+   "25f2e4c15dc8a630784eb1d377c4f27466542312_fixed_0",
+   "25f2e4c15dc8a630784eb1d377c4f27466542312_fixed_2",
+   "73b3c47e0f280f88dd19d897f54fc90310ab4658_fixed_1",
+   "25f2e4c15dc8a630784eb1d377c4f27466542312_fixed_3"
+  ],
+  "latency_s": 3.55,
+  "cost_usd": 0.00338
+ }
+}

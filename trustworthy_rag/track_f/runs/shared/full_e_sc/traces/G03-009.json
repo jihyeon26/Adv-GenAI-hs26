@@ -1,0 +1,146 @@
+{
+  "qid": "G03-009",
+  "query": "Seit wann ist Joël Mesot member vom ETH Board?",
+  "profile": {
+    "lang": "de",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "joël mesot",
+      "eth board"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1778,
+      "lang": "de",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "joël mesot",
+        "eth board"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 17457,
+      "mode": "bm25",
+      "query": "Seit wann ist Joël Mesot member vom ETH Board?",
+      "n_chunks": 8,
+      "top_ids": [
+        "be7a68bb6b23992ff2ae8b4ee7c941d8cc19ba9b_fixed_0",
+        "8ce837c16e7dad4f4db2f57facd68f83f1b8fa6d_fixed_0",
+        "a34e7cbaea62b2ac3ca14195ae91da5dea2e2831_fixed_0",
+        "2f3e0e221f8949e55585fd3eaf0ca4282a1d1799_fixed_0",
+        "980e651c034073054b4ce14a297d842808a6c3aa_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 17482,
+      "signals": {
+        "sufficiency": 0.799,
+        "chunk_agreement": 0.731,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 17482,
+      "action": "generate",
+      "reason": "sufficiency 0.80 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 21156,
+      "draft_answer": "Joël Mesot ist seit 2008 Mitglied des ETH-Rats.",
+      "citations": [
+        "be7a68bb6b23992ff2ae8b4ee7c941d8cc19ba9b_fixed_0"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 21156,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 23265,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The evidence explicitly states 'joël mesot has also been a member of the eth board since 2008,' which directly supports the draft's claim.",
+      "signals": {
+        "sufficiency": 0.799,
+        "chunk_agreement": 0.731,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.9196
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 23265,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 23265,
+      "action": "answer",
+      "answer": "Joël Mesot ist seit 2008 Mitglied des ETH-Rats.",
+      "citations": [
+        "be7a68bb6b23992ff2ae8b4ee7c941d8cc19ba9b_fixed_0"
+      ],
+      "confidence": 0.9196,
+      "conflict_flag": false,
+      "mode_used": "bm25",
+      "signals": {
+        "sufficiency": 0.799,
+        "chunk_agreement": 0.731,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.9196
+      }
+    },
+    {
+      "step": "sufficiency",
+      "sufficient": true,
+      "asked_for": "Since when is Joël Mesot a member of the ETH Board",
+      "quote": "joël mesot has also been a member of the eth board since 2008"
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "Joël Mesot ist seit 2008 Mitglied des ETH-Rats.",
+    "citations": [
+      "be7a68bb6b23992ff2ae8b4ee7c941d8cc19ba9b_fixed_0"
+    ],
+    "confidence": 0.9196,
+    "conflict_flag": false,
+    "mode_used": "bm25",
+    "signals": {
+      "sufficiency": 0.799,
+      "chunk_agreement": 0.731,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.9196
+    }
+  }
+}

@@ -1,0 +1,225 @@
+{
+  "qid": "R6",
+  "query": "How many parking spaces are there on the ETH Honggerberg campus?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "eth honggerberg",
+      "parking spaces"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 915,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "eth honggerberg",
+        "parking spaces"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 15131,
+      "mode": "bm25",
+      "query": "How many parking spaces are there on the ETH Honggerberg campus?",
+      "n_chunks": 8,
+      "top_ids": [
+        "d1819b10fa596d4ae4d77d84df2447399b7366c5_fixed_0",
+        "063834deff4e2d2c8a06d14095ceb2d9ea4ffd81_fixed_3",
+        "0f7148418e5ea89f8314d70b3f71fda2dd2fe932_fixed_2",
+        "d11f01149aae548806860e33ac86dd9d3cef89c0_fixed_1",
+        "254f8f58f5ddc9ae847c9b8e4068b07e411f716c_fixed_3"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 15152,
+      "signals": {
+        "sufficiency": 0.6679,
+        "chunk_agreement": 0.6989,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 15152,
+      "action": "generate",
+      "reason": "sufficiency 0.67 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 21913,
+      "draft_answer": "The provided chunks do not state the number of parking spaces on the ETH Hönggerberg campus. They discuss parking fees and their planned increases, but not the total number of spaces.",
+      "citations": [
+        "063834deff4e2d2c8a06d14095ceb2d9ea4ffd81_fixed_3",
+        "0f7148418e5ea89f8314d70b3f71fda2dd2fe932_fixed_2",
+        "d11f01149aae548806860e33ac86dd9d3cef89c0_fixed_1"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 21913,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 22563,
+      "rewritten_query": "How many parking spaces parking lots available ETH Honggerberg campus Zurich Switzerland",
+      "old_mode": "bm25",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 40025,
+      "mode": "voting",
+      "query": "How many parking spaces parking lots available ETH Honggerberg campus Zurich Switzerland",
+      "n_chunks": 8,
+      "top_ids": [
+        "0f7148418e5ea89f8314d70b3f71fda2dd2fe932_fixed_2",
+        "063834deff4e2d2c8a06d14095ceb2d9ea4ffd81_fixed_3",
+        "d37e99bdb30743f3b6ee4043acc08fa6cdc6f2a3_fixed_0",
+        "d11f01149aae548806860e33ac86dd9d3cef89c0_fixed_1",
+        "6923f87aa0fc8ecc0fc3bae91fc11a993a3b3123_fixed_2"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 40122,
+      "signals": {
+        "sufficiency": 0.644,
+        "chunk_agreement": 0.6794,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 40122,
+      "action": "generate",
+      "reason": "sufficiency 0.64 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 43290,
+      "draft_answer": "The provided chunks do not state the number of parking spaces available at the ETH Hönggerberg campus. They only discuss parking fees and pricing changes.",
+      "citations": [],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 43290,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 1
+    },
+    {
+      "step": "recover",
+      "t_ms": 43874,
+      "rewritten_query": "parking spaces Honggerberg campus ETH Zurich number availability",
+      "old_mode": "voting",
+      "new_mode": "graphrag",
+      "retries_left": 0
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 53482,
+      "mode": "graphrag",
+      "query": "parking spaces Honggerberg campus ETH Zurich number availability",
+      "n_chunks": 8,
+      "top_ids": [
+        "14595a1999d13acb474348dee41a95ecb3925a8b_fixed_0",
+        "d37e99bdb30743f3b6ee4043acc08fa6cdc6f2a3_fixed_1",
+        "5235ed96f1b4f04c43487ae4b646f511bc56e07b_fixed_2",
+        "0f7148418e5ea89f8314d70b3f71fda2dd2fe932_fixed_2",
+        "d37e99bdb30743f3b6ee4043acc08fa6cdc6f2a3_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 53502,
+      "signals": {
+        "sufficiency": 0.6982,
+        "chunk_agreement": 0.7777,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 53502,
+      "action": "generate",
+      "reason": "sufficiency 0.70 ≥ 0.40 → generate",
+      "retries_left": 0
+    },
+    {
+      "step": "generate",
+      "t_ms": 60213,
+      "draft_answer": "The provided chunks do not state the specific number of parking spaces available on the Hönggerberg campus. They mention that the Hönggerberg underground car parks are accessible throughout the holiday period, and discuss parking fees on Hönggerberg (rising from 60 CHF/month to 90 CHF in 2020, 120 CHF in 2022, and 180 CHF in 2024), but no count of parking spaces is given.",
+      "citations": [
+        "5235ed96f1b4f04c43487ae4b646f511bc56e07b_fixed_2",
+        "0f7148418e5ea89f8314d70b3f71fda2dd2fe932_fixed_2"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 60213,
+      "action": "abstain",
+      "reason": "generator found no supporting evidence → abstain",
+      "retries_left": 0
+    },
+    {
+      "step": "final",
+      "t_ms": 60213,
+      "action": "abstain",
+      "answer": null,
+      "abstain_reason": "generator found no supporting evidence → abstain",
+      "confidence": 0.0,
+      "mode_used": "graphrag",
+      "signals": {
+        "sufficiency": 0.6982,
+        "chunk_agreement": 0.7777,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    }
+  ],
+  "final": {
+    "action": "abstain",
+    "answer": null,
+    "abstain_reason": "generator found no supporting evidence → abstain",
+    "confidence": 0.0,
+    "mode_used": "graphrag",
+    "signals": {
+      "sufficiency": 0.6982,
+      "chunk_agreement": 0.7777,
+      "grounding": 0.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.0
+    }
+  }
+}

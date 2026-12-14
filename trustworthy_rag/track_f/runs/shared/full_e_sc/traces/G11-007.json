@@ -1,0 +1,151 @@
+{
+  "qid": "G11-007",
+  "query": "What position does ETH Zurich hold in the QS World University Rankings?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "eth zurich",
+      "qs world university rankings",
+      "ranking position"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1832,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "eth zurich",
+        "qs world university rankings",
+        "ranking position"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 29852,
+      "mode": "bm25",
+      "query": "What position does ETH Zurich hold in the QS World University Rankings?",
+      "n_chunks": 8,
+      "top_ids": [
+        "a39f97e36da76093026e352435478ddb4a5697ef_fixed_1",
+        "db6c8fc77b9fd0faf324fd02ae309d16d86c6bc4_fixed_0",
+        "30f8a589ac13aff69406c713b3912178cc8f6fed_fixed_0",
+        "35922f4a3eca9fb16fc93bbac57a4e551e3708af_fixed_0",
+        "a42d90a2b0c2c04d037f3110b333579f3a6ba299_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 29900,
+      "signals": {
+        "sufficiency": 0.6837,
+        "chunk_agreement": 0.8195,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 29900,
+      "action": "generate",
+      "reason": "sufficiency 0.68 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 35720,
+      "draft_answer": "According to the QS World University Rankings for 2024, ETH Zurich is ranked 7th in the world. (Older data in the chunks note ETH ranked 12th and 11th in earlier QS rankings.)",
+      "citations": [
+        "a39f97e36da76093026e352435478ddb4a5697ef_fixed_1",
+        "db6c8fc77b9fd0faf324fd02ae309d16d86c6bc4_fixed_0"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 35720,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 38593,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.1,
+      "unsupported_claims": [],
+      "reason": "The draft's claim that ETH Zurich is ranked 7th in QS 2024 is directly supported by the evidence. The mention of earlier rankings of 12th and 11th is also supported by the older chunks.",
+      "signals": {
+        "sufficiency": 0.6837,
+        "chunk_agreement": 0.8195,
+        "grounding": 1.0,
+        "contradiction": 0.1,
+        "ambiguity": 0,
+        "confidence": 0.8535
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 38593,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 38593,
+      "action": "answer",
+      "answer": "According to the QS World University Rankings for 2024, ETH Zurich is ranked 7th in the world. (Older data in the chunks note ETH ranked 12th and 11th in earlier QS rankings.)",
+      "citations": [
+        "a39f97e36da76093026e352435478ddb4a5697ef_fixed_1",
+        "db6c8fc77b9fd0faf324fd02ae309d16d86c6bc4_fixed_0"
+      ],
+      "confidence": 0.8535,
+      "conflict_flag": false,
+      "mode_used": "bm25",
+      "signals": {
+        "sufficiency": 0.6837,
+        "chunk_agreement": 0.8195,
+        "grounding": 1.0,
+        "contradiction": 0.1,
+        "ambiguity": 0,
+        "confidence": 0.8535
+      }
+    },
+    {
+      "step": "sufficiency",
+      "sufficient": true,
+      "asked_for": "ETH Zurich's position in the QS World University Rankings",
+      "quote": "the university achieved its highest global ranking when quacquarelli symonds (qs) placed eth zurich 7 th in the world for 2024"
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "According to the QS World University Rankings for 2024, ETH Zurich is ranked 7th in the world. (Older data in the chunks note ETH ranked 12th and 11th in earlier QS rankings.)",
+    "citations": [
+      "a39f97e36da76093026e352435478ddb4a5697ef_fixed_1",
+      "db6c8fc77b9fd0faf324fd02ae309d16d86c6bc4_fixed_0"
+    ],
+    "confidence": 0.8535,
+    "conflict_flag": false,
+    "mode_used": "bm25",
+    "signals": {
+      "sufficiency": 0.6837,
+      "chunk_agreement": 0.8195,
+      "grounding": 1.0,
+      "contradiction": 0.1,
+      "ambiguity": 0,
+      "confidence": 0.8535
+    }
+  }
+}

@@ -1,0 +1,180 @@
+{
+  "qid": "20",
+  "query": "what are the current projections for the student numbers at eth?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "eth",
+      "student numbers",
+      "projections"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 856,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "eth",
+        "student numbers",
+        "projections"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 11470,
+      "mode": "bm25",
+      "query": "what are the current projections for the student numbers at eth?",
+      "n_chunks": 8,
+      "top_ids": [
+        "6af37a5d24c787016f746ab4797012fcaf97d605_fixed_0",
+        "2f103eab4183480cacc9a157e84002a2f2271487_fixed_2",
+        "eda4721174a1ff5dc324b87b20686cd916e7997b_fixed_0",
+        "245fa96d5be0410ba2325d6203a2308e06fb6513_fixed_0",
+        "b81f23edf3e83f72efe4881f062aeb0036ec491b_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 11489,
+      "signals": {
+        "sufficiency": 0.787,
+        "chunk_agreement": 0.6672,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 11489,
+      "action": "generate",
+      "reason": "sufficiency 0.79 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 17199,
+      "draft_answer": "The chunks do not give specific numerical projections of future student numbers at ETH. They state that over 25,000 people were studying at ETH Zurich at the end of 2023 and that the number of students has more than doubled over the past 20 years, while the federal financial contribution has only increased by around 50 percent, and ETH expects this gap to continue to widen. A taskforce set up by Rector Günther Dissertori is working on projections (Prognosen) of student numbers, a vision of teaching for 2040, and an impact assessment for teaching, but the actual projected figures are not provided in the chunks.",
+      "citations": [
+        "6af37a5d24c787016f746ab4797012fcaf97d605_fixed_0",
+        "b81f23edf3e83f72efe4881f062aeb0036ec491b_fixed_0"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 17199,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 19860,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The draft accurately reflects the evidence: it cites the 25,000+ students figure, the doubling over 20 years vs 50% funding increase, and the taskforce working on projections, vision for 2040, and impact assessment. It correctly notes that specific numerical projections are not provided.",
+      "signals": {
+        "sufficiency": 0.787,
+        "chunk_agreement": 0.6672,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.9148
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 19860,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 19860,
+      "action": "answer",
+      "answer": "The chunks do not give specific numerical projections of future student numbers at ETH. They state that over 25,000 people were studying at ETH Zurich at the end of 2023 and that the number of students has more than doubled over the past 20 years, while the federal financial contribution has only increased by around 50 percent, and ETH expects this gap to continue to widen. A taskforce set up by Rector Günther Dissertori is working on projections (Prognosen) of student numbers, a vision of teaching for 2040, and an impact assessment for teaching, but the actual projected figures are not provided in the chunks.",
+      "citations": [
+        "6af37a5d24c787016f746ab4797012fcaf97d605_fixed_0",
+        "b81f23edf3e83f72efe4881f062aeb0036ec491b_fixed_0"
+      ],
+      "confidence": 0.9148,
+      "conflict_flag": false,
+      "mode_used": "bm25",
+      "signals": {
+        "sufficiency": 0.787,
+        "chunk_agreement": 0.6672,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.9148
+      }
+    },
+    {
+      "step": "sufficiency",
+      "sufficient": false,
+      "asked_for": "current projections for student numbers at ETH",
+      "quote": "eth zurich is aware of the financial constraints the federal government is facing and is prepared to play its part in helping to address the budget deficits. in response, it plans to meet the additional savings targets imposed for 2024 and 2025"
+    },
+    {
+      "step": "decide",
+      "action": "abstain",
+      "reason": "context rated insufficient → abstain"
+    },
+    {
+      "step": "final",
+      "action": "abstain",
+      "answer": null,
+      "citations": [
+        "6af37a5d24c787016f746ab4797012fcaf97d605_fixed_0",
+        "b81f23edf3e83f72efe4881f062aeb0036ec491b_fixed_0"
+      ],
+      "confidence": 0.0,
+      "conflict_flag": false,
+      "mode_used": "bm25",
+      "signals": {
+        "sufficiency": 0.787,
+        "chunk_agreement": 0.6672,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.9148
+      },
+      "draft_answer": "The chunks do not give specific numerical projections of future student numbers at ETH. They state that over 25,000 people were studying at ETH Zurich at the end of 2023 and that the number of students has more than doubled over the past 20 years, while the federal financial contribution has only increased by around 50 percent, and ETH expects this gap to continue to widen. A taskforce set up by Rector Günther Dissertori is working on projections (Prognosen) of student numbers, a vision of teaching for 2040, and an impact assessment for teaching, but the actual projected figures are not provided in the chunks.",
+      "sufficiency_gate": true
+    }
+  ],
+  "final": {
+    "action": "abstain",
+    "answer": null,
+    "citations": [
+      "6af37a5d24c787016f746ab4797012fcaf97d605_fixed_0",
+      "b81f23edf3e83f72efe4881f062aeb0036ec491b_fixed_0"
+    ],
+    "confidence": 0.0,
+    "conflict_flag": false,
+    "mode_used": "bm25",
+    "signals": {
+      "sufficiency": 0.787,
+      "chunk_agreement": 0.6672,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.9148
+    },
+    "draft_answer": "The chunks do not give specific numerical projections of future student numbers at ETH. They state that over 25,000 people were studying at ETH Zurich at the end of 2023 and that the number of students has more than doubled over the past 20 years, while the federal financial contribution has only increased by around 50 percent, and ETH expects this gap to continue to widen. A taskforce set up by Rector Günther Dissertori is working on projections (Prognosen) of student numbers, a vision of teaching for 2040, and an impact assessment for teaching, but the actual projected figures are not provided in the chunks.",
+    "sufficiency_gate": true
+  }
+}

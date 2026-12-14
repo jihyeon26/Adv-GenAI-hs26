@@ -1,0 +1,219 @@
+{
+  "qid": "6",
+  "query": "what is e-sling?",
+  "profile": {
+    "lang": "en",
+    "query_type": "definition",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "e-sling"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 814,
+      "lang": "en",
+      "query_type": "definition",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "e-sling"
+      ],
+      "initial_mode": "dense"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 7960,
+      "mode": "dense",
+      "query": "what is e-sling?",
+      "n_chunks": 8,
+      "top_ids": [
+        "fb0fd7784854091f072037b1352feb30034722d8_fixed_1",
+        "acbbd0b71873fc7d19322f78bddd0b2258c1756c_fixed_0",
+        "0218c66d1a878bcacd05d5bf54b2d5466904c23c_fixed_3",
+        "2c924861b38480d25b9068ccb01293ecaf436b3f_fixed_0",
+        "fb0fd7784854091f072037b1352feb30034722d8_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 7981,
+      "signals": {
+        "sufficiency": 0.4341,
+        "chunk_agreement": 0.7152,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 7981,
+      "action": "generate",
+      "reason": "sufficiency 0.43 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 10296,
+      "draft_answer": "The provided chunks do not contain any information about 'e-sling'. They cover e-bikes, e-mobility, and the e-bike city vision, but nothing about e-sling.",
+      "citations": [],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 10296,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 11113,
+      "rewritten_query": "electronic sling systems OR e-sling technology OR dynamic sling devices OR electronic suspension systems",
+      "old_mode": "dense",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 29809,
+      "mode": "voting",
+      "query": "electronic sling systems OR e-sling technology OR dynamic sling devices OR electronic suspension systems",
+      "n_chunks": 8,
+      "top_ids": [
+        "c7760a7d933e32c6b738a4cd4ec748906ff05bcf_fixed_2",
+        "cb7ba5b5ee69afd662b159e641ee86007ce53d92_fixed_1",
+        "dfe980495e7a0ea756f96a20f249fee5f3540f5e_fixed_0",
+        "8eb3738c437f42344fec035ec9c95a3c7871591b_fixed_0",
+        "bacec7d15ca02ff8dc10c1ebd4262eda72788e93_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 29905,
+      "signals": {
+        "sufficiency": 0.4375,
+        "chunk_agreement": 0.637,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 29905,
+      "action": "generate",
+      "reason": "sufficiency 0.44 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 32282,
+      "draft_answer": "The provided chunks do not contain any information about electronic sling systems, e-sling technology, dynamic sling devices, or electronic suspension systems.",
+      "citations": [],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 32282,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 1
+    },
+    {
+      "step": "recover",
+      "t_ms": 32874,
+      "rewritten_query": "e-sling electronic sling suspension system biomechanics",
+      "old_mode": "voting",
+      "new_mode": "graphrag",
+      "retries_left": 0
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 46382,
+      "mode": "graphrag",
+      "query": "e-sling electronic sling suspension system biomechanics",
+      "n_chunks": 8,
+      "top_ids": [
+        "cb7ba5b5ee69afd662b159e641ee86007ce53d92_fixed_2",
+        "dfe980495e7a0ea756f96a20f249fee5f3540f5e_fixed_0",
+        "b06e3d821d597f3b6f2ad6005dc930f518ee7ac3_fixed_4",
+        "c7760a7d933e32c6b738a4cd4ec748906ff05bcf_fixed_2",
+        "dc9bc189024e1fb6b7ba9ef517c9777b4d807659_fixed_2"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 46458,
+      "signals": {
+        "sufficiency": 0.4308,
+        "chunk_agreement": 0.6361,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 46458,
+      "action": "generate",
+      "reason": "sufficiency 0.43 ≥ 0.40 → generate",
+      "retries_left": 0
+    },
+    {
+      "step": "generate",
+      "t_ms": 52688,
+      "draft_answer": "The provided chunks do not contain information about an 'e-sling electronic sling suspension system' or its biomechanics. The chunks mention biomechanics in other contexts (e.g., Ralph Müller's work on bone biomechanics, and a paper on tissue mechanics), but nothing about an e-sling system.",
+      "citations": [
+        "cb7ba5b5ee69afd662b159e641ee86007ce53d92_fixed_2",
+        "b06e3d821d597f3b6f2ad6005dc930f518ee7ac3_fixed_4"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 52688,
+      "action": "abstain",
+      "reason": "generator found no supporting evidence → abstain",
+      "retries_left": 0
+    },
+    {
+      "step": "final",
+      "t_ms": 52688,
+      "action": "abstain",
+      "answer": null,
+      "abstain_reason": "generator found no supporting evidence → abstain",
+      "confidence": 0.0,
+      "mode_used": "graphrag",
+      "signals": {
+        "sufficiency": 0.4308,
+        "chunk_agreement": 0.6361,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    }
+  ],
+  "final": {
+    "action": "abstain",
+    "answer": null,
+    "abstain_reason": "generator found no supporting evidence → abstain",
+    "confidence": 0.0,
+    "mode_used": "graphrag",
+    "signals": {
+      "sufficiency": 0.4308,
+      "chunk_agreement": 0.6361,
+      "grounding": 0.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.0
+    }
+  }
+}

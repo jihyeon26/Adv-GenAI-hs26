@@ -1,0 +1,149 @@
+{
+  "qid": "G11-009",
+  "query": "Where are the Semiramiz wood pods built by ETH robots being put up, and how many pods are there?",
+  "profile": {
+    "lang": "en",
+    "query_type": "multihop",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "semiramiz wood pods",
+      "eth robots"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1800,
+      "lang": "en",
+      "query_type": "multihop",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "semiramiz wood pods",
+        "eth robots"
+      ],
+      "initial_mode": "graphrag"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 25989,
+      "mode": "graphrag",
+      "query": "Where are the Semiramiz wood pods built by ETH robots being put up, and how many pods are there?",
+      "n_chunks": 8,
+      "top_ids": [
+        "5f8bde05da3e036f443357079256eb58a4df9cfe_fixed_0",
+        "5f8bde05da3e036f443357079256eb58a4df9cfe_fixed_1",
+        "ea05cb0a418940619d00aa1ed0b4e2d27f34c46c_fixed_0",
+        "e4454b1bb33369f4b12d1b898e4cae255d44900a_fixed_1",
+        "a6ff7d05fd604abccf4cd8baff850f3fcb8e2bc9_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 26022,
+      "signals": {
+        "sufficiency": 0.4919,
+        "chunk_agreement": 0.729,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 26022,
+      "action": "generate",
+      "reason": "sufficiency 0.49 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 30554,
+      "draft_answer": "The Semiramis wooden pods are being erected in Zug (pod segments are shipped there by lorry, with planting planned for spring 2022). There are five pods.",
+      "citations": [
+        "5f8bde05da3e036f443357079256eb58a4df9cfe_fixed_0",
+        "5f8bde05da3e036f443357079256eb58a4df9cfe_fixed_1"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 30554,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 33137,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The draft's claims that pod segments are shipped to Zug by lorry, planting is planned for spring 2022, and there are five pods are all directly supported by the evidence chunks.",
+      "signals": {
+        "sufficiency": 0.4919,
+        "chunk_agreement": 0.729,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.7968
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 33137,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 33137,
+      "action": "answer",
+      "answer": "The Semiramis wooden pods are being erected in Zug (pod segments are shipped there by lorry, with planting planned for spring 2022). There are five pods.",
+      "citations": [
+        "5f8bde05da3e036f443357079256eb58a4df9cfe_fixed_0",
+        "5f8bde05da3e036f443357079256eb58a4df9cfe_fixed_1"
+      ],
+      "confidence": 0.7968,
+      "conflict_flag": false,
+      "mode_used": "graphrag",
+      "signals": {
+        "sufficiency": 0.4919,
+        "chunk_agreement": 0.729,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.7968
+      }
+    },
+    {
+      "step": "sufficiency",
+      "sufficient": true,
+      "asked_for": "Location where Semiramiz wood pods are being put up and the number of pods",
+      "quote": "individual pod segments are being shipped to zug by lorry on a regular basis, where the architectural sculpture will be erected and finally planted out in spring 2022. each of semiramis's five wooden pods comprises between 51 and 88 of these wooden panels."
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "The Semiramis wooden pods are being erected in Zug (pod segments are shipped there by lorry, with planting planned for spring 2022). There are five pods.",
+    "citations": [
+      "5f8bde05da3e036f443357079256eb58a4df9cfe_fixed_0",
+      "5f8bde05da3e036f443357079256eb58a4df9cfe_fixed_1"
+    ],
+    "confidence": 0.7968,
+    "conflict_flag": false,
+    "mode_used": "graphrag",
+    "signals": {
+      "sufficiency": 0.4919,
+      "chunk_agreement": 0.729,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.7968
+    }
+  }
+}

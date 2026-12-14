@@ -1,0 +1,148 @@
+{
+  "qid": "G10-003",
+  "query": "How many teams from how many countries competed in the second Cybathlon?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "cybathlon",
+      "teams",
+      "countries"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1938,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "cybathlon",
+        "teams",
+        "countries"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 30347,
+      "mode": "bm25",
+      "query": "How many teams from how many countries competed in the second Cybathlon?",
+      "n_chunks": 8,
+      "top_ids": [
+        "080c78bc9f2d2a95f48efa16ab7dc6b169fe08bd_fixed_6",
+        "57c3b15172d36a29e348e2fbfdb09a93219b46b8_fixed_2",
+        "602683d7a188ad9a0b25f8fc1bda4b6fdd476277_fixed_0",
+        "dd2542bbb2c8e74b16332a45c666d4e2a771c43e_fixed_0",
+        "f374b93b07f3c0f99101ca9fefe7edb2204f12a5_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 30406,
+      "signals": {
+        "sufficiency": 0.7628,
+        "chunk_agreement": 0.7376,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 30406,
+      "action": "generate",
+      "reason": "sufficiency 0.76 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 33719,
+      "draft_answer": "51 teams from 20 countries competed in the second Cybathlon.",
+      "citations": [
+        "080c78bc9f2d2a95f48efa16ab7dc6b169fe08bd_fixed_6"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 33719,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 35533,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The draft's claim of 51 teams from 20 countries is directly supported by the first evidence chunk.",
+      "signals": {
+        "sufficiency": 0.7628,
+        "chunk_agreement": 0.7376,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.9051
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 35533,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 35533,
+      "action": "answer",
+      "answer": "51 teams from 20 countries competed in the second Cybathlon.",
+      "citations": [
+        "080c78bc9f2d2a95f48efa16ab7dc6b169fe08bd_fixed_6"
+      ],
+      "confidence": 0.9051,
+      "conflict_flag": false,
+      "mode_used": "bm25",
+      "signals": {
+        "sufficiency": 0.7628,
+        "chunk_agreement": 0.7376,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.9051
+      }
+    },
+    {
+      "step": "sufficiency",
+      "sufficient": true,
+      "asked_for": "Number of teams and number of countries that competed in the second Cybathlon",
+      "quote": "the second cybathlon saw 51 teams from 20 countries compete against each other"
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "51 teams from 20 countries competed in the second Cybathlon.",
+    "citations": [
+      "080c78bc9f2d2a95f48efa16ab7dc6b169fe08bd_fixed_6"
+    ],
+    "confidence": 0.9051,
+    "conflict_flag": false,
+    "mode_used": "bm25",
+    "signals": {
+      "sufficiency": 0.7628,
+      "chunk_agreement": 0.7376,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.9051
+    }
+  }
+}

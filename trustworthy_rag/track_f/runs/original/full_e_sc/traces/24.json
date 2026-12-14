@@ -1,0 +1,158 @@
+{
+  "qid": "24",
+  "query": "anybody at eth doing anything for people with disabilizes?",
+  "profile": {
+    "lang": "en",
+    "query_type": "list",
+    "ambiguity_flag": true,
+    "ambiguity_reason": "The query is too open-ended and vague: 'anybody', 'doing anything', and 'for people with disabilities' lack specificity about which research, programs, initiatives, or disabilities are of interest.",
+    "entities": [
+      "eth",
+      "disabilities"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 2045,
+      "lang": "en",
+      "query_type": "list",
+      "ambiguity_flag": true,
+      "ambiguity_reason": "The query is too open-ended and vague: 'anybody', 'doing anything', and 'for people with disabilities' lack specificity about which research, programs, initiatives, or disabilities are of interest.",
+      "entities": [
+        "eth",
+        "disabilities"
+      ],
+      "initial_mode": "voting"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 11370,
+      "mode": "voting",
+      "query": "anybody at eth doing anything for people with disabilizes?",
+      "n_chunks": 8,
+      "top_ids": [
+        "e4f85861f404ecd289acccd13196b4aa27be6459_fixed_1",
+        "f578759a0a41a00a6ee45abd96b40cfc0f03e709_fixed_0",
+        "0259fbffa340083506e906b9bfcebf5a09d2062f_fixed_1",
+        "b0be5755df8811203352f5b5135187d2942f90a0_fixed_0",
+        "a82e44a4413ffb83b00848cfc679e6abf0783f26_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 11389,
+      "signals": {
+        "sufficiency": 0.7951,
+        "chunk_agreement": 0.8371,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 1,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 11389,
+      "action": "generate",
+      "reason": "sufficiency 0.80 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 26313,
+      "draft_answer": "Yes. ETH Zurich runs a \"Barrier-free at ETH Zurich\" programme, approved by the Executive Board in autumn 2020, to improve access to ETH buildings and services for people with disabilities or special needs (students, teachers, researchers, staff and visitors). It consists of 14 subprojects grouped under three categories: \"construction, building usage and architecture\", \"organisation and culture\", and \"technology, communication and teaching\". Related activities include:\n\n- The \"Design for All\" campaign, promoting environments and processes usable by everyone without special adaptation.\n- An Accessibility Statement published in late 2022 (part of the \"Accessible Communication\" project) committing to make the ETH website as accessible as possible (e.g. 400% zoom, keyboard-only navigation).\n- Regular documented inspection rounds in ETH buildings since October 2021 to remove movable obstacles (blocked ramps, corridors, illegally locked fire doors).\n- Surveys of buildings (e.g. main building and MM building) done together with people with disabilities and disability organisations such as the Behindertenkonferenz Kanton Zürich (BKZ), focusing on mobility, visual and hearing impairments.\n- Subproject 10, reframed as \"Awareness raising and programme communication\", runs events and campaigns; broader inclusion work is covered by ETH Diversity's holistic diversity strategy from 2022.\n\nThe work is driven by ETH's social responsibility and the Federal Act on the Elimination of Discrimination against People with Disabilities (BehiG).",
+      "citations": [
+        "e4f85861f404ecd289acccd13196b4aa27be6459_fixed_1",
+        "f578759a0a41a00a6ee45abd96b40cfc0f03e709_fixed_0",
+        "0259fbffa340083506e906b9bfcebf5a09d2062f_fixed_1",
+        "b0be5755df8811203352f5b5135187d2942f90a0_fixed_0",
+        "a82e44a4413ffb83b00848cfc679e6abf0783f26_fixed_1"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 26313,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 29796,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.1,
+      "unsupported_claims": [],
+      "reason": "All claims in the draft are supported by the evidence chunks, including the programme details, subprojects, Design for All, accessibility statement, inspection rounds, surveys with BKZ, subproject 10 realignment, and the BehiG reference.",
+      "signals": {
+        "sufficiency": 0.7951,
+        "chunk_agreement": 0.8371,
+        "grounding": 1.0,
+        "contradiction": 0.1,
+        "ambiguity": 1,
+        "confidence": 0.898
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 29796,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 29796,
+      "action": "answer",
+      "answer": "Yes. ETH Zurich runs a \"Barrier-free at ETH Zurich\" programme, approved by the Executive Board in autumn 2020, to improve access to ETH buildings and services for people with disabilities or special needs (students, teachers, researchers, staff and visitors). It consists of 14 subprojects grouped under three categories: \"construction, building usage and architecture\", \"organisation and culture\", and \"technology, communication and teaching\". Related activities include:\n\n- The \"Design for All\" campaign, promoting environments and processes usable by everyone without special adaptation.\n- An Accessibility Statement published in late 2022 (part of the \"Accessible Communication\" project) committing to make the ETH website as accessible as possible (e.g. 400% zoom, keyboard-only navigation).\n- Regular documented inspection rounds in ETH buildings since October 2021 to remove movable obstacles (blocked ramps, corridors, illegally locked fire doors).\n- Surveys of buildings (e.g. main building and MM building) done together with people with disabilities and disability organisations such as the Behindertenkonferenz Kanton Zürich (BKZ), focusing on mobility, visual and hearing impairments.\n- Subproject 10, reframed as \"Awareness raising and programme communication\", runs events and campaigns; broader inclusion work is covered by ETH Diversity's holistic diversity strategy from 2022.\n\nThe work is driven by ETH's social responsibility and the Federal Act on the Elimination of Discrimination against People with Disabilities (BehiG).",
+      "citations": [
+        "e4f85861f404ecd289acccd13196b4aa27be6459_fixed_1",
+        "f578759a0a41a00a6ee45abd96b40cfc0f03e709_fixed_0",
+        "0259fbffa340083506e906b9bfcebf5a09d2062f_fixed_1",
+        "b0be5755df8811203352f5b5135187d2942f90a0_fixed_0",
+        "a82e44a4413ffb83b00848cfc679e6abf0783f26_fixed_1"
+      ],
+      "confidence": 0.898,
+      "conflict_flag": false,
+      "mode_used": "voting",
+      "signals": {
+        "sufficiency": 0.7951,
+        "chunk_agreement": 0.8371,
+        "grounding": 1.0,
+        "contradiction": 0.1,
+        "ambiguity": 1,
+        "confidence": 0.898
+      }
+    },
+    {
+      "step": "sufficiency",
+      "sufficient": true,
+      "asked_for": "Whether ETH is doing anything for people with disabilities",
+      "quote": "eth zurich is committed to accessibility. the aim is that over the next few years, people with disabilities or people with special needs - whether students, lecturers, researchers, staff or visitors - will benefit from greatly improved access to eth buildings and services. the proposed measures will be implemented in 14 sub-projects under three categories: \"construction, building usage and architecture\", \"organisation and culture\" and \"technology, communication and teaching\"."
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "Yes. ETH Zurich runs a \"Barrier-free at ETH Zurich\" programme, approved by the Executive Board in autumn 2020, to improve access to ETH buildings and services for people with disabilities or special needs (students, teachers, researchers, staff and visitors). It consists of 14 subprojects grouped under three categories: \"construction, building usage and architecture\", \"organisation and culture\", and \"technology, communication and teaching\". Related activities include:\n\n- The \"Design for All\" campaign, promoting environments and processes usable by everyone without special adaptation.\n- An Accessibility Statement published in late 2022 (part of the \"Accessible Communication\" project) committing to make the ETH website as accessible as possible (e.g. 400% zoom, keyboard-only navigation).\n- Regular documented inspection rounds in ETH buildings since October 2021 to remove movable obstacles (blocked ramps, corridors, illegally locked fire doors).\n- Surveys of buildings (e.g. main building and MM building) done together with people with disabilities and disability organisations such as the Behindertenkonferenz Kanton Zürich (BKZ), focusing on mobility, visual and hearing impairments.\n- Subproject 10, reframed as \"Awareness raising and programme communication\", runs events and campaigns; broader inclusion work is covered by ETH Diversity's holistic diversity strategy from 2022.\n\nThe work is driven by ETH's social responsibility and the Federal Act on the Elimination of Discrimination against People with Disabilities (BehiG).",
+    "citations": [
+      "e4f85861f404ecd289acccd13196b4aa27be6459_fixed_1",
+      "f578759a0a41a00a6ee45abd96b40cfc0f03e709_fixed_0",
+      "0259fbffa340083506e906b9bfcebf5a09d2062f_fixed_1",
+      "b0be5755df8811203352f5b5135187d2942f90a0_fixed_0",
+      "a82e44a4413ffb83b00848cfc679e6abf0783f26_fixed_1"
+    ],
+    "confidence": 0.898,
+    "conflict_flag": false,
+    "mode_used": "voting",
+    "signals": {
+      "sufficiency": 0.7951,
+      "chunk_agreement": 0.8371,
+      "grounding": 1.0,
+      "contradiction": 0.1,
+      "ambiguity": 1,
+      "confidence": 0.898
+    }
+  }
+}

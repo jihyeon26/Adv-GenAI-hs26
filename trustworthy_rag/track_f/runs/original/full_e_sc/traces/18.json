@@ -1,0 +1,154 @@
+{
+  "qid": "18",
+  "query": "what conneczons does eth have to hong kong?",
+  "profile": {
+    "lang": "en",
+    "query_type": "list",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "eth",
+      "hong kong",
+      "connections"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1659,
+      "lang": "en",
+      "query_type": "list",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "eth",
+        "hong kong",
+        "connections"
+      ],
+      "initial_mode": "voting"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 11744,
+      "mode": "voting",
+      "query": "what conneczons does eth have to hong kong?",
+      "n_chunks": 8,
+      "top_ids": [
+        "ede695ab03381bf8b9aa35f708143fc2376aa78d_fixed_2",
+        "f4fad8224ceea68348f5ffee6c2d567c61c715ea_fixed_0",
+        "050c5e55e2b9852bf0aacaf31f1d2c5388330cce_fixed_2",
+        "03fea4f0ddeec2afe5822586559306bfbac96628_fixed_0",
+        "3ea87b4ba49860bfd122a78dc1a176fdd88b931e_fixed_2"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 11763,
+      "signals": {
+        "sufficiency": 0.6477,
+        "chunk_agreement": 0.6499,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 11763,
+      "action": "generate",
+      "reason": "sufficiency 0.65 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 21760,
+      "draft_answer": "Based on the chunks, ETH Zurich has the following connections to Hong Kong:\n\n1. **Faculty recruited from Hong Kong**: Professor Manu Kapur was appointed as full professor of Learning Sciences and Higher Education at ETH Zurich, coming from the Hong Kong Institute of Education. His professorship in Hong Kong is what brought him to Zurich.\n\n2. **COVID-19 variant research**: An ETH-involved study (with ETH professor Tanja Stadler as a principal investigator) tracked the SARS-CoV-2 variant 20A.EU1, which was transmitted from Europe to Hong Kong and New Zealand.\n\nThe chunks do not mention institutional partnerships, research centres, or campuses in Hong Kong (unlike Singapore, where ETH has the Singapore-ETH Centre).",
+      "citations": [
+        "ede695ab03381bf8b9aa35f708143fc2376aa78d_fixed_2",
+        "f4fad8224ceea68348f5ffee6c2d567c61c715ea_fixed_0",
+        "050c5e55e2b9852bf0aacaf31f1d2c5388330cce_fixed_2"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 21760,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 26268,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "Both claims are supported: Manu Kapur came from Hong Kong Institute of Education (chunk 1) and a professorship in Hong Kong brought him to Zurich (chunk 3); the 20A.EU1 variant transmission to Hong Kong with Tanja Stadler as principal investigator is directly stated in chunk 2. The caveat about no institutional partnerships is consistent with the evidence provided.",
+      "signals": {
+        "sufficiency": 0.6477,
+        "chunk_agreement": 0.6499,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8591
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 26268,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 26268,
+      "action": "answer",
+      "answer": "Based on the chunks, ETH Zurich has the following connections to Hong Kong:\n\n1. **Faculty recruited from Hong Kong**: Professor Manu Kapur was appointed as full professor of Learning Sciences and Higher Education at ETH Zurich, coming from the Hong Kong Institute of Education. His professorship in Hong Kong is what brought him to Zurich.\n\n2. **COVID-19 variant research**: An ETH-involved study (with ETH professor Tanja Stadler as a principal investigator) tracked the SARS-CoV-2 variant 20A.EU1, which was transmitted from Europe to Hong Kong and New Zealand.\n\nThe chunks do not mention institutional partnerships, research centres, or campuses in Hong Kong (unlike Singapore, where ETH has the Singapore-ETH Centre).",
+      "citations": [
+        "ede695ab03381bf8b9aa35f708143fc2376aa78d_fixed_2",
+        "f4fad8224ceea68348f5ffee6c2d567c61c715ea_fixed_0",
+        "050c5e55e2b9852bf0aacaf31f1d2c5388330cce_fixed_2"
+      ],
+      "confidence": 0.8591,
+      "conflict_flag": false,
+      "mode_used": "voting",
+      "signals": {
+        "sufficiency": 0.6477,
+        "chunk_agreement": 0.6499,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8591
+      }
+    },
+    {
+      "step": "sufficiency",
+      "sufficient": true,
+      "asked_for": "connections that ETH Zurich has to Hong Kong",
+      "quote": "Professor manu kapur (*1974), currently professor at hong kong institute of education, china, as full professor of learning sciences and higher education. manu kapur will promote the higher stem education research field and optimise teaching at eth zurich in partnership with the other academic staff, building on current scientific knowledge."
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "Based on the chunks, ETH Zurich has the following connections to Hong Kong:\n\n1. **Faculty recruited from Hong Kong**: Professor Manu Kapur was appointed as full professor of Learning Sciences and Higher Education at ETH Zurich, coming from the Hong Kong Institute of Education. His professorship in Hong Kong is what brought him to Zurich.\n\n2. **COVID-19 variant research**: An ETH-involved study (with ETH professor Tanja Stadler as a principal investigator) tracked the SARS-CoV-2 variant 20A.EU1, which was transmitted from Europe to Hong Kong and New Zealand.\n\nThe chunks do not mention institutional partnerships, research centres, or campuses in Hong Kong (unlike Singapore, where ETH has the Singapore-ETH Centre).",
+    "citations": [
+      "ede695ab03381bf8b9aa35f708143fc2376aa78d_fixed_2",
+      "f4fad8224ceea68348f5ffee6c2d567c61c715ea_fixed_0",
+      "050c5e55e2b9852bf0aacaf31f1d2c5388330cce_fixed_2"
+    ],
+    "confidence": 0.8591,
+    "conflict_flag": false,
+    "mode_used": "voting",
+    "signals": {
+      "sufficiency": 0.6477,
+      "chunk_agreement": 0.6499,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.8591
+    }
+  }
+}

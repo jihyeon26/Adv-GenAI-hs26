@@ -1,0 +1,203 @@
+{
+  "qid": "G11-001",
+  "query": "How much money did the ETH spin-off Climeworks raise in its 2022 financing round, and what does it plan to use it for?",
+  "profile": {
+    "lang": "en",
+    "query_type": "multihop",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "climeworks",
+      "eth spin-off",
+      "2022 financing"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1828,
+      "lang": "en",
+      "query_type": "multihop",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "climeworks",
+        "eth spin-off",
+        "2022 financing"
+      ],
+      "initial_mode": "graphrag"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 25456,
+      "mode": "graphrag",
+      "query": "How much money did the ETH spin-off Climeworks raise in its 2022 financing round, and what does it plan to use it for?",
+      "n_chunks": 8,
+      "top_ids": [
+        "e64a2459f8f4bce1e12e05404244a7deee839327_fixed_0",
+        "a8ba827c47dc7f38700c0c1b787bd1d1b0281096_fixed_0",
+        "f798612e8e0874390565e360f8282a5d25bd3789_fixed_0",
+        "5a806b668caec4cf851a5ab15a0459c429e3fe1b_fixed_0",
+        "0b3a0280840308eec90fc7180a26fd66456e2c99_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 25504,
+      "signals": {
+        "sufficiency": 0.5822,
+        "chunk_agreement": 0.7361,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 25504,
+      "action": "generate",
+      "reason": "sufficiency 0.58 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 27693,
+      "draft_answer": "The provided chunks do not state how much money Climeworks raised in its 2022 financing round or what it planned to use the funds for.",
+      "citations": [],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 27693,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 28564,
+      "rewritten_query": "Climeworks funding 2022 Series C financing capital raise amount investment plans use of proceeds",
+      "old_mode": "graphrag",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 52636,
+      "mode": "voting",
+      "query": "Climeworks funding 2022 Series C financing capital raise amount investment plans use of proceeds",
+      "n_chunks": 8,
+      "top_ids": [
+        "fe9f5ad0831ca3aa23c29de7ecb3b906f191e0ab_fixed_0",
+        "8f30e3530b587e30c8fe6d22b276ff7da6af76b4_fixed_1",
+        "9493f214eaae0b6c396b8b263767d0d4feb30b57_fixed_0",
+        "e64a2459f8f4bce1e12e05404244a7deee839327_fixed_0",
+        "5e1f3aedca72416e564571716b79fc584571a333_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 52675,
+      "signals": {
+        "sufficiency": 0.6496,
+        "chunk_agreement": 0.6226,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 52675,
+      "action": "generate",
+      "reason": "sufficiency 0.65 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 57184,
+      "draft_answer": "In 2022, ETH spin-off Climeworks raised 600 million Swiss francs in a financing round, which it will use to build large CO2 filter plants worldwide. The chunks do not specifically label it as a 'Series C' round or provide further detail on the use of proceeds beyond building large CO2 filter plants.",
+      "citations": [
+        "fe9f5ad0831ca3aa23c29de7ecb3b906f191e0ab_fixed_0"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 57184,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 1
+    },
+    {
+      "step": "verify",
+      "t_ms": 60634,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The draft's claims that Climeworks raised 600 million Swiss francs in 2022 and will use the funds to build large CO2 filter plants worldwide are directly supported by chunk fe9f5ad0. The draft appropriately notes the chunks don't label it as Series C.",
+      "signals": {
+        "sufficiency": 0.6496,
+        "chunk_agreement": 0.6226,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8598
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 60634,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 1
+    },
+    {
+      "step": "final",
+      "t_ms": 60634,
+      "action": "answer",
+      "answer": "In 2022, ETH spin-off Climeworks raised 600 million Swiss francs in a financing round, which it will use to build large CO2 filter plants worldwide. The chunks do not specifically label it as a 'Series C' round or provide further detail on the use of proceeds beyond building large CO2 filter plants.",
+      "citations": [
+        "fe9f5ad0831ca3aa23c29de7ecb3b906f191e0ab_fixed_0"
+      ],
+      "confidence": 0.8598,
+      "conflict_flag": false,
+      "mode_used": "voting",
+      "signals": {
+        "sufficiency": 0.6496,
+        "chunk_agreement": 0.6226,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8598
+      }
+    },
+    {
+      "step": "sufficiency",
+      "sufficient": true,
+      "asked_for": "Amount of money raised by Climeworks in its 2022 financing round and its planned use",
+      "quote": "eth spin-off climeworks raises 600 million swiss francs in a financing round, which it will use to build large co 2 filter plants worldwide"
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "In 2022, ETH spin-off Climeworks raised 600 million Swiss francs in a financing round, which it will use to build large CO2 filter plants worldwide. The chunks do not specifically label it as a 'Series C' round or provide further detail on the use of proceeds beyond building large CO2 filter plants.",
+    "citations": [
+      "fe9f5ad0831ca3aa23c29de7ecb3b906f191e0ab_fixed_0"
+    ],
+    "confidence": 0.8598,
+    "conflict_flag": false,
+    "mode_used": "voting",
+    "signals": {
+      "sufficiency": 0.6496,
+      "chunk_agreement": 0.6226,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.8598
+    }
+  }
+}

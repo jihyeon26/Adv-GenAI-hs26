@@ -1,0 +1,1022 @@
+{
+ "G01-002": {
+  "sufficient": true,
+  "premise_false": false,
+  "asked_for": "How much of the muscle power does the Myosuit provide, and who is it meant to help?",
+  "quote": "it provides 40 to 70 percent of the muscle power and can help the elderly and people in rehabilitation whose own strength is insufficient for movement.",
+  "chunks": [
+   "f77383570aced2acba06534df434f8f00e698603_fixed_0",
+   "b122e7e81a195c006dcc1487ce85fddff71eb4a5_fixed_1",
+   "33aa172b5df320a2a517b716354b16cf89158c44_fixed_0",
+   "9ef94ba2406d104998211af2c9f3298b522bbd40_fixed_1",
+   "9ef94ba2406d104998211af2c9f3298b522bbd40_fixed_0"
+  ],
+  "latency_s": 4.4,
+  "cost_usd": 0.00355
+ },
+ "G01-003": {
+  "sufficient": true,
+  "premise_false": false,
+  "asked_for": "How ETH researchers used magnetic bacteria according to the 2020 year review",
+  "quote": "eth researchers used magnetic bacteria to control liquids at the micro level. in future, these could be used in the human bloodstream for precision delivery of cancer drugs to a tumour.",
+  "chunks": [
+   "080c78bc9f2d2a95f48efa16ab7dc6b169fe08bd_fixed_6",
+   "3f2b89e29ed75f63867b1ea8b78bfafeb740e375_fixed_0",
+   "080c78bc9f2d2a95f48efa16ab7dc6b169fe08bd_fixed_0",
+   "080c78bc9f2d2a95f48efa16ab7dc6b169fe08bd_fixed_3",
+   "a775e32ee78c089f62a1c2948223e553c7651ca5_fixed_2"
+  ],
+  "latency_s": 2.43,
+  "cost_usd": 0.00348
+ },
+ "G01-006": {
+  "sufficient": true,
+  "premise_false": true,
+  "asked_for": "The reason why ETH Zurich stopped its Bachelor's programme in human medicine after the first cohort",
+  "quote": "",
+  "chunks": [
+   "245fa96d5be0410ba2325d6203a2308e06fb6513_fixed_0",
+   "f3a573671f09ff82e10eac134debfd6d8b6690a3_fixed_1",
+   "c6d97a8571c20410874b38e47c5dde9e3236f81a_fixed_0",
+   "5a806b668caec4cf851a5ab15a0459c429e3fe1b_fixed_0",
+   "245fa96d5be0410ba2325d6203a2308e06fb6513_fixed_2"
+  ],
+  "latency_s": 1.76,
+  "cost_usd": 0.00319
+ },
+ "G01-007": {
+  "sufficient": true,
+  "premise_false": true,
+  "asked_for": "the date when ETH opened the Student Project House next to its main building",
+  "quote": "in october this year, eth zurich opened a second location on the zentrum campus",
+  "chunks": [
+   "9b32a3ebd2fa1ab62b9ef3ded79b81d7eef68fc9_fixed_0",
+   "ff76b057032271f41febcaeb1c453c23a76cdcb5_fixed_0",
+   "ccb038a0dd816fc2b02336978484609e94f83bf2_fixed_1",
+   "0f1996ad3696c72ce286e08995e6be2d4dbbbb4a_fixed_0",
+   "0f1996ad3696c72ce286e08995e6be2d4dbbbb4a_fixed_1"
+  ],
+  "latency_s": 2.66,
+  "cost_usd": 0.00323
+ },
+ "G01-008": {
+  "sufficient": true,
+  "premise_false": false,
+  "asked_for": "Who was chosen in 2016 to succeed Markus Stauffacher as the university assemblies' delegate on the ETH Board?",
+  "quote": "die umweltwissenschaftlerin kristin becker van slooten (*1962), mâitre d'enseignement et de recherche an der epfl, wurde auf vorschlag der hochschulversammlungen der eth zuerich und der epfl als deren delegierte in den eth-rat berufen. sie folgt auf markus stauffacher",
+  "chunks": [
+   "9d97dc4ffc07f4a7254389b4d38acd44a23cf08c_fixed_0",
+   "f142f52d9d384135e3b3e1564208abc9f1ebbfaf_fixed_0",
+   "d66d82c821792d9ce1879812f79e7f5646d58d71_fixed_1",
+   "aab71c244c8d729a3928242a8e39acaf74b3623d_fixed_0",
+   "0b3a0280840308eec90fc7180a26fd66456e2c99_fixed_0"
+  ],
+  "latency_s": 3.04,
+  "cost_usd": 0.00349
+ },
+ "G02-001": {
+  "sufficient": true,
+  "premise_false": false,
+  "asked_for": "When was the successor of EPFL President Patrick Aebischer meant to take office, and who formally appoints the EPFL President",
+  "quote": "the aim is for the new epfl president to assume office on 1 january 2017. the president of epfl will be appointed by the federal council on application of the eth board.",
+  "chunks": [
+   "06fcc05a6d53b58f25f39928c259f6b5ba43e441_fixed_0",
+   "375058ddc993876e40d0c08dc1a845e83f3880c6_fixed_0",
+   "9d97dc4ffc07f4a7254389b4d38acd44a23cf08c_fixed_0",
+   "606b9b05ea83230166cb5dc96fffcb8f0a200eaa_fixed_0",
+   "f8f81250d76c51208add895e66ea99aec5b92101_fixed_0"
+  ],
+  "latency_s": 1.86,
+  "cost_usd": 0.0031
+ },
+ "G02-002": {
+  "sufficient": true,
+  "premise_false": false,
+  "asked_for": "Which two institutions run the Swiss Data Science Center and since when have they pooled their data science expertise there",
+  "quote": "eth zurich and epfl have been pooling their expertise in the area of data science in this centre since 2017",
+  "chunks": [
+   "8adacd9ad5e2ee98d5e97dfe98c7b2587a0694ba_fixed_0",
+   "f41da84c2472cdccedce45f7c75f46944928963d_fixed_0",
+   "f41da84c2472cdccedce45f7c75f46944928963d_fixed_1",
+   "8cfe466a5fd2a16093c7710e8bfa3c5fa7fa2bab_fixed_1",
+   "5a806b668caec4cf851a5ab15a0459c429e3fe1b_fixed_0"
+  ],
+  "latency_s": 2.08,
+  "cost_usd": 0.00338
+ },
+ "G03-002": {
+  "sufficient": true,
+  "premise_false": false,
+  "asked_for": "Anzahl der Forschungsgruppen, die dem ETH Quantum Center angehören",
+  "quote": "so gehoeren dem quantum center ueber 700 wissenschaftlerinnen und wissenschaftler aus 34 forschungsgruppen an",
+  "chunks": [
+   "bfd4627117054f01814619cd5b93a5f03f645a8b_fixed_0",
+   "e07ec359f3fad9f6f7eade8ff23bb4f7365dd446_fixed_0",
+   "7d4587a47a0afe8f596a80177143f7dce66db5bd_fixed_1",
+   "6d22a307dd96051f414547af969788ce17ad7c81_fixed_0",
+   "d21ca14e372cae8360c7a00d21368581f284b712_fixed_1"
+  ],
+  "latency_s": 2.07,
+  "cost_usd": 0.00349
+ },
+ "G03-004": {
+  "sufficient": true,
+  "premise_false": false,
+  "asked_for": "Number of professors at ETH who are members of the ETH AI Center",
+  "quote": "the research centre now comprises 102 professors - almost a fifth of all eth professorships - as of last week",
+  "chunks": [
+   "7d4587a47a0afe8f596a80177143f7dce66db5bd_fixed_0",
+   "114cf28f1305f69a54390da24c9b1da17ff39238_fixed_0",
+   "205c0a7ca13f4191b6f6b3262b55f9e3bcf07865_fixed_1",
+   "f9c2b44bbb3afa24e91a3d82823f577da427940b_fixed_9",
+   "5ac72b920a2626cebfbd6ce47c45c738ff418c79_fixed_2"
+  ],
+  "latency_s": 2.14,
+  "cost_usd": 0.00336
+ },
+ "G03-006": {
+  "sufficient": true,
+  "premise_false": false,
+  "asked_for": "ETH Zurich's position in the Shanghai Ranking (ARWU)",
+  "quote": "im shanghai academic ranking of world universities fuer 2023 dagegen steht die eth auf platz 20",
+  "chunks": [
+   "a39f97e36da76093026e352435478ddb4a5697ef_fixed_1",
+   "2685b4529c67f1c76dbf2939d14ea461c6854e1c_fixed_0",
+   "db6c8fc77b9fd0faf324fd02ae309d16d86c6bc4_fixed_0",
+   "5e99b6bc567f1bd0e20064c64abf1325a506ee31_fixed_10",
+   "30f8a589ac13aff69406c713b3912178cc8f6fed_fixed_0"
+  ],
+  "latency_s": 1.57,
+  "cost_usd": 0.00322
+ },
+ "G03-007": {
+  "sufficient": true,
+  "premise_false": true,
+  "asked_for": "The reason why the Federal Council dismissed Lino Guzzella as ETH President in 2018",
+  "quote": "",
+  "chunks": [
+   "be7a68bb6b23992ff2ae8b4ee7c941d8cc19ba9b_fixed_0",
+   "be7a68bb6b23992ff2ae8b4ee7c941d8cc19ba9b_fixed_1",
+   "a9b8cfc6363e7f235d2f621f8e1f6ddd2dd06b39_fixed_0",
+   "2624ad5ddef4ceb5d800061b96ff04843c190bdc_fixed_0",
+   "ae5b830c9cab4ca4e9e224525d7202e8c45858d7_fixed_0"
+  ],
+  "latency_s": 1.22,
+  "cost_usd": 0.00332
+ },
+ "G03-009": {
+  "sufficient": true,
+  "premise_false": false,
+  "asked_for": "Since when is Joël Mesot a member of the ETH Board",
+  "quote": "joël mesot has also been a member of the eth board since 2008",
+  "chunks": [
+   "be7a68bb6b23992ff2ae8b4ee7c941d8cc19ba9b_fixed_0",
+   "8ce837c16e7dad4f4db2f57facd68f83f1b8fa6d_fixed_0",
+   "a34e7cbaea62b2ac3ca14195ae91da5dea2e2831_fixed_0",
+   "2f3e0e221f8949e55585fd3eaf0ca4282a1d1799_fixed_0",
+   "980e651c034073054b4ce14a297d842808a6c3aa_fixed_0"
+  ],
+  "latency_s": 1.75,
+  "cost_usd": 0.0027
+ },
+ "G03-010": {
+  "sufficient": true,
+  "premise_false": false,
+  "asked_for": "What Lino Guzzella announced in May 2018",
+  "quote": "back in may 2018 lino guzzella announced he would not be standing for a second term of office.",
+  "chunks": [
+   "be7a68bb6b23992ff2ae8b4ee7c941d8cc19ba9b_fixed_0",
+   "a9b8cfc6363e7f235d2f621f8e1f6ddd2dd06b39_fixed_1",
+   "9df0273879d392f2fa05e135697cca2b90624ae3_fixed_0",
+   "e38adeeda690093e8f33e7ae48608dacb8107ac8_fixed_0",
+   "0b523a1c7fc162fc3966c6e54f3ac80272691321_fixed_0"
+  ],
+  "latency_s": 1.39,
+  "cost_usd": 0.00326
+ },
+ "G04-001": {
+  "sufficient": true,
+  "premise_false": false,
+  "asked_for": "Height of the masts and size of the trial plot",
+  "quote": "four masts, each one 24 metres high, are positioned at the four corners of a trial plot measuring 100 x 130 metres",
+  "chunks": [
+   "0c1f164c6d6ef68393898aa527be244ee533010d_fixed_0",
+   "997b254c19912a382384e99aee2600aa3857a0a4_fixed_0",
+   "5042dc1e7721cecf9d8efa224c01047e2c10b7ac_fixed_1",
+   "ce7c6f1b3ea4ae23ec8a26d9923f384a62eff652_fixed_1",
+   "d0a44cbe26a46091ce5ad765d39b1421f3724b37_fixed_0"
+  ],
+  "latency_s": 1.56,
+  "cost_usd": 0.00348
+ },
+ "G04-004": {
+  "sufficient": false,
+  "premise_false": false,
+  "asked_for": "Startkapital und Gründer von Auterion 2018",
+  "quote": "they accepted seed round funding from lakestar, mosaic ventures, costanoa ventures, and tectonic ventures",
+  "chunks": [
+   "f3a43e5af7420050a268094bcb2b23ff2c7db818_fixed_0",
+   "966be9dc309a718fef3a85c1fa7d239830ffb3eb_fixed_1",
+   "5e1f3aedca72416e564571716b79fc584571a333_fixed_0",
+   "8817fcc77493a2c59d985adcc55fa1a57b875da9_fixed_0",
+   "953665ea12d3d38267930b84d87915f8be724507_fixed_0"
+  ],
+  "latency_s": 2.09,
+  "cost_usd": 0.00323
+ },
+ "G04-005": {
+  "sufficient": true,
+  "premise_false": false,
+  "asked_for": "The sale price of the district heating network to the City of Zurich and the planned transfer date according to ETH Zurich's April 2024 announcement",
+  "quote": "der stadtrat beantragt dem gemeinderat, infrastruktur und liefervertraege der eth zuerich fuer rund 8,5 millionen schweizer franken (exkl. mehrwertsteuer) zu uebernehmen. stimmt der gemeinderat dem geschaeft zu, erfolgt der uebertrag auf den 1. januar 2025.",
+  "chunks": [
+   "909f502856d02d57f4db4882665e1fa5e84a9399_fixed_0",
+   "3d506aac78b2447a36f5778b37216af92a3a5047_fixed_1",
+   "64c935f290d940cd1af272807fc88107dbcaefd8_fixed_0",
+   "0f1996ad3696c72ce286e08995e6be2d4dbbbb4a_fixed_0",
+   "db6c8fc77b9fd0faf324fd02ae309d16d86c6bc4_fixed_0"
+  ],
+  "latency_s": 2.95,
+  "cost_usd": 0.00404
+ },
+ "G04-006": {
+  "sufficient": false,
+  "premise_false": false,
+  "asked_for": "When and where ETH Zurich inaugurated its Euler computer",
+  "quote": "the supercomputer euler, which eth zurich inaugurated at the cscs data centre in lugano",
+  "chunks": [
+   "5e99b6bc567f1bd0e20064c64abf1325a506ee31_fixed_4",
+   "add82cd39c8a8ca675ce03297b1d5b88035062a0_fixed_8",
+   "a54e3c793854faafd91670b8105b1db5f0a1bfee_fixed_0",
+   "c667aa4608fd813e5d288c570dc33224b0d9d89b_fixed_0",
+   "a258363537b61248385d305a8fa44056ad11203f_fixed_0"
+  ],
+  "latency_s": 1.53,
+  "cost_usd": 0.00329
+ },
+ "G04-009": {
+  "sufficient": true,
+  "premise_false": true,
+  "asked_for": "the reason why Fondation Botnar withdrew its funding from the BRCCH",
+  "quote": "",
+  "chunks": [
+   "9e3aa22bf9b0685b2c93b36de18eef9225a729e4_fixed_0",
+   "2e6adea9d7d5e97fb5e02010de9e86c1ef535827_fixed_0",
+   "20d799e9a6c5053ed7820ca954de8109eec6e8fc_fixed_1",
+   "bfdc452979b70db71f980eba7abef31c72afde3f_fixed_0",
+   "9e3aa22bf9b0685b2c93b36de18eef9225a729e4_fixed_1"
+  ],
+  "latency_s": 1.64,
+  "cost_usd": 0.00295
+ },
+ "G05-001": {
+  "sufficient": true,
+  "premise_false": false,
+  "asked_for": "When the budget value for the following year is derived in ETH Zurich's new rolling forecast process",
+  "quote": "the budget value for the following year is only derived in the fourth quarter as part of the second forecast",
+  "chunks": [
+   "3e63b1dc1a651b2ed5337cf36800ddfa635ab657_fixed_0",
+   "ec6156d27949b531a3f4a2a36cd9c5a078c26a6c_fixed_0",
+   "6af37a5d24c787016f746ab4797012fcaf97d605_fixed_1",
+   "c263cf9dccb7f5bb3fb93d4f788ce1d28f0baefd_fixed_1",
+   "6af37a5d24c787016f746ab4797012fcaf97d605_fixed_0"
+  ],
+  "latency_s": 1.49,
+  "cost_usd": 0.00283
+ },
+ "G05-002": {
+  "sufficient": true,
+  "premise_false": false,
+  "asked_for": "The number of members and associated members engaged at the Center for Learning Systems (CLS) in mid-2020",
+  "quote": "currently, 51 members and associated members are engaged at cls: 35 professors from eth zurich and 16 directors and group leaders from the mpi-is.",
+  "chunks": [
+   "114cf28f1305f69a54390da24c9b1da17ff39238_fixed_0",
+   "92a3631236af11477e7f1deea6cd73ecc319c9ee_fixed_1",
+   "0b0b786cd2aab19c95974bd7c83abf0fcf99b7d6_fixed_1",
+   "c96982031f99a92b8fdcbfd404248c1303f1f785_fixed_0",
+   "0b0b786cd2aab19c95974bd7c83abf0fcf99b7d6_fixed_2"
+  ],
+  "latency_s": 2.26,
+  "cost_usd": 0.00311
+ },
+ "G05-003": {
+  "sufficient": true,
+  "premise_false": false,
+  "asked_for": "The smallest diameter of copper dots that ETH researchers can print with their modified micropipette",
+  "quote": "at present, the scientists can produce individual 3d pixels with diameters ranging from 800 nanometres to more than five micrometres",
+  "chunks": [
+   "9f5fcb389528e7ca86769075e6d807076fe4d341_fixed_1",
+   "1483b2be5557b660a8f7e3711054d4de141b1798_fixed_0",
+   "1483b2be5557b660a8f7e3711054d4de141b1798_fixed_1",
+   "6923202b056460218bb314e0b94b80a6be2e060e_fixed_1",
+   "9f5fcb389528e7ca86769075e6d807076fe4d341_fixed_0"
+  ],
+  "latency_s": 2.07,
+  "cost_usd": 0.00341
+ },
+ "G05-004": {
+  "sufficient": true,
+  "premise_false": false,
+  "asked_for": "Christian Wolfrum's position in the leadership of ETH Zurich",
+  "quote": "der eth-rat hat christian wolfrum per 1. januar 2023 zum vizepraesidenten fuer forschung der eth zuerich ernannt",
+  "chunks": [
+   "9d345bae2e716eea76ddb73f9737e665d119425f_fixed_0",
+   "94d0cbb4034a1a82d01855b769d95a0e48266f5f_fixed_0",
+   "23d7ad9bb98cb9dad4105dc4714d0a19265a0056_fixed_2",
+   "bfdc452979b70db71f980eba7abef31c72afde3f_fixed_0",
+   "245fa96d5be0410ba2325d6203a2308e06fb6513_fixed_0"
+  ],
+  "latency_s": 1.65,
+  "cost_usd": 0.00278
+ },
+ "G05-006": {
+  "sufficient": true,
+  "premise_false": true,
+  "asked_for": "Which ETH Zurich professor received the 2020 Nobel Prize in Physics for discovering the black hole at the centre of the Milky Way?",
+  "quote": "philippe jetzer, astrophysicist and professor at the university of zurich, who will introduce ghez's research at the bernays lectures",
+  "chunks": [
+   "b48e365d7ea9716afe000d3e0297f0614bd8d5b0_fixed_0",
+   "b48e365d7ea9716afe000d3e0297f0614bd8d5b0_fixed_3",
+   "b48e365d7ea9716afe000d3e0297f0614bd8d5b0_fixed_1",
+   "145c2b58f73f22de50cfc1a138371683c2ba8fad_fixed_2",
+   "add82cd39c8a8ca675ce03297b1d5b88035062a0_fixed_7"
+  ],
+  "latency_s": 2.35,
+  "cost_usd": 0.00348
+ },
+ "G05-008": {
+  "sufficient": true,
+  "premise_false": false,
+  "asked_for": "The deadline for submitting Innovedum focal point projects in 2015",
+  "quote": "the deadlines for submitting focal point projects and teaching projects are 1 march 2015 and 1 october 2015 respectively",
+  "chunks": [
+   "024f152e8199259d7f7829a55fc8f7cb47a1f332_fixed_0",
+   "3f3cc74ddb56f251215375c211b53a1693f06d0e_fixed_0",
+   "6790231cce8075175709dacd3ff64c031f5ad0ea_fixed_4",
+   "0f9b6bf85272a8397cfd43d760fd42ccece101c3_fixed_0",
+   "364c0642c10a2a109a3b6b717df79f1f984c6775_fixed_0"
+  ],
+  "latency_s": 2.09,
+  "cost_usd": 0.00278
+ },
+ "G05-009": {
+  "sufficient": true,
+  "premise_false": false,
+  "asked_for": "Den Namen des Wettbewerbs, den das ETH-Team mit drei ANYmal-Robotern gewonnen hat",
+  "quote": "die wissenschaftler:innen gewannen damit die europaeische space resources challenge in luxemburg",
+  "chunks": [
+   "c839b40fbe1db6e8809208ea8bc93acd58a5f40d_fixed_0",
+   "dc833a71019a6afc8625621789530bb82cba7bee_fixed_0",
+   "16ae1ae070da8a787290e2a80696a5a413fb32e2_fixed_1",
+   "b75d56cf9fddf38b3b9da3c50449578c84f8fc37_fixed_0",
+   "126a5467948a2a9ac7e09cbd8b9c3395f4086f0d_fixed_3"
+  ],
+  "latency_s": 1.78,
+  "cost_usd": 0.00325
+ },
+ "G05-010": {
+  "sufficient": true,
+  "premise_false": false,
+  "asked_for": "the number of proteins analysed by Paola Picotti's team in their study on protein collapse when cells overheat",
+  "quote": "in total, the researchers analysed 8,000 proteins",
+  "chunks": [
+   "cd15685311c2a7f14e1b9d16387a86ee5173c84c_fixed_0",
+   "36ca0df322292c9f9656b06b71f1b78aac7aaf8d_fixed_0",
+   "36ca0df322292c9f9656b06b71f1b78aac7aaf8d_fixed_1",
+   "cd15685311c2a7f14e1b9d16387a86ee5173c84c_fixed_1",
+   "36ca0df322292c9f9656b06b71f1b78aac7aaf8d_fixed_2"
+  ],
+  "latency_s": 1.56,
+  "cost_usd": 0.0035
+ },
+ "G05-013": {
+  "sufficient": true,
+  "premise_false": true,
+  "asked_for": "Why ETH Zurich's computer network was hit by a ransomware attack in January 2022 that exposed data of 500,000 people",
+  "quote": "",
+  "chunks": [
+   "e934b65e6e62db1e22bac0cf16c933537210c052_fixed_0",
+   "0e78bad613203688af8939dbef6595cbec1017f0_fixed_0",
+   "9ba17c407327401261799aab3b0af05929dfd9dc_fixed_0",
+   "ab8e0ae9d585b01356892bd51a171dae17c1d5d0_fixed_0",
+   "f3e9cfae663653a71d7b1c4ecb803b145a77b7cf_fixed_0"
+  ],
+  "latency_s": 1.43,
+  "cost_usd": 0.00342
+ },
+ "G05-015": {
+  "sufficient": false,
+  "premise_false": false,
+  "asked_for": "The cost/price of the NextGuide smart cane for the visually impaired",
+  "quote": "",
+  "chunks": [
+   "8ece66f792326bb0b0569ce0938bfb572c5cc516_fixed_0",
+   "606e8f9e9a93995dc043da95a653b5ec68da48f0_fixed_3",
+   "953665ea12d3d38267930b84d87915f8be724507_fixed_0",
+   "84a3f73729cc81ce3dbf1eb82a42397b929307dc_fixed_2",
+   "3c249808501140c3460f9be4f07676f186e28d04_fixed_1"
+  ],
+  "latency_s": 1.39,
+  "cost_usd": 0.0026
+ },
+ "G05-016": {
+  "sufficient": true,
+  "premise_false": false,
+  "asked_for": "By how much could the ETH self-learning system cut the number of pointless beeps that intensive-care staff hear?",
+  "quote": "if the scientists allowed for the system to have an error rate of 5 percent, it reduced the number of false alarms by 77 percent.",
+  "chunks": [
+   "a8ae1cb8fd4a2000545ee5466f558c28d4395b01_fixed_1",
+   "a8ae1cb8fd4a2000545ee5466f558c28d4395b01_fixed_0",
+   "76828a20ece236af69be5b2a9469f8070f40a95e_fixed_1",
+   "1dbaa81039d1601235f08044127ed0f7c43af4cb_fixed_3",
+   "9ab62a2b60d3aa9bedca39003c26edb838a05baa_fixed_1"
+  ],
+  "latency_s": 1.79,
+  "cost_usd": 0.00323
+ },
+ "G05-017": {
+  "sufficient": true,
+  "premise_false": false,
+  "asked_for": "The number of students from the first cohort of ETH's Bachelor in Human Medicine (started 2017) who had completed their bachelor's degree by 2020",
+  "quote": "of the 100 students starting the course in 2017, 87 are currently still part of the group. of this number, 77 have already completed their bachelor's degree - in the minimum time permitted.",
+  "chunks": [
+   "245fa96d5be0410ba2325d6203a2308e06fb6513_fixed_0",
+   "c6d97a8571c20410874b38e47c5dde9e3236f81a_fixed_0",
+   "5a806b668caec4cf851a5ab15a0459c429e3fe1b_fixed_0",
+   "a775e32ee78c089f62a1c2948223e553c7651ca5_fixed_1",
+   "245fa96d5be0410ba2325d6203a2308e06fb6513_fixed_1"
+  ],
+  "latency_s": 2.02,
+  "cost_usd": 0.00365
+ },
+ "G05-018": {
+  "sufficient": true,
+  "premise_false": false,
+  "asked_for": "How quickly can the solid-state battery developed by BTRY be recharged?",
+  "quote": "this unique method enables the finished battery to be recharged quickly in about one minute",
+  "chunks": [
+   "a353d5fcacda99fc4bf0c631dab2376ee88d1b5f_fixed_1",
+   "ef3609691af27edc223715419b5b4dd763a843ed_fixed_0",
+   "a353d5fcacda99fc4bf0c631dab2376ee88d1b5f_fixed_5",
+   "a353d5fcacda99fc4bf0c631dab2376ee88d1b5f_fixed_0",
+   "a353d5fcacda99fc4bf0c631dab2376ee88d1b5f_fixed_4"
+  ],
+  "latency_s": 1.99,
+  "cost_usd": 0.00325
+ },
+ "G05-019": {
+  "sufficient": true,
+  "premise_false": false,
+  "asked_for": "the precision of ETH's new temperature sensor in measuring temperature",
+  "quote": "from 10 to 50 degrees celsius the pectin film can measure temperatures with a precision of a hundredth of a degree",
+  "chunks": [
+   "f91ca9cb8eb92367ea57115cb8dcc106c267b9f9_fixed_1",
+   "2d4c3aa68648074c57034e6aa4501b21099020af_fixed_0",
+   "fe4535bd4aa0a064eeea92c65361d5f084cbc627_fixed_0",
+   "edbdcd0b39c8657168da720278f0c89ff1e309fa_fixed_1",
+   "fe4535bd4aa0a064eeea92c65361d5f084cbc627_fixed_1"
+  ],
+  "latency_s": 1.92,
+  "cost_usd": 0.0033
+ },
+ "G05-020": {
+  "sufficient": true,
+  "premise_false": false,
+  "asked_for": "Who is the head of the Swiss National COVID-19 Science Task Force?",
+  "quote": "tanja stadler has been a member of the swiss national covid-19 science task force since it was founded in march 2020; she became head of the task force in august 2021. ... there is a change at the swiss national covid-19 science task force: martin ackermann hands over the presidency, eth professor tanja stadler assumes this responsible position.",
+  "chunks": [
+   "080c78bc9f2d2a95f48efa16ab7dc6b169fe08bd_fixed_4",
+   "4f3153acac07c24902ed55624c1fded9a70b8b66_fixed_0",
+   "e31abd58569b82ea1b3ce8c7158f1d827e604180_fixed_1",
+   "8a46d4438c5cf6f50d06b031ffc1dfc6da72ce8f_fixed_2",
+   "f4da71a7db8d8d9fa2bd21a6198eef8a7a560704_fixed_0"
+  ],
+  "latency_s": 1.74,
+  "cost_usd": 0.00337
+ },
+ "G05-021": {
+  "sufficient": true,
+  "premise_false": true,
+  "asked_for": "Why iron deficiency in infancy strengthens vaccine protection",
+  "quote": "iron deficiency during infancy reduces vaccine efficacy",
+  "chunks": [
+   "ff1d698117ba19bdb28df719ecafb60a843664ce_fixed_1",
+   "ff1d698117ba19bdb28df719ecafb60a843664ce_fixed_0",
+   "2a973fd414d1224dd4be06e71e559054db6439bf_fixed_0",
+   "2a973fd414d1224dd4be06e71e559054db6439bf_fixed_1",
+   "88e798abe613469d7ddb0da931b8d46bc6a08c8f_fixed_3"
+  ],
+  "latency_s": 1.86,
+  "cost_usd": 0.00343
+ },
+ "G05-022": {
+  "sufficient": true,
+  "premise_false": false,
+  "asked_for": "What effect does noradrenaline release have on brain connectivity in mice (Bohacek study)",
+  "quote": "selective noradrenaline release re-wired the connectivity patterns between different brain regions in a way that was extremely similar to the changes observed in humans exposed to acute stress. networks that process sensory stimuli, such as the visual and auditory centre of the brain, exhibited the strongest increase in activity. a similar rise in activity was observed in the amygdala network, which is associated with states of anxiety.",
+  "chunks": [
+   "d2b339bdc24683a38914a2c2782fa1c123266dca_fixed_0",
+   "f2b5860823e227bd22055554d4d1d8b8c779c552_fixed_0",
+   "4121fe093ea248a7c8e6551814c10e8c25357679_fixed_1",
+   "be56bd2d0d93808aa887a0f7d02e695716b8327a_fixed_1",
+   "b7cb074d026224759ee88cffc3e640389e2da713_fixed_2"
+  ],
+  "latency_s": 2.29,
+  "cost_usd": 0.00373
+ },
+ "G05-023": {
+  "sufficient": true,
+  "premise_false": false,
+  "asked_for": "How many stable whirlpools (Agulhas rings) off the southern tip of Africa carried the same water for almost a year and were identified by ETH mathematicians?",
+  "quote": "the researchers identified seven agulhas rings of the black-hole type, which transported the same body of water without leaking for almost a year",
+  "chunks": [
+   "368c46cc7cce95d500fb4502e169603b7fc69495_fixed_0",
+   "9122245b5e73c3905e29cfccf515f50d19633cb5_fixed_1",
+   "245aafc55bf1fe268fb577103c5c7164a1c65ca9_fixed_0",
+   "a0ac91a09880d0c195b6e2081060dd29be1548e5_fixed_0",
+   "867192fbdf16805e098ca4bed700458aaf21796b_fixed_1"
+  ],
+  "latency_s": 2.71,
+  "cost_usd": 0.00353
+ },
+ "G05-025": {
+  "sufficient": true,
+  "premise_false": false,
+  "asked_for": "the location where ETH researchers ran simulations for their nanocrystal semiconductor theory",
+  "quote": "using the swiss supercomputing centre cscs in lugano, yazdani ran a complex code",
+  "chunks": [
+   "d40fd10013e008f0b539b4ed7cad1ff2fbfb29e3_fixed_1",
+   "d40fd10013e008f0b539b4ed7cad1ff2fbfb29e3_fixed_0",
+   "1438012fdea89cac9bb71d0bf45e6965acf4f250_fixed_0",
+   "add82cd39c8a8ca675ce03297b1d5b88035062a0_fixed_9",
+   "17398e5af1c8640137d223f2ac077f1e6bc3fda6_fixed_1"
+  ],
+  "latency_s": 4.09,
+  "cost_usd": 0.0035
+ },
+ "G06-002": {
+  "sufficient": true,
+  "premise_false": false,
+  "asked_for": "Years when Hans von Günten (organiser of the 1979 Zurich bridge symposium's scientific programme) was ETH Zurich's rector",
+  "quote": "he held the office of rector of eth zurich from 1983 to 1995",
+  "chunks": [
+   "b860db85f5846dee97097973bdf7ed5d7515adfa_fixed_0",
+   "fc97eaa221330c753314b1345964480760be6806_fixed_0",
+   "cf8d96d8ad72fa05a74b1e40bea2e718c5d9f105_fixed_2",
+   "3d981c3fdfe237c880360977f2a3ff61a25087aa_fixed_2",
+   "5e99b6bc567f1bd0e20064c64abf1325a506ee31_fixed_12"
+  ],
+  "latency_s": 2.25,
+  "cost_usd": 0.00296
+ },
+ "G06-003": {
+  "sufficient": true,
+  "premise_false": false,
+  "asked_for": "Location for 2015 ETH flu shot",
+  "quote": "eth zurich, zentrum, gep pavilion 20 october 2015, 13.30-16.30 h 16 november 2015, 08.30-11.30 h eth zurich, d-bsse, basel 29 october 2015, 15.00-17.00 h eth zürich, hönggerberg, hit-building, e 51 10 november 2015, 13.30-16.30 h 24 november 2015, 08.30-11.30 h",
+  "chunks": [
+   "349edfa81c2a04acd1d9cd7150d1656ae6f254e4_fixed_0",
+   "f4720cf2458d048fb312a3903b0b304dce501ef4_fixed_1",
+   "f4720cf2458d048fb312a3903b0b304dce501ef4_fixed_0",
+   "b157bf636f32b6182a7be2c0110b750c09a9192c_fixed_0",
+   "8cd6bd43c782177c78df28c361eddc9f0502234b_fixed_0"
+  ],
+  "latency_s": 3.27,
+  "cost_usd": 0.00305
+ },
+ "G06-004": {
+  "sufficient": false,
+  "premise_false": false,
+  "asked_for": "The total amount of funding Innovedum awarded to focal point projects in 2015",
+  "quote": "",
+  "chunks": [
+   "024f152e8199259d7f7829a55fc8f7cb47a1f332_fixed_0",
+   "3f3cc74ddb56f251215375c211b53a1693f06d0e_fixed_0",
+   "6790231cce8075175709dacd3ff64c031f5ad0ea_fixed_3",
+   "0f9b6bf85272a8397cfd43d760fd42ccece101c3_fixed_0",
+   "dd2542bbb2c8e74b16332a45c666d4e2a771c43e_fixed_2"
+  ],
+  "latency_s": 1.71,
+  "cost_usd": 0.0029
+ },
+ "G06-005": {
+  "sufficient": true,
+  "premise_false": true,
+  "asked_for": "Why renewable energy was chosen as the main topic of the first ETH Week",
+  "quote": "",
+  "chunks": [
+   "364c0642c10a2a109a3b6b717df79f1f984c6775_fixed_0",
+   "65bd1e8a0adb4c1d7cf17a765f29e1958c6a928b_fixed_2",
+   "4fb6aa7e2fe3f2d7ac830faf0e00bf1597186046_fixed_1",
+   "3f71f7f4c3365816f94f58118e1132893d611b39_fixed_0",
+   "6d3d151e1c4de30db8f6d37c4a136e9799c770fa_fixed_2"
+  ],
+  "latency_s": 1.86,
+  "cost_usd": 0.00316
+ },
+ "G06-007": {
+  "sufficient": true,
+  "premise_false": true,
+  "asked_for": "the name of a single caterer that the ETH Catering Commission asked to improve its services after the survey",
+  "quote": "the catering commission, which carried out the survey, asked the caterers, sv, compass, and eldora, to identify and adopt specific improvements in each of their operations",
+  "chunks": [
+   "6e83ef5f648cfa19e291fc43ca453efac8496801_fixed_0",
+   "09d2034d9ea62a048cc026a0e9d1f6e736fd4379_fixed_0",
+   "c2a0f54e64dc66d4b7be5556ac81ed893c0952a3_fixed_2",
+   "4f5e823b25099732082159159988f3c77f781e43_fixed_0",
+   "5332a42a9964718615782bfa6dccf3eb849575b4_fixed_0"
+  ],
+  "latency_s": 1.86,
+  "cost_usd": 0.00309
+ },
+ "G06-008": {
+  "sufficient": true,
+  "premise_false": false,
+  "asked_for": "Which crisps did quiz winners get in the ETH course with virtual tours of Hilti factories?",
+  "quote": "the winners received a packet of pom-bear crisps and an item of official eth merchandise they could collect from netland's office",
+  "chunks": [
+   "0f9b6bf85272a8397cfd43d760fd42ccece101c3_fixed_0",
+   "69d2073b890341d4a3131737fd1c98583d19ee24_fixed_0",
+   "69d2073b890341d4a3131737fd1c98583d19ee24_fixed_1",
+   "870a872e0f260c2c66c6f83ef8ea3b8826d6b50c_fixed_0",
+   "466c713ef4977671744f10d7d5bf82c6ba8e0680_fixed_0"
+  ],
+  "latency_s": 1.82,
+  "cost_usd": 0.00356
+ },
+ "G06-010": {
+  "sufficient": true,
+  "premise_false": true,
+  "asked_for": "the reason why the SNSF set aside half its 2017–2020 budget for academic careers",
+  "quote": "the snsf and its partners agree that talented researchers in switzerland must be offered clearer and more appealing career prospects",
+  "chunks": [
+   "76bd3bd79a452a4165fc77cf96acc90af370596a_fixed_0",
+   "363b328ecc3f13a7d35749fa12c41cee7e368cea_fixed_0",
+   "58ec58bfa3960cd2f4d62f30bff076cc298bc5b0_fixed_1",
+   "a86d79b280e314239b5b96d2b87e3da6afad613b_fixed_2",
+   "dbf25900ab567c33c85747b42517855a6d268f26_fixed_0"
+  ],
+  "latency_s": 2.24,
+  "cost_usd": 0.00284
+ },
+ "G06-014": {
+  "sufficient": true,
+  "premise_false": false,
+  "asked_for": "Alexander Tanno's approach to solving the problem of detecting low concentrations of blood components in lateral flow tests",
+  "quote": "tanno solved this particular problem by finding a way of using a chemical reaction to dissolve the bonded gold particles. once dissolved, the particles can be measured more precisely in a further step. the reaction causes the electrons in the gold particles to flow, producing an electric current. the strength and voltage of this current depends on the concentration of the target molecule within the sample. in this way, it is possible to accurately measure a particular blood component even if only little of it is present in the sample.",
+  "chunks": [
+   "fb88f000961fb424420d6f01fd9dbad7eeb72722_fixed_0",
+   "fb88f000961fb424420d6f01fd9dbad7eeb72722_fixed_1",
+   "fb88f000961fb424420d6f01fd9dbad7eeb72722_fixed_2",
+   "576c334fff46d9749c6c0a5135c76bdeca3f7534_fixed_0",
+   "f05d12f459153bf127729e32d1fb03b574d249c5_fixed_3"
+  ],
+  "latency_s": 3.41,
+  "cost_usd": 0.00378
+ },
+ "G06-017": {
+  "sufficient": true,
+  "premise_false": false,
+  "asked_for": "What Estefania Tapias says about the future for women and their options between personal and professional goals",
+  "quote": "«ich moechte nicht, dass frauen in zukunft waehlen muessen, sondern sie sollen in ihrem leben beides verfolgen koennen, persoenliche und berufliche ziele.» / \"i don't want women to have to choose in the future: i want them to be able to pursue both, professional and personal goals in their lives.\"",
+  "chunks": [
+   "dd4dcd474a0016676be235ad6435d9d29843d184_fixed_3",
+   "dd4dcd474a0016676be235ad6435d9d29843d184_fixed_2",
+   "dd4dcd474a0016676be235ad6435d9d29843d184_fixed_0",
+   "85de6cd844c8ca8b02402cb4bc9de21143e7a5aa_fixed_2",
+   "9d0ce0331dbf7358823ed59f6bc473de4431a8d5_fixed_1"
+  ],
+  "latency_s": 2.14,
+  "cost_usd": 0.00293
+ },
+ "G06-018": {
+  "sufficient": true,
+  "premise_false": false,
+  "asked_for": "Whether blockchain technology provides immediate and complete solutions for cybersecurity in financial transactions, or if it has limitations",
+  "quote": "juels was also careful to highlight that blockchain technology is still in its infancy",
+  "chunks": [
+   "936fd05eeededfd07e8906b44688cd455529258a_fixed_0",
+   "ea999ac75fad9fe0d1bc82dad45cdd536e35ec8c_fixed_0",
+   "0252d055609f8a2491bfbf48ab3059b7f458a89a_fixed_0",
+   "afcff4c9faf292158dbc0ef83ec19649a6e95189_fixed_1",
+   "afcff4c9faf292158dbc0ef83ec19649a6e95189_fixed_0"
+  ],
+  "latency_s": 1.47,
+  "cost_usd": 0.00352
+ },
+ "G06-020": {
+  "sufficient": true,
+  "premise_false": false,
+  "asked_for": "Wo man die ETH Zurich App herunterladen kann (Where to download the ETH Zurich app)",
+  "quote": "laden sie die neue version der eth-app jetzt herunter oder aktualisieren sie sie, um die vorzuege der neugestaltung nutzen zu koennen: **eth-app herunterladen** [externe seite apple itunes call_made](https://itunes.apple.com/ch/app/eth-zurich/id438432129?mt=8) [externe seite android google play call_made](https://play.google.com/store/apps/details?id=ch.ethz.ethz&hl=de)",
+  "chunks": [
+   "ab0b2e11a105d31725daeb9dd59da345018bcadb_fixed_0",
+   "39faf5fdd0832ce72f8f4096ff190b12562b3c7b_fixed_0",
+   "52541ad63b8cce62c061c0cca7af9bf7f1ccb199_fixed_0",
+   "e342318271e1e9cf1b0c07488914d0a50a478e35_fixed_0",
+   "c3689673a0733ac890aa22dfe29ee68c23b8de8e_fixed_0"
+  ],
+  "latency_s": 2.56,
+  "cost_usd": 0.0033
+ },
+ "G07-001": {
+  "sufficient": true,
+  "premise_false": false,
+  "asked_for": "The date when Joël Mesot became president of ETH Zurich",
+  "quote": "joël mesot has been president of eth zurich since 1 january 2019",
+  "chunks": [
+   "8ce837c16e7dad4f4db2f57facd68f83f1b8fa6d_fixed_0",
+   "a34e7cbaea62b2ac3ca14195ae91da5dea2e2831_fixed_0",
+   "2f3e0e221f8949e55585fd3eaf0ca4282a1d1799_fixed_0",
+   "a54e3c793854faafd91670b8105b1db5f0a1bfee_fixed_0",
+   "be7a68bb6b23992ff2ae8b4ee7c941d8cc19ba9b_fixed_0"
+  ],
+  "latency_s": 1.39,
+  "cost_usd": 0.00269
+ },
+ "G07-002": {
+  "sufficient": true,
+  "premise_false": false,
+  "asked_for": "Name of the former head of science at NASA who joined ETH Zurich in 2023",
+  "quote": "starting in august 2023, he will support eth researchers... says thomas zurbuchen... the former nasa science director",
+  "chunks": [
+   "fe974c8e3962883630d1ef68fdf19f3c83bae1b4_fixed_0",
+   "fe974c8e3962883630d1ef68fdf19f3c83bae1b4_fixed_1",
+   "82cdaaa8ad800684c51279b0d520fd34be1cc14b_fixed_1",
+   "82cdaaa8ad800684c51279b0d520fd34be1cc14b_fixed_0",
+   "82cdaaa8ad800684c51279b0d520fd34be1cc14b_fixed_2"
+  ],
+  "latency_s": 2.15,
+  "cost_usd": 0.00299
+ },
+ "G07-003": {
+  "sufficient": true,
+  "premise_false": false,
+  "asked_for": "The name of the ETH researcher awarded the Marcel Benoist Prize in 2019",
+  "quote": "material researcher nicola spaldin had the great honour of being awarded the marcel benoist prize",
+  "chunks": [
+   "a54e3c793854faafd91670b8105b1db5f0a1bfee_fixed_4",
+   "080c78bc9f2d2a95f48efa16ab7dc6b169fe08bd_fixed_4",
+   "145c2b58f73f22de50cfc1a138371683c2ba8fad_fixed_2",
+   "a54e3c793854faafd91670b8105b1db5f0a1bfee_fixed_0",
+   "747e3339e4b715411ddd16fddff19e304add730d_fixed_3"
+  ],
+  "latency_s": 1.43,
+  "cost_usd": 0.00351
+ },
+ "G07-007": {
+  "sufficient": true,
+  "premise_false": true,
+  "asked_for": "The reason Joël Mesot resigned as president of ETH Zurich in 2021",
+  "quote": "",
+  "chunks": [
+   "b129697af2fe4b532cd5ca8d8b94a89e33578d25_fixed_0",
+   "b129697af2fe4b532cd5ca8d8b94a89e33578d25_fixed_1",
+   "5ea98d151f579d366f4792478dce959af1bf84a4_fixed_0",
+   "be7a68bb6b23992ff2ae8b4ee7c941d8cc19ba9b_fixed_0",
+   "5ea98d151f579d366f4792478dce959af1bf84a4_fixed_2"
+  ],
+  "latency_s": 1.23,
+  "cost_usd": 0.00343
+ },
+ "G08-002": {
+  "sufficient": true,
+  "premise_false": false,
+  "asked_for": "The overall place ETH Zurich reached in the QS World University Rankings in 2013",
+  "quote": "eth zurich climbed to 12th place overall",
+  "chunks": [
+   "add82cd39c8a8ca675ce03297b1d5b88035062a0_fixed_7",
+   "30f8a589ac13aff69406c713b3912178cc8f6fed_fixed_0",
+   "a39f97e36da76093026e352435478ddb4a5697ef_fixed_1",
+   "a42d90a2b0c2c04d037f3110b333579f3a6ba299_fixed_0",
+   "a42d90a2b0c2c04d037f3110b333579f3a6ba299_fixed_1"
+  ],
+  "latency_s": 1.73,
+  "cost_usd": 0.00281
+ },
+ "G08-003": {
+  "sufficient": true,
+  "premise_false": false,
+  "asked_for": "Number of students from the first cohort of ETH's Bachelor's programme in Human Medicine who went on to a Master's in human medicine at USI in Lugano",
+  "quote": "the remaining 75 are studying for a master's in human medicine: 20 in zurich, 20 in basel and 35 at the università della svizzera italiana (usi) in lugano",
+  "chunks": [
+   "245fa96d5be0410ba2325d6203a2308e06fb6513_fixed_0",
+   "245fa96d5be0410ba2325d6203a2308e06fb6513_fixed_2",
+   "6df21a1874bb1595e8a7fd89e814e68611c05125_fixed_0",
+   "5a806b668caec4cf851a5ab15a0459c429e3fe1b_fixed_0",
+   "ccb038a0dd816fc2b02336978484609e94f83bf2_fixed_0"
+  ],
+  "latency_s": 2.46,
+  "cost_usd": 0.00362
+ },
+ "G08-004": {
+  "sufficient": true,
+  "premise_false": false,
+  "asked_for": "Who was the President of ETH Zurich in 2016?",
+  "quote": "with the presence of lino guzzella, president of eth zurich",
+  "chunks": [
+   "e75627aca65e147f565dfde966dbb079d8cc61fa_fixed_1",
+   "fe974c8e3962883630d1ef68fdf19f3c83bae1b4_fixed_1",
+   "06fcc05a6d53b58f25f39928c259f6b5ba43e441_fixed_0",
+   "be7a68bb6b23992ff2ae8b4ee7c941d8cc19ba9b_fixed_1",
+   "9d97dc4ffc07f4a7254389b4d38acd44a23cf08c_fixed_0"
+  ],
+  "latency_s": 1.33,
+  "cost_usd": 0.00277
+ },
+ "G08-008": {
+  "sufficient": true,
+  "premise_false": true,
+  "asked_for": "The reason why Joël Mesot resigned as President of ETH Zurich in 2018",
+  "quote": "",
+  "chunks": [
+   "b129697af2fe4b532cd5ca8d8b94a89e33578d25_fixed_0",
+   "b129697af2fe4b532cd5ca8d8b94a89e33578d25_fixed_1",
+   "be7a68bb6b23992ff2ae8b4ee7c941d8cc19ba9b_fixed_0",
+   "5ea98d151f579d366f4792478dce959af1bf84a4_fixed_0",
+   "5ea98d151f579d366f4792478dce959af1bf84a4_fixed_2"
+  ],
+  "latency_s": 1.84,
+  "cost_usd": 0.00343
+ },
+ "G08-009": {
+  "sufficient": true,
+  "premise_false": false,
+  "asked_for": "Number of people living in extreme poverty today according to Isabel Günther and number in 2000",
+  "quote": "\"heute leben weniger als 800 millionen menschen in extremer armut, waehrend es im jahr 2000 noch ueber 1.6 milliarden waren\", sagt prof. isabel guenther. / \"today, fewer than 800 million people live in extreme poverty, compared to more than 1.6 billion in 2000,\" says prof. isabel günther.",
+  "chunks": [
+   "96f74dff6dc700b45362e012b5000ca573d62d29_fixed_1",
+   "575528c7099b2d30d653e9c7f58d520b3ca1d2e7_fixed_0",
+   "c046e67f5e9d3d833f9a1c2550c06b9ec661badb_fixed_1",
+   "575528c7099b2d30d653e9c7f58d520b3ca1d2e7_fixed_1",
+   "36fec229a515a2a353dd740b38d7d1daa5248c47_fixed_0"
+  ],
+  "latency_s": 2.25,
+  "cost_usd": 0.00363
+ },
+ "G10-003": {
+  "sufficient": true,
+  "premise_false": false,
+  "asked_for": "Number of teams and number of countries that competed in the second Cybathlon",
+  "quote": "the second cybathlon saw 51 teams from 20 countries compete against each other",
+  "chunks": [
+   "080c78bc9f2d2a95f48efa16ab7dc6b169fe08bd_fixed_6",
+   "57c3b15172d36a29e348e2fbfdb09a93219b46b8_fixed_2",
+   "602683d7a188ad9a0b25f8fc1bda4b6fdd476277_fixed_0",
+   "dd2542bbb2c8e74b16332a45c666d4e2a771c43e_fixed_0",
+   "f374b93b07f3c0f99101ca9fefe7edb2204f12a5_fixed_0"
+  ],
+  "latency_s": 1.32,
+  "cost_usd": 0.0034
+ },
+ "G10-009": {
+  "sufficient": true,
+  "premise_false": false,
+  "asked_for": "the architect who designed the original ETH Zurich main building",
+  "quote": "the construction contract was awarded to semper and the urban planning inspector johann caspar wolff in 1858",
+  "chunks": [
+   "66f182671a0bbbdd2d44be66feff52c787dab74d_fixed_0",
+   "66f182671a0bbbdd2d44be66feff52c787dab74d_fixed_1",
+   "d1819b10fa596d4ae4d77d84df2447399b7366c5_fixed_0",
+   "ab5e9d85da75c5a1377bb446c42d4f5634acca04_fixed_0",
+   "00daf781272df2fe9f500569579c7401060c2fc5_fixed_0"
+  ],
+  "latency_s": 1.49,
+  "cost_usd": 0.00354
+ },
+ "G11-001": {
+  "sufficient": true,
+  "premise_false": false,
+  "asked_for": "Amount of money raised by Climeworks in its 2022 financing round and its planned use",
+  "quote": "eth spin-off climeworks raises 600 million swiss francs in a financing round, which it will use to build large co 2 filter plants worldwide",
+  "chunks": [
+   "fe9f5ad0831ca3aa23c29de7ecb3b906f191e0ab_fixed_0",
+   "8f30e3530b587e30c8fe6d22b276ff7da6af76b4_fixed_1",
+   "9493f214eaae0b6c396b8b263767d0d4feb30b57_fixed_0",
+   "e64a2459f8f4bce1e12e05404244a7deee839327_fixed_0",
+   "5e1f3aedca72416e564571716b79fc584571a333_fixed_1"
+  ],
+  "latency_s": 2.23,
+  "cost_usd": 0.00369
+ },
+ "G11-002": {
+  "sufficient": true,
+  "premise_false": false,
+  "asked_for": "Amount of money raised by Climeworks in a financing round in 2022 and the intended use of the funds",
+  "quote": "eth spin-off climeworks raises 600 million swiss francs in a financing round, which it will use to build large co 2 filter plants worldwide",
+  "chunks": [
+   "fe9f5ad0831ca3aa23c29de7ecb3b906f191e0ab_fixed_0",
+   "cfde367a053dd9c58014f68a60d78ad7649f6d22_fixed_0",
+   "d5bb7f282692bcea55fca2d418065ca2274725cf_fixed_1",
+   "5e1f3aedca72416e564571716b79fc584571a333_fixed_1",
+   "e64a2459f8f4bce1e12e05404244a7deee839327_fixed_0"
+  ],
+  "latency_s": 1.69,
+  "cost_usd": 0.00369
+ },
+ "G11-007": {
+  "sufficient": true,
+  "premise_false": false,
+  "asked_for": "ETH Zurich's position in the QS World University Rankings",
+  "quote": "the university achieved its highest global ranking when quacquarelli symonds (qs) placed eth zurich 7 th in the world for 2024",
+  "chunks": [
+   "a39f97e36da76093026e352435478ddb4a5697ef_fixed_1",
+   "db6c8fc77b9fd0faf324fd02ae309d16d86c6bc4_fixed_0",
+   "30f8a589ac13aff69406c713b3912178cc8f6fed_fixed_0",
+   "35922f4a3eca9fb16fc93bbac57a4e551e3708af_fixed_0",
+   "a42d90a2b0c2c04d037f3110b333579f3a6ba299_fixed_1"
+  ],
+  "latency_s": 1.4,
+  "cost_usd": 0.00258
+ },
+ "G11-009": {
+  "sufficient": true,
+  "premise_false": false,
+  "asked_for": "Location where Semiramiz wood pods are being put up and the number of pods",
+  "quote": "individual pod segments are being shipped to zug by lorry on a regular basis, where the architectural sculpture will be erected and finally planted out in spring 2022. each of semiramis's five wooden pods comprises between 51 and 88 of these wooden panels.",
+  "chunks": [
+   "5f8bde05da3e036f443357079256eb58a4df9cfe_fixed_0",
+   "5f8bde05da3e036f443357079256eb58a4df9cfe_fixed_1",
+   "ea05cb0a418940619d00aa1ed0b4e2d27f34c46c_fixed_0",
+   "e4454b1bb33369f4b12d1b898e4cae255d44900a_fixed_1",
+   "a6ff7d05fd604abccf4cd8baff850f3fcb8e2bc9_fixed_1"
+  ],
+  "latency_s": 2.89,
+  "cost_usd": 0.00363
+ },
+ "G12-001": {
+  "sufficient": true,
+  "premise_false": false,
+  "asked_for": "maximum daily charge for hiring an Urban Connect e-bike through ETH Zurich's mobility pilot in May 2022",
+  "quote": "the bikes cost 50 swiss centimes per hour and a maximum of 3 swiss francs per day (24 hours)",
+  "chunks": [
+   "38d7f75ae71c0dbbc3df13f370d03aca0e60c967_fixed_0",
+   "769efae5e1b3c7b9dac3d81e8f3838bcb05c3962_fixed_0",
+   "fb0fd7784854091f072037b1352feb30034722d8_fixed_1",
+   "fb0fd7784854091f072037b1352feb30034722d8_fixed_0",
+   "769efae5e1b3c7b9dac3d81e8f3838bcb05c3962_fixed_1"
+  ],
+  "latency_s": 2.36,
+  "cost_usd": 0.00342
+ },
+ "G12-002": {
+  "sufficient": true,
+  "premise_false": false,
+  "asked_for": "Materials used for cathode, anode, and electrolyte in Markus Niederberger's flexible lithium-ion battery prototype",
+  "quote": "the cathode is composed of lithium manganese oxide and the anode is a vanadium oxide. water-based gel electrolyte",
+  "chunks": [
+   "eaf2458977722e64f3f5310cbefe412e8a6f0110_fixed_0",
+   "c239d2b6f30fa15cbb287233797b7db6ab2bfcd8_fixed_1",
+   "eaf2458977722e64f3f5310cbefe412e8a6f0110_fixed_1",
+   "dbc333218adc094c737ba4e886cd9c5a3f5cbe6a_fixed_1",
+   "c239d2b6f30fa15cbb287233797b7db6ab2bfcd8_fixed_0"
+  ],
+  "latency_s": 1.7,
+  "cost_usd": 0.00346
+ },
+ "G12-003": {
+  "sufficient": true,
+  "premise_false": false,
+  "asked_for": "Which 2022/23 ETH student engineering project aimed to inspect vertical metallic infrastructure, and what mechanism enables its robot to climb?",
+  "quote": "magnecko is developing a four-legged robot whose magnetic feet allow it to climb up steel structures. the idea is for the robot to help with safety inspections of these structures in the future.",
+  "chunks": [
+   "306a9e6d3dad9f3314ce81b08ef66c080a70ecf7_fixed_0",
+   "936393dcbff3d3ba82fa005b1a6b026ceb840bcb_fixed_3",
+   "b75d56cf9fddf38b3b9da3c50449578c84f8fc37_fixed_0",
+   "7723b4cecca5264c7c9d1e922d9ae0117e51bba0_fixed_1",
+   "16ae1ae070da8a787290e2a80696a5a413fb32e2_fixed_1"
+  ],
+  "latency_s": 2.52,
+  "cost_usd": 0.00352
+ },
+ "G12-004": {
+  "sufficient": true,
+  "premise_false": false,
+  "asked_for": "Which two locations were external visitors instructed to select when ordering media for collection under ETH Library access rules effective from 3 January 2022",
+  "quote": "external visitors are requested to select the architecture and civil engineering library or the infocenter as pick-up locations when ordering their media.",
+  "chunks": [
+   "ce3587b11a2e1bf5e2d0633633569f14cb79bed9_fixed_0",
+   "f3594f5de31560e13be25ff8cd266c34d6041693_fixed_0",
+   "f3594f5de31560e13be25ff8cd266c34d6041693_fixed_1",
+   "ce3587b11a2e1bf5e2d0633633569f14cb79bed9_fixed_1",
+   "667b135e6bb865be87d0d44706252ec390bff417_fixed_0"
+  ],
+  "latency_s": 2.54,
+  "cost_usd": 0.0034
+ },
+ "G12-007": {
+  "sufficient": false,
+  "premise_false": false,
+  "asked_for": "The specific amount of Marcel Schuck's CHF 150,000 Pioneer Fellowship spent on the acoustic robot gripper development kit",
+  "quote": "schuck is using some of the 150,000 swiss francs from the fellowship to create a type of 'development kit' for potential clients.",
+  "chunks": [
+   "985cc3bfa3651976031e287dfc5285c219c32b23_fixed_0",
+   "b43bb9ff5e66ebe394f92926c7c42ce1f6a039da_fixed_1",
+   "773a06203aa208331ee7544a8e44d69d6060a103_fixed_3",
+   "b1107227245c7daacb1c32bd976f6829282d5653_fixed_1",
+   "985cc3bfa3651976031e287dfc5285c219c32b23_fixed_1"
+  ],
+  "latency_s": 2.15,
+  "cost_usd": 0.00279
+ }
+}

@@ -1,0 +1,227 @@
+{
+  "1": {
+    "question": "who was president of eth in 2003?",
+    "action": "abstain",
+    "answer": null,
+    "clarifying_question": null,
+    "confidence": 0.0,
+    "mode_used": "graphrag",
+    "latency_s": 114.98
+  },
+  "2": {
+    "question": "who were the rectors of eth between 2017 and 2022?",
+    "action": "abstain",
+    "answer": null,
+    "clarifying_question": null,
+    "confidence": 0.7974,
+    "mode_used": "voting",
+    "latency_s": 21.56
+  },
+  "3": {
+    "question": "who at eth received erc grants?",
+    "action": "answer",
+    "answer": "Based on the chunks, the following ETH researchers received ERC grants:\n\nERC Starting Grants: Andreas Fichtner, Rafael Polania (2018), Lesya Shchutska (2017), and Charalampos Anastasiou (earlier starting grant).\n\nERC Advanced Grants: Julia Vorholt (microbiology, awarded a second advanced grant), Charalampos Anastasiou (theoretical particle physics), and Manfred Fiebig (materials). The chunks also note that more than 80 ETH researchers have received an ERC Advanced Grant since 2007.\n\nERC Consolidator Grant: Nicolas Noiray (thermodynamics/combustion).\n\nERC Synergy Grants: Barbara Treutlein and Nicolas Noiray (as part of the HYROPE project).\n\nOther professors mentioned in appointment contexts (Dirk Mohr, Olga Sorkine Hornung) are listed but not explicitly stated to have received ERC grants in these chunks. The chunks do not provide an exhaustive list of all ETH ERC recipients.",
+    "clarifying_question": null,
+    "confidence": 0.8883,
+    "mode_used": "voting",
+    "latency_s": 37.46
+  },
+  "4": {
+    "question": "when did the insight get to mars?",
+    "action": "answer",
+    "answer": "NASA's InSight spacecraft landed on Mars on 26 November 2018.",
+    "clarifying_question": null,
+    "confidence": 0.9414,
+    "mode_used": "bm25",
+    "latency_s": 19.52
+  },
+  "5": {
+    "question": "what did prof. schubert say about flying?",
+    "action": "clarify",
+    "answer": null,
+    "clarifying_question": "What is Prof. Schubert's full name or department affiliation at ETH Zurich?",
+    "confidence": 0.0,
+    "mode_used": "bm25",
+    "latency_s": 16.48
+  },
+  "6": {
+    "question": "what is e-sling?",
+    "action": "abstain",
+    "answer": null,
+    "clarifying_question": null,
+    "confidence": 0.0,
+    "mode_used": "graphrag",
+    "latency_s": 52.69
+  },
+  "7": {
+    "question": "who are famous eth alumni?",
+    "action": "abstain",
+    "answer": null,
+    "clarifying_question": null,
+    "confidence": 0.904,
+    "mode_used": "voting",
+    "latency_s": 27.28
+  },
+  "8": {
+    "question": "who at eth currently works on research regarding climate change?",
+    "action": "answer",
+    "answer": "Based on the chunks, the following ETH Zurich researchers work on climate change–related topics: \n\n- **Daniel Farinotti** – tenure track assistant professor of glaciology, working at the interface of climate science, hydrology and glaciology (mountain cryosphere, future of ice deposits).\n- **Reto Knutti** – full professor of climate physics, researching changes in the global climate system caused by greenhouse gas emissions, and contributing to IPCC climate reports.\n- **Jake Alexander** – adjunct professor in environmental systems science, studying how climate change affects the distribution and spread of (alpine) plant species.\n- **Jan Carmeliet** – professor of building physics at ETH Zurich and head of the urban climate research group at Empa, researching urban climate and solutions to climate change effects in cities.\n- **Thomas Ward Crowther** – tenure track assistant professor of global ecosystem ecology, researching the forest carbon cycle and its effects on long-term climate change.\n- **Nathalie Dubois** – assistant professor of palaeolimnology, using lake sediments to draw parallels between past and present climate change.\n\nNote: The chunks reflect appointments/profiles from around 2017, so 'currently' here refers to that context; the chunks do not confirm who is active at ETH today.",
+    "clarifying_question": null,
+    "confidence": 0.9258,
+    "mode_used": "voting",
+    "latency_s": 39.56
+  },
+  "9": {
+    "question": "how do alpine plants respond to climate change?",
+    "action": "answer",
+    "answer": "According to the ETH research, alpine plants respond to climate change in several ways:\n\n1. **Upward migration and new competition**: As temperatures rise, plant species from lower elevations move upward into alpine and subalpine zones. These lowland plants are typically bigger and grow faster, giving them a competitive edge and threatening to displace smaller alpine species by literally leaving them in the shadows.\n\n2. **Shifts in community composition**: New species bring new interactions, leading to changes in the species composition of alpine and subalpine plant communities. At the tree line, newcomers initially struggle against dense, long-established vegetation, but as warming continues they gain a competitive advantage.\n\n3. **Loss of resource competition**: Experiments transplanting alpine plants from 2,000 m down to 1,400 m (simulating future climate) showed that some alpine species (e.g., lady's mantle/Alchemilla) cope well, while others have already lost the battle for resources against competitors better adapted to warm, drier temperatures.\n\n4. **Slow dispersal as a limiting factor**: The upward conquest by lowland plants is slower than expected, partly due to poor seed dispersal — many rely on animals (e.g., cows, and possibly deer and chamois) to carry their seeds.\n\n5. **Indirect effects via new trophic interactions**: Mobile herbivorous insects move upslope faster than sedentary plants, so alpine plants face new herbivores they are not prepared to defend against, reorganising competitive interactions among alpine species and restructuring the community.\n\nOverall, change in alpine flora appears inevitable, with shifts in both species composition and ecological interactions.",
+    "clarifying_question": null,
+    "confidence": 0.9565,
+    "mode_used": "dense",
+    "latency_s": 38.4
+  },
+  "10": {
+    "question": "how would you make ferzlizer without carbon emissions?",
+    "action": "abstain",
+    "answer": null,
+    "clarifying_question": null,
+    "confidence": 0.9221,
+    "mode_used": "dense",
+    "latency_s": 26.56
+  },
+  "11": {
+    "question": "what research is eth famous for?",
+    "action": "abstain",
+    "answer": null,
+    "clarifying_question": null,
+    "confidence": 0.9149,
+    "mode_used": "confidence",
+    "latency_s": 42.8
+  },
+  "12": {
+    "question": "how much of eth’s electricity consumpzon is due to compuzng? how did that develop over the years?",
+    "action": "abstain",
+    "answer": null,
+    "clarifying_question": null,
+    "confidence": 0.8886,
+    "mode_used": "voting",
+    "latency_s": 56.92
+  },
+  "13": {
+    "question": "what are pseudocereals and who does research on them?",
+    "action": "answer",
+    "answer": "ETH Zurich researchers are studying pseudocereals — buckwheat, quinoa, and amaranth — as alternative crops that can diversify agriculture. These three are the most important pseudocereals, all of which can be grown in Switzerland (quinoa and amaranth originate from South America; buckwheat from Asia). Because they are unrelated to conventional cereals like wheat, corn, or rice, they appeal to a different pest spectrum and are interesting for food security and biodiversity. Buckwheat is also gluten-free, making it valuable for people with celiac disease.\n\nA specific buckwheat research project was selected and funded (around CHF 250,000 over two to three years) through the World Food System Center (WFSC), an ETH centre of competence founded in 2011 that brings together 34 professors from six departments. The project was chosen via a panel after workshops with researchers and partners from the retail and food sectors. A major research goal is to breed varieties that ripen synchronously, since buckwheat's uneven ripening currently causes large harvest losses and limits yield. ETH researchers have also contributed by examining existing diversity, carrying out taste tests, and beginning to describe the genomic diversity of these crops. Prof. Achim Walter (crop science at ETH) also teaches on alternative crops and promotes them as part of a sustainable world food system.",
+    "clarifying_question": null,
+    "confidence": 0.8956,
+    "mode_used": "voting",
+    "latency_s": 53.96
+  },
+  "14": {
+    "question": "who is working on methods for targeted cancer treatment, and what do they use?",
+    "action": "answer",
+    "answer": "Several researchers mentioned in the chunks are working on methods relevant to targeted cancer treatment:\n\n- **Bernd Wollscheid** and colleagues are mapping the \"surfaceome\" of cells, exploring 'functional islands' of proteins on cell surfaces. These maps could enable antibody drugs designed to dock with several targets simultaneously, allowing more targeted treatment of diseases such as cancer with fewer side effects.\n- **Michael Nash** (ETH Zurich / University of Basel, Department of Biosystems Science and Engineering) develops artificial proteins that can connect nanoparticles to cells (e.g. cancer cells) and resist shear forces, enabling new nanoparticle-based drug formulations.\n- **Jacob Corn** and partners use gene editing and chemical biology to map how cells repair DNA damage; since cancer cells depend on certain DNA repair pathways, this aims to reveal new approaches to treat cancer.\n- **Catto and Axelrod** developed a robotic platform combining biomedicine and mechanical engineering that makes tissue transparent, labels cells, and creates 3D images analysed with imaging software and training algorithms, for more accurate cancer diagnosis (diagnosis rather than treatment).",
+    "clarifying_question": null,
+    "confidence": 0.8547,
+    "mode_used": "graphrag",
+    "latency_s": 30.61
+  },
+  "15": {
+    "question": "how is eth research inveszgazng methods to avoid diarrhea?",
+    "action": "answer",
+    "answer": "ETH research is investigating several methods to prevent diarrhoea:\n\n1. **Safer iron supplementation (Lacroix & Zimmermann groups)**: Because iron supplements increase diarrhoea risk in African regions where diarrhoeal pathogens are common, researchers studied iron's effect on gut microbiota using in-vitro intestinal fermentation models combined with cell models, rat studies, and clinical trials in Ivory Coast, Kenya and South Africa. They are now developing, together with industry, a combined strategy that supplies iron while boosting beneficial microorganisms (such as bifidus bacteria) to keep pathogens in check — a kind of functional food supplement to accompany iron treatment.\n\n2. **Probiotic bacterial strains**: Lacroix's team is researching a bacterial strain with potential to prevent or alleviate Clostridium difficile infections (a diarrhoeal disease).\n\n3. **Oral vaccines / IgA enchainment (Emma Slack, Wolf-Dietrich Hardt groups)**: Researchers used oral vaccines made from killed Salmonella and E. coli bacteria. High-avidity IgA antibodies clump (enchain) growing bacteria, preventing infection and also blocking plasmid exchange between bacteria — which reduces the spread of antibiotic resistance. The approach could be extended to other intestinal pathogens like Shigella or Listeria, used to vaccinate livestock (e.g. pigs) that act as reservoirs, and potentially vaccinate humans working in disaster/epidemic areas or travellers.",
+    "clarifying_question": null,
+    "confidence": 0.8217,
+    "mode_used": "voting",
+    "latency_s": 33.06
+  },
+  "16": {
+    "question": "what is eth plus?",
+    "action": "answer",
+    "answer": "ETH+ is a funding instrument launched in 2017 by the Executive Board of ETH Zurich. It supports the university's efforts to develop new strategic topics on an interdisciplinary and interdepartmental basis, building up additional capacity for unconventional approaches in research, teaching, and knowledge and technology transfer, while strengthening collaboration across the ETH domain. Proposals come bottom-up from the ETH community (departments, administrative units, student and staff associations), are evaluated on originality, interdisciplinarity and complementary interfaces, and selected initiatives are funded from ETH reserves plus contributions from the professorships/departments involved and third-party sources. ETH+ grants can provide up to CHF 3 million for three to four years, covering three quarters of project costs, and require at least three researchers from different ETH departments or groups.",
+    "clarifying_question": null,
+    "confidence": 0.9316,
+    "mode_used": "dense",
+    "latency_s": 22.22
+  },
+  "17": {
+    "question": "how do birds learn new songs?",
+    "action": "abstain",
+    "answer": null,
+    "clarifying_question": null,
+    "confidence": 0.0,
+    "mode_used": "graphrag",
+    "latency_s": 41.11
+  },
+  "18": {
+    "question": "what conneczons does eth have to hong kong?",
+    "action": "answer",
+    "answer": "Based on the chunks, ETH Zurich has the following connections to Hong Kong:\n\n1. **Faculty recruited from Hong Kong**: Professor Manu Kapur was appointed as full professor of Learning Sciences and Higher Education at ETH Zurich, coming from the Hong Kong Institute of Education. His professorship in Hong Kong is what brought him to Zurich.\n\n2. **COVID-19 variant research**: An ETH-involved study (with ETH professor Tanja Stadler as a principal investigator) tracked the SARS-CoV-2 variant 20A.EU1, which was transmitted from Europe to Hong Kong and New Zealand.\n\nThe chunks do not mention institutional partnerships, research centres, or campuses in Hong Kong (unlike Singapore, where ETH has the Singapore-ETH Centre).",
+    "clarifying_question": null,
+    "confidence": 0.8591,
+    "mode_used": "voting",
+    "latency_s": 26.27
+  },
+  "19": {
+    "question": "for how many years has eth done research on quantum compuzng?",
+    "action": "abstain",
+    "answer": null,
+    "clarifying_question": null,
+    "confidence": 0.9183,
+    "mode_used": "voting",
+    "latency_s": 46.69
+  },
+  "20": {
+    "question": "what are the current projections for the student numbers at eth?",
+    "action": "abstain",
+    "answer": null,
+    "clarifying_question": null,
+    "confidence": 0.9148,
+    "mode_used": "bm25",
+    "latency_s": 19.86
+  },
+  "21": {
+    "question": "why should i study at eth?",
+    "action": "answer",
+    "answer": "Based on the chunks, reasons to study at ETH include:\n\n- **Strong theoretical foundation**: ETH (together with EPFL) is the only institution in Switzerland that provides a solid theoretical grounding, especially in mathematics and the natural sciences, which keeps it on par with the best universities worldwide. Practical experience is also integrated into studies so students can work on real problems. [1300e79d48d9340df44fb81799b26ffd76df9af2_fixed_1]\n\n- **Diversity and international environment**: Students come from varied backgrounds, which enriches discussions, fosters self-reflection, and prepares graduates for the globally interconnected world of work and research. [c202bc813e4a50b398381476822361019bb1b02d_fixed_0]\n\n- **Excellent reputation and scale**: ETH Zurich is one of the leading international universities for technology and natural sciences, known for excellent education, ground-breaking fundamental research, and translating findings into practice. It has around 18,000 students from over 100 countries, and 21 Nobel laureates have studied, taught or conducted research there. [f7f24fc4b9c131b32ea73051b0a7b1e8cdd9be36_fixed_2]\n\n- **Education with values for sustainability**: Teaching provides ethical values, critical thinking, and tools (e.g., environmental science programmes, ETH Week) to act responsibly and tackle societal challenges. [fae7eadac20adf0efb53371771daec16f9469088_fixed_1]\n\n- **Distinctive programmes like medicine**: The Bachelor of Medicine offers an additional focus on natural sciences and technology, with pathways to master's programmes at partner universities. [245fa96d5be0410ba2325d6203a2308e06fb6513_fixed_2]",
+    "clarifying_question": null,
+    "confidence": 0.9008,
+    "mode_used": "confidence",
+    "latency_s": 30.11
+  },
+  "22": {
+    "question": "who inveszgated the catastrophic events in tibet in 2016, and what was found?",
+    "action": "answer",
+    "answer": "Die katastrophalen Gletscherkollapse in Tibet 2016 wurden von einem internationalen Team untersucht, bestehend aus Forschenden der ETH Zürich (Earth Observation and Remote Sensing Group sowie Versuchsanstalt für Wasserbau, Hydrologie und Glaziologie VAW), des Instituts für Schnee- und Lawinenforschung SLF der WSL und der GAPHAZ-Kommission (Glacier and Permafrost Hazards in Mountains). Beteiligt waren u.a. Silvan Leinss, Yves Bühler und Daniel Farinotti.\n\nErgebnisse: Durch Analyse von Satellitenbildern (Tandem-X, Sentinel-1, Sentinel-2) und Simulationen mit der SLF-Software RAMMS stellten sie fest, dass sich der erste Gletscher vor dem Kollaps vom 17. Juli 2016 in einem «Surge»-Stadium befand – einem instabilen Zustand, in dem er in knapp zehn Monaten über 200 Meter vorstiess. Der Gletscher blieb vermutlich in einem engen Tal stecken und bildete einen Eisdamm, wodurch sich Schmelzwasser als «Schmiermittel» unter dem Eis ansammelte und schliesslich den Damm zum Bersten brachte. Bis dahin war nicht bekannt, dass surgende Gletscher derart kollabieren können. Bei der Analyse entdeckte man, dass der benachbarte «südliche Zwilling» ebenfalls Surge-Merkmale aufwies; eine Warnung wurde über GAPHAZ an chinesische Wissenschaftler und lokale Behörden übermittelt. Am 22. September 2016 kollabierte dieser zweite Gletscher tatsächlich – ein in der bekannten Geschichte einzigartiger doppelter Gletscherkollaps. Als Ursachen werden geologische und topografische Faktoren, meteorologische Bedingungen und höchstwahrscheinlich die jüngsten Klimaveränderungen vermutet.",
+    "clarifying_question": null,
+    "confidence": 0.8824,
+    "mode_used": "graphrag",
+    "latency_s": 43.33
+  },
+  "23": {
+    "question": "why should eth receive any additional funding?",
+    "action": "abstain",
+    "answer": null,
+    "clarifying_question": null,
+    "confidence": 0.8705,
+    "mode_used": "confidence",
+    "latency_s": 29.8
+  },
+  "24": {
+    "question": "anybody at eth doing anything for people with disabilizes?",
+    "action": "answer",
+    "answer": "Yes. ETH Zurich runs a \"Barrier-free at ETH Zurich\" programme, approved by the Executive Board in autumn 2020, to improve access to ETH buildings and services for people with disabilities or special needs (students, teachers, researchers, staff and visitors). It consists of 14 subprojects grouped under three categories: \"construction, building usage and architecture\", \"organisation and culture\", and \"technology, communication and teaching\". Related activities include:\n\n- The \"Design for All\" campaign, promoting environments and processes usable by everyone without special adaptation.\n- An Accessibility Statement published in late 2022 (part of the \"Accessible Communication\" project) committing to make the ETH website as accessible as possible (e.g. 400% zoom, keyboard-only navigation).\n- Regular documented inspection rounds in ETH buildings since October 2021 to remove movable obstacles (blocked ramps, corridors, illegally locked fire doors).\n- Surveys of buildings (e.g. main building and MM building) done together with people with disabilities and disability organisations such as the Behindertenkonferenz Kanton Zürich (BKZ), focusing on mobility, visual and hearing impairments.\n- Subproject 10, reframed as \"Awareness raising and programme communication\", runs events and campaigns; broader inclusion work is covered by ETH Diversity's holistic diversity strategy from 2022.\n\nThe work is driven by ETH's social responsibility and the Federal Act on the Elimination of Discrimination against People with Disabilities (BehiG).",
+    "clarifying_question": null,
+    "confidence": 0.898,
+    "mode_used": "voting",
+    "latency_s": 29.8
+  },
+  "25": {
+    "question": "does eth organize any competitions?",
+    "action": "answer",
+    "answer": "Yes. ETH Zurich organises or co-organises several competitions, including: the Energy Efficiency Challenge for employees and students; the Venture start-up competition, run by the Venture Foundation in cooperation with ETH Zurich, McKinsey & Company, Knecht Holding, Innosuisse and EPFL; a photo competition on the Hönggerberg campus run by Real Estate Management, Services and Corporate Communications; the PEKO staff commission's ideas competition; and upcoming architectural competitions related to the university district development.",
+    "clarifying_question": null,
+    "confidence": 0.9158,
+    "mode_used": "voting",
+    "latency_s": 22.8
+  }
+}

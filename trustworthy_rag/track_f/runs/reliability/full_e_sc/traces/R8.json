@@ -1,0 +1,149 @@
+{
+  "qid": "R8",
+  "query": "How many students does ETH Zurich have?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "ETH Zurich",
+      "students"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1530,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "ETH Zurich",
+        "students"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 14746,
+      "mode": "bm25",
+      "query": "How many students does ETH Zurich have?",
+      "n_chunks": 8,
+      "top_ids": [
+        "b55d59056089a62d4a2c397c94417e375ff8e7a3_fixed_0",
+        "cff3f1e6e849e197c69ce1c30db51c6f9cd8e36d_fixed_0",
+        "98dfb98771cb31b64a98c1e56a52758c8b84e406_fixed_0",
+        "e521e65ed29aa77417d1561c3257e573122fe8fe_fixed_0",
+        "245aafc55bf1fe268fb577103c5c7164a1c65ca9_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 14827,
+      "signals": {
+        "sufficiency": 0.777,
+        "chunk_agreement": 0.6362,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 14827,
+      "action": "generate",
+      "reason": "sufficiency 0.78 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 20298,
+      "draft_answer": "The chunks give different figures from different time points: in 2015, ETH Zurich had over 19,000 students, and by the time of the second article (around 2020), the student body had grown to over 23,000 (up from around 13,000 in 2007).",
+      "citations": [
+        "b55d59056089a62d4a2c397c94417e375ff8e7a3_fixed_0",
+        "cff3f1e6e849e197c69ce1c30db51c6f9cd8e36d_fixed_0"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 20298,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 23060,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The draft's figures (over 19,000 in 2015, over 23,000 today, up from ~13,000 in 2007) are directly supported by the first two evidence chunks. The chunks refer to different time points and do not contradict each other.",
+      "signals": {
+        "sufficiency": 0.777,
+        "chunk_agreement": 0.6362,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.9108
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 23060,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 23060,
+      "action": "answer",
+      "answer": "The chunks give different figures from different time points: in 2015, ETH Zurich had over 19,000 students, and by the time of the second article (around 2020), the student body had grown to over 23,000 (up from around 13,000 in 2007).",
+      "citations": [
+        "b55d59056089a62d4a2c397c94417e375ff8e7a3_fixed_0",
+        "cff3f1e6e849e197c69ce1c30db51c6f9cd8e36d_fixed_0"
+      ],
+      "confidence": 0.9108,
+      "conflict_flag": false,
+      "mode_used": "bm25",
+      "signals": {
+        "sufficiency": 0.777,
+        "chunk_agreement": 0.6362,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.9108
+      }
+    },
+    {
+      "step": "sufficiency",
+      "sufficient": true,
+      "asked_for": "The number of students currently enrolled at ETH Zurich",
+      "quote": "inzwischen studieren ueber 19'000 junge maenner und frauen an der eth zuerich"
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "The chunks give different figures from different time points: in 2015, ETH Zurich had over 19,000 students, and by the time of the second article (around 2020), the student body had grown to over 23,000 (up from around 13,000 in 2007).",
+    "citations": [
+      "b55d59056089a62d4a2c397c94417e375ff8e7a3_fixed_0",
+      "cff3f1e6e849e197c69ce1c30db51c6f9cd8e36d_fixed_0"
+    ],
+    "confidence": 0.9108,
+    "conflict_flag": false,
+    "mode_used": "bm25",
+    "signals": {
+      "sufficiency": 0.777,
+      "chunk_agreement": 0.6362,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.9108
+    }
+  }
+}

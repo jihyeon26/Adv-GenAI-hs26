@@ -1,0 +1,226 @@
+{
+  "qid": "G05-011",
+  "query": "What is the chemical structure of macrobrevin, the antibiotic substance that ETH researchers discovered on leaf surfaces?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "macrobrevin",
+      "antibiotic",
+      "eth researchers",
+      "leaf surfaces"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1831,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "macrobrevin",
+        "antibiotic",
+        "eth researchers",
+        "leaf surfaces"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 13498,
+      "mode": "bm25",
+      "query": "What is the chemical structure of macrobrevin, the antibiotic substance that ETH researchers discovered on leaf surfaces?",
+      "n_chunks": 8,
+      "top_ids": [
+        "fecf11056a4dfb65f579dd62e0d0588daf9737ee_fixed_0",
+        "8a36b2887f6be70b7683b1eea19d0359e5bc9f26_fixed_0",
+        "73b3c47e0f280f88dd19d897f54fc90310ab4658_fixed_0",
+        "41c032ecf724596deaeac686357ed3b6c8365eb2_fixed_0",
+        "5e99b6bc567f1bd0e20064c64abf1325a506ee31_fixed_4"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 13517,
+      "signals": {
+        "sufficiency": 0.7339,
+        "chunk_agreement": 0.5824,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 13517,
+      "action": "generate",
+      "reason": "sufficiency 0.73 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 17644,
+      "draft_answer": "The provided chunks mention macrobrevin as a newly discovered antibiotic substance found on leaf surfaces by ETH researchers, but they do not describe its chemical structure.",
+      "citations": [
+        "fecf11056a4dfb65f579dd62e0d0588daf9737ee_fixed_0"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 17644,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 18427,
+      "rewritten_query": "chemical structure macrobrevin antibiotic leaf surface ETH Zurich researchers discovery",
+      "old_mode": "bm25",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 33364,
+      "mode": "voting",
+      "query": "chemical structure macrobrevin antibiotic leaf surface ETH Zurich researchers discovery",
+      "n_chunks": 8,
+      "top_ids": [
+        "fecf11056a4dfb65f579dd62e0d0588daf9737ee_fixed_0",
+        "ba6dace3cdccdfd67b63eb9c00ee7b0dc649d0f3_fixed_0",
+        "dd06ade45ab0f7bdf4cc0b7a10bbf64e1f3274b5_fixed_0",
+        "3f2b89e29ed75f63867b1ea8b78bfafeb740e375_fixed_0",
+        "73b3c47e0f280f88dd19d897f54fc90310ab4658_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 33385,
+      "signals": {
+        "sufficiency": 0.7322,
+        "chunk_agreement": 0.6179,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 33385,
+      "action": "generate",
+      "reason": "sufficiency 0.73 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 38550,
+      "draft_answer": "The provided chunks mention that ETH Zurich researchers (Vorholt, Piel and colleagues) discovered macrobrevin and other antibiotic substances while investigating microbial interactions on leaf surfaces (the Arabidopsis leaf microbiome), identifying over 700 antibiotic interactions between microbial strains. However, the chunks do not describe the chemical structure of macrobrevin.",
+      "citations": [
+        "fecf11056a4dfb65f579dd62e0d0588daf9737ee_fixed_0"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 38550,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 1
+    },
+    {
+      "step": "recover",
+      "t_ms": 39319,
+      "rewritten_query": "chemical structure macrobrevin antibiotic leaf surface ETH Zurich discovery biosynthesis molecular composition",
+      "old_mode": "voting",
+      "new_mode": "graphrag",
+      "retries_left": 0
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 49133,
+      "mode": "graphrag",
+      "query": "chemical structure macrobrevin antibiotic leaf surface ETH Zurich discovery biosynthesis molecular composition",
+      "n_chunks": 8,
+      "top_ids": [
+        "1be37e573d4614a7eebd55ce44043fd7bcee4ebb_fixed_0",
+        "b87f045fcc8f3bd544e4ec9996396d338bb3dc44_fixed_1",
+        "9e86484955a0596f050f99e0baa82a2f55b4ce96_fixed_0",
+        "3f2b89e29ed75f63867b1ea8b78bfafeb740e375_fixed_1",
+        "c7760a7d933e32c6b738a4cd4ec748906ff05bcf_fixed_2"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 49152,
+      "signals": {
+        "sufficiency": 0.5003,
+        "chunk_agreement": 0.5963,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 49152,
+      "action": "generate",
+      "reason": "sufficiency 0.50 ≥ 0.40 → generate",
+      "retries_left": 0
+    },
+    {
+      "step": "generate",
+      "t_ms": 52288,
+      "draft_answer": "The provided chunks contain no information about macrobrevin, its chemical structure, discovery on leaf surfaces, biosynthesis, or molecular composition. The chunks discuss other ETH Zurich topics (modified aminoglycoside antibiotics, AI-designed drugs, phage therapy, astrobiology, quantum teleportation), none of which relate to macrobrevin.",
+      "citations": [],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 52288,
+      "action": "abstain",
+      "reason": "generator found no supporting evidence → abstain",
+      "retries_left": 0
+    },
+    {
+      "step": "final",
+      "t_ms": 52288,
+      "action": "abstain",
+      "answer": null,
+      "abstain_reason": "generator found no supporting evidence → abstain",
+      "confidence": 0.0,
+      "mode_used": "graphrag",
+      "signals": {
+        "sufficiency": 0.5003,
+        "chunk_agreement": 0.5963,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    }
+  ],
+  "final": {
+    "action": "abstain",
+    "answer": null,
+    "abstain_reason": "generator found no supporting evidence → abstain",
+    "confidence": 0.0,
+    "mode_used": "graphrag",
+    "signals": {
+      "sufficiency": 0.5003,
+      "chunk_agreement": 0.5963,
+      "grounding": 0.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.0
+    }
+  }
+}

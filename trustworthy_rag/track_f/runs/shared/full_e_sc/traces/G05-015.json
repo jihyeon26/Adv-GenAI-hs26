@@ -1,0 +1,233 @@
+{
+  "qid": "G05-015",
+  "query": "How much does the NextGuide smart cane for the visually impaired cost?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "nextguide",
+      "smart cane",
+      "visually impaired"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1770,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "nextguide",
+        "smart cane",
+        "visually impaired"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 16720,
+      "mode": "bm25",
+      "query": "How much does the NextGuide smart cane for the visually impaired cost?",
+      "n_chunks": 8,
+      "top_ids": [
+        "8ece66f792326bb0b0569ce0938bfb572c5cc516_fixed_0",
+        "dfe980495e7a0ea756f96a20f249fee5f3540f5e_fixed_1",
+        "606e8f9e9a93995dc043da95a653b5ec68da48f0_fixed_3",
+        "a82e44a4413ffb83b00848cfc679e6abf0783f26_fixed_0",
+        "606e8f9e9a93995dc043da95a653b5ec68da48f0_fixed_2"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 16741,
+      "signals": {
+        "sufficiency": 0.772,
+        "chunk_agreement": 0.6701,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 16741,
+      "action": "generate",
+      "reason": "sufficiency 0.77 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 20019,
+      "draft_answer": "The provided chunks describe the NextGuide smart cane project but do not state its price.",
+      "citations": [
+        "8ece66f792326bb0b0569ce0938bfb572c5cc516_fixed_0"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 20019,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 20837,
+      "rewritten_query": "NextGuide smart cane visually impaired blind navigation assistive technology price cost",
+      "old_mode": "bm25",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 35734,
+      "mode": "voting",
+      "query": "NextGuide smart cane visually impaired blind navigation assistive technology price cost",
+      "n_chunks": 8,
+      "top_ids": [
+        "8ece66f792326bb0b0569ce0938bfb572c5cc516_fixed_0",
+        "606e8f9e9a93995dc043da95a653b5ec68da48f0_fixed_3",
+        "953665ea12d3d38267930b84d87915f8be724507_fixed_0",
+        "84a3f73729cc81ce3dbf1eb82a42397b929307dc_fixed_2",
+        "3c249808501140c3460f9be4f07676f186e28d04_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 35757,
+      "signals": {
+        "sufficiency": 0.754,
+        "chunk_agreement": 0.6019,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 35757,
+      "action": "generate",
+      "reason": "sufficiency 0.75 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 40934,
+      "draft_answer": "The chunks describe the NextGuide smart cane as a project by ETH student Alexander Bayer and three other ETH students at the Student Project House. It features an integrated camera and haptic feedback to indicate direction and signal obstacles like doors, pedestrian crossings or staircases. However, the chunks do not state a price or cost for the NextGuide cane.",
+      "citations": [
+        "8ece66f792326bb0b0569ce0938bfb572c5cc516_fixed_0"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 40934,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 1
+    },
+    {
+      "step": "verify",
+      "t_ms": 43160,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The draft accurately describes the NextGuide project details from chunk 1 and correctly states that no price information is provided in the chunks.",
+      "signals": {
+        "sufficiency": 0.754,
+        "chunk_agreement": 0.6019,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.9016
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 43161,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 1
+    },
+    {
+      "step": "final",
+      "t_ms": 43161,
+      "action": "answer",
+      "answer": "The chunks describe the NextGuide smart cane as a project by ETH student Alexander Bayer and three other ETH students at the Student Project House. It features an integrated camera and haptic feedback to indicate direction and signal obstacles like doors, pedestrian crossings or staircases. However, the chunks do not state a price or cost for the NextGuide cane.",
+      "citations": [
+        "8ece66f792326bb0b0569ce0938bfb572c5cc516_fixed_0"
+      ],
+      "confidence": 0.9016,
+      "conflict_flag": false,
+      "mode_used": "voting",
+      "signals": {
+        "sufficiency": 0.754,
+        "chunk_agreement": 0.6019,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.9016
+      }
+    },
+    {
+      "step": "sufficiency",
+      "sufficient": false,
+      "asked_for": "The cost/price of the NextGuide smart cane for the visually impaired",
+      "quote": ""
+    },
+    {
+      "step": "decide",
+      "action": "abstain",
+      "reason": "context rated insufficient → abstain"
+    },
+    {
+      "step": "final",
+      "action": "abstain",
+      "answer": null,
+      "citations": [
+        "8ece66f792326bb0b0569ce0938bfb572c5cc516_fixed_0"
+      ],
+      "confidence": 0.0,
+      "conflict_flag": false,
+      "mode_used": "voting",
+      "signals": {
+        "sufficiency": 0.754,
+        "chunk_agreement": 0.6019,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.9016
+      },
+      "draft_answer": "The chunks describe the NextGuide smart cane as a project by ETH student Alexander Bayer and three other ETH students at the Student Project House. It features an integrated camera and haptic feedback to indicate direction and signal obstacles like doors, pedestrian crossings or staircases. However, the chunks do not state a price or cost for the NextGuide cane.",
+      "sufficiency_gate": true
+    }
+  ],
+  "final": {
+    "action": "abstain",
+    "answer": null,
+    "citations": [
+      "8ece66f792326bb0b0569ce0938bfb572c5cc516_fixed_0"
+    ],
+    "confidence": 0.0,
+    "conflict_flag": false,
+    "mode_used": "voting",
+    "signals": {
+      "sufficiency": 0.754,
+      "chunk_agreement": 0.6019,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.9016
+    },
+    "draft_answer": "The chunks describe the NextGuide smart cane as a project by ETH student Alexander Bayer and three other ETH students at the Student Project House. It features an integrated camera and haptic feedback to indicate direction and signal obstacles like doors, pedestrian crossings or staircases. However, the chunks do not state a price or cost for the NextGuide cane.",
+    "sufficiency_gate": true
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "run": "trustworthy_rag/track_f/runs/original/full_e_sc",
+  "tag": "original_full_e_sc",
+  "judge_model": "claude-haiku-4-5",
+  "repeats": 3,
+  "behaviour": {
+    "confusion_expected_vs_actual": {
+      "answer": {
+        "abstain": 4,
+        "answer": 11,
+        "clarify": 1
+      },
+      "clarify": {
+        "answer": 1,
+        "abstain": 2
+      },
+      "abstain": {
+        "abstain": 5,
+        "answer": 1
+      }
+    },
+    "abstention": {
+      "total": 11,
+      "correct": 5,
+      "false": 6,
+      "correct_rate": 0.455,
+      "false_rate": 0.545
+    },
+    "clarification": {
+      "total": 1,
+      "correct": 0,
+      "false": 1,
+      "correct_rate": 0.0
+    },
+    "answer_coverage_on_answerable": {
+      "answerable": 16,
+      "answered": 11,
+      "rate": 0.688
+    }
+  },
+  "correctness": {
+    "n_judged": 13,
+    "mean_counts": {
+      "correct": 5.666666666666667,
+      "partially_correct": 4.666666666666667,
+      "incorrect": 2.6666666666666665
+    },
+    "strict_accuracy": 0.4358974358974359,
+    "strict_accuracy_range": [
+      0.38461538461538464,
+      0.46153846153846156
+    ],
+    "graded_accuracy": 0.6153846153846154,
+    "graded_accuracy_range": [
+      0.5769230769230769,
+      0.6538461538461539
+    ],
+    "ece": 0.2824384615384616,
+    "ece_range": [
+      0.24397692307692315,
+      0.3209000000000001
+    ],
+    "mean_confidence_by_verdict": {
+      "correct": 0.9062588235294118,
+      "partially_correct": 0.9037999999999999,
+      "incorrect": 0.8694375
+    },
+    "per_query_runs": {
+      "3": [
+        "partially_correct",
+        "partially_correct",
+        "incorrect"
+      ],
+      "4": [
+        "correct",
+        "correct",
+        "correct"
+      ],
+      "8": [
+        "partially_correct",
+        "partially_correct",
+        "incorrect"
+      ],
+      "9": [
+        "partially_correct",
+        "partially_correct",
+        "partially_correct"
+      ],
+      "13": [
+        "correct",
+        "partially_correct",
+        "correct"
+      ],
+      "14": [
+        "incorrect",
+        "incorrect",
+        "incorrect"
+      ],
+      "15": [
+        "partially_correct",
+        "partially_correct",
+        "partially_correct"
+      ],
+      "16": [
+        "partially_correct",
+        "partially_correct",
+        "partially_correct"
+      ],
+      "18": [
+        "incorrect",
+        "incorrect",
+        "incorrect"
+      ],
+      "21": [
+        "correct",
+        "correct",
+        "correct"
+      ],
+      "22": [
+        "correct",
+        "correct",
+        "correct"
+      ],
+      "24": [
+        "correct",
+        "correct",
+        "correct"
+      ],
+      "25": [
+        "correct",
+        "correct",
+        "correct"
+      ]
+    }
+  },
+  "retrieval_final_top5_gold_fact": {
+    "n_with_gold": 13,
+    "P@5": 0.4615,
+    "Recall@5": 0.465,
+    "MRR@5": 0.7179,
+    "note": "computed on the agentic system's FINAL retrieved top-5 (post-recovery)"
+  },
+  "groundedness": {
+    "n_answers": 13,
+    "grounded_answer_rate": 1.0,
+    "mean_grounding_score": 0.982,
+    "mean_unsupported_claims": 0.0
+  },
+  "recovery": {
+    "n_recovered": 6,
+    "recovery_success": 1,
+    "recovery_success_rate": 0.167
+  },
+  "efficiency": {
+    "latency_avg_s": 39.14,
+    "latency_max_s": 114.98,
+    "est_cost_usd": 1.616
+  }
+}

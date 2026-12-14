@@ -1,0 +1,153 @@
+{
+  "qid": "G05-008",
+  "query": "What was the deadline for submitting Innovedum focal point projects in 2015?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "innovedum",
+      "focal point projects",
+      "2015",
+      "deadline"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1857,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "innovedum",
+        "focal point projects",
+        "2015",
+        "deadline"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 16883,
+      "mode": "bm25",
+      "query": "What was the deadline for submitting Innovedum focal point projects in 2015?",
+      "n_chunks": 8,
+      "top_ids": [
+        "024f152e8199259d7f7829a55fc8f7cb47a1f332_fixed_0",
+        "3f3cc74ddb56f251215375c211b53a1693f06d0e_fixed_0",
+        "6790231cce8075175709dacd3ff64c031f5ad0ea_fixed_4",
+        "0f9b6bf85272a8397cfd43d760fd42ccece101c3_fixed_0",
+        "364c0642c10a2a109a3b6b717df79f1f984c6775_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 16907,
+      "signals": {
+        "sufficiency": 0.7243,
+        "chunk_agreement": 0.6201,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 16907,
+      "action": "generate",
+      "reason": "sufficiency 0.72 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 21467,
+      "draft_answer": "The deadline for submitting Innovedum focal point projects in 2015 was 1 March 2015 (with teaching projects due 1 October 2015).",
+      "citations": [
+        "024f152e8199259d7f7829a55fc8f7cb47a1f332_fixed_0",
+        "3f3cc74ddb56f251215375c211b53a1693f06d0e_fixed_0"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 21467,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 24248,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The draft's claim that focal point projects were due 1 March 2015 and teaching projects 1 October 2015 is directly supported by the first two evidence chunks.",
+      "signals": {
+        "sufficiency": 0.7243,
+        "chunk_agreement": 0.6201,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8897
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 24248,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 24248,
+      "action": "answer",
+      "answer": "The deadline for submitting Innovedum focal point projects in 2015 was 1 March 2015 (with teaching projects due 1 October 2015).",
+      "citations": [
+        "024f152e8199259d7f7829a55fc8f7cb47a1f332_fixed_0",
+        "3f3cc74ddb56f251215375c211b53a1693f06d0e_fixed_0"
+      ],
+      "confidence": 0.8897,
+      "conflict_flag": false,
+      "mode_used": "bm25",
+      "signals": {
+        "sufficiency": 0.7243,
+        "chunk_agreement": 0.6201,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8897
+      }
+    },
+    {
+      "step": "sufficiency",
+      "sufficient": true,
+      "asked_for": "The deadline for submitting Innovedum focal point projects in 2015",
+      "quote": "the deadlines for submitting focal point projects and teaching projects are 1 march 2015 and 1 october 2015 respectively"
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "The deadline for submitting Innovedum focal point projects in 2015 was 1 March 2015 (with teaching projects due 1 October 2015).",
+    "citations": [
+      "024f152e8199259d7f7829a55fc8f7cb47a1f332_fixed_0",
+      "3f3cc74ddb56f251215375c211b53a1693f06d0e_fixed_0"
+    ],
+    "confidence": 0.8897,
+    "conflict_flag": false,
+    "mode_used": "bm25",
+    "signals": {
+      "sufficiency": 0.7243,
+      "chunk_agreement": 0.6201,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.8897
+    }
+  }
+}

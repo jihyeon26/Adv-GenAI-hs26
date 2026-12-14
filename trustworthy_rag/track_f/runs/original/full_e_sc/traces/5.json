@@ -1,0 +1,94 @@
+{
+  "qid": "5",
+  "query": "what did prof. schubert say about flying?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": true,
+    "ambiguity_reason": "Multiple Prof. Schuberts may have worked at ETH, and the topic 'flying' is vague—could refer to aircraft, aerodynamics, space travel, or metaphorical usage.",
+    "entities": [
+      "prof. schubert",
+      "flying"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1853,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": true,
+      "ambiguity_reason": "Multiple Prof. Schuberts may have worked at ETH, and the topic 'flying' is vague—could refer to aircraft, aerodynamics, space travel, or metaphorical usage.",
+      "entities": [
+        "prof. schubert",
+        "flying"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 15650,
+      "mode": "bm25",
+      "query": "what did prof. schubert say about flying?",
+      "n_chunks": 8,
+      "top_ids": [
+        "f2a77e0c802cfeef2a77a35db85f18b4147fc905_fixed_1",
+        "f2a77e0c802cfeef2a77a35db85f18b4147fc905_fixed_0",
+        "cf663468e4362f30c85f68fdbbc6c61c9d201433_fixed_1",
+        "cf663468e4362f30c85f68fdbbc6c61c9d201433_fixed_0",
+        "3cd8b93dc705424ef2f67ed094f69d658151d3b1_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 15672,
+      "signals": {
+        "sufficiency": 0.5734,
+        "chunk_agreement": 0.6324,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 1,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 15672,
+      "action": "clarify",
+      "reason": "ambiguity flag set (Multiple Prof. Schuberts may have worked at ETH, and the topic 'flying' is vague—could refer to aircraft, aerodynamics, space travel, or metaphorical usage.); evidence not strong (sufficiency 0.57 < 0.65) → clarify instead of answering",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 16478,
+      "action": "clarify",
+      "answer": null,
+      "clarifying_question": "What is Prof. Schubert's full name or department affiliation at ETH Zurich?",
+      "confidence": 0.0,
+      "mode_used": "bm25",
+      "signals": {
+        "sufficiency": 0.5734,
+        "chunk_agreement": 0.6324,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 1,
+        "confidence": 0.0
+      }
+    }
+  ],
+  "final": {
+    "action": "clarify",
+    "answer": null,
+    "clarifying_question": "What is Prof. Schubert's full name or department affiliation at ETH Zurich?",
+    "confidence": 0.0,
+    "mode_used": "bm25",
+    "signals": {
+      "sufficiency": 0.5734,
+      "chunk_agreement": 0.6324,
+      "grounding": 0.0,
+      "contradiction": 0.0,
+      "ambiguity": 1,
+      "confidence": 0.0
+    }
+  }
+}

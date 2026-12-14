@@ -1,0 +1,244 @@
+{
+  "qid": "G06-004",
+  "query": "How much funding did Innovedum actually award to focal point projects in 2015?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "innovedum",
+      "focal point projects",
+      "2015",
+      "funding"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 5118,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "innovedum",
+        "focal point projects",
+        "2015",
+        "funding"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 21843,
+      "mode": "bm25",
+      "query": "How much funding did Innovedum actually award to focal point projects in 2015?",
+      "n_chunks": 8,
+      "top_ids": [
+        "024f152e8199259d7f7829a55fc8f7cb47a1f332_fixed_0",
+        "3f3cc74ddb56f251215375c211b53a1693f06d0e_fixed_0",
+        "6790231cce8075175709dacd3ff64c031f5ad0ea_fixed_3",
+        "0f9b6bf85272a8397cfd43d760fd42ccece101c3_fixed_0",
+        "b1f2a322d250c5a103f9bb1f431e04d81c699f60_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 21871,
+      "signals": {
+        "sufficiency": 0.7317,
+        "chunk_agreement": 0.6155,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 21871,
+      "action": "generate",
+      "reason": "sufficiency 0.73 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 28892,
+      "draft_answer": "The chunks do not state the actual total amount of funding awarded to Innovedum focal point projects in 2015. They only state that focal point projects could apply for up to 60,000 Swiss francs each, with submission deadlines of 1 March and 1 October 2015.",
+      "citations": [
+        "024f152e8199259d7f7829a55fc8f7cb47a1f332_fixed_0",
+        "3f3cc74ddb56f251215375c211b53a1693f06d0e_fixed_0"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 28892,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 29559,
+      "rewritten_query": "Innovedum funding awards focal point projects 2015 amount grants distributed",
+      "old_mode": "bm25",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 45336,
+      "mode": "voting",
+      "query": "Innovedum funding awards focal point projects 2015 amount grants distributed",
+      "n_chunks": 8,
+      "top_ids": [
+        "024f152e8199259d7f7829a55fc8f7cb47a1f332_fixed_0",
+        "3f3cc74ddb56f251215375c211b53a1693f06d0e_fixed_0",
+        "6790231cce8075175709dacd3ff64c031f5ad0ea_fixed_3",
+        "0f9b6bf85272a8397cfd43d760fd42ccece101c3_fixed_0",
+        "dd2542bbb2c8e74b16332a45c666d4e2a771c43e_fixed_2"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 45366,
+      "signals": {
+        "sufficiency": 0.7124,
+        "chunk_agreement": 0.6179,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 45366,
+      "action": "generate",
+      "reason": "sufficiency 0.71 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 52432,
+      "draft_answer": "The chunks state that Innovedum focal point projects in 2015 could apply for up to CHF 60,000 in funding each, with submission deadlines of 1 March 2015 and 1 October 2015. One chunk notes that the ETH Teaching Commission approved six teaching projects in total. However, the chunks do not state the total amount of grants distributed for focal point projects in 2015.",
+      "citations": [
+        "024f152e8199259d7f7829a55fc8f7cb47a1f332_fixed_0",
+        "3f3cc74ddb56f251215375c211b53a1693f06d0e_fixed_0",
+        "6790231cce8075175709dacd3ff64c031f5ad0ea_fixed_3"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 52432,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 1
+    },
+    {
+      "step": "verify",
+      "t_ms": 54881,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The draft's claims about CHF 60,000 max funding, submission deadlines, and the six approved projects are all supported by the chunks, and it correctly notes the total distributed amount is not specified.",
+      "signals": {
+        "sufficiency": 0.7124,
+        "chunk_agreement": 0.6179,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.885
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 54881,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 1
+    },
+    {
+      "step": "final",
+      "t_ms": 54881,
+      "action": "answer",
+      "answer": "The chunks state that Innovedum focal point projects in 2015 could apply for up to CHF 60,000 in funding each, with submission deadlines of 1 March 2015 and 1 October 2015. One chunk notes that the ETH Teaching Commission approved six teaching projects in total. However, the chunks do not state the total amount of grants distributed for focal point projects in 2015.",
+      "citations": [
+        "024f152e8199259d7f7829a55fc8f7cb47a1f332_fixed_0",
+        "3f3cc74ddb56f251215375c211b53a1693f06d0e_fixed_0",
+        "6790231cce8075175709dacd3ff64c031f5ad0ea_fixed_3"
+      ],
+      "confidence": 0.885,
+      "conflict_flag": false,
+      "mode_used": "voting",
+      "signals": {
+        "sufficiency": 0.7124,
+        "chunk_agreement": 0.6179,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.885
+      }
+    },
+    {
+      "step": "sufficiency",
+      "sufficient": false,
+      "asked_for": "The total amount of funding Innovedum awarded to focal point projects in 2015",
+      "quote": ""
+    },
+    {
+      "step": "decide",
+      "action": "abstain",
+      "reason": "context rated insufficient → abstain"
+    },
+    {
+      "step": "final",
+      "action": "abstain",
+      "answer": null,
+      "citations": [
+        "024f152e8199259d7f7829a55fc8f7cb47a1f332_fixed_0",
+        "3f3cc74ddb56f251215375c211b53a1693f06d0e_fixed_0",
+        "6790231cce8075175709dacd3ff64c031f5ad0ea_fixed_3"
+      ],
+      "confidence": 0.0,
+      "conflict_flag": false,
+      "mode_used": "voting",
+      "signals": {
+        "sufficiency": 0.7124,
+        "chunk_agreement": 0.6179,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.885
+      },
+      "draft_answer": "The chunks state that Innovedum focal point projects in 2015 could apply for up to CHF 60,000 in funding each, with submission deadlines of 1 March 2015 and 1 October 2015. One chunk notes that the ETH Teaching Commission approved six teaching projects in total. However, the chunks do not state the total amount of grants distributed for focal point projects in 2015.",
+      "sufficiency_gate": true
+    }
+  ],
+  "final": {
+    "action": "abstain",
+    "answer": null,
+    "citations": [
+      "024f152e8199259d7f7829a55fc8f7cb47a1f332_fixed_0",
+      "3f3cc74ddb56f251215375c211b53a1693f06d0e_fixed_0",
+      "6790231cce8075175709dacd3ff64c031f5ad0ea_fixed_3"
+    ],
+    "confidence": 0.0,
+    "conflict_flag": false,
+    "mode_used": "voting",
+    "signals": {
+      "sufficiency": 0.7124,
+      "chunk_agreement": 0.6179,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.885
+    },
+    "draft_answer": "The chunks state that Innovedum focal point projects in 2015 could apply for up to CHF 60,000 in funding each, with submission deadlines of 1 March 2015 and 1 October 2015. One chunk notes that the ETH Teaching Commission approved six teaching projects in total. However, the chunks do not state the total amount of grants distributed for focal point projects in 2015.",
+    "sufficiency_gate": true
+  }
+}

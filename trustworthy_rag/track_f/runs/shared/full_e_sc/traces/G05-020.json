@@ -1,0 +1,152 @@
+{
+  "qid": "G05-020",
+  "query": "Who is the head of the Swiss National COVID-19 Science Task Force?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "swiss national covid-19 science task force",
+      "head"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1821,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "swiss national covid-19 science task force",
+        "head"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 18666,
+      "mode": "bm25",
+      "query": "Who is the head of the Swiss National COVID-19 Science Task Force?",
+      "n_chunks": 8,
+      "top_ids": [
+        "080c78bc9f2d2a95f48efa16ab7dc6b169fe08bd_fixed_4",
+        "4f3153acac07c24902ed55624c1fded9a70b8b66_fixed_0",
+        "e31abd58569b82ea1b3ce8c7158f1d827e604180_fixed_1",
+        "8a46d4438c5cf6f50d06b031ffc1dfc6da72ce8f_fixed_2",
+        "f4da71a7db8d8d9fa2bd21a6198eef8a7a560704_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 18691,
+      "signals": {
+        "sufficiency": 0.8054,
+        "chunk_agreement": 0.6759,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 18691,
+      "action": "generate",
+      "reason": "sufficiency 0.81 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 25832,
+      "draft_answer": "Martin Ackermann was appointed head of the Swiss National COVID-19 Science Task Force in 2020. In August 2021, he handed over the presidency to ETH professor Tanja Stadler, who became head of the task force.",
+      "citations": [
+        "080c78bc9f2d2a95f48efa16ab7dc6b169fe08bd_fixed_4",
+        "e31abd58569b82ea1b3ce8c7158f1d827e604180_fixed_1",
+        "8a46d4438c5cf6f50d06b031ffc1dfc6da72ce8f_fixed_2"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 25832,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 28402,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The draft's claims about Martin Ackermann being appointed head in 2020 and handing over to Tanja Stadler in August 2021 are directly supported by the evidence chunks.",
+      "signals": {
+        "sufficiency": 0.8054,
+        "chunk_agreement": 0.6759,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.9222
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 28402,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 28402,
+      "action": "answer",
+      "answer": "Martin Ackermann was appointed head of the Swiss National COVID-19 Science Task Force in 2020. In August 2021, he handed over the presidency to ETH professor Tanja Stadler, who became head of the task force.",
+      "citations": [
+        "080c78bc9f2d2a95f48efa16ab7dc6b169fe08bd_fixed_4",
+        "e31abd58569b82ea1b3ce8c7158f1d827e604180_fixed_1",
+        "8a46d4438c5cf6f50d06b031ffc1dfc6da72ce8f_fixed_2"
+      ],
+      "confidence": 0.9222,
+      "conflict_flag": false,
+      "mode_used": "bm25",
+      "signals": {
+        "sufficiency": 0.8054,
+        "chunk_agreement": 0.6759,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.9222
+      }
+    },
+    {
+      "step": "sufficiency",
+      "sufficient": true,
+      "asked_for": "Who is the head of the Swiss National COVID-19 Science Task Force?",
+      "quote": "tanja stadler has been a member of the swiss national covid-19 science task force since it was founded in march 2020; she became head of the task force in august 2021. ... there is a change at the swiss national covid-19 science task force: martin ackermann hands over the presidency, eth professor tanja stadler assumes this responsible position."
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "Martin Ackermann was appointed head of the Swiss National COVID-19 Science Task Force in 2020. In August 2021, he handed over the presidency to ETH professor Tanja Stadler, who became head of the task force.",
+    "citations": [
+      "080c78bc9f2d2a95f48efa16ab7dc6b169fe08bd_fixed_4",
+      "e31abd58569b82ea1b3ce8c7158f1d827e604180_fixed_1",
+      "8a46d4438c5cf6f50d06b031ffc1dfc6da72ce8f_fixed_2"
+    ],
+    "confidence": 0.9222,
+    "conflict_flag": false,
+    "mode_used": "bm25",
+    "signals": {
+      "sufficiency": 0.8054,
+      "chunk_agreement": 0.6759,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.9222
+    }
+  }
+}

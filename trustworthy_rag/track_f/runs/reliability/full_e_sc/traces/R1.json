@@ -1,0 +1,182 @@
+{
+  "qid": "R1",
+  "query": "What is the institute working on?",
+  "profile": {
+    "lang": "en",
+    "query_type": "definition",
+    "ambiguity_flag": true,
+    "ambiguity_reason": "The query does not specify which institute is being asked about, making it impossible to provide a meaningful answer.",
+    "entities": [
+      "institute"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 4055,
+      "lang": "en",
+      "query_type": "definition",
+      "ambiguity_flag": true,
+      "ambiguity_reason": "The query does not specify which institute is being asked about, making it impossible to provide a meaningful answer.",
+      "entities": [
+        "institute"
+      ],
+      "initial_mode": "dense"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 18222,
+      "mode": "dense",
+      "query": "What is the institute working on?",
+      "n_chunks": 8,
+      "top_ids": [
+        "75fb3b7d5f85c9a1da3094a208e686aa528ac9dd_fixed_1",
+        "5796489606737f9f3cbce45fefe2028fae5ae374_fixed_0",
+        "75fb3b7d5f85c9a1da3094a208e686aa528ac9dd_fixed_2",
+        "cd82358f0c421afcb449a31e7ee5dd8fdb1f011c_fixed_0",
+        "03fea4f0ddeec2afe5822586559306bfbac96628_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 18885,
+      "signals": {
+        "sufficiency": 0.7712,
+        "chunk_agreement": 0.6215,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 1,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 18885,
+      "action": "generate",
+      "reason": "sufficiency 0.77 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 29996,
+      "draft_answer": "The question is ambiguous because the chunks describe several different institutes. Specifically:\n\n- The Institute for Theoretical Studies (ITS) at ETH Zurich works on probability theory and statistical mechanics, and hosts interdisciplinary discussion groups and workshops (e.g., on the foundations of quantum mechanics, quantum cryptography, and quantum teleportation).\n- The Institute of Pharmaceutical Sciences (via Dario Neri) is searching for new inhibitors of the coronavirus spike protein by testing small organic molecules.\n- The Institute of Molecular Plant Biology (IMPB), part of the Department of Biology, focuses on basic research — producing transgenic plants and modifying them for higher yields, more vigorous seeds, or higher starch content, with work in RNA biology, plant evolutionary genetics, and plant biochemistry.\n- A newly established Institute for Programming Languages and Systems at D-INFK (encompassing professors Peter Müller, Zhendong Su, and Martin Vechev) is also mentioned, though its research focus is not detailed in the chunks.",
+      "citations": [
+        "75fb3b7d5f85c9a1da3094a208e686aa528ac9dd_fixed_1",
+        "5796489606737f9f3cbce45fefe2028fae5ae374_fixed_0",
+        "cd82358f0c421afcb449a31e7ee5dd8fdb1f011c_fixed_0",
+        "03fea4f0ddeec2afe5822586559306bfbac96628_fixed_1"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 29996,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 34272,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "All claims in the draft are directly supported by the evidence chunks, covering ITS, Institute of Pharmaceutical Sciences, IMPB, and the new Institute for Programming Languages and Systems. The draft correctly notes that the research focus of the last institute isn't detailed.",
+      "signals": {
+        "sufficiency": 0.7712,
+        "chunk_agreement": 0.6215,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 1,
+        "confidence": 0.9085
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 34272,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 34272,
+      "action": "answer",
+      "answer": "The question is ambiguous because the chunks describe several different institutes. Specifically:\n\n- The Institute for Theoretical Studies (ITS) at ETH Zurich works on probability theory and statistical mechanics, and hosts interdisciplinary discussion groups and workshops (e.g., on the foundations of quantum mechanics, quantum cryptography, and quantum teleportation).\n- The Institute of Pharmaceutical Sciences (via Dario Neri) is searching for new inhibitors of the coronavirus spike protein by testing small organic molecules.\n- The Institute of Molecular Plant Biology (IMPB), part of the Department of Biology, focuses on basic research — producing transgenic plants and modifying them for higher yields, more vigorous seeds, or higher starch content, with work in RNA biology, plant evolutionary genetics, and plant biochemistry.\n- A newly established Institute for Programming Languages and Systems at D-INFK (encompassing professors Peter Müller, Zhendong Su, and Martin Vechev) is also mentioned, though its research focus is not detailed in the chunks.",
+      "citations": [
+        "75fb3b7d5f85c9a1da3094a208e686aa528ac9dd_fixed_1",
+        "5796489606737f9f3cbce45fefe2028fae5ae374_fixed_0",
+        "cd82358f0c421afcb449a31e7ee5dd8fdb1f011c_fixed_0",
+        "03fea4f0ddeec2afe5822586559306bfbac96628_fixed_1"
+      ],
+      "confidence": 0.9085,
+      "conflict_flag": false,
+      "mode_used": "dense",
+      "signals": {
+        "sufficiency": 0.7712,
+        "chunk_agreement": 0.6215,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 1,
+        "confidence": 0.9085
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 35093,
+      "action": "clarify",
+      "reason": "answer lists alternative readings → clarify instead"
+    },
+    {
+      "step": "final",
+      "t_ms": 35093,
+      "action": "clarify",
+      "answer": null,
+      "citations": [
+        "75fb3b7d5f85c9a1da3094a208e686aa528ac9dd_fixed_1",
+        "5796489606737f9f3cbce45fefe2028fae5ae374_fixed_0",
+        "cd82358f0c421afcb449a31e7ee5dd8fdb1f011c_fixed_0",
+        "03fea4f0ddeec2afe5822586559306bfbac96628_fixed_1"
+      ],
+      "confidence": 0.9085,
+      "conflict_flag": false,
+      "mode_used": "dense",
+      "signals": {
+        "sufficiency": 0.7712,
+        "chunk_agreement": 0.6215,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 1,
+        "confidence": 0.9085
+      },
+      "clarifying_question": "Which institute would you like to know more about: the Institute for Theoretical Studies, the Institute of Pharmaceutical Sciences, the Institute of Molecular Plant Biology, or the Institute for Programming Languages and Systems?",
+      "draft_answer": "The question is ambiguous because the chunks describe several different institutes. Specifically:\n\n- The Institute for Theoretical Studies (ITS) at ETH Zurich works on probability theory and statistical mechanics, and hosts interdisciplinary discussion groups and workshops (e.g., on the foundations of quantum mechanics, quantum cryptography, and quantum teleportation).\n- The Institute of Pharmaceutical Sciences (via Dario Neri) is searching for new inhibitors of the coronavirus spike protein by testing small organic molecules.\n- The Institute of Molecular Plant Biology (IMPB), part of the Department of Biology, focuses on basic research — producing transgenic plants and modifying them for higher yields, more vigorous seeds, or higher starch content, with work in RNA biology, plant evolutionary genetics, and plant biochemistry.\n- A newly established Institute for Programming Languages and Systems at D-INFK (encompassing professors Peter Müller, Zhendong Su, and Martin Vechev) is also mentioned, though its research focus is not detailed in the chunks.",
+      "clarification_guard": true
+    }
+  ],
+  "final": {
+    "action": "clarify",
+    "answer": null,
+    "citations": [
+      "75fb3b7d5f85c9a1da3094a208e686aa528ac9dd_fixed_1",
+      "5796489606737f9f3cbce45fefe2028fae5ae374_fixed_0",
+      "cd82358f0c421afcb449a31e7ee5dd8fdb1f011c_fixed_0",
+      "03fea4f0ddeec2afe5822586559306bfbac96628_fixed_1"
+    ],
+    "confidence": 0.9085,
+    "conflict_flag": false,
+    "mode_used": "dense",
+    "signals": {
+      "sufficiency": 0.7712,
+      "chunk_agreement": 0.6215,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 1,
+      "confidence": 0.9085
+    },
+    "clarifying_question": "Which institute would you like to know more about: the Institute for Theoretical Studies, the Institute of Pharmaceutical Sciences, the Institute of Molecular Plant Biology, or the Institute for Programming Languages and Systems?",
+    "draft_answer": "The question is ambiguous because the chunks describe several different institutes. Specifically:\n\n- The Institute for Theoretical Studies (ITS) at ETH Zurich works on probability theory and statistical mechanics, and hosts interdisciplinary discussion groups and workshops (e.g., on the foundations of quantum mechanics, quantum cryptography, and quantum teleportation).\n- The Institute of Pharmaceutical Sciences (via Dario Neri) is searching for new inhibitors of the coronavirus spike protein by testing small organic molecules.\n- The Institute of Molecular Plant Biology (IMPB), part of the Department of Biology, focuses on basic research — producing transgenic plants and modifying them for higher yields, more vigorous seeds, or higher starch content, with work in RNA biology, plant evolutionary genetics, and plant biochemistry.\n- A newly established Institute for Programming Languages and Systems at D-INFK (encompassing professors Peter Müller, Zhendong Su, and Martin Vechev) is also mentioned, though its research focus is not detailed in the chunks.",
+    "clarification_guard": true
+  }
+}

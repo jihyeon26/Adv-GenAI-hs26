@@ -1,0 +1,152 @@
+{
+  "qid": "G05-006",
+  "query": "Which ETH Zurich professor received the 2020 Nobel Prize in Physics for discovering the black hole at the centre of the Milky Way?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "eth zurich",
+      "nobel prize",
+      "physics",
+      "black hole",
+      "milky way"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1865,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "eth zurich",
+        "nobel prize",
+        "physics",
+        "black hole",
+        "milky way"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 18613,
+      "mode": "bm25",
+      "query": "Which ETH Zurich professor received the 2020 Nobel Prize in Physics for discovering the black hole at the centre of the Milky Way?",
+      "n_chunks": 8,
+      "top_ids": [
+        "b48e365d7ea9716afe000d3e0297f0614bd8d5b0_fixed_0",
+        "b48e365d7ea9716afe000d3e0297f0614bd8d5b0_fixed_3",
+        "b48e365d7ea9716afe000d3e0297f0614bd8d5b0_fixed_1",
+        "145c2b58f73f22de50cfc1a138371683c2ba8fad_fixed_2",
+        "add82cd39c8a8ca675ce03297b1d5b88035062a0_fixed_7"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 18639,
+      "signals": {
+        "sufficiency": 0.823,
+        "chunk_agreement": 0.6937,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 18639,
+      "action": "generate",
+      "reason": "sufficiency 0.82 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 23842,
+      "draft_answer": "The premise of the question is not supported by the chunks. The 2020 Nobel Prize in Physics was shared by Roger Penrose, Reinhard Genzel (Max Planck Institute for Extraterrestrial Physics), and Andrea Ghez (UCLA) for work related to black holes — Genzel and Ghez for discovering a supermassive compact object at the centre of our galaxy. None of these laureates is identified in the chunks as an ETH Zurich professor.",
+      "citations": [
+        "b48e365d7ea9716afe000d3e0297f0614bd8d5b0_fixed_0"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 23842,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 30032,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The draft correctly states the evidence does not identify any of the 2020 Nobel laureates as an ETH Zurich professor. The chunks confirm Penrose, Genzel (Max Planck), and Ghez (UCLA) as the laureates, consistent with the draft.",
+      "signals": {
+        "sufficiency": 0.823,
+        "chunk_agreement": 0.6937,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.9292
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 30032,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 30032,
+      "action": "answer",
+      "answer": "The premise of the question is not supported by the chunks. The 2020 Nobel Prize in Physics was shared by Roger Penrose, Reinhard Genzel (Max Planck Institute for Extraterrestrial Physics), and Andrea Ghez (UCLA) for work related to black holes — Genzel and Ghez for discovering a supermassive compact object at the centre of our galaxy. None of these laureates is identified in the chunks as an ETH Zurich professor.",
+      "citations": [
+        "b48e365d7ea9716afe000d3e0297f0614bd8d5b0_fixed_0"
+      ],
+      "confidence": 0.9292,
+      "conflict_flag": false,
+      "mode_used": "bm25",
+      "signals": {
+        "sufficiency": 0.823,
+        "chunk_agreement": 0.6937,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.9292
+      }
+    },
+    {
+      "step": "sufficiency",
+      "sufficient": true,
+      "asked_for": "Which ETH Zurich professor received the 2020 Nobel Prize in Physics for discovering the black hole at the centre of the Milky Way?",
+      "quote": "philippe jetzer, astrophysicist and professor at the university of zurich, who will introduce ghez's research at the bernays lectures"
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "The premise of the question is not supported by the chunks. The 2020 Nobel Prize in Physics was shared by Roger Penrose, Reinhard Genzel (Max Planck Institute for Extraterrestrial Physics), and Andrea Ghez (UCLA) for work related to black holes — Genzel and Ghez for discovering a supermassive compact object at the centre of our galaxy. None of these laureates is identified in the chunks as an ETH Zurich professor.",
+    "citations": [
+      "b48e365d7ea9716afe000d3e0297f0614bd8d5b0_fixed_0"
+    ],
+    "confidence": 0.9292,
+    "conflict_flag": false,
+    "mode_used": "bm25",
+    "signals": {
+      "sufficiency": 0.823,
+      "chunk_agreement": 0.6937,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.9292
+    }
+  }
+}

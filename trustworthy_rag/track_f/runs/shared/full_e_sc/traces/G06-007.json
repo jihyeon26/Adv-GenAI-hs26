@@ -1,0 +1,151 @@
+{
+  "qid": "G06-007",
+  "query": "Which single caterer did the ETH Catering Commission ask to improve its services after the survey?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "eth catering commission",
+      "caterer",
+      "survey"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1848,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "eth catering commission",
+        "caterer",
+        "survey"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 19295,
+      "mode": "bm25",
+      "query": "Which single caterer did the ETH Catering Commission ask to improve its services after the survey?",
+      "n_chunks": 8,
+      "top_ids": [
+        "6e83ef5f648cfa19e291fc43ca453efac8496801_fixed_0",
+        "09d2034d9ea62a048cc026a0e9d1f6e736fd4379_fixed_0",
+        "c2a0f54e64dc66d4b7be5556ac81ed893c0952a3_fixed_2",
+        "4f5e823b25099732082159159988f3c77f781e43_fixed_0",
+        "5332a42a9964718615782bfa6dccf3eb849575b4_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 19320,
+      "signals": {
+        "sufficiency": 0.689,
+        "chunk_agreement": 0.6825,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 19320,
+      "action": "generate",
+      "reason": "sufficiency 0.69 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 24855,
+      "draft_answer": "The premise is not supported: the Catering Commission did not ask a single caterer. After the survey, it asked all three caterers — SV, Compass and Eldora — to identify and adopt specific improvements in each of their operations.",
+      "citations": [
+        "6e83ef5f648cfa19e291fc43ca453efac8496801_fixed_0",
+        "09d2034d9ea62a048cc026a0e9d1f6e736fd4379_fixed_0"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 24855,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 27208,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The draft correctly rejects the false premise and states that the Catering Commission asked all three caterers (SV, Compass, Eldora) to identify improvements, which is directly supported by the first evidence chunk.",
+      "signals": {
+        "sufficiency": 0.689,
+        "chunk_agreement": 0.6825,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8756
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 27208,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 27208,
+      "action": "answer",
+      "answer": "The premise is not supported: the Catering Commission did not ask a single caterer. After the survey, it asked all three caterers — SV, Compass and Eldora — to identify and adopt specific improvements in each of their operations.",
+      "citations": [
+        "6e83ef5f648cfa19e291fc43ca453efac8496801_fixed_0",
+        "09d2034d9ea62a048cc026a0e9d1f6e736fd4379_fixed_0"
+      ],
+      "confidence": 0.8756,
+      "conflict_flag": false,
+      "mode_used": "bm25",
+      "signals": {
+        "sufficiency": 0.689,
+        "chunk_agreement": 0.6825,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8756
+      }
+    },
+    {
+      "step": "sufficiency",
+      "sufficient": true,
+      "asked_for": "the name of a single caterer that the ETH Catering Commission asked to improve its services after the survey",
+      "quote": "the catering commission, which carried out the survey, asked the caterers, sv, compass, and eldora, to identify and adopt specific improvements in each of their operations"
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "The premise is not supported: the Catering Commission did not ask a single caterer. After the survey, it asked all three caterers — SV, Compass and Eldora — to identify and adopt specific improvements in each of their operations.",
+    "citations": [
+      "6e83ef5f648cfa19e291fc43ca453efac8496801_fixed_0",
+      "09d2034d9ea62a048cc026a0e9d1f6e736fd4379_fixed_0"
+    ],
+    "confidence": 0.8756,
+    "conflict_flag": false,
+    "mode_used": "bm25",
+    "signals": {
+      "sufficiency": 0.689,
+      "chunk_agreement": 0.6825,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.8756
+    }
+  }
+}

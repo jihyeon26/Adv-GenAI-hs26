@@ -1,0 +1,157 @@
+{
+  "qid": "G04-009",
+  "query": "Why did Fondation Botnar withdraw its funding from the BRCCH?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "fondation botnar",
+      "brcch",
+      "funding withdrawal"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1804,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "fondation botnar",
+        "brcch",
+        "funding withdrawal"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 19360,
+      "mode": "bm25",
+      "query": "Why did Fondation Botnar withdraw its funding from the BRCCH?",
+      "n_chunks": 8,
+      "top_ids": [
+        "9e3aa22bf9b0685b2c93b36de18eef9225a729e4_fixed_0",
+        "2e6adea9d7d5e97fb5e02010de9e86c1ef535827_fixed_0",
+        "20d799e9a6c5053ed7820ca954de8109eec6e8fc_fixed_1",
+        "bfdc452979b70db71f980eba7abef31c72afde3f_fixed_0",
+        "9e3aa22bf9b0685b2c93b36de18eef9225a729e4_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 19394,
+      "signals": {
+        "sufficiency": 0.7046,
+        "chunk_agreement": 0.8029,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 19394,
+      "action": "generate",
+      "reason": "sufficiency 0.70 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 26762,
+      "draft_answer": "The provided chunks do not state that Fondation Botnar withdrew its funding from the BRCCH. On the contrary, they describe Fondation Botnar's continued and expanded support: an initial CHF 100 million contribution to establish the BRCCH in 2019, an additional CHF 15 million for COVID-19 research, and further funding to establish six new professorships. The premise of the question is therefore not supported by the evidence.",
+      "citations": [
+        "9e3aa22bf9b0685b2c93b36de18eef9225a729e4_fixed_0",
+        "2e6adea9d7d5e97fb5e02010de9e86c1ef535827_fixed_0",
+        "bfdc452979b70db71f980eba7abef31c72afde3f_fixed_0",
+        "20d799e9a6c5053ed7820ca954de8109eec6e8fc_fixed_1"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 26762,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 29325,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The draft correctly notes the evidence does not support the premise of withdrawal and accurately summarizes the funding details found in the chunks.",
+      "signals": {
+        "sufficiency": 0.7046,
+        "chunk_agreement": 0.8029,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8818
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 29325,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 29325,
+      "action": "answer",
+      "answer": "The provided chunks do not state that Fondation Botnar withdrew its funding from the BRCCH. On the contrary, they describe Fondation Botnar's continued and expanded support: an initial CHF 100 million contribution to establish the BRCCH in 2019, an additional CHF 15 million for COVID-19 research, and further funding to establish six new professorships. The premise of the question is therefore not supported by the evidence.",
+      "citations": [
+        "9e3aa22bf9b0685b2c93b36de18eef9225a729e4_fixed_0",
+        "2e6adea9d7d5e97fb5e02010de9e86c1ef535827_fixed_0",
+        "bfdc452979b70db71f980eba7abef31c72afde3f_fixed_0",
+        "20d799e9a6c5053ed7820ca954de8109eec6e8fc_fixed_1"
+      ],
+      "confidence": 0.8818,
+      "conflict_flag": false,
+      "mode_used": "bm25",
+      "signals": {
+        "sufficiency": 0.7046,
+        "chunk_agreement": 0.8029,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8818
+      }
+    },
+    {
+      "step": "sufficiency",
+      "sufficient": true,
+      "asked_for": "the reason why Fondation Botnar withdrew its funding from the BRCCH",
+      "quote": ""
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "The provided chunks do not state that Fondation Botnar withdrew its funding from the BRCCH. On the contrary, they describe Fondation Botnar's continued and expanded support: an initial CHF 100 million contribution to establish the BRCCH in 2019, an additional CHF 15 million for COVID-19 research, and further funding to establish six new professorships. The premise of the question is therefore not supported by the evidence.",
+    "citations": [
+      "9e3aa22bf9b0685b2c93b36de18eef9225a729e4_fixed_0",
+      "2e6adea9d7d5e97fb5e02010de9e86c1ef535827_fixed_0",
+      "bfdc452979b70db71f980eba7abef31c72afde3f_fixed_0",
+      "20d799e9a6c5053ed7820ca954de8109eec6e8fc_fixed_1"
+    ],
+    "confidence": 0.8818,
+    "conflict_flag": false,
+    "mode_used": "bm25",
+    "signals": {
+      "sufficiency": 0.7046,
+      "chunk_agreement": 0.8029,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.8818
+    }
+  }
+}

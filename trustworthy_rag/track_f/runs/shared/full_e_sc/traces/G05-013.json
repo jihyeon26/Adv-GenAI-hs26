@@ -1,0 +1,151 @@
+{
+  "qid": "G05-013",
+  "query": "Why was ETH Zurich's computer network hit by the ransomware attack in January 2022 that exposed data of 500,000 people?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "eth zurich",
+      "ransomware attack",
+      "january 2022"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1865,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "eth zurich",
+        "ransomware attack",
+        "january 2022"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 17705,
+      "mode": "bm25",
+      "query": "Why was ETH Zurich's computer network hit by the ransomware attack in January 2022 that exposed data of 500,000 people?",
+      "n_chunks": 8,
+      "top_ids": [
+        "e934b65e6e62db1e22bac0cf16c933537210c052_fixed_0",
+        "0e78bad613203688af8939dbef6595cbec1017f0_fixed_0",
+        "9ba17c407327401261799aab3b0af05929dfd9dc_fixed_0",
+        "ab8e0ae9d585b01356892bd51a171dae17c1d5d0_fixed_0",
+        "f3e9cfae663653a71d7b1c4ecb803b145a77b7cf_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 17728,
+      "signals": {
+        "sufficiency": 0.7784,
+        "chunk_agreement": 0.6909,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 17728,
+      "action": "generate",
+      "reason": "sufficiency 0.78 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 23427,
+      "draft_answer": "The premise of the question is not supported by the chunks. According to the evidence, the January 2022 ransomware/cyberattack that exposed data of more than 500,000 people targeted the International Committee of the Red Cross (ICRC), not ETH Zurich's computer network. The chunks do not state the specific reason why the ICRC was hit, though they note that the ICRC's digital infrastructure — and attacks on it — had grown considerably in recent years.",
+      "citations": [
+        "e934b65e6e62db1e22bac0cf16c933537210c052_fixed_0",
+        "0e78bad613203688af8939dbef6595cbec1017f0_fixed_0"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 23427,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 25845,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The draft correctly identifies that the ICRC, not ETH Zurich, was the victim of the January 2022 attack, and accurately notes that the chunks do not specify a reason. All claims are supported by the evidence.",
+      "signals": {
+        "sufficiency": 0.7784,
+        "chunk_agreement": 0.6909,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.9114
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 25845,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 25845,
+      "action": "answer",
+      "answer": "The premise of the question is not supported by the chunks. According to the evidence, the January 2022 ransomware/cyberattack that exposed data of more than 500,000 people targeted the International Committee of the Red Cross (ICRC), not ETH Zurich's computer network. The chunks do not state the specific reason why the ICRC was hit, though they note that the ICRC's digital infrastructure — and attacks on it — had grown considerably in recent years.",
+      "citations": [
+        "e934b65e6e62db1e22bac0cf16c933537210c052_fixed_0",
+        "0e78bad613203688af8939dbef6595cbec1017f0_fixed_0"
+      ],
+      "confidence": 0.9114,
+      "conflict_flag": false,
+      "mode_used": "bm25",
+      "signals": {
+        "sufficiency": 0.7784,
+        "chunk_agreement": 0.6909,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.9114
+      }
+    },
+    {
+      "step": "sufficiency",
+      "sufficient": true,
+      "asked_for": "Why ETH Zurich's computer network was hit by a ransomware attack in January 2022 that exposed data of 500,000 people",
+      "quote": ""
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "The premise of the question is not supported by the chunks. According to the evidence, the January 2022 ransomware/cyberattack that exposed data of more than 500,000 people targeted the International Committee of the Red Cross (ICRC), not ETH Zurich's computer network. The chunks do not state the specific reason why the ICRC was hit, though they note that the ICRC's digital infrastructure — and attacks on it — had grown considerably in recent years.",
+    "citations": [
+      "e934b65e6e62db1e22bac0cf16c933537210c052_fixed_0",
+      "0e78bad613203688af8939dbef6595cbec1017f0_fixed_0"
+    ],
+    "confidence": 0.9114,
+    "conflict_flag": false,
+    "mode_used": "bm25",
+    "signals": {
+      "sufficiency": 0.7784,
+      "chunk_agreement": 0.6909,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.9114
+    }
+  }
+}

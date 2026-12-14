@@ -1,0 +1,146 @@
+{
+  "qid": "G06-020",
+  "query": "Wo kann man die ETH Zurich App herunterladen? (Where can you download the ETH Zurich app?)",
+  "profile": {
+    "lang": "de",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "eth zurich app",
+      "download"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1707,
+      "lang": "de",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "eth zurich app",
+        "download"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 20420,
+      "mode": "bm25",
+      "query": "Wo kann man die ETH Zurich App herunterladen? (Where can you download the ETH Zurich app?)",
+      "n_chunks": 8,
+      "top_ids": [
+        "ab0b2e11a105d31725daeb9dd59da345018bcadb_fixed_0",
+        "39faf5fdd0832ce72f8f4096ff190b12562b3c7b_fixed_0",
+        "52541ad63b8cce62c061c0cca7af9bf7f1ccb199_fixed_0",
+        "e342318271e1e9cf1b0c07488914d0a50a478e35_fixed_0",
+        "c3689673a0733ac890aa22dfe29ee68c23b8de8e_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 20451,
+      "signals": {
+        "sufficiency": 0.6054,
+        "chunk_agreement": 0.6286,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 20451,
+      "action": "generate",
+      "reason": "sufficiency 0.61 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 24887,
+      "draft_answer": "Die ETH Zurich App kann im Apple iTunes/App Store (https://itunes.apple.com/ch/app/eth-zurich/id438432129) und bei Google Play für Android (https://play.google.com/store/apps/details?id=ch.ethz.ethz) heruntergeladen werden.",
+      "citations": [
+        "52541ad63b8cce62c061c0cca7af9bf7f1ccb199_fixed_0"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 24887,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 28154,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The draft's claim that the ETH Zurich app can be downloaded from Apple iTunes/App Store and Google Play with the specified URLs is directly supported by chunk 52541ad6, which provides the same links.",
+      "signals": {
+        "sufficiency": 0.6054,
+        "chunk_agreement": 0.6286,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8422
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 28154,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 28154,
+      "action": "answer",
+      "answer": "Die ETH Zurich App kann im Apple iTunes/App Store (https://itunes.apple.com/ch/app/eth-zurich/id438432129) und bei Google Play für Android (https://play.google.com/store/apps/details?id=ch.ethz.ethz) heruntergeladen werden.",
+      "citations": [
+        "52541ad63b8cce62c061c0cca7af9bf7f1ccb199_fixed_0"
+      ],
+      "confidence": 0.8422,
+      "conflict_flag": false,
+      "mode_used": "bm25",
+      "signals": {
+        "sufficiency": 0.6054,
+        "chunk_agreement": 0.6286,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8422
+      }
+    },
+    {
+      "step": "sufficiency",
+      "sufficient": true,
+      "asked_for": "Wo man die ETH Zurich App herunterladen kann (Where to download the ETH Zurich app)",
+      "quote": "laden sie die neue version der eth-app jetzt herunter oder aktualisieren sie sie, um die vorzuege der neugestaltung nutzen zu koennen: **eth-app herunterladen** [externe seite apple itunes call_made](https://itunes.apple.com/ch/app/eth-zurich/id438432129?mt=8) [externe seite android google play call_made](https://play.google.com/store/apps/details?id=ch.ethz.ethz&hl=de)"
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "Die ETH Zurich App kann im Apple iTunes/App Store (https://itunes.apple.com/ch/app/eth-zurich/id438432129) und bei Google Play für Android (https://play.google.com/store/apps/details?id=ch.ethz.ethz) heruntergeladen werden.",
+    "citations": [
+      "52541ad63b8cce62c061c0cca7af9bf7f1ccb199_fixed_0"
+    ],
+    "confidence": 0.8422,
+    "conflict_flag": false,
+    "mode_used": "bm25",
+    "signals": {
+      "sufficiency": 0.6054,
+      "chunk_agreement": 0.6286,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.8422
+    }
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "qid": "G01-006",
+  "query": "Why did ETH Zurich stop its Bachelor's programme in human medicine after the first cohort?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "eth zurich",
+      "bachelor's programme",
+      "human medicine"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 11688,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "eth zurich",
+        "bachelor's programme",
+        "human medicine"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 25496,
+      "mode": "bm25",
+      "query": "Why did ETH Zurich stop its Bachelor's programme in human medicine after the first cohort?",
+      "n_chunks": 8,
+      "top_ids": [
+        "245fa96d5be0410ba2325d6203a2308e06fb6513_fixed_0",
+        "f3a573671f09ff82e10eac134debfd6d8b6690a3_fixed_1",
+        "c6d97a8571c20410874b38e47c5dde9e3236f81a_fixed_0",
+        "5a806b668caec4cf851a5ab15a0459c429e3fe1b_fixed_0",
+        "245fa96d5be0410ba2325d6203a2308e06fb6513_fixed_2"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 26303,
+      "signals": {
+        "sufficiency": 0.8481,
+        "chunk_agreement": 0.7537,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 26303,
+      "action": "generate",
+      "reason": "sufficiency 0.85 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 32934,
+      "draft_answer": "The premise of the question is not supported by the chunks. The evidence indicates that ETH Zurich's Bachelor's programme in human medicine did not stop after the first cohort: the chunks describe multiple cohorts (referring to \"the current three cohorts\"), with 87 of the original 100 first-cohort students still part of the group and 75 continuing on to master's programmes. The programme is described as ongoing and expanding partnerships (e.g., with Kantonsspital Baden and USI Lugano).",
+      "citations": [
+        "245fa96d5be0410ba2325d6203a2308e06fb6513_fixed_0",
+        "245fa96d5be0410ba2325d6203a2308e06fb6513_fixed_2",
+        "c6d97a8571c20410874b38e47c5dde9e3236f81a_fixed_0"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 32934,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 36433,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The draft correctly notes the premise is false and cites details (87/100 first cohort remaining, 75 in master's, three current cohorts, partnerships with KSB and USI Lugano) that are all supported by the evidence chunks.",
+      "signals": {
+        "sufficiency": 0.8481,
+        "chunk_agreement": 0.7537,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.9392
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 36433,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 36433,
+      "action": "answer",
+      "answer": "The premise of the question is not supported by the chunks. The evidence indicates that ETH Zurich's Bachelor's programme in human medicine did not stop after the first cohort: the chunks describe multiple cohorts (referring to \"the current three cohorts\"), with 87 of the original 100 first-cohort students still part of the group and 75 continuing on to master's programmes. The programme is described as ongoing and expanding partnerships (e.g., with Kantonsspital Baden and USI Lugano).",
+      "citations": [
+        "245fa96d5be0410ba2325d6203a2308e06fb6513_fixed_0",
+        "245fa96d5be0410ba2325d6203a2308e06fb6513_fixed_2",
+        "c6d97a8571c20410874b38e47c5dde9e3236f81a_fixed_0"
+      ],
+      "confidence": 0.9392,
+      "conflict_flag": false,
+      "mode_used": "bm25",
+      "signals": {
+        "sufficiency": 0.8481,
+        "chunk_agreement": 0.7537,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.9392
+      }
+    },
+    {
+      "step": "sufficiency",
+      "sufficient": true,
+      "asked_for": "The reason why ETH Zurich stopped its Bachelor's programme in human medicine after the first cohort",
+      "quote": ""
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "The premise of the question is not supported by the chunks. The evidence indicates that ETH Zurich's Bachelor's programme in human medicine did not stop after the first cohort: the chunks describe multiple cohorts (referring to \"the current three cohorts\"), with 87 of the original 100 first-cohort students still part of the group and 75 continuing on to master's programmes. The programme is described as ongoing and expanding partnerships (e.g., with Kantonsspital Baden and USI Lugano).",
+    "citations": [
+      "245fa96d5be0410ba2325d6203a2308e06fb6513_fixed_0",
+      "245fa96d5be0410ba2325d6203a2308e06fb6513_fixed_2",
+      "c6d97a8571c20410874b38e47c5dde9e3236f81a_fixed_0"
+    ],
+    "confidence": 0.9392,
+    "conflict_flag": false,
+    "mode_used": "bm25",
+    "signals": {
+      "sufficiency": 0.8481,
+      "chunk_agreement": 0.7537,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.9392
+    }
+  }
+}

@@ -20,8 +20,8 @@ are separated without the LLM in ``../shared_benchmark/retrieval_check.py``;
 ``bm25_fixed`` and ``rerank`` can still be run on their own.
 
 Benchmarks: ``original`` (the 25 starting questions), ``reliability`` (the 15 cases the FS26 team
-added) or ``shared`` (the HS26 development benchmark). The system receives only the case id and the
-question.
+added), ``shared`` (the HS26 development benchmark) or ``test`` (the held-out test questions,
+``../heldout_test/``). The system receives only the case id and the question.
 
 The run writes the same files as the reference ``run_agentic.run_benchmark``
 (``traces/<id>.json``, ``answers.json``, ``run_summary.json``), with two
@@ -56,12 +56,14 @@ _HERE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(_HERE))
 sys.path.insert(0, str(_HERE.parent / "shared_benchmark"))
 sys.path.insert(0, str(_HERE.parent / "track_e"))
+sys.path.insert(0, str(_HERE.parent / "heldout_test"))
 sys.path.insert(0, str(_HERE.parents[1] / "baseline" / "src" / "scripts"))
 
 from retrieval_f import RERANK_MODEL, build_rag, widen_evidence  # noqa: E402  (sets up the import paths)
 from baseline import config  # noqa: E402
 from run_agentic import load_benchmark  # noqa: E402
 import shared_benchmark  # noqa: E402
+import heldout_test  # noqa: E402
 from answer_handling import RuledGenerator, add_clarification_guard  # noqa: E402
 
 # variant: (BM25 fixes, reranking, whole-chunk evidence, Track E answer handling)
@@ -136,7 +138,7 @@ def run_resumable(rag, qa: list, out: pathlib.Path, name: str) -> dict:
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--variant", choices=list(VARIANTS), required=True)
-    ap.add_argument("--benchmark", choices=["original", "reliability", "shared"], default="original")
+    ap.add_argument("--benchmark", choices=["original", "reliability", "shared", "test"], default="original")
     ap.add_argument("--limit", type=int, default=None)
     ap.add_argument("--cases", default=None, help="comma-separated case ids (smoke tests)")
     ap.add_argument("--pool", type=int, default=100)
@@ -160,6 +162,8 @@ def main() -> int:
         add_clarification_guard(rag)
     if args.benchmark == "shared":
         qa = shared_benchmark.questions()
+    elif args.benchmark == "test":
+        qa = heldout_test.questions()
     else:  # the system gets only the id and the question, never the labels in the benchmark record
         qa = [{"id": i["id"], "question": i["question"]} for i in load_benchmark(args.benchmark)]
     qa = qa[: args.limit] if args.limit else qa
@@ -176,7 +180,7 @@ def main() -> int:
         "pool": args.pool if rerank else None, "rerank_model": RERANK_MODEL if rerank else None,
         "whole_chunk_evidence": whole_chunks, "track_e": track_e,
         "benchmark": args.benchmark,
-        "benchmark_version": shared_benchmark.VERSION if args.benchmark == "shared" else None,
+        "benchmark_version": {"shared": shared_benchmark.VERSION, "test": heldout_test.VERSION}.get(args.benchmark),
         "n_questions": len(qa),
         "models": {"generation": config.AGENT_MODEL_GENERATION, "verifier": config.AGENT_MODEL_VERIFIER,
                    "utility": config.AGENT_MODEL_UTILITY},

@@ -48,8 +48,11 @@ trustworthy_rag/
 │   ├── sufficient_context.py       # sufficient-context gate, applied offline to a run (tested, not adopted)
 │   ├── heldout_check.py            # Track E and the gate on the original 25 + 15 reliability cases (no LLM)
 │   └── results/                    # guard_check, sufficiency_*, heldout_check
-└── track_f/                        # Step 3: improvement (Track F)
-    ├── retrieval_f.py              # fixed BM25, cross-encoder reranking, whole-chunk evidence (wraps the reference code)
-    ├── run_track_f.py              # agentic run per variant → runs/{shared,original,reliability}/<variant>/
-    └── runs/<benchmark>/<variant>/  # traces, answers.json, run_summary.json (settings, models, commit, index checksum)
+├── track_f/                        # Step 3: improvement (Track F)
+│   ├── retrieval_f.py              # fixed BM25, cross-encoder reranking, whole-chunk evidence (wraps the reference code)
+│   ├── run_track_f.py              # agentic run per variant → runs/{shared,original,reliability,test}/<variant>/
+│   └── runs/<benchmark>/<variant>/  # traces, answers.json, run_summary.json (settings, models, commit, index checksum)
+└── heldout_test/                   # Step 4: final evaluation on the held-out test questions
+    ├── data/Test_Execution_ONLY_v1.0.csv  # test questions as released (43 cases, no labels)
+    └── heldout_test.py             # loader: case id and question only
 ```

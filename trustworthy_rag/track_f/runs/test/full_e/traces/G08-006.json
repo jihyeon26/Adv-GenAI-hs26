@@ -1,0 +1,231 @@
+{
+  "qid": "G08-006",
+  "query": "How much tuition do international students pay at ETH Zurich from autumn 2025?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "eth zurich",
+      "international students",
+      "tuition",
+      "autumn 2025"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 816,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "eth zurich",
+        "international students",
+        "tuition",
+        "autumn 2025"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 11738,
+      "mode": "bm25",
+      "query": "How much tuition do international students pay at ETH Zurich from autumn 2025?",
+      "n_chunks": 8,
+      "top_ids": [
+        "6df21a1874bb1595e8a7fd89e814e68611c05125_fixed_0",
+        "887bb902a6c20d19858cc7c7348aca6db6094d58_fixed_0",
+        "6af37a5d24c787016f746ab4797012fcaf97d605_fixed_0",
+        "8adacd9ad5e2ee98d5e97dfe98c7b2587a0694ba_fixed_0",
+        "85e52c673901dc5e8ffdfe4a584324be8c4005d6_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 11758,
+      "signals": {
+        "sufficiency": 0.6724,
+        "chunk_agreement": 0.7187,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 11758,
+      "action": "generate",
+      "reason": "sufficiency 0.67 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 16587,
+      "draft_answer": "The provided chunks do not state the tuition amount international students will pay at ETH Zurich from autumn 2025. They discuss earlier fee increases (e.g., gradual rise to CHF 1,660 per year from autumn 2020/21) and a past parliamentary motion about potentially charging foreign students up to three times more, but no specific 2025 figure for international students is given.",
+      "citations": [
+        "6df21a1874bb1595e8a7fd89e814e68611c05125_fixed_0",
+        "85e52c673901dc5e8ffdfe4a584324be8c4005d6_fixed_0"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 16587,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 17302,
+      "rewritten_query": "international students tuition fees costs autumn fall 2025 ETH Zurich Swiss Federal Institute Technology Zurich",
+      "old_mode": "bm25",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 28280,
+      "mode": "voting",
+      "query": "international students tuition fees costs autumn fall 2025 ETH Zurich Swiss Federal Institute Technology Zurich",
+      "n_chunks": 8,
+      "top_ids": [
+        "6df21a1874bb1595e8a7fd89e814e68611c05125_fixed_0",
+        "85e52c673901dc5e8ffdfe4a584324be8c4005d6_fixed_0",
+        "887bb902a6c20d19858cc7c7348aca6db6094d58_fixed_0",
+        "8adacd9ad5e2ee98d5e97dfe98c7b2587a0694ba_fixed_0",
+        "6af37a5d24c787016f746ab4797012fcaf97d605_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 28300,
+      "signals": {
+        "sufficiency": 0.6699,
+        "chunk_agreement": 0.7241,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 28300,
+      "action": "generate",
+      "reason": "sufficiency 0.67 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 38603,
+      "draft_answer": "The provided chunks do not state the tuition fees for international students at ETH Zurich for autumn/fall 2025. The chunks discuss a historical fee increase (reaching CHF 1,660 per year from autumn semester 2020/21), a past parliamentary motion to allow charging foreign students up to three times higher fees (which the Federal Council rejected at the time), and general financial pressures on ETH, but none specify the actual 2025 tuition fee amount for international students.",
+      "citations": [
+        "6df21a1874bb1595e8a7fd89e814e68611c05125_fixed_0",
+        "85e52c673901dc5e8ffdfe4a584324be8c4005d6_fixed_0"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 38603,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 1
+    },
+    {
+      "step": "recover",
+      "t_ms": 39421,
+      "rewritten_query": "international students tuition fees costs ETH Zurich autumn fall 2025 Swiss Federal Institute of Technology Zurich",
+      "old_mode": "voting",
+      "new_mode": "graphrag",
+      "retries_left": 0
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 48754,
+      "mode": "graphrag",
+      "query": "international students tuition fees costs ETH Zurich autumn fall 2025 Swiss Federal Institute of Technology Zurich",
+      "n_chunks": 8,
+      "top_ids": [
+        "6df21a1874bb1595e8a7fd89e814e68611c05125_fixed_0",
+        "887bb902a6c20d19858cc7c7348aca6db6094d58_fixed_0",
+        "85e52c673901dc5e8ffdfe4a584324be8c4005d6_fixed_0",
+        "6af37a5d24c787016f746ab4797012fcaf97d605_fixed_1",
+        "6af37a5d24c787016f746ab4797012fcaf97d605_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 48773,
+      "signals": {
+        "sufficiency": 0.6938,
+        "chunk_agreement": 0.7658,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 48773,
+      "action": "generate",
+      "reason": "sufficiency 0.69 ≥ 0.40 → generate",
+      "retries_left": 0
+    },
+    {
+      "step": "generate",
+      "t_ms": 55600,
+      "draft_answer": "The provided chunks do not state the specific tuition fee amount for international students at ETH Zurich for autumn/fall 2025. The chunks mention historical context: from autumn semester 2020/21, semester fees were set to amount to CHF 1,660 per year following a gradual increase. There is also mention of a past parliamentary motion that proposed charging foreign students up to three times more than students whose parents pay tax in Switzerland, but no indication in these chunks of the specific 2025 fee for international students.",
+      "citations": [
+        "6df21a1874bb1595e8a7fd89e814e68611c05125_fixed_0",
+        "85e52c673901dc5e8ffdfe4a584324be8c4005d6_fixed_0"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 55600,
+      "action": "abstain",
+      "reason": "generator found no supporting evidence → abstain",
+      "retries_left": 0
+    },
+    {
+      "step": "final",
+      "t_ms": 55600,
+      "action": "abstain",
+      "answer": null,
+      "abstain_reason": "generator found no supporting evidence → abstain",
+      "confidence": 0.0,
+      "mode_used": "graphrag",
+      "signals": {
+        "sufficiency": 0.6938,
+        "chunk_agreement": 0.7658,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    }
+  ],
+  "final": {
+    "action": "abstain",
+    "answer": null,
+    "abstain_reason": "generator found no supporting evidence → abstain",
+    "confidence": 0.0,
+    "mode_used": "graphrag",
+    "signals": {
+      "sufficiency": 0.6938,
+      "chunk_agreement": 0.7658,
+      "grounding": 0.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.0
+    }
+  }
+}

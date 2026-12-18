@@ -1,0 +1,46 @@
+{
+  "ablation": "reference",
+  "n_questions": 43,
+  "action_counts": {
+    "abstain": 12,
+    "answer": 29,
+    "clarify": 2
+  },
+  "latency_avg_s": 13.15,
+  "latency_max_s": 39.33,
+  "models": {
+    "generation": "claude-opus-4-7",
+    "verifier": "claude-opus-4-7",
+    "utility": "claude-haiku-4-5"
+  },
+  "llm_usage": {
+    "calls": 201,
+    "input_tokens": 255452,
+    "output_tokens": 21320,
+    "cost_usd": 1.5755,
+    "est_cost_usd": 1.5755
+  },
+  "n_with_usage": 43,
+  "errors": [],
+  "retried": [],
+  "track_f": {
+    "variant": "reference",
+    "bm25_fixed": false,
+    "rerank": false,
+    "pool": null,
+    "rerank_model": null,
+    "whole_chunk_evidence": false,
+    "track_e": false,
+    "benchmark": "test",
+    "benchmark_version": "1.0",
+    "n_questions": 43,
+    "models": {
+      "generation": "claude-opus-4-7",
+      "verifier": "claude-opus-4-7",
+      "utility": "claude-haiku-4-5"
+    },
+    "index_sha256": "8c1a6fffeab33335b56e8bf332791261342ff69caa52ceff70dc893ad676225f",
+    "code_commit": "a26028dfe75f78611860c6fd9fba23e6bc6bdc60+uncommitted",
+    "run_date": "2026-12-18"
+  }
+}

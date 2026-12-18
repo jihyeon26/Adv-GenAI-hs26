@@ -1,0 +1,145 @@
+{
+  "qid": "G06-013",
+  "query": "What is the specific location where the LIFE mission satellites will be positioned, and what other space observatory is already stationed at that location?",
+  "profile": {
+    "lang": "en",
+    "query_type": "multihop",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "life mission",
+      "satellites",
+      "space observatory"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 919,
+      "lang": "en",
+      "query_type": "multihop",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "life mission",
+        "satellites",
+        "space observatory"
+      ],
+      "initial_mode": "graphrag"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 10925,
+      "mode": "graphrag",
+      "query": "What is the specific location where the LIFE mission satellites will be positioned, and what other space observatory is already stationed at that location?",
+      "n_chunks": 8,
+      "top_ids": [
+        "f0bdfc10693e01444ac637f147bafd38b1670950_fixed_0",
+        "ef463f958a710c5feef5b0f5dd607d5ed7fad758_fixed_0",
+        "c992cdc421d3ad62bafef4c9da2caa44921c43d1_fixed_0",
+        "ef463f958a710c5feef5b0f5dd607d5ed7fad758_fixed_1",
+        "afc38527715aff1eaca43b90f960ade1e6e97af7_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 10945,
+      "signals": {
+        "sufficiency": 0.6581,
+        "chunk_agreement": 0.7137,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 10945,
+      "action": "generate",
+      "reason": "sufficiency 0.66 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 15459,
+      "draft_answer": "The LIFE mission plans to position five smaller satellites at the Lagrange point L2, which is also where the James Webb Space Telescope is stationed.",
+      "citations": [
+        "f0bdfc10693e01444ac637f147bafd38b1670950_fixed_0",
+        "c992cdc421d3ad62bafef4c9da2caa44921c43d1_fixed_0"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 15459,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 20593,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The draft's claims about positioning five smaller satellites at Lagrange point L2, where the James Webb Space Telescope is stationed, are directly supported by multiple evidence chunks.",
+      "signals": {
+        "sufficiency": 0.6581,
+        "chunk_agreement": 0.7137,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8632
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 20593,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 20593,
+      "action": "answer",
+      "answer": "The LIFE mission plans to position five smaller satellites at the Lagrange point L2, which is also where the James Webb Space Telescope is stationed.",
+      "citations": [
+        "f0bdfc10693e01444ac637f147bafd38b1670950_fixed_0",
+        "c992cdc421d3ad62bafef4c9da2caa44921c43d1_fixed_0"
+      ],
+      "confidence": 0.8632,
+      "conflict_flag": false,
+      "mode_used": "graphrag",
+      "signals": {
+        "sufficiency": 0.6581,
+        "chunk_agreement": 0.7137,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8632
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "The LIFE mission plans to position five smaller satellites at the Lagrange point L2, which is also where the James Webb Space Telescope is stationed.",
+    "citations": [
+      "f0bdfc10693e01444ac637f147bafd38b1670950_fixed_0",
+      "c992cdc421d3ad62bafef4c9da2caa44921c43d1_fixed_0"
+    ],
+    "confidence": 0.8632,
+    "conflict_flag": false,
+    "mode_used": "graphrag",
+    "signals": {
+      "sufficiency": 0.6581,
+      "chunk_agreement": 0.7137,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.8632
+    }
+  }
+}

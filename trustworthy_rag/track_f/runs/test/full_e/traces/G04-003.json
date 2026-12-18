@@ -1,0 +1,142 @@
+{
+  "qid": "G04-003",
+  "query": "Which invention won ETH Zurich's Spark Award in 2018, and who developed it?",
+  "profile": {
+    "lang": "en",
+    "query_type": "multihop",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "eth zurich",
+      "spark award",
+      "2018"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1225,
+      "lang": "en",
+      "query_type": "multihop",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "eth zurich",
+        "spark award",
+        "2018"
+      ],
+      "initial_mode": "graphrag"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 14340,
+      "mode": "graphrag",
+      "query": "Which invention won ETH Zurich's Spark Award in 2018, and who developed it?",
+      "n_chunks": 8,
+      "top_ids": [
+        "f3a43e5af7420050a268094bcb2b23ff2c7db818_fixed_0",
+        "7ce99b3f8b225d79cecbfb92a1504d7b8480b7c0_fixed_0",
+        "51e0aa2adcc9d40be48979f3ea21b2f03a18e8b4_fixed_0",
+        "73ec096fc84989d042a502ccdd6e0cabafe3a452_fixed_0",
+        "5af26abf7f00278516785eacf68a79c60e771b1f_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 14359,
+      "signals": {
+        "sufficiency": 0.877,
+        "chunk_agreement": 0.8128,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 14359,
+      "action": "generate",
+      "reason": "sufficiency 0.88 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 19555,
+      "draft_answer": "The 2018 Spark Award was won by a bacterial mix for a healthy intestine: a method of identifying a minimal, individually tailored mix of bacteria to re-stabilise the intestine's ecosystem, which could help people with infections or chronic intestinal diseases. It was developed by Tomas de Wouters (microbiologist and CEO of the ETH spin-off PharmaBiome) together with researchers from University Hospital Zurich and the University of Zurich.",
+      "citations": [
+        "f3a43e5af7420050a268094bcb2b23ff2c7db818_fixed_0"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 19555,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 23242,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The draft's claims about the 2018 Spark Award winner (bacterial mix for healthy intestine), its purpose, and the developers (Tomas de Wouters with researchers from University Hospital Zurich and University of Zurich) are all directly supported by chunk f3a43e5a.",
+      "signals": {
+        "sufficiency": 0.877,
+        "chunk_agreement": 0.8128,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.9508
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 23242,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 23242,
+      "action": "answer",
+      "answer": "The 2018 Spark Award was won by a bacterial mix for a healthy intestine: a method of identifying a minimal, individually tailored mix of bacteria to re-stabilise the intestine's ecosystem, which could help people with infections or chronic intestinal diseases. It was developed by Tomas de Wouters (microbiologist and CEO of the ETH spin-off PharmaBiome) together with researchers from University Hospital Zurich and the University of Zurich.",
+      "citations": [
+        "f3a43e5af7420050a268094bcb2b23ff2c7db818_fixed_0"
+      ],
+      "confidence": 0.9508,
+      "conflict_flag": false,
+      "mode_used": "graphrag",
+      "signals": {
+        "sufficiency": 0.877,
+        "chunk_agreement": 0.8128,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.9508
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "The 2018 Spark Award was won by a bacterial mix for a healthy intestine: a method of identifying a minimal, individually tailored mix of bacteria to re-stabilise the intestine's ecosystem, which could help people with infections or chronic intestinal diseases. It was developed by Tomas de Wouters (microbiologist and CEO of the ETH spin-off PharmaBiome) together with researchers from University Hospital Zurich and the University of Zurich.",
+    "citations": [
+      "f3a43e5af7420050a268094bcb2b23ff2c7db818_fixed_0"
+    ],
+    "confidence": 0.9508,
+    "conflict_flag": false,
+    "mode_used": "graphrag",
+    "signals": {
+      "sufficiency": 0.877,
+      "chunk_agreement": 0.8128,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.9508
+    }
+  }
+}

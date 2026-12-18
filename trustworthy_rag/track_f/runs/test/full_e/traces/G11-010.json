@@ -1,0 +1,199 @@
+{
+  "qid": "G11-010",
+  "query": "Welches neue Center soll Didier Queloz an der ETH als designated director aufbauen, und how many departments sind beteiligt?",
+  "profile": {
+    "lang": "de",
+    "query_type": "multihop",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "didier queloz",
+      "eth",
+      "center",
+      "designated director"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1021,
+      "lang": "de",
+      "query_type": "multihop",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "didier queloz",
+        "eth",
+        "center",
+        "designated director"
+      ],
+      "initial_mode": "graphrag"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 11053,
+      "mode": "graphrag",
+      "query": "Welches neue Center soll Didier Queloz an der ETH als designated director aufbauen, und how many departments sind beteiligt?",
+      "n_chunks": 8,
+      "top_ids": [
+        "d119ef1a5f560b41fda11854a0b1f91fcd243ab2_fixed_1",
+        "e1b5049ab53945e9fd905aefaf7d2f65b41e2cc0_fixed_6",
+        "fea4f9b99c971b89384c7c4779d22f3f2f7710dd_fixed_0",
+        "f9c2b44bbb3afa24e91a3d82823f577da427940b_fixed_6",
+        "6d3d151e1c4de30db8f6d37c4a136e9799c770fa_fixed_5"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 11072,
+      "signals": {
+        "sufficiency": 0.641,
+        "chunk_agreement": 0.7209,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 11072,
+      "action": "generate",
+      "reason": "sufficiency 0.64 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 13515,
+      "draft_answer": "Die bereitgestellten Chunks enthalten keine Informationen zu Didier Queloz oder einem von ihm als designated director aufzubauenden Center an der ETH.",
+      "citations": [],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 13515,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 14333,
+      "rewritten_query": "Didier Queloz ETH center director establishment departments involved research initiative",
+      "old_mode": "graphrag",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 25379,
+      "mode": "voting",
+      "query": "Didier Queloz ETH center director establishment departments involved research initiative",
+      "n_chunks": 8,
+      "top_ids": [
+        "b87f045fcc8f3bd544e4ec9996396d338bb3dc44_fixed_0",
+        "c162bf44790607e787fe7249fd1bb4af5b8a6a97_fixed_1",
+        "37d93ce96a3556d3bf8df1c30199f44f0ba6081a_fixed_0",
+        "36fec229a515a2a353dd740b38d7d1daa5248c47_fixed_1",
+        "37d93ce96a3556d3bf8df1c30199f44f0ba6081a_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 25398,
+      "signals": {
+        "sufficiency": 0.7721,
+        "chunk_agreement": 0.7255,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 25398,
+      "action": "generate",
+      "reason": "sufficiency 0.77 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 29592,
+      "draft_answer": "Didier Queloz is the designated director of the new ETH Center for the Origin and Prevalence of Life, being established at ETH Zurich with the involvement of professors from five departments. The chunks do not name which five departments are involved.",
+      "citations": [
+        "b87f045fcc8f3bd544e4ec9996396d338bb3dc44_fixed_0"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 29592,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 1
+    },
+    {
+      "step": "verify",
+      "t_ms": 33994,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The draft's claims—Queloz as designated director, the center's name, and involvement of professors from five departments—are directly supported by chunk b87f045. The draft correctly notes the chunks do not specify which departments.",
+      "signals": {
+        "sufficiency": 0.7721,
+        "chunk_agreement": 0.7255,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.9088
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 33994,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 1
+    },
+    {
+      "step": "final",
+      "t_ms": 33994,
+      "action": "answer",
+      "answer": "Didier Queloz is the designated director of the new ETH Center for the Origin and Prevalence of Life, being established at ETH Zurich with the involvement of professors from five departments. The chunks do not name which five departments are involved.",
+      "citations": [
+        "b87f045fcc8f3bd544e4ec9996396d338bb3dc44_fixed_0"
+      ],
+      "confidence": 0.9088,
+      "conflict_flag": false,
+      "mode_used": "voting",
+      "signals": {
+        "sufficiency": 0.7721,
+        "chunk_agreement": 0.7255,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.9088
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "Didier Queloz is the designated director of the new ETH Center for the Origin and Prevalence of Life, being established at ETH Zurich with the involvement of professors from five departments. The chunks do not name which five departments are involved.",
+    "citations": [
+      "b87f045fcc8f3bd544e4ec9996396d338bb3dc44_fixed_0"
+    ],
+    "confidence": 0.9088,
+    "conflict_flag": false,
+    "mode_used": "voting",
+    "signals": {
+      "sufficiency": 0.7721,
+      "chunk_agreement": 0.7255,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.9088
+    }
+  }
+}

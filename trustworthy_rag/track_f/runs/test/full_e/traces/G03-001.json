@@ -1,0 +1,142 @@
+{
+  "qid": "G03-001",
+  "query": "Which prize of the Swiss Physical Society was Joël Mesot awarded in 1995?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "joël mesot",
+      "swiss physical society",
+      "prize"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1123,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "joël mesot",
+        "swiss physical society",
+        "prize"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 11879,
+      "mode": "bm25",
+      "query": "Which prize of the Swiss Physical Society was Joël Mesot awarded in 1995?",
+      "n_chunks": 8,
+      "top_ids": [
+        "be7a68bb6b23992ff2ae8b4ee7c941d8cc19ba9b_fixed_0",
+        "cf79b5f61da5c3fe2894ca4f614280834096dc8f_fixed_1",
+        "252cc829e304a9076c5d5a00949f0e795a2e0ce4_fixed_0",
+        "9b32a3ebd2fa1ab62b9ef3ded79b81d7eef68fc9_fixed_0",
+        "a54e3c793854faafd91670b8105b1db5f0a1bfee_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 11899,
+      "signals": {
+        "sufficiency": 0.7528,
+        "chunk_agreement": 0.6044,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 11899,
+      "action": "generate",
+      "reason": "sufficiency 0.75 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 14837,
+      "draft_answer": "The IBM Prize of the Swiss Physical Society.",
+      "citations": [
+        "be7a68bb6b23992ff2ae8b4ee7c941d8cc19ba9b_fixed_0"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 14837,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 17302,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The evidence explicitly states Mesot was awarded the IBM Prize of the Swiss Physical Society in 1995, supporting the draft.",
+      "signals": {
+        "sufficiency": 0.7528,
+        "chunk_agreement": 0.6044,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.9011
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 17302,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 17302,
+      "action": "answer",
+      "answer": "The IBM Prize of the Swiss Physical Society.",
+      "citations": [
+        "be7a68bb6b23992ff2ae8b4ee7c941d8cc19ba9b_fixed_0"
+      ],
+      "confidence": 0.9011,
+      "conflict_flag": false,
+      "mode_used": "bm25",
+      "signals": {
+        "sufficiency": 0.7528,
+        "chunk_agreement": 0.6044,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.9011
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "The IBM Prize of the Swiss Physical Society.",
+    "citations": [
+      "be7a68bb6b23992ff2ae8b4ee7c941d8cc19ba9b_fixed_0"
+    ],
+    "confidence": 0.9011,
+    "conflict_flag": false,
+    "mode_used": "bm25",
+    "signals": {
+      "sufficiency": 0.7528,
+      "chunk_agreement": 0.6044,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.9011
+    }
+  }
+}

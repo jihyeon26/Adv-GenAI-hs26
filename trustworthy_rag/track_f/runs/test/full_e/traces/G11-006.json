@@ -1,0 +1,151 @@
+{
+  "qid": "G11-006",
+  "query": "Why was Didier Queloz awarded the 2019 Nobel Prize in Chemistry?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "didier queloz",
+      "nobel prize in chemistry",
+      "2019"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1082,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "didier queloz",
+        "nobel prize in chemistry",
+        "2019"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 11827,
+      "mode": "bm25",
+      "query": "Why was Didier Queloz awarded the 2019 Nobel Prize in Chemistry?",
+      "n_chunks": 8,
+      "top_ids": [
+        "b87f045fcc8f3bd544e4ec9996396d338bb3dc44_fixed_0",
+        "145c2b58f73f22de50cfc1a138371683c2ba8fad_fixed_2",
+        "9000d254504debce12854647a78a1a1a33f01b45_fixed_0",
+        "8a46d4438c5cf6f50d06b031ffc1dfc6da72ce8f_fixed_2",
+        "145c2b58f73f22de50cfc1a138371683c2ba8fad_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 11847,
+      "signals": {
+        "sufficiency": 0.7212,
+        "chunk_agreement": 0.7227,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 11847,
+      "action": "generate",
+      "reason": "sufficiency 0.72 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 19310,
+      "draft_answer": "The premise of the question is not supported by the chunks. According to the evidence, Didier Queloz was awarded the 2019 Nobel Prize in Physics (not Chemistry), together with his doctoral advisor Michel Mayor, for their 1995 discovery at the University of Geneva of the first exoplanet orbiting a solar-type star.",
+      "citations": [
+        "b87f045fcc8f3bd544e4ec9996396d338bb3dc44_fixed_0",
+        "145c2b58f73f22de50cfc1a138371683c2ba8fad_fixed_1",
+        "145c2b58f73f22de50cfc1a138371683c2ba8fad_fixed_2",
+        "9000d254504debce12854647a78a1a1a33f01b45_fixed_0"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 19311,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 22178,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The draft correctly notes the question's false premise and states Queloz won the 2019 Nobel Prize in Physics (not Chemistry) with Michel Mayor for discovering the first exoplanet orbiting a solar-type star in 1995 at the University of Geneva — all supported by the chunks.",
+      "signals": {
+        "sufficiency": 0.7212,
+        "chunk_agreement": 0.7227,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8885
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 22178,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 22178,
+      "action": "answer",
+      "answer": "The premise of the question is not supported by the chunks. According to the evidence, Didier Queloz was awarded the 2019 Nobel Prize in Physics (not Chemistry), together with his doctoral advisor Michel Mayor, for their 1995 discovery at the University of Geneva of the first exoplanet orbiting a solar-type star.",
+      "citations": [
+        "b87f045fcc8f3bd544e4ec9996396d338bb3dc44_fixed_0",
+        "145c2b58f73f22de50cfc1a138371683c2ba8fad_fixed_1",
+        "145c2b58f73f22de50cfc1a138371683c2ba8fad_fixed_2",
+        "9000d254504debce12854647a78a1a1a33f01b45_fixed_0"
+      ],
+      "confidence": 0.8885,
+      "conflict_flag": false,
+      "mode_used": "bm25",
+      "signals": {
+        "sufficiency": 0.7212,
+        "chunk_agreement": 0.7227,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8885
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "The premise of the question is not supported by the chunks. According to the evidence, Didier Queloz was awarded the 2019 Nobel Prize in Physics (not Chemistry), together with his doctoral advisor Michel Mayor, for their 1995 discovery at the University of Geneva of the first exoplanet orbiting a solar-type star.",
+    "citations": [
+      "b87f045fcc8f3bd544e4ec9996396d338bb3dc44_fixed_0",
+      "145c2b58f73f22de50cfc1a138371683c2ba8fad_fixed_1",
+      "145c2b58f73f22de50cfc1a138371683c2ba8fad_fixed_2",
+      "9000d254504debce12854647a78a1a1a33f01b45_fixed_0"
+    ],
+    "confidence": 0.8885,
+    "conflict_flag": false,
+    "mode_used": "bm25",
+    "signals": {
+      "sufficiency": 0.7212,
+      "chunk_agreement": 0.7227,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.8885
+    }
+  }
+}

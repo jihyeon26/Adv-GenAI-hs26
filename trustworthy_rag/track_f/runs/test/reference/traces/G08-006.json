@@ -1,0 +1,230 @@
+{
+  "qid": "G08-006",
+  "query": "How much tuition do international students pay at ETH Zurich from autumn 2025?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "eth zurich",
+      "international students",
+      "tuition",
+      "autumn 2025"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 945,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "eth zurich",
+        "international students",
+        "tuition",
+        "autumn 2025"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 1357,
+      "mode": "bm25",
+      "query": "How much tuition do international students pay at ETH Zurich from autumn 2025?",
+      "n_chunks": 8,
+      "top_ids": [
+        "6df21a1874bb1595e8a7fd89e814e68611c05125_fixed_0",
+        "a2a7e4349fa4540111187283009a9a0634f960db_fixed_6",
+        "85e52c673901dc5e8ffdfe4a584324be8c4005d6_fixed_0",
+        "438134546ab29f0265bf3115b4be9b28959d8f83_fixed_0",
+        "c046e67f5e9d3d833f9a1c2550c06b9ec661badb_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 1395,
+      "signals": {
+        "sufficiency": 0.6078,
+        "chunk_agreement": 0.6014,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 1395,
+      "action": "generate",
+      "reason": "sufficiency 0.61 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 5862,
+      "draft_answer": "The provided chunks do not state the specific tuition amount international students will pay at ETH Zurich from autumn 2025. They mention a past tuition fee increase (the first in 13 years since 2004) and a motion discussing differentiated fees based on parents' tax liability in Switzerland, but no figure for autumn 2025 is given.",
+      "citations": [
+        "6df21a1874bb1595e8a7fd89e814e68611c05125_fixed_0",
+        "85e52c673901dc5e8ffdfe4a584324be8c4005d6_fixed_0"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 5862,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 6578,
+      "rewritten_query": "ETH Zurich international student tuition fees costs autumn 2025 fall semester Swiss Federal Institute Technology Zurich",
+      "old_mode": "bm25",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 7211,
+      "mode": "voting",
+      "query": "ETH Zurich international student tuition fees costs autumn 2025 fall semester Swiss Federal Institute Technology Zurich",
+      "n_chunks": 8,
+      "top_ids": [
+        "6df21a1874bb1595e8a7fd89e814e68611c05125_fixed_0",
+        "85e52c673901dc5e8ffdfe4a584324be8c4005d6_fixed_0",
+        "8adacd9ad5e2ee98d5e97dfe98c7b2587a0694ba_fixed_0",
+        "6af37a5d24c787016f746ab4797012fcaf97d605_fixed_0",
+        "0f7148418e5ea89f8314d70b3f71fda2dd2fe932_fixed_2"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 7229,
+      "signals": {
+        "sufficiency": 0.6846,
+        "chunk_agreement": 0.709,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 7229,
+      "action": "generate",
+      "reason": "sufficiency 0.68 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 13234,
+      "draft_answer": "The provided chunks do not state the specific tuition fee amounts for international students at ETH Zurich for autumn 2025. The chunks mention that ETH tuition fees were increased for the first time in 13 years (since 2004), making them roughly comparable to the universities of Basel or Lucerne, and that a committee proposed allowing ETH and EPFL to charge differentiated fees (with non-Swiss-taxpayer students potentially paying up to three times more), but no concrete figures for the autumn 2025 semester or for international students are given.",
+      "citations": [
+        "6df21a1874bb1595e8a7fd89e814e68611c05125_fixed_0",
+        "85e52c673901dc5e8ffdfe4a584324be8c4005d6_fixed_0"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 13234,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 1
+    },
+    {
+      "step": "recover",
+      "t_ms": 13950,
+      "rewritten_query": "international students tuition fees costs ETH Zurich autumn fall 2025 Swiss Federal Institute of Technology Zurich",
+      "old_mode": "voting",
+      "new_mode": "graphrag",
+      "retries_left": 0
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 14002,
+      "mode": "graphrag",
+      "query": "international students tuition fees costs ETH Zurich autumn fall 2025 Swiss Federal Institute of Technology Zurich",
+      "n_chunks": 8,
+      "top_ids": [
+        "6df21a1874bb1595e8a7fd89e814e68611c05125_fixed_0",
+        "eda4721174a1ff5dc324b87b20686cd916e7997b_fixed_0",
+        "5a806b668caec4cf851a5ab15a0459c429e3fe1b_fixed_0",
+        "0f7148418e5ea89f8314d70b3f71fda2dd2fe932_fixed_2",
+        "6af37a5d24c787016f746ab4797012fcaf97d605_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 14030,
+      "signals": {
+        "sufficiency": 0.7022,
+        "chunk_agreement": 0.7719,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 14030,
+      "action": "generate",
+      "reason": "sufficiency 0.70 ≥ 0.40 → generate",
+      "retries_left": 0
+    },
+    {
+      "step": "generate",
+      "t_ms": 19026,
+      "draft_answer": "The provided chunks do not state the specific tuition fee amounts for international students at ETH Zurich for autumn/fall 2025. The chunks mention a historical tuition fee increase (the first in 13 years since 2004), noting that after the increase ETH's fees were roughly comparable to the Universities of Basel or Lucerne, slightly higher than the University of Zurich for Swiss students, and significantly lower than USI Lugano and the University of St. Gallen—but no concrete figures or international student rates for autumn 2025 are given.",
+      "citations": [
+        "6df21a1874bb1595e8a7fd89e814e68611c05125_fixed_0"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 19026,
+      "action": "abstain",
+      "reason": "generator found no supporting evidence → abstain",
+      "retries_left": 0
+    },
+    {
+      "step": "final",
+      "t_ms": 19026,
+      "action": "abstain",
+      "answer": null,
+      "abstain_reason": "generator found no supporting evidence → abstain",
+      "confidence": 0.0,
+      "mode_used": "graphrag",
+      "signals": {
+        "sufficiency": 0.7022,
+        "chunk_agreement": 0.7719,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    }
+  ],
+  "final": {
+    "action": "abstain",
+    "answer": null,
+    "abstain_reason": "generator found no supporting evidence → abstain",
+    "confidence": 0.0,
+    "mode_used": "graphrag",
+    "signals": {
+      "sufficiency": 0.7022,
+      "chunk_agreement": 0.7719,
+      "grounding": 0.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.0
+    }
+  }
+}

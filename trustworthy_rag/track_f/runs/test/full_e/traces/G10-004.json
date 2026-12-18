@@ -1,0 +1,147 @@
+{
+  "qid": "G10-004",
+  "query": "Which Nobel Prize-winning physicist joined ETH Zurich as a professor in 2021?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "nobel prize",
+      "physicist",
+      "eth zurich",
+      "2021"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 918,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "nobel prize",
+        "physicist",
+        "eth zurich",
+        "2021"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 12104,
+      "mode": "bm25",
+      "query": "Which Nobel Prize-winning physicist joined ETH Zurich as a professor in 2021?",
+      "n_chunks": 8,
+      "top_ids": [
+        "8a46d4438c5cf6f50d06b031ffc1dfc6da72ce8f_fixed_3",
+        "b48e365d7ea9716afe000d3e0297f0614bd8d5b0_fixed_3",
+        "145c2b58f73f22de50cfc1a138371683c2ba8fad_fixed_2",
+        "8a46d4438c5cf6f50d06b031ffc1dfc6da72ce8f_fixed_2",
+        "0a276447fe04147c612eb7f7349406207d04a6d0_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 12123,
+      "signals": {
+        "sufficiency": 0.8255,
+        "chunk_agreement": 0.7129,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 12123,
+      "action": "generate",
+      "reason": "sufficiency 0.83 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 18120,
+      "draft_answer": "Didier Queloz, a renowned planetary scientist and Nobel laureate (Nobel Prize in Physics 2019), joined ETH Zurich in 2021 to study the origins of life.",
+      "citations": [
+        "8a46d4438c5cf6f50d06b031ffc1dfc6da72ce8f_fixed_2",
+        "145c2b58f73f22de50cfc1a138371683c2ba8fad_fixed_2"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 18120,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 26314,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The draft's claims about Didier Queloz being a renowned planetary scientist, Nobel laureate (Physics 2019), joining ETH Zurich in 2021, and studying the origins of life are all directly supported by the evidence chunks.",
+      "signals": {
+        "sufficiency": 0.8255,
+        "chunk_agreement": 0.7129,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.9302
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 26314,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 26314,
+      "action": "answer",
+      "answer": "Didier Queloz, a renowned planetary scientist and Nobel laureate (Nobel Prize in Physics 2019), joined ETH Zurich in 2021 to study the origins of life.",
+      "citations": [
+        "8a46d4438c5cf6f50d06b031ffc1dfc6da72ce8f_fixed_2",
+        "145c2b58f73f22de50cfc1a138371683c2ba8fad_fixed_2"
+      ],
+      "confidence": 0.9302,
+      "conflict_flag": false,
+      "mode_used": "bm25",
+      "signals": {
+        "sufficiency": 0.8255,
+        "chunk_agreement": 0.7129,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.9302
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "Didier Queloz, a renowned planetary scientist and Nobel laureate (Nobel Prize in Physics 2019), joined ETH Zurich in 2021 to study the origins of life.",
+    "citations": [
+      "8a46d4438c5cf6f50d06b031ffc1dfc6da72ce8f_fixed_2",
+      "145c2b58f73f22de50cfc1a138371683c2ba8fad_fixed_2"
+    ],
+    "confidence": 0.9302,
+    "conflict_flag": false,
+    "mode_used": "bm25",
+    "signals": {
+      "sufficiency": 0.8255,
+      "chunk_agreement": 0.7129,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.9302
+    }
+  }
+}

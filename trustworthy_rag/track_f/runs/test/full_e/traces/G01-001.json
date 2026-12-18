@@ -1,0 +1,203 @@
+{
+  "qid": "G01-001",
+  "query": "Which discovery earned Didier Queloz the 2019 Nobel Prize in Physics, and who made it with him?",
+  "profile": {
+    "lang": "en",
+    "query_type": "multihop",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "didier queloz",
+      "2019 nobel prize in physics",
+      "discovery"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 11034,
+      "lang": "en",
+      "query_type": "multihop",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "didier queloz",
+        "2019 nobel prize in physics",
+        "discovery"
+      ],
+      "initial_mode": "graphrag"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 28346,
+      "mode": "graphrag",
+      "query": "Which discovery earned Didier Queloz the 2019 Nobel Prize in Physics, and who made it with him?",
+      "n_chunks": 8,
+      "top_ids": [
+        "24e0520ef0fd609aa6599ba3e5ad9d4b115c9a95_fixed_0",
+        "72d706bd48b3694b5033f5ae899e792c19e7634a_fixed_0",
+        "72d706bd48b3694b5033f5ae899e792c19e7634a_fixed_2",
+        "b48e365d7ea9716afe000d3e0297f0614bd8d5b0_fixed_3",
+        "c716a2b84d400f45eb0b421cce5180658c3a0009_fixed_5"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 29200,
+      "signals": {
+        "sufficiency": 0.5776,
+        "chunk_agreement": 0.6844,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 29200,
+      "action": "generate",
+      "reason": "sufficiency 0.58 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 32411,
+      "draft_answer": "The provided chunks do not describe Didier Queloz's discovery or his co-recipient of the 2019 Nobel Prize in Physics.",
+      "citations": [],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 32411,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 33331,
+      "rewritten_query": "Which exoplanet discovery earned Didier Queloz the 2019 Nobel Prize in Physics, and who were his collaborators in finding the first extrasolar planet around a sun-like star?",
+      "old_mode": "graphrag",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 46033,
+      "mode": "voting",
+      "query": "Which exoplanet discovery earned Didier Queloz the 2019 Nobel Prize in Physics, and who were his collaborators in finding the first extrasolar planet around a sun-like star?",
+      "n_chunks": 8,
+      "top_ids": [
+        "b87f045fcc8f3bd544e4ec9996396d338bb3dc44_fixed_0",
+        "9000d254504debce12854647a78a1a1a33f01b45_fixed_0",
+        "145c2b58f73f22de50cfc1a138371683c2ba8fad_fixed_2",
+        "2b04cba23ec3c1cd071a5b9490543c69058a42a9_fixed_2",
+        "145c2b58f73f22de50cfc1a138371683c2ba8fad_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 46052,
+      "signals": {
+        "sufficiency": 0.7985,
+        "chunk_agreement": 0.6592,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 46052,
+      "action": "generate",
+      "reason": "sufficiency 0.80 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 52685,
+      "draft_answer": "Didier Queloz earned the 2019 Nobel Prize in Physics for the 1995 discovery of the first exoplanet orbiting a sun-like (solar-type) star outside our solar system. His collaborator was his doctoral advisor, Michel Mayor, at the University of Geneva. The chunks do not give the specific name of the exoplanet itself.",
+      "citations": [
+        "b87f045fcc8f3bd544e4ec9996396d338bb3dc44_fixed_0",
+        "9000d254504debce12854647a78a1a1a33f01b45_fixed_0",
+        "145c2b58f73f22de50cfc1a138371683c2ba8fad_fixed_1"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 52685,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 1
+    },
+    {
+      "step": "verify",
+      "t_ms": 56334,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "All claims in the draft (1995 discovery, first exoplanet around a sun-like star, 2019 Nobel Prize, collaborator Michel Mayor as doctoral advisor at University of Geneva) are supported by the evidence chunks. The draft correctly notes the chunks do not name the specific exoplanet.",
+      "signals": {
+        "sufficiency": 0.7985,
+        "chunk_agreement": 0.6592,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.9194
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 56334,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 1
+    },
+    {
+      "step": "final",
+      "t_ms": 56334,
+      "action": "answer",
+      "answer": "Didier Queloz earned the 2019 Nobel Prize in Physics for the 1995 discovery of the first exoplanet orbiting a sun-like (solar-type) star outside our solar system. His collaborator was his doctoral advisor, Michel Mayor, at the University of Geneva. The chunks do not give the specific name of the exoplanet itself.",
+      "citations": [
+        "b87f045fcc8f3bd544e4ec9996396d338bb3dc44_fixed_0",
+        "9000d254504debce12854647a78a1a1a33f01b45_fixed_0",
+        "145c2b58f73f22de50cfc1a138371683c2ba8fad_fixed_1"
+      ],
+      "confidence": 0.9194,
+      "conflict_flag": false,
+      "mode_used": "voting",
+      "signals": {
+        "sufficiency": 0.7985,
+        "chunk_agreement": 0.6592,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.9194
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "Didier Queloz earned the 2019 Nobel Prize in Physics for the 1995 discovery of the first exoplanet orbiting a sun-like (solar-type) star outside our solar system. His collaborator was his doctoral advisor, Michel Mayor, at the University of Geneva. The chunks do not give the specific name of the exoplanet itself.",
+    "citations": [
+      "b87f045fcc8f3bd544e4ec9996396d338bb3dc44_fixed_0",
+      "9000d254504debce12854647a78a1a1a33f01b45_fixed_0",
+      "145c2b58f73f22de50cfc1a138371683c2ba8fad_fixed_1"
+    ],
+    "confidence": 0.9194,
+    "conflict_flag": false,
+    "mode_used": "voting",
+    "signals": {
+      "sufficiency": 0.7985,
+      "chunk_agreement": 0.6592,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.9194
+    }
+  }
+}

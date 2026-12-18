@@ -1,0 +1,147 @@
+{
+  "qid": "G06-006",
+  "query": "When did Walter Karlen become professor of mobile health systems at ETH Zurich?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "walter karlen",
+      "professor",
+      "mobile health systems",
+      "eth zurich"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1019,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "walter karlen",
+        "professor",
+        "mobile health systems",
+        "eth zurich"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 11488,
+      "mode": "bm25",
+      "query": "When did Walter Karlen become professor of mobile health systems at ETH Zurich?",
+      "n_chunks": 8,
+      "top_ids": [
+        "26105ff642db9b8513094e599096398960838d4c_fixed_0",
+        "eac1831643e683adbb42d885f2b5f6969716bf50_fixed_0",
+        "76828a20ece236af69be5b2a9469f8070f40a95e_fixed_1",
+        "0d525fb8639c9403d72defb11eb0785db3c93d14_fixed_1",
+        "a8ae1cb8fd4a2000545ee5466f558c28d4395b01_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 11507,
+      "signals": {
+        "sufficiency": 0.7754,
+        "chunk_agreement": 0.6451,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 11507,
+      "action": "generate",
+      "reason": "sufficiency 0.78 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 15766,
+      "draft_answer": "Walter Karlen has been professor of mobile health systems at the Department of Health Sciences and Technology (D-HEST) at ETH Zurich since October 2014.",
+      "citations": [
+        "26105ff642db9b8513094e599096398960838d4c_fixed_0",
+        "eac1831643e683adbb42d885f2b5f6969716bf50_fixed_0"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 15766,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 17814,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The draft's claims about Karlen being professor of mobile health systems at D-HEST since October 2014 are directly supported by the evidence chunks.",
+      "signals": {
+        "sufficiency": 0.7754,
+        "chunk_agreement": 0.6451,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.9102
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 17814,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 17814,
+      "action": "answer",
+      "answer": "Walter Karlen has been professor of mobile health systems at the Department of Health Sciences and Technology (D-HEST) at ETH Zurich since October 2014.",
+      "citations": [
+        "26105ff642db9b8513094e599096398960838d4c_fixed_0",
+        "eac1831643e683adbb42d885f2b5f6969716bf50_fixed_0"
+      ],
+      "confidence": 0.9102,
+      "conflict_flag": false,
+      "mode_used": "bm25",
+      "signals": {
+        "sufficiency": 0.7754,
+        "chunk_agreement": 0.6451,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.9102
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "Walter Karlen has been professor of mobile health systems at the Department of Health Sciences and Technology (D-HEST) at ETH Zurich since October 2014.",
+    "citations": [
+      "26105ff642db9b8513094e599096398960838d4c_fixed_0",
+      "eac1831643e683adbb42d885f2b5f6969716bf50_fixed_0"
+    ],
+    "confidence": 0.9102,
+    "conflict_flag": false,
+    "mode_used": "bm25",
+    "signals": {
+      "sufficiency": 0.7754,
+      "chunk_agreement": 0.6451,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.9102
+    }
+  }
+}

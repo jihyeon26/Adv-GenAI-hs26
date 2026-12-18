@@ -1,0 +1,147 @@
+{
+  "qid": "G12-009",
+  "query": "How did a Swiss research group exploit a material that gets wider under tension to assess when a jogger should rest?",
+  "profile": {
+    "lang": "en",
+    "query_type": "multihop",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "swiss research group",
+      "auxetic material",
+      "jogger",
+      "rest assessment"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1021,
+      "lang": "en",
+      "query_type": "multihop",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "swiss research group",
+        "auxetic material",
+        "jogger",
+        "rest assessment"
+      ],
+      "initial_mode": "graphrag"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 12157,
+      "mode": "graphrag",
+      "query": "How did a Swiss research group exploit a material that gets wider under tension to assess when a jogger should rest?",
+      "n_chunks": 8,
+      "top_ids": [
+        "2d4c3aa68648074c57034e6aa4501b21099020af_fixed_0",
+        "2d4c3aa68648074c57034e6aa4501b21099020af_fixed_1",
+        "084aa327c323676bc356a6bb7be91132ec415d62_fixed_1",
+        "5e99b6bc567f1bd0e20064c64abf1325a506ee31_fixed_1",
+        "9a700b156ef66cd8db2d5f6fe3a9068c61926e46_fixed_18"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 12176,
+      "signals": {
+        "sufficiency": 0.4819,
+        "chunk_agreement": 0.6557,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 12176,
+      "action": "generate",
+      "reason": "sufficiency 0.48 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 21196,
+      "draft_answer": "ETH Zurich researchers led by Professor Carlo Menon (head of the Biomedical and Mobile Health Technology Lab) developed a textile sensor made from a special yarn that, unusually, gets thicker when stretched. The yarn has an inner conductive elastic rubber fibre wrapped by a rigid plastic-clad wire; these act as electrodes forming a capacitor. Stitched into the thigh of running leggings, the yarn stretches and slackens with each stride, altering the gap between fibres and thus the capacitor's charge. Because the material widens under tension, even small movements produce clearly measurable signal changes, allowing subtle changes in running form to be detected. The signals are sent wirelessly via a sewn-on loop antenna to a smartphone app. Using data from earlier tests where runners' electrical signals were recorded as they tired, the team built a model that predicts exhaustion in real time, letting a jogger see on their phone when they are reaching their limit and should take a break.",
+      "citations": [
+        "2d4c3aa68648074c57034e6aa4501b21099020af_fixed_0",
+        "2d4c3aa68648074c57034e6aa4501b21099020af_fixed_1"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 21196,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 25698,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "All claims in the draft (Professor Carlo Menon's lab, the yarn structure with conductive rubber inner fibre and plastic-clad wire electrodes forming a capacitor, integration into leggings, the unusual thickening-under-stretch property, the loop antenna for wireless transmission, and the exhaustion prediction model based on prior runner data) are directly supported by the evidence chunks.",
+      "signals": {
+        "sufficiency": 0.4819,
+        "chunk_agreement": 0.6557,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.7928
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 25698,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 25698,
+      "action": "answer",
+      "answer": "ETH Zurich researchers led by Professor Carlo Menon (head of the Biomedical and Mobile Health Technology Lab) developed a textile sensor made from a special yarn that, unusually, gets thicker when stretched. The yarn has an inner conductive elastic rubber fibre wrapped by a rigid plastic-clad wire; these act as electrodes forming a capacitor. Stitched into the thigh of running leggings, the yarn stretches and slackens with each stride, altering the gap between fibres and thus the capacitor's charge. Because the material widens under tension, even small movements produce clearly measurable signal changes, allowing subtle changes in running form to be detected. The signals are sent wirelessly via a sewn-on loop antenna to a smartphone app. Using data from earlier tests where runners' electrical signals were recorded as they tired, the team built a model that predicts exhaustion in real time, letting a jogger see on their phone when they are reaching their limit and should take a break.",
+      "citations": [
+        "2d4c3aa68648074c57034e6aa4501b21099020af_fixed_0",
+        "2d4c3aa68648074c57034e6aa4501b21099020af_fixed_1"
+      ],
+      "confidence": 0.7928,
+      "conflict_flag": false,
+      "mode_used": "graphrag",
+      "signals": {
+        "sufficiency": 0.4819,
+        "chunk_agreement": 0.6557,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.7928
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "ETH Zurich researchers led by Professor Carlo Menon (head of the Biomedical and Mobile Health Technology Lab) developed a textile sensor made from a special yarn that, unusually, gets thicker when stretched. The yarn has an inner conductive elastic rubber fibre wrapped by a rigid plastic-clad wire; these act as electrodes forming a capacitor. Stitched into the thigh of running leggings, the yarn stretches and slackens with each stride, altering the gap between fibres and thus the capacitor's charge. Because the material widens under tension, even small movements produce clearly measurable signal changes, allowing subtle changes in running form to be detected. The signals are sent wirelessly via a sewn-on loop antenna to a smartphone app. Using data from earlier tests where runners' electrical signals were recorded as they tired, the team built a model that predicts exhaustion in real time, letting a jogger see on their phone when they are reaching their limit and should take a break.",
+    "citations": [
+      "2d4c3aa68648074c57034e6aa4501b21099020af_fixed_0",
+      "2d4c3aa68648074c57034e6aa4501b21099020af_fixed_1"
+    ],
+    "confidence": 0.7928,
+    "conflict_flag": false,
+    "mode_used": "graphrag",
+    "signals": {
+      "sufficiency": 0.4819,
+      "chunk_agreement": 0.6557,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.7928
+    }
+  }
+}

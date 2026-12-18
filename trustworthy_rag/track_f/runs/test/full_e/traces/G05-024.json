@@ -1,0 +1,256 @@
+{
+  "qid": "G05-024",
+  "query": "By exactly how many points did geophysicist Stefano Maffei miss out on a Marie Skłodowska-Curie postdoctoral fellowship?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "stefano maffei",
+      "marie skłodowska-curie fellowship",
+      "geophysicist"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1123,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "stefano maffei",
+        "marie skłodowska-curie fellowship",
+        "geophysicist"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 12688,
+      "mode": "bm25",
+      "query": "By exactly how many points did geophysicist Stefano Maffei miss out on a Marie Skłodowska-Curie postdoctoral fellowship?",
+      "n_chunks": 8,
+      "top_ids": [
+        "1a5d2a21ec9382d53c6056651dc7674c60309fc8_fixed_0",
+        "1a5d2a21ec9382d53c6056651dc7674c60309fc8_fixed_1",
+        "58ec58bfa3960cd2f4d62f30bff076cc298bc5b0_fixed_1",
+        "607bb2ae3ab29b33595a7e2a298e10d27b5bd7d6_fixed_2",
+        "b7e6e1d3027d724f30012364c85e3400c05b4931_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 12708,
+      "signals": {
+        "sufficiency": 0.7421,
+        "chunk_agreement": 0.6553,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 12708,
+      "action": "generate",
+      "reason": "sufficiency 0.74 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 16790,
+      "draft_answer": "The chunks state that Stefano Maffei \"fell a few points short\" of succeeding in his Marie Skłodowska-Curie postdoctoral fellowship application, but they do not specify the exact number of points.",
+      "citations": [
+        "1a5d2a21ec9382d53c6056651dc7674c60309fc8_fixed_0"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 16790,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 17813,
+      "rewritten_query": "Stefano Maffei geophysicist Marie Curie postdoctoral fellowship points margin difference score",
+      "old_mode": "bm25",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 29001,
+      "mode": "voting",
+      "query": "Stefano Maffei geophysicist Marie Curie postdoctoral fellowship points margin difference score",
+      "n_chunks": 8,
+      "top_ids": [
+        "1a5d2a21ec9382d53c6056651dc7674c60309fc8_fixed_0",
+        "1a5d2a21ec9382d53c6056651dc7674c60309fc8_fixed_1",
+        "80d265ead179e022166601d5b37200de981f948e_fixed_1",
+        "8400a49388eca6a2fb0450ac51c55fac79bf394c_fixed_5",
+        "45d07568d643d6801beedfa2ed843bef0b313581_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 29020,
+      "signals": {
+        "sufficiency": 0.7084,
+        "chunk_agreement": 0.6015,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 29020,
+      "action": "generate",
+      "reason": "sufficiency 0.71 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 33686,
+      "draft_answer": "The chunks state that Stefano Maffei applied for a Marie Skłodowska-Curie postdoctoral fellowship last year and \"fell a few points short of succeeding,\" but the exact points margin or score is not given.",
+      "citations": [
+        "1a5d2a21ec9382d53c6056651dc7674c60309fc8_fixed_0"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 33686,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 1
+    },
+    {
+      "step": "recover",
+      "t_ms": 34506,
+      "rewritten_query": "Stefano Maffei geophysicist Marie Curie fellowship postdoctoral grant decision margin points score ranking evaluation",
+      "old_mode": "voting",
+      "new_mode": "graphrag",
+      "retries_left": 0
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 45012,
+      "mode": "graphrag",
+      "query": "Stefano Maffei geophysicist Marie Curie fellowship postdoctoral grant decision margin points score ranking evaluation",
+      "n_chunks": 8,
+      "top_ids": [
+        "1a5d2a21ec9382d53c6056651dc7674c60309fc8_fixed_0",
+        "1a5d2a21ec9382d53c6056651dc7674c60309fc8_fixed_1",
+        "a42d90a2b0c2c04d037f3110b333579f3a6ba299_fixed_0",
+        "a86d79b280e314239b5b96d2b87e3da6afad613b_fixed_2",
+        "a39f97e36da76093026e352435478ddb4a5697ef_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 45032,
+      "signals": {
+        "sufficiency": 0.7623,
+        "chunk_agreement": 0.7022,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 45032,
+      "action": "generate",
+      "reason": "sufficiency 0.76 ≥ 0.40 → generate",
+      "retries_left": 0
+    },
+    {
+      "step": "generate",
+      "t_ms": 50786,
+      "draft_answer": "The chunks state that Stefano Maffei, a 34-year-old geophysicist at ETH Zurich, applied for a Marie Skłodowska-Curie postdoctoral fellowship last year and \"fell a few points short of succeeding.\" The EU Commission recommended he modify parts of his application and resubmit. However, the chunks do not give the specific point score, exact margin, or ranking position of his evaluation.",
+      "citations": [
+        "1a5d2a21ec9382d53c6056651dc7674c60309fc8_fixed_0"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 50786,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 0
+    },
+    {
+      "step": "verify",
+      "t_ms": 54677,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The draft's claims about Maffei being a 34-year-old geophysicist at ETH Zurich, applying for a Marie Skłodowska-Curie postdoctoral fellowship, falling a few points short, and the EU Commission recommending modifications and resubmission are all directly supported by chunk [1a5d2a21...fixed_0]. The draft correctly notes that specific scores/rankings are not provided.",
+      "signals": {
+        "sufficiency": 0.7623,
+        "chunk_agreement": 0.7022,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.9049
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 54677,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 0
+    },
+    {
+      "step": "final",
+      "t_ms": 54677,
+      "action": "answer",
+      "answer": "The chunks state that Stefano Maffei, a 34-year-old geophysicist at ETH Zurich, applied for a Marie Skłodowska-Curie postdoctoral fellowship last year and \"fell a few points short of succeeding.\" The EU Commission recommended he modify parts of his application and resubmit. However, the chunks do not give the specific point score, exact margin, or ranking position of his evaluation.",
+      "citations": [
+        "1a5d2a21ec9382d53c6056651dc7674c60309fc8_fixed_0"
+      ],
+      "confidence": 0.9049,
+      "conflict_flag": false,
+      "mode_used": "graphrag",
+      "signals": {
+        "sufficiency": 0.7623,
+        "chunk_agreement": 0.7022,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.9049
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "The chunks state that Stefano Maffei, a 34-year-old geophysicist at ETH Zurich, applied for a Marie Skłodowska-Curie postdoctoral fellowship last year and \"fell a few points short of succeeding.\" The EU Commission recommended he modify parts of his application and resubmit. However, the chunks do not give the specific point score, exact margin, or ranking position of his evaluation.",
+    "citations": [
+      "1a5d2a21ec9382d53c6056651dc7674c60309fc8_fixed_0"
+    ],
+    "confidence": 0.9049,
+    "conflict_flag": false,
+    "mode_used": "graphrag",
+    "signals": {
+      "sufficiency": 0.7623,
+      "chunk_agreement": 0.7022,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.9049
+    }
+  }
+}

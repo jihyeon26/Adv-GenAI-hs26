@@ -1,0 +1,147 @@
+{
+  "qid": "G05-014",
+  "query": "Which measure of GPS signal quality was affected by heavy rainfall and thunderstorms in the ETH study on detecting storms?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "gps signal quality",
+      "rainfall",
+      "thunderstorms",
+      "eth"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 918,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "gps signal quality",
+        "rainfall",
+        "thunderstorms",
+        "eth"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 12636,
+      "mode": "bm25",
+      "query": "Which measure of GPS signal quality was affected by heavy rainfall and thunderstorms in the ETH study on detecting storms?",
+      "n_chunks": 8,
+      "top_ids": [
+        "92b013d90e9216daea6bb10a5a926e8b7355f04f_fixed_0",
+        "92b013d90e9216daea6bb10a5a926e8b7355f04f_fixed_1",
+        "92b013d90e9216daea6bb10a5a926e8b7355f04f_fixed_2",
+        "9ec19cc9a1e320f98a490eb27d6a5cf542d1947e_fixed_0",
+        "92b013d90e9216daea6bb10a5a926e8b7355f04f_fixed_3"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 12656,
+      "signals": {
+        "sufficiency": 0.7842,
+        "chunk_agreement": 0.7677,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 12656,
+      "action": "generate",
+      "reason": "sufficiency 0.78 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 16587,
+      "draft_answer": "The signal-to-noise ratio (SNR) of the GPS signals was affected — it dropped considerably during the heavy rainfall and thunderstorms and returned to normal once the storm had passed.",
+      "citations": [
+        "92b013d90e9216daea6bb10a5a926e8b7355f04f_fixed_0",
+        "92b013d90e9216daea6bb10a5a926e8b7355f04f_fixed_1"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 16587,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 18531,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The draft's claims about SNR dropping during the storm and returning to normal afterward are directly supported by the evidence chunks.",
+      "signals": {
+        "sufficiency": 0.7842,
+        "chunk_agreement": 0.7677,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.9137
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 18531,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 18531,
+      "action": "answer",
+      "answer": "The signal-to-noise ratio (SNR) of the GPS signals was affected — it dropped considerably during the heavy rainfall and thunderstorms and returned to normal once the storm had passed.",
+      "citations": [
+        "92b013d90e9216daea6bb10a5a926e8b7355f04f_fixed_0",
+        "92b013d90e9216daea6bb10a5a926e8b7355f04f_fixed_1"
+      ],
+      "confidence": 0.9137,
+      "conflict_flag": false,
+      "mode_used": "bm25",
+      "signals": {
+        "sufficiency": 0.7842,
+        "chunk_agreement": 0.7677,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.9137
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "The signal-to-noise ratio (SNR) of the GPS signals was affected — it dropped considerably during the heavy rainfall and thunderstorms and returned to normal once the storm had passed.",
+    "citations": [
+      "92b013d90e9216daea6bb10a5a926e8b7355f04f_fixed_0",
+      "92b013d90e9216daea6bb10a5a926e8b7355f04f_fixed_1"
+    ],
+    "confidence": 0.9137,
+    "conflict_flag": false,
+    "mode_used": "bm25",
+    "signals": {
+      "sufficiency": 0.7842,
+      "chunk_agreement": 0.7677,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.9137
+    }
+  }
+}

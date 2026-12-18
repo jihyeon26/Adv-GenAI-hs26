@@ -1,0 +1,190 @@
+{
+  "qid": "G01-004",
+  "query": "What does Professor Müller at ETH research?",
+  "profile": {
+    "lang": "de",
+    "query_type": "entity",
+    "ambiguity_flag": true,
+    "ambiguity_reason": "Multiple professors with the surname Müller work at ETH Zurich; the query does not specify which one.",
+    "entities": [
+      "professor müller",
+      "eth zurich",
+      "research"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1468,
+      "lang": "de",
+      "query_type": "entity",
+      "ambiguity_flag": true,
+      "ambiguity_reason": "Multiple professors with the surname Müller work at ETH Zurich; the query does not specify which one.",
+      "entities": [
+        "professor müller",
+        "eth zurich",
+        "research"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 11618,
+      "mode": "bm25",
+      "query": "What does Professor Müller at ETH research?",
+      "n_chunks": 8,
+      "top_ids": [
+        "c162bf44790607e787fe7249fd1bb4af5b8a6a97_fixed_0",
+        "a715800560080d4014c4e5f67f3a555696a81631_fixed_1",
+        "212c7e570c295cdc83e98c6af76684e48d979746_fixed_3",
+        "62dc36ddf4cbceb0af5833874147f7764072332b_fixed_2",
+        "b1be7cde6f20f57319c0b29f7a3f61d6d5aaede4_fixed_2"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 11637,
+      "signals": {
+        "sufficiency": 0.6534,
+        "chunk_agreement": 0.6151,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 1,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 11637,
+      "action": "generate",
+      "reason": "sufficiency 0.65 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 22462,
+      "draft_answer": "The question is ambiguous because multiple Professors Müller at ETH Zurich are mentioned in the chunks:\n\n- Daniel Müller, professor of biophysics at the Biosystems Department (D-BSSE), researches molecular systems engineering, including 'molecular factories' and 'molecular vacuum cleaners' for applications like energy conversion and combating pollution or cell dysfunctions.\n- Ralph Müller, professor at the Institute for Biomechanics, works on ageing research (extending healthspan).\n- Cristina Müller, adjunct professor, conducts research in radiodiagnostics, focusing on radio-labelled small molecules targeting tumour-associated structures in ovarian and prostate cancer cells.\n- Adrian Müller, senior scientist (not stated as professor) at the Institute for Environmental Decisions, works on organic agriculture.\n- Peter Müller, professor of computer science, led the working group on the digitalisation strategy for ETH administration.",
+      "citations": [
+        "c162bf44790607e787fe7249fd1bb4af5b8a6a97_fixed_0",
+        "a715800560080d4014c4e5f67f3a555696a81631_fixed_1",
+        "212c7e570c295cdc83e98c6af76684e48d979746_fixed_3",
+        "62dc36ddf4cbceb0af5833874147f7764072332b_fixed_2",
+        "b1be7cde6f20f57319c0b29f7a3f61d6d5aaede4_fixed_2"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 22462,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 25430,
+      "grounded": true,
+      "grounding_score": 0.95,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "All claims about the various Professors Müller are supported by the evidence chunks. The draft correctly notes Adrian Müller is a senior scientist rather than professor. Minor: 'extending healthspan' is supported by chunk about Ralph Müller.",
+      "signals": {
+        "sufficiency": 0.6534,
+        "chunk_agreement": 0.6151,
+        "grounding": 0.95,
+        "contradiction": 0.0,
+        "ambiguity": 1,
+        "confidence": 0.8414
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 25430,
+      "action": "answer",
+      "reason": "grounded (score 0.95) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 25430,
+      "action": "answer",
+      "answer": "The question is ambiguous because multiple Professors Müller at ETH Zurich are mentioned in the chunks:\n\n- Daniel Müller, professor of biophysics at the Biosystems Department (D-BSSE), researches molecular systems engineering, including 'molecular factories' and 'molecular vacuum cleaners' for applications like energy conversion and combating pollution or cell dysfunctions.\n- Ralph Müller, professor at the Institute for Biomechanics, works on ageing research (extending healthspan).\n- Cristina Müller, adjunct professor, conducts research in radiodiagnostics, focusing on radio-labelled small molecules targeting tumour-associated structures in ovarian and prostate cancer cells.\n- Adrian Müller, senior scientist (not stated as professor) at the Institute for Environmental Decisions, works on organic agriculture.\n- Peter Müller, professor of computer science, led the working group on the digitalisation strategy for ETH administration.",
+      "citations": [
+        "c162bf44790607e787fe7249fd1bb4af5b8a6a97_fixed_0",
+        "a715800560080d4014c4e5f67f3a555696a81631_fixed_1",
+        "212c7e570c295cdc83e98c6af76684e48d979746_fixed_3",
+        "62dc36ddf4cbceb0af5833874147f7764072332b_fixed_2",
+        "b1be7cde6f20f57319c0b29f7a3f61d6d5aaede4_fixed_2"
+      ],
+      "confidence": 0.8414,
+      "conflict_flag": false,
+      "mode_used": "bm25",
+      "signals": {
+        "sufficiency": 0.6534,
+        "chunk_agreement": 0.6151,
+        "grounding": 0.95,
+        "contradiction": 0.0,
+        "ambiguity": 1,
+        "confidence": 0.8414
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 26332,
+      "action": "clarify",
+      "reason": "answer lists alternative readings → clarify instead"
+    },
+    {
+      "step": "final",
+      "t_ms": 26332,
+      "action": "clarify",
+      "answer": null,
+      "citations": [
+        "c162bf44790607e787fe7249fd1bb4af5b8a6a97_fixed_0",
+        "a715800560080d4014c4e5f67f3a555696a81631_fixed_1",
+        "212c7e570c295cdc83e98c6af76684e48d979746_fixed_3",
+        "62dc36ddf4cbceb0af5833874147f7764072332b_fixed_2",
+        "b1be7cde6f20f57319c0b29f7a3f61d6d5aaede4_fixed_2"
+      ],
+      "confidence": 0.8414,
+      "conflict_flag": false,
+      "mode_used": "bm25",
+      "signals": {
+        "sufficiency": 0.6534,
+        "chunk_agreement": 0.6151,
+        "grounding": 0.95,
+        "contradiction": 0.0,
+        "ambiguity": 1,
+        "confidence": 0.8414
+      },
+      "clarifying_question": "Which Professor Müller are you asking about — Daniel (biophysics/molecular systems), Ralph (ageing research), Cristina (cancer radiodiagnostics), or Peter (computer science)?",
+      "draft_answer": "The question is ambiguous because multiple Professors Müller at ETH Zurich are mentioned in the chunks:\n\n- Daniel Müller, professor of biophysics at the Biosystems Department (D-BSSE), researches molecular systems engineering, including 'molecular factories' and 'molecular vacuum cleaners' for applications like energy conversion and combating pollution or cell dysfunctions.\n- Ralph Müller, professor at the Institute for Biomechanics, works on ageing research (extending healthspan).\n- Cristina Müller, adjunct professor, conducts research in radiodiagnostics, focusing on radio-labelled small molecules targeting tumour-associated structures in ovarian and prostate cancer cells.\n- Adrian Müller, senior scientist (not stated as professor) at the Institute for Environmental Decisions, works on organic agriculture.\n- Peter Müller, professor of computer science, led the working group on the digitalisation strategy for ETH administration.",
+      "clarification_guard": true
+    }
+  ],
+  "final": {
+    "action": "clarify",
+    "answer": null,
+    "citations": [
+      "c162bf44790607e787fe7249fd1bb4af5b8a6a97_fixed_0",
+      "a715800560080d4014c4e5f67f3a555696a81631_fixed_1",
+      "212c7e570c295cdc83e98c6af76684e48d979746_fixed_3",
+      "62dc36ddf4cbceb0af5833874147f7764072332b_fixed_2",
+      "b1be7cde6f20f57319c0b29f7a3f61d6d5aaede4_fixed_2"
+    ],
+    "confidence": 0.8414,
+    "conflict_flag": false,
+    "mode_used": "bm25",
+    "signals": {
+      "sufficiency": 0.6534,
+      "chunk_agreement": 0.6151,
+      "grounding": 0.95,
+      "contradiction": 0.0,
+      "ambiguity": 1,
+      "confidence": 0.8414
+    },
+    "clarifying_question": "Which Professor Müller are you asking about — Daniel (biophysics/molecular systems), Ralph (ageing research), Cristina (cancer radiodiagnostics), or Peter (computer science)?",
+    "draft_answer": "The question is ambiguous because multiple Professors Müller at ETH Zurich are mentioned in the chunks:\n\n- Daniel Müller, professor of biophysics at the Biosystems Department (D-BSSE), researches molecular systems engineering, including 'molecular factories' and 'molecular vacuum cleaners' for applications like energy conversion and combating pollution or cell dysfunctions.\n- Ralph Müller, professor at the Institute for Biomechanics, works on ageing research (extending healthspan).\n- Cristina Müller, adjunct professor, conducts research in radiodiagnostics, focusing on radio-labelled small molecules targeting tumour-associated structures in ovarian and prostate cancer cells.\n- Adrian Müller, senior scientist (not stated as professor) at the Institute for Environmental Decisions, works on organic agriculture.\n- Peter Müller, professor of computer science, led the working group on the digitalisation strategy for ETH administration.",
+    "clarification_guard": true
+  }
+}

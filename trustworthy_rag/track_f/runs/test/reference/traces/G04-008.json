@@ -1,0 +1,198 @@
+{
+  "qid": "G04-008",
+  "query": "How many researchers work at the Singapore-ETH Centre?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "singapore-eth centre",
+      "researchers"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 863,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "singapore-eth centre",
+        "researchers"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 1157,
+      "mode": "bm25",
+      "query": "How many researchers work at the Singapore-ETH Centre?",
+      "n_chunks": 8,
+      "top_ids": [
+        "c7300ae50800e8f77617eb882d98d3b7c07d8179_fixed_0",
+        "7948f7310cc73b79733e8f353ea8085830f4d16a_fixed_3",
+        "2f103eab4183480cacc9a157e84002a2f2271487_fixed_3",
+        "3d9c5c4125e00fd0ee6d0b474975e90f851a9b52_fixed_0",
+        "ec198252381f78463f4b9207f9448f8d4f3f09e9_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 1195,
+      "signals": {
+        "sufficiency": 0.5942,
+        "chunk_agreement": 0.6037,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 1195,
+      "action": "generate",
+      "reason": "sufficiency 0.59 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 2660,
+      "draft_answer": "The provided evidence chunks do not contain information about the number of researchers at the Singapore-ETH Centre.",
+      "citations": [],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 2660,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 3580,
+      "rewritten_query": "How many researchers work at Singapore-ETH Centre OR Singapore ETH Centre OR SETHC OR researchers employed at Singapore ETH collaboration OR research staff Singapore ETH",
+      "old_mode": "bm25",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 4640,
+      "mode": "voting",
+      "query": "How many researchers work at Singapore-ETH Centre OR Singapore ETH Centre OR SETHC OR researchers employed at Singapore ETH collaboration OR research staff Singapore ETH",
+      "n_chunks": 8,
+      "top_ids": [
+        "050c5e55e2b9852bf0aacaf31f1d2c5388330cce_fixed_0",
+        "244aff1ea38fc4078a77db51ec4575fcf00ccd38_fixed_2",
+        "8b8b49078c963ff139fe9ab1dcaa20ad784cc1a1_fixed_0",
+        "3ea87b4ba49860bfd122a78dc1a176fdd88b931e_fixed_0",
+        "03fea4f0ddeec2afe5822586559306bfbac96628_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 4655,
+      "signals": {
+        "sufficiency": 0.8559,
+        "chunk_agreement": 0.7703,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 4655,
+      "action": "generate",
+      "reason": "sufficiency 0.86 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 7867,
+      "draft_answer": "The Singapore-ETH Centre (SEC) brings together around 350 researchers from various disciplines, according to one source. An earlier source cites around 300 researchers.",
+      "citations": [
+        "050c5e55e2b9852bf0aacaf31f1d2c5388330cce_fixed_0",
+        "3ea87b4ba49860bfd122a78dc1a176fdd88b931e_fixed_0"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 7868,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 1
+    },
+    {
+      "step": "verify",
+      "t_ms": 9931,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.6,
+      "unsupported_claims": [],
+      "reason": "Both figures (350 and 300 researchers) are directly supported by the evidence chunks. The chunks contradict each other on the exact number, which is reflected in the contradiction score.",
+      "signals": {
+        "sufficiency": 0.8559,
+        "chunk_agreement": 0.7703,
+        "grounding": 1.0,
+        "contradiction": 0.6,
+        "ambiguity": 0,
+        "confidence": 0.8224
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 9931,
+      "action": "answer",
+      "reason": "grounded (score 1.00) but evidence conflicts (contradiction 0.60) → answer with conflict flag",
+      "retries_left": 1
+    },
+    {
+      "step": "final",
+      "t_ms": 9931,
+      "action": "answer",
+      "answer": "The Singapore-ETH Centre (SEC) brings together around 350 researchers from various disciplines, according to one source. An earlier source cites around 300 researchers.",
+      "citations": [
+        "050c5e55e2b9852bf0aacaf31f1d2c5388330cce_fixed_0",
+        "3ea87b4ba49860bfd122a78dc1a176fdd88b931e_fixed_0"
+      ],
+      "confidence": 0.8224,
+      "conflict_flag": true,
+      "mode_used": "voting",
+      "signals": {
+        "sufficiency": 0.8559,
+        "chunk_agreement": 0.7703,
+        "grounding": 1.0,
+        "contradiction": 0.6,
+        "ambiguity": 0,
+        "confidence": 0.8224
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "The Singapore-ETH Centre (SEC) brings together around 350 researchers from various disciplines, according to one source. An earlier source cites around 300 researchers.",
+    "citations": [
+      "050c5e55e2b9852bf0aacaf31f1d2c5388330cce_fixed_0",
+      "3ea87b4ba49860bfd122a78dc1a176fdd88b931e_fixed_0"
+    ],
+    "confidence": 0.8224,
+    "conflict_flag": true,
+    "mode_used": "voting",
+    "signals": {
+      "sufficiency": 0.8559,
+      "chunk_agreement": 0.7703,
+      "grounding": 1.0,
+      "contradiction": 0.6,
+      "ambiguity": 0,
+      "confidence": 0.8224
+    }
+  }
+}

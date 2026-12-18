@@ -56,5 +56,6 @@ trustworthy_rag/
 └── heldout_test/                   # Step 4: final evaluation on the held-out test questions
     ├── data/Test_Execution_ONLY_v1.0.csv  # test questions as released (43 cases, no labels)
     ├── heldout_test.py             # loader: case id and question only
-    └── export_outputs.py           # baseline and improved outputs (CSV + decision traces) for submission
+    ├── export_outputs.py           # baseline and improved outputs (CSV + decision traces) for submission
+    └── submission/                 # G10_{baseline,improved}_answers.csv (traces: ../track_f/runs/test/)
 ```

@@ -1,0 +1,204 @@
+{
+  "qid": "G02-003",
+  "query": "Which gene variant linked to tendon stiffness is common in people of West African ancestry, and what disease does it protect against?",
+  "profile": {
+    "lang": "en",
+    "query_type": "multihop",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "gene variant",
+      "tendon stiffness",
+      "West African ancestry",
+      "disease protection"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 879,
+      "lang": "en",
+      "query_type": "multihop",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "gene variant",
+        "tendon stiffness",
+        "West African ancestry",
+        "disease protection"
+      ],
+      "initial_mode": "graphrag"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 11750,
+      "mode": "graphrag",
+      "query": "Which gene variant linked to tendon stiffness is common in people of West African ancestry, and what disease does it protect against?",
+      "n_chunks": 8,
+      "top_ids": [
+        "084aa327c323676bc356a6bb7be91132ec415d62_fixed_1",
+        "fd41420f46d7d6eaec4b9b9a22ee6b5c10828a54_fixed_0",
+        "5e73b93718d1e9512d52864ed7e4e6e9f7dec087_fixed_1",
+        "b391e9189684d3b2a19d0da5edf7de0f3e5d7cfa_fixed_1",
+        "01e560b8fd089259427a5e1e4924e525c0243a5e_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 11770,
+      "signals": {
+        "sufficiency": 0.5967,
+        "chunk_agreement": 0.6341,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 11770,
+      "action": "generate",
+      "reason": "sufficiency 0.60 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 16077,
+      "draft_answer": "The provided chunks do not identify the specific gene variant or the disease it protects against. They only mention that a gene variant related to tendon stiffness exists and has not yet been studied in elite athletes.",
+      "citations": [
+        "084aa327c323676bc356a6bb7be91132ec415d62_fixed_1"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 16077,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 16895,
+      "rewritten_query": "gene variant tendon stiffness West African ancestry protective disease fibrinogen FGA collagen cross-linking sickle cell disease protection",
+      "old_mode": "graphrag",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 28467,
+      "mode": "voting",
+      "query": "gene variant tendon stiffness West African ancestry protective disease fibrinogen FGA collagen cross-linking sickle cell disease protection",
+      "n_chunks": 8,
+      "top_ids": [
+        "084aa327c323676bc356a6bb7be91132ec415d62_fixed_0",
+        "084aa327c323676bc356a6bb7be91132ec415d62_fixed_1",
+        "3142def7abef8a9d8d2176c45056d8fc980361c1_fixed_1",
+        "9ab12877c5808c797792f8cbb78523f9737c4bc5_fixed_0",
+        "00fb983dcb630cfd35607721f2f412dede6d8870_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 28486,
+      "signals": {
+        "sufficiency": 0.6866,
+        "chunk_agreement": 0.6257,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 28486,
+      "action": "generate",
+      "reason": "sufficiency 0.69 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 34622,
+      "draft_answer": "The question's premise is not fully supported by the chunks. The gene variant described is E756DEL in the PIEZO1 ion channel protein, which is clustered in individuals of West African ancestry (carried by about one-third of people of African descent). According to the chunks, this variant protects carriers from severe cases of malaria — not sickle cell disease — and is also associated with stiffer tendons and better jumping performance. The chunks do not mention fibrinogen (FGA), collagen cross-linking, or sickle cell disease in connection with this variant.",
+      "citations": [
+        "084aa327c323676bc356a6bb7be91132ec415d62_fixed_0",
+        "084aa327c323676bc356a6bb7be91132ec415d62_fixed_1"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 34622,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 1
+    },
+    {
+      "step": "verify",
+      "t_ms": 38296,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The draft accurately reflects the evidence: E756DEL in PIEZO1, clustered in West African ancestry, protects from malaria (not sickle cell), and associated with stiffer tendons and better jumping. It correctly notes the chunks do not mention FGA, collagen cross-linking, or sickle cell disease.",
+      "signals": {
+        "sufficiency": 0.6866,
+        "chunk_agreement": 0.6257,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8746
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 38296,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 1
+    },
+    {
+      "step": "final",
+      "t_ms": 38296,
+      "action": "answer",
+      "answer": "The question's premise is not fully supported by the chunks. The gene variant described is E756DEL in the PIEZO1 ion channel protein, which is clustered in individuals of West African ancestry (carried by about one-third of people of African descent). According to the chunks, this variant protects carriers from severe cases of malaria — not sickle cell disease — and is also associated with stiffer tendons and better jumping performance. The chunks do not mention fibrinogen (FGA), collagen cross-linking, or sickle cell disease in connection with this variant.",
+      "citations": [
+        "084aa327c323676bc356a6bb7be91132ec415d62_fixed_0",
+        "084aa327c323676bc356a6bb7be91132ec415d62_fixed_1"
+      ],
+      "confidence": 0.8746,
+      "conflict_flag": false,
+      "mode_used": "voting",
+      "signals": {
+        "sufficiency": 0.6866,
+        "chunk_agreement": 0.6257,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8746
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "The question's premise is not fully supported by the chunks. The gene variant described is E756DEL in the PIEZO1 ion channel protein, which is clustered in individuals of West African ancestry (carried by about one-third of people of African descent). According to the chunks, this variant protects carriers from severe cases of malaria — not sickle cell disease — and is also associated with stiffer tendons and better jumping performance. The chunks do not mention fibrinogen (FGA), collagen cross-linking, or sickle cell disease in connection with this variant.",
+    "citations": [
+      "084aa327c323676bc356a6bb7be91132ec415d62_fixed_0",
+      "084aa327c323676bc356a6bb7be91132ec415d62_fixed_1"
+    ],
+    "confidence": 0.8746,
+    "conflict_flag": false,
+    "mode_used": "voting",
+    "signals": {
+      "sufficiency": 0.6866,
+      "chunk_agreement": 0.6257,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.8746
+    }
+  }
+}

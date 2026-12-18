@@ -1,0 +1,140 @@
+{
+  "qid": "G10-010",
+  "query": "What was the theme of Scientifica in 2013?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "scientifica",
+      "2013"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 816,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "scientifica",
+        "2013"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 10643,
+      "mode": "bm25",
+      "query": "What was the theme of Scientifica in 2013?",
+      "n_chunks": 8,
+      "top_ids": [
+        "9f1ecc149aecc24e4f94260a24081870cd89d043_fixed_0",
+        "e5bec502a047cef7026188464803a6b69e284597_fixed_0",
+        "c29b5b128a9b64258606c84aaae5acbeaeb1286f_fixed_0",
+        "cec9e1d36d1225e5fe852904d4310569b8f4ca5f_fixed_0",
+        "6d3d151e1c4de30db8f6d37c4a136e9799c770fa_fixed_9"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 10663,
+      "signals": {
+        "sufficiency": 0.8082,
+        "chunk_agreement": 0.7254,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 10663,
+      "action": "generate",
+      "reason": "sufficiency 0.81 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 12284,
+      "draft_answer": "The theme of Scientifica 2013 was \"risk\" (risiko).",
+      "citations": [
+        "6d3d151e1c4de30db8f6d37c4a136e9799c770fa_fixed_9"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 12284,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 14436,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The evidence chunk 6d3d151e explicitly states that Scientifica 2013 had the theme 'risiko' (risk), directly supporting the draft answer.",
+      "signals": {
+        "sufficiency": 0.8082,
+        "chunk_agreement": 0.7254,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.9233
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 14436,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 14436,
+      "action": "answer",
+      "answer": "The theme of Scientifica 2013 was \"risk\" (risiko).",
+      "citations": [
+        "6d3d151e1c4de30db8f6d37c4a136e9799c770fa_fixed_9"
+      ],
+      "confidence": 0.9233,
+      "conflict_flag": false,
+      "mode_used": "bm25",
+      "signals": {
+        "sufficiency": 0.8082,
+        "chunk_agreement": 0.7254,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.9233
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "The theme of Scientifica 2013 was \"risk\" (risiko).",
+    "citations": [
+      "6d3d151e1c4de30db8f6d37c4a136e9799c770fa_fixed_9"
+    ],
+    "confidence": 0.9233,
+    "conflict_flag": false,
+    "mode_used": "bm25",
+    "signals": {
+      "sufficiency": 0.8082,
+      "chunk_agreement": 0.7254,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.9233
+    }
+  }
+}

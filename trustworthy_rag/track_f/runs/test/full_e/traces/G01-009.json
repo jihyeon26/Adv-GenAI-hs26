@@ -1,0 +1,228 @@
+{
+  "qid": "G01-009",
+  "query": "How much does the walking robot ANYmal cost?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "anymal",
+      "walking robot",
+      "cost"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1041,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "anymal",
+        "walking robot",
+        "cost"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 11175,
+      "mode": "bm25",
+      "query": "How much does the walking robot ANYmal cost?",
+      "n_chunks": 8,
+      "top_ids": [
+        "a6ff7d05fd604abccf4cd8baff850f3fcb8e2bc9_fixed_2",
+        "9c7ef00e2b912b79fbae73d0a623146446f6b993_fixed_2",
+        "16ae1ae070da8a787290e2a80696a5a413fb32e2_fixed_1",
+        "fe9f5ad0831ca3aa23c29de7ecb3b906f191e0ab_fixed_0",
+        "b75d56cf9fddf38b3b9da3c50449578c84f8fc37_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 11193,
+      "signals": {
+        "sufficiency": 0.7008,
+        "chunk_agreement": 0.7246,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 11193,
+      "action": "generate",
+      "reason": "sufficiency 0.70 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 16299,
+      "draft_answer": "The provided chunks do not state a specific price for the ANYmal robot. One chunk only quotes Fankhauser saying \"it's an expensive machine,\" without giving a figure.",
+      "citations": [
+        "a6ff7d05fd604abccf4cd8baff850f3fcb8e2bc9_fixed_2"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 16299,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 17015,
+      "rewritten_query": "ANYmal quadruped robot price cost purchase",
+      "old_mode": "bm25",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 27509,
+      "mode": "voting",
+      "query": "ANYmal quadruped robot price cost purchase",
+      "n_chunks": 8,
+      "top_ids": [
+        "a6ff7d05fd604abccf4cd8baff850f3fcb8e2bc9_fixed_1",
+        "a6ff7d05fd604abccf4cd8baff850f3fcb8e2bc9_fixed_2",
+        "16ae1ae070da8a787290e2a80696a5a413fb32e2_fixed_1",
+        "9c7ef00e2b912b79fbae73d0a623146446f6b993_fixed_2",
+        "b75d56cf9fddf38b3b9da3c50449578c84f8fc37_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 27527,
+      "signals": {
+        "sufficiency": 0.685,
+        "chunk_agreement": 0.7793,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 27527,
+      "action": "generate",
+      "reason": "sufficiency 0.69 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 32172,
+      "draft_answer": "The chunks do not state a price or purchase cost for the ANYmal quadruped robot. They only describe it qualitatively as \"an expensive machine\" (quoting Fankhauser), but give no specific figure.",
+      "citations": [
+        "a6ff7d05fd604abccf4cd8baff850f3fcb8e2bc9_fixed_2"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 32172,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 1
+    },
+    {
+      "step": "recover",
+      "t_ms": 32784,
+      "rewritten_query": "ANYmal quadruped robot price cost specifications",
+      "old_mode": "voting",
+      "new_mode": "graphrag",
+      "retries_left": 0
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 42355,
+      "mode": "graphrag",
+      "query": "ANYmal quadruped robot price cost specifications",
+      "n_chunks": 8,
+      "top_ids": [
+        "a6ff7d05fd604abccf4cd8baff850f3fcb8e2bc9_fixed_1",
+        "16ae1ae070da8a787290e2a80696a5a413fb32e2_fixed_1",
+        "9c7ef00e2b912b79fbae73d0a623146446f6b993_fixed_2",
+        "e31abd58569b82ea1b3ce8c7158f1d827e604180_fixed_1",
+        "cf79b5f61da5c3fe2894ca4f614280834096dc8f_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 42374,
+      "signals": {
+        "sufficiency": 0.592,
+        "chunk_agreement": 0.7472,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 42374,
+      "action": "generate",
+      "reason": "sufficiency 0.59 ≥ 0.40 → generate",
+      "retries_left": 0
+    },
+    {
+      "step": "generate",
+      "t_ms": 49710,
+      "draft_answer": "The provided chunks do not state a price or detailed technical specifications for the ANYmal quadruped robot. They describe its origins (first prototype completed in 2015, spin-off AnyBotics founded in 2016), its capabilities (laser sensors and cameras, LED lights, machine learning for obstacle navigation), and use cases (sewer inspection, offshore platforms, mines, the DARPA Subterranean Challenge), but no cost or formal spec sheet is given.",
+      "citations": [
+        "a6ff7d05fd604abccf4cd8baff850f3fcb8e2bc9_fixed_1",
+        "16ae1ae070da8a787290e2a80696a5a413fb32e2_fixed_1",
+        "cf79b5f61da5c3fe2894ca4f614280834096dc8f_fixed_0"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 49710,
+      "action": "abstain",
+      "reason": "generator found no supporting evidence → abstain",
+      "retries_left": 0
+    },
+    {
+      "step": "final",
+      "t_ms": 49710,
+      "action": "abstain",
+      "answer": null,
+      "abstain_reason": "generator found no supporting evidence → abstain",
+      "confidence": 0.0,
+      "mode_used": "graphrag",
+      "signals": {
+        "sufficiency": 0.592,
+        "chunk_agreement": 0.7472,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    }
+  ],
+  "final": {
+    "action": "abstain",
+    "answer": null,
+    "abstain_reason": "generator found no supporting evidence → abstain",
+    "confidence": 0.0,
+    "mode_used": "graphrag",
+    "signals": {
+      "sufficiency": 0.592,
+      "chunk_agreement": 0.7472,
+      "grounding": 0.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.0
+    }
+  }
+}

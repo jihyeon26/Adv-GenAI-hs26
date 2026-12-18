@@ -1,0 +1,220 @@
+{
+  "qid": "G01-001",
+  "query": "Which discovery earned Didier Queloz the 2019 Nobel Prize in Physics, and who made it with him?",
+  "profile": {
+    "lang": "en",
+    "query_type": "multihop",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "didier queloz",
+      "nobel prize in physics",
+      "2019"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 12928,
+      "lang": "en",
+      "query_type": "multihop",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "didier queloz",
+        "nobel prize in physics",
+        "2019"
+      ],
+      "initial_mode": "graphrag"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 21194,
+      "mode": "graphrag",
+      "query": "Which discovery earned Didier Queloz the 2019 Nobel Prize in Physics, and who made it with him?",
+      "n_chunks": 8,
+      "top_ids": [
+        "24e0520ef0fd609aa6599ba3e5ad9d4b115c9a95_fixed_0",
+        "1f06442a2974c0246d352d4fc52eb5dbf573c122_fixed_0",
+        "f7f24fc4b9c131b32ea73051b0a7b1e8cdd9be36_fixed_2",
+        "867192fbdf16805e098ca4bed700458aaf21796b_fixed_1",
+        "5519e355426644c9a9bb93436893bb7e367feaf3_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 22143,
+      "signals": {
+        "sufficiency": 0.5065,
+        "chunk_agreement": 0.7022,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 22143,
+      "action": "generate",
+      "reason": "sufficiency 0.51 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 24586,
+      "draft_answer": "The provided chunks do not contain information about Didier Queloz or the 2019 Nobel Prize in Physics.",
+      "citations": [],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 24586,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 25405,
+      "rewritten_query": "Didier Queloz exoplanet discovery 51 Pegasi b Nobel Prize Physics 2019 Michel Mayor",
+      "old_mode": "graphrag",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 29193,
+      "mode": "voting",
+      "query": "Didier Queloz exoplanet discovery 51 Pegasi b Nobel Prize Physics 2019 Michel Mayor",
+      "n_chunks": 8,
+      "top_ids": [
+        "c992cdc421d3ad62bafef4c9da2caa44921c43d1_fixed_0",
+        "ef463f958a710c5feef5b0f5dd607d5ed7fad758_fixed_0",
+        "72d706bd48b3694b5033f5ae899e792c19e7634a_fixed_1",
+        "126a5467948a2a9ac7e09cbd8b9c3395f4086f0d_fixed_0",
+        "b48e365d7ea9716afe000d3e0297f0614bd8d5b0_fixed_2"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 29261,
+      "signals": {
+        "sufficiency": 0.4907,
+        "chunk_agreement": 0.6824,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 29261,
+      "action": "generate",
+      "reason": "sufficiency 0.49 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 32369,
+      "draft_answer": "The provided chunks do not mention Didier Queloz, Michel Mayor, the discovery of 51 Pegasi b, or the 2019 Nobel Prize in Physics. The chunks discuss ETH Zurich's LIFE exoplanet mission, gravity research, fourth-dimension physics, and black holes, but none address the specific question.",
+      "citations": [],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 32369,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 1
+    },
+    {
+      "step": "recover",
+      "t_ms": 33085,
+      "rewritten_query": "exoplanet discovery 51 Pegasi b Didier Queloz Michel Mayor 2019 Nobel Prize Physics",
+      "old_mode": "voting",
+      "new_mode": "confidence",
+      "retries_left": 0
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 36259,
+      "mode": "confidence",
+      "query": "exoplanet discovery 51 Pegasi b Didier Queloz Michel Mayor 2019 Nobel Prize Physics",
+      "n_chunks": 8,
+      "top_ids": [
+        "c992cdc421d3ad62bafef4c9da2caa44921c43d1_fixed_0",
+        "ef463f958a710c5feef5b0f5dd607d5ed7fad758_fixed_0",
+        "72d706bd48b3694b5033f5ae899e792c19e7634a_fixed_1",
+        "126a5467948a2a9ac7e09cbd8b9c3395f4086f0d_fixed_0",
+        "b48e365d7ea9716afe000d3e0297f0614bd8d5b0_fixed_2"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 36273,
+      "signals": {
+        "sufficiency": 0.4947,
+        "chunk_agreement": 0.6824,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 36273,
+      "action": "generate",
+      "reason": "sufficiency 0.49 ≥ 0.40 → generate",
+      "retries_left": 0
+    },
+    {
+      "step": "generate",
+      "t_ms": 39332,
+      "draft_answer": "The provided chunks do not contain information about the 1995 discovery of exoplanet 51 Pegasi b by Didier Queloz and Michel Mayor or their 2019 Nobel Prize in Physics. The chunks discuss ETH Zurich's exoplanet-related research (e.g., the LIFE mission led by Sascha Quanz and Adrian Glauser) but not the specific topic asked.",
+      "citations": [],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 39332,
+      "action": "abstain",
+      "reason": "generator found no supporting evidence → abstain",
+      "retries_left": 0
+    },
+    {
+      "step": "final",
+      "t_ms": 39332,
+      "action": "abstain",
+      "answer": null,
+      "abstain_reason": "generator found no supporting evidence → abstain",
+      "confidence": 0.0,
+      "mode_used": "confidence",
+      "signals": {
+        "sufficiency": 0.4947,
+        "chunk_agreement": 0.6824,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    }
+  ],
+  "final": {
+    "action": "abstain",
+    "answer": null,
+    "abstain_reason": "generator found no supporting evidence → abstain",
+    "confidence": 0.0,
+    "mode_used": "confidence",
+    "signals": {
+      "sufficiency": 0.4947,
+      "chunk_agreement": 0.6824,
+      "grounding": 0.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.0
+    }
+  }
+}

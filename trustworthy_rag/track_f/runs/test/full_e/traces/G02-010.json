@@ -1,0 +1,140 @@
+{
+  "qid": "G02-010",
+  "query": "Who won the Rossler Prize in 2013, and for what research?",
+  "profile": {
+    "lang": "en",
+    "query_type": "multihop",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "rossler prize",
+      "2013"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 817,
+      "lang": "en",
+      "query_type": "multihop",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "rossler prize",
+        "2013"
+      ],
+      "initial_mode": "graphrag"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 15757,
+      "mode": "graphrag",
+      "query": "Who won the Rossler Prize in 2013, and for what research?",
+      "n_chunks": 8,
+      "top_ids": [
+        "a258363537b61248385d305a8fa44056ad11203f_fixed_1",
+        "add82cd39c8a8ca675ce03297b1d5b88035062a0_fixed_7",
+        "add82cd39c8a8ca675ce03297b1d5b88035062a0_fixed_1",
+        "dd06ade45ab0f7bdf4cc0b7a10bbf64e1f3274b5_fixed_0",
+        "f7f24fc4b9c131b32ea73051b0a7b1e8cdd9be36_fixed_2"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 15776,
+      "signals": {
+        "sufficiency": 0.6335,
+        "chunk_agreement": 0.677,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 15776,
+      "action": "generate",
+      "reason": "sufficiency 0.63 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 21500,
+      "draft_answer": "Olivier Voinnet won the Rössler Prize in 2013. He was awarded the CHF 200,000 prize for his research on RNA interference (RNAi), including his discovery as a PhD student of how plants use RNAi to defend themselves against viral infection, his 1997 demonstration that RNAi can spread throughout the whole plant to confer immunity against viruses, and his ongoing work on the antiviral roles of RNAi in mammalian cells.",
+      "citations": [
+        "dd06ade45ab0f7bdf4cc0b7a10bbf64e1f3274b5_fixed_0"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 21500,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 25494,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "All claims in the draft—Voinnet winning the Rössler Prize, the CHF 200,000 amount, his PhD discovery of plant RNAi antiviral defense, the 1997 demonstration of RNAi spreading through the plant, and his ongoing work on antiviral RNAi in mammalian cells—are directly supported by chunk dd06ade4.",
+      "signals": {
+        "sufficiency": 0.6335,
+        "chunk_agreement": 0.677,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8534
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 25494,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 25494,
+      "action": "answer",
+      "answer": "Olivier Voinnet won the Rössler Prize in 2013. He was awarded the CHF 200,000 prize for his research on RNA interference (RNAi), including his discovery as a PhD student of how plants use RNAi to defend themselves against viral infection, his 1997 demonstration that RNAi can spread throughout the whole plant to confer immunity against viruses, and his ongoing work on the antiviral roles of RNAi in mammalian cells.",
+      "citations": [
+        "dd06ade45ab0f7bdf4cc0b7a10bbf64e1f3274b5_fixed_0"
+      ],
+      "confidence": 0.8534,
+      "conflict_flag": false,
+      "mode_used": "graphrag",
+      "signals": {
+        "sufficiency": 0.6335,
+        "chunk_agreement": 0.677,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8534
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "Olivier Voinnet won the Rössler Prize in 2013. He was awarded the CHF 200,000 prize for his research on RNA interference (RNAi), including his discovery as a PhD student of how plants use RNAi to defend themselves against viral infection, his 1997 demonstration that RNAi can spread throughout the whole plant to confer immunity against viruses, and his ongoing work on the antiviral roles of RNAi in mammalian cells.",
+    "citations": [
+      "dd06ade45ab0f7bdf4cc0b7a10bbf64e1f3274b5_fixed_0"
+    ],
+    "confidence": 0.8534,
+    "conflict_flag": false,
+    "mode_used": "graphrag",
+    "signals": {
+      "sufficiency": 0.6335,
+      "chunk_agreement": 0.677,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.8534
+    }
+  }
+}

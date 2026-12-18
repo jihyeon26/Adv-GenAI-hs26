@@ -1,0 +1,205 @@
+{
+  "qid": "G11-010",
+  "query": "Welches neue Center soll Didier Queloz an der ETH als designated director aufbauen, und how many departments sind beteiligt?",
+  "profile": {
+    "lang": "de",
+    "query_type": "multihop",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "didier queloz",
+      "eth",
+      "center",
+      "designated director"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 871,
+      "lang": "de",
+      "query_type": "multihop",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "didier queloz",
+        "eth",
+        "center",
+        "designated director"
+      ],
+      "initial_mode": "graphrag"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 976,
+      "mode": "graphrag",
+      "query": "Welches neue Center soll Didier Queloz an der ETH als designated director aufbauen, und how many departments sind beteiligt?",
+      "n_chunks": 8,
+      "top_ids": [
+        "6f52558af9e6ddbb55bf4a3b51a5f78b479323e8_fixed_1",
+        "cd96de51db47f74f8dc0230a4efb24d1f8b214cb_fixed_2",
+        "9583376a7d5459197ba06739a3739d52af91adfb_fixed_1",
+        "93564faa2e085f66fefcbfd712852586db865cde_fixed_0",
+        "47f707c9a3a07d8e977e7737f2ff4ac3d0d4c824_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 1018,
+      "signals": {
+        "sufficiency": 0.6011,
+        "chunk_agreement": 0.7592,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 1018,
+      "action": "generate",
+      "reason": "sufficiency 0.60 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 3230,
+      "draft_answer": "Die bereitgestellten Chunks enthalten keine Informationen zu Didier Queloz oder einem neuen Center, das er als designated director an der ETH aufbauen soll.",
+      "citations": [],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 3230,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 3882,
+      "rewritten_query": "center for exoplanet research Didier Queloz ETH Zurich director departments involved funding",
+      "old_mode": "graphrag",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 4606,
+      "mode": "voting",
+      "query": "center for exoplanet research Didier Queloz ETH Zurich director departments involved funding",
+      "n_chunks": 8,
+      "top_ids": [
+        "b87f045fcc8f3bd544e4ec9996396d338bb3dc44_fixed_0",
+        "fe974c8e3962883630d1ef68fdf19f3c83bae1b4_fixed_0",
+        "c992cdc421d3ad62bafef4c9da2caa44921c43d1_fixed_0",
+        "58ec58bfa3960cd2f4d62f30bff076cc298bc5b0_fixed_0",
+        "ef463f958a710c5feef5b0f5dd607d5ed7fad758_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 4634,
+      "signals": {
+        "sufficiency": 0.6775,
+        "chunk_agreement": 0.7078,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 4634,
+      "action": "generate",
+      "reason": "sufficiency 0.68 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 13277,
+      "draft_answer": "The evidence does not describe a specific \"Center for Exoplanet Research\" at ETH Zurich directed by Didier Queloz. The chunks indicate that Queloz is affiliated with the University of Geneva and the University of Cambridge's Cavendish Laboratory, and won the 2019 Nobel Prize in Physics with Michel Mayor for discovering the first exoplanet orbiting a solar-type star. Related ETH Zurich exoplanet work is carried out at the Institute for Particle Physics and Astrophysics, notably through the LIFE (Large Interferometer For Exoplanets) initiative led by ETH Zurich, with Sascha Quanz (head of the Exoplanets and Habitability group) and senior scientist Adrian Glauser. A collaboration with the University of Zurich is also mentioned. Funding noted includes a contribution of nearly three million euros from the Swiss government toward a LIFE laboratory experiment. The chunks do not name a director of a dedicated exoplanet center, nor list all departments involved or a complete funding picture.",
+      "citations": [
+        "b87f045fcc8f3bd544e4ec9996396d338bb3dc44_fixed_0",
+        "c992cdc421d3ad62bafef4c9da2caa44921c43d1_fixed_0",
+        "ef463f958a710c5feef5b0f5dd607d5ed7fad758_fixed_0"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 13277,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 1
+    },
+    {
+      "step": "verify",
+      "t_ms": 16748,
+      "grounded": true,
+      "grounding_score": 0.95,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The draft accurately reflects the evidence: Queloz's affiliations and Nobel Prize, the LIFE initiative led by ETH Zurich with Quanz and Glauser at the Institute for Particle Physics and Astrophysics, the University of Zurich collaboration, and the ~3 million euro Swiss government funding. It correctly notes the absence of a named director or complete department/funding list.",
+      "signals": {
+        "sufficiency": 0.6775,
+        "chunk_agreement": 0.7078,
+        "grounding": 0.95,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.851
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 16748,
+      "action": "answer",
+      "reason": "grounded (score 0.95) → answer",
+      "retries_left": 1
+    },
+    {
+      "step": "final",
+      "t_ms": 16748,
+      "action": "answer",
+      "answer": "The evidence does not describe a specific \"Center for Exoplanet Research\" at ETH Zurich directed by Didier Queloz. The chunks indicate that Queloz is affiliated with the University of Geneva and the University of Cambridge's Cavendish Laboratory, and won the 2019 Nobel Prize in Physics with Michel Mayor for discovering the first exoplanet orbiting a solar-type star. Related ETH Zurich exoplanet work is carried out at the Institute for Particle Physics and Astrophysics, notably through the LIFE (Large Interferometer For Exoplanets) initiative led by ETH Zurich, with Sascha Quanz (head of the Exoplanets and Habitability group) and senior scientist Adrian Glauser. A collaboration with the University of Zurich is also mentioned. Funding noted includes a contribution of nearly three million euros from the Swiss government toward a LIFE laboratory experiment. The chunks do not name a director of a dedicated exoplanet center, nor list all departments involved or a complete funding picture.",
+      "citations": [
+        "b87f045fcc8f3bd544e4ec9996396d338bb3dc44_fixed_0",
+        "c992cdc421d3ad62bafef4c9da2caa44921c43d1_fixed_0",
+        "ef463f958a710c5feef5b0f5dd607d5ed7fad758_fixed_0"
+      ],
+      "confidence": 0.851,
+      "conflict_flag": false,
+      "mode_used": "voting",
+      "signals": {
+        "sufficiency": 0.6775,
+        "chunk_agreement": 0.7078,
+        "grounding": 0.95,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.851
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "The evidence does not describe a specific \"Center for Exoplanet Research\" at ETH Zurich directed by Didier Queloz. The chunks indicate that Queloz is affiliated with the University of Geneva and the University of Cambridge's Cavendish Laboratory, and won the 2019 Nobel Prize in Physics with Michel Mayor for discovering the first exoplanet orbiting a solar-type star. Related ETH Zurich exoplanet work is carried out at the Institute for Particle Physics and Astrophysics, notably through the LIFE (Large Interferometer For Exoplanets) initiative led by ETH Zurich, with Sascha Quanz (head of the Exoplanets and Habitability group) and senior scientist Adrian Glauser. A collaboration with the University of Zurich is also mentioned. Funding noted includes a contribution of nearly three million euros from the Swiss government toward a LIFE laboratory experiment. The chunks do not name a director of a dedicated exoplanet center, nor list all departments involved or a complete funding picture.",
+    "citations": [
+      "b87f045fcc8f3bd544e4ec9996396d338bb3dc44_fixed_0",
+      "c992cdc421d3ad62bafef4c9da2caa44921c43d1_fixed_0",
+      "ef463f958a710c5feef5b0f5dd607d5ed7fad758_fixed_0"
+    ],
+    "confidence": 0.851,
+    "conflict_flag": false,
+    "mode_used": "voting",
+    "signals": {
+      "sufficiency": 0.6775,
+      "chunk_agreement": 0.7078,
+      "grounding": 0.95,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.851
+    }
+  }
+}

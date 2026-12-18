@@ -1,0 +1,145 @@
+{
+  "qid": "G05-007",
+  "query": "wich protien familly controls membraneles organels in cells acording to eth biochemists?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "protein family",
+      "membrane-less organelles",
+      "eth biochemists"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1123,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "protein family",
+        "membrane-less organelles",
+        "eth biochemists"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 11972,
+      "mode": "bm25",
+      "query": "wich protien familly controls membraneles organels in cells acording to eth biochemists?",
+      "n_chunks": 8,
+      "top_ids": [
+        "dd1dffaf508021096e3c9346432c3fe838313641_fixed_0",
+        "dd1dffaf508021096e3c9346432c3fe838313641_fixed_1",
+        "3fe9f49d5efacced39298f004f83f1c0dad8f006_fixed_0",
+        "417afb167ed04078575d56a1c8d0fcd024971c0b_fixed_1",
+        "37a7c02b6bf46a0df34a15d9ce3db8b9884f12da_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 11992,
+      "signals": {
+        "sufficiency": 0.6064,
+        "chunk_agreement": 0.7217,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 11992,
+      "action": "generate",
+      "reason": "sufficiency 0.61 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 16075,
+      "draft_answer": "According to ETH biochemists, the protein family that controls membraneless organelles in cells is the DEAD-box ATPases.",
+      "citations": [
+        "dd1dffaf508021096e3c9346432c3fe838313641_fixed_0",
+        "dd1dffaf508021096e3c9346432c3fe838313641_fixed_1"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 16075,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 19966,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The draft's claim that DEAD-box ATPases control membraneless organelles is directly supported by the evidence chunks about ETH biochemists' research.",
+      "signals": {
+        "sufficiency": 0.6064,
+        "chunk_agreement": 0.7217,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8426
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 19966,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 19966,
+      "action": "answer",
+      "answer": "According to ETH biochemists, the protein family that controls membraneless organelles in cells is the DEAD-box ATPases.",
+      "citations": [
+        "dd1dffaf508021096e3c9346432c3fe838313641_fixed_0",
+        "dd1dffaf508021096e3c9346432c3fe838313641_fixed_1"
+      ],
+      "confidence": 0.8426,
+      "conflict_flag": false,
+      "mode_used": "bm25",
+      "signals": {
+        "sufficiency": 0.6064,
+        "chunk_agreement": 0.7217,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8426
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "According to ETH biochemists, the protein family that controls membraneless organelles in cells is the DEAD-box ATPases.",
+    "citations": [
+      "dd1dffaf508021096e3c9346432c3fe838313641_fixed_0",
+      "dd1dffaf508021096e3c9346432c3fe838313641_fixed_1"
+    ],
+    "confidence": 0.8426,
+    "conflict_flag": false,
+    "mode_used": "bm25",
+    "signals": {
+      "sufficiency": 0.6064,
+      "chunk_agreement": 0.7217,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.8426
+    }
+  }
+}

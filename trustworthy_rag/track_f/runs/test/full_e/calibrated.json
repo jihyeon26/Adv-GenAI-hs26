@@ -1,0 +1,339 @@
+{
+ "G01-001": {
+  "calibrated_confidence": 0.3918,
+  "p_answer_ok": 0.6328,
+  "features": {
+   "ce_cited": 0.9893,
+   "hedge": 1,
+   "log_len": 5.7526
+  }
+ },
+ "G01-004": {
+  "calibrated_confidence": null,
+  "p_answer_ok": null
+ },
+ "G01-009": {
+  "calibrated_confidence": null,
+  "p_answer_ok": null
+ },
+ "G01-010": {
+  "calibrated_confidence": 0.7556,
+  "p_answer_ok": 0.8616,
+  "features": {
+   "ce_cited": 0.9963,
+   "hedge": 0,
+   "log_len": 5.6419
+  }
+ },
+ "G02-003": {
+  "calibrated_confidence": 0.3528,
+  "p_answer_ok": 0.4898,
+  "features": {
+   "ce_cited": 0.9918,
+   "hedge": 1,
+   "log_len": 6.3368
+  }
+ },
+ "G02-004": {
+  "calibrated_confidence": 0.7898,
+  "p_answer_ok": 0.9466,
+  "features": {
+   "ce_cited": 0.9528,
+   "hedge": 0,
+   "log_len": 4.5539
+  }
+ },
+ "G02-010": {
+  "calibrated_confidence": 0.1536,
+  "p_answer_ok": 0.606,
+  "features": {
+   "ce_cited": 0.0895,
+   "hedge": 0,
+   "log_len": 6.0355
+  }
+ },
+ "G03-001": {
+  "calibrated_confidence": 0.8434,
+  "p_answer_ok": 0.9754,
+  "features": {
+   "ce_cited": 0.9986,
+   "hedge": 0,
+   "log_len": 3.8067
+  }
+ },
+ "G03-003": {
+  "calibrated_confidence": 0.7404,
+  "p_answer_ok": 0.9058,
+  "features": {
+   "ce_cited": 0.9178,
+   "hedge": 0,
+   "log_len": 5.124
+  }
+ },
+ "G03-008": {
+  "calibrated_confidence": null,
+  "p_answer_ok": null
+ },
+ "G04-002": {
+  "calibrated_confidence": 0.3243,
+  "p_answer_ok": 0.3752,
+  "features": {
+   "ce_cited": 0.9962,
+   "hedge": 1,
+   "log_len": 6.8079
+  }
+ },
+ "G04-003": {
+  "calibrated_confidence": 0.728,
+  "p_answer_ok": 0.7975,
+  "features": {
+   "ce_cited": 0.9932,
+   "hedge": 0,
+   "log_len": 6.0936
+  }
+ },
+ "G04-008": {
+  "calibrated_confidence": 0.7944,
+  "p_answer_ok": 0.9281,
+  "features": {
+   "ce_cited": 0.9988,
+   "hedge": 0,
+   "log_len": 4.92
+  }
+ },
+ "G04-010": {
+  "calibrated_confidence": null,
+  "p_answer_ok": null
+ },
+ "G05-005": {
+  "calibrated_confidence": 0.5578,
+  "p_answer_ok": 0.9084,
+  "features": {
+   "ce_cited": 0.6087,
+   "hedge": 0,
+   "log_len": 4.7536
+  }
+ },
+ "G05-007": {
+  "calibrated_confidence": 0.6843,
+  "p_answer_ok": 0.921,
+  "features": {
+   "ce_cited": 0.7935,
+   "hedge": 0,
+   "log_len": 4.7958
+  }
+ },
+ "G05-014": {
+  "calibrated_confidence": 0.7756,
+  "p_answer_ok": 0.9049,
+  "features": {
+   "ce_cited": 0.991,
+   "hedge": 0,
+   "log_len": 5.2149
+  }
+ },
+ "G05-024": {
+  "calibrated_confidence": 0.3452,
+  "p_answer_ok": 0.5716,
+  "features": {
+   "ce_cited": 0.9427,
+   "hedge": 1,
+   "log_len": 5.9558
+  }
+ },
+ "G06-001": {
+  "calibrated_confidence": 0.8065,
+  "p_answer_ok": 0.9431,
+  "features": {
+   "ce_cited": 0.9994,
+   "hedge": 0,
+   "log_len": 4.6728
+  }
+ },
+ "G06-006": {
+  "calibrated_confidence": 0.7891,
+  "p_answer_ok": 0.9204,
+  "features": {
+   "ce_cited": 0.9991,
+   "hedge": 0,
+   "log_len": 5.0304
+  }
+ },
+ "G06-011": {
+  "calibrated_confidence": 0.7547,
+  "p_answer_ok": 0.8573,
+  "features": {
+   "ce_cited": 0.9985,
+   "hedge": 0,
+   "log_len": 5.6802
+  }
+ },
+ "G06-013": {
+  "calibrated_confidence": 0.4598,
+  "p_answer_ok": 0.872,
+  "features": {
+   "ce_cited": 0.5031,
+   "hedge": 0,
+   "log_len": 5.0106
+  }
+ },
+ "G07-004": {
+  "calibrated_confidence": 0.8648,
+  "p_answer_ok": 0.9867,
+  "features": {
+   "ce_cited": 0.9935,
+   "hedge": 0,
+   "log_len": 3.1781
+  }
+ },
+ "G07-006": {
+  "calibrated_confidence": 0.7364,
+  "p_answer_ok": 0.8764,
+  "features": {
+   "ce_cited": 0.9439,
+   "hedge": 0,
+   "log_len": 5.4553
+  }
+ },
+ "G07-009": {
+  "calibrated_confidence": 0.2106,
+  "p_answer_ok": 0.8136,
+  "features": {
+   "ce_cited": 0.1178,
+   "hedge": 0,
+   "log_len": 5.0304
+  }
+ },
+ "G07-010": {
+  "calibrated_confidence": 0.6579,
+  "p_answer_ok": 0.8155,
+  "features": {
+   "ce_cited": 0.8565,
+   "hedge": 0,
+   "log_len": 5.8289
+  }
+ },
+ "G08-001": {
+  "calibrated_confidence": 0.7754,
+  "p_answer_ok": 0.8982,
+  "features": {
+   "ce_cited": 0.9989,
+   "hedge": 0,
+   "log_len": 5.2983
+  }
+ },
+ "G08-005": {
+  "calibrated_confidence": null,
+  "p_answer_ok": null
+ },
+ "G08-006": {
+  "calibrated_confidence": null,
+  "p_answer_ok": null
+ },
+ "G08-010": {
+  "calibrated_confidence": 0.7206,
+  "p_answer_ok": 0.8353,
+  "features": {
+   "ce_cited": 0.9511,
+   "hedge": 0,
+   "log_len": 5.7961
+  }
+ },
+ "G10-001": {
+  "calibrated_confidence": 0.6003,
+  "p_answer_ok": 0.9495,
+  "features": {
+   "ce_cited": 0.6029,
+   "hedge": 0,
+   "log_len": 4.1109
+  }
+ },
+ "G10-002": {
+  "calibrated_confidence": 0.7807,
+  "p_answer_ok": 0.9121,
+  "features": {
+   "ce_cited": 0.9923,
+   "hedge": 0,
+   "log_len": 5.1299
+  }
+ },
+ "G10-004": {
+  "calibrated_confidence": 0.7795,
+  "p_answer_ok": 0.9192,
+  "features": {
+   "ce_cited": 0.9793,
+   "hedge": 0,
+   "log_len": 5.0239
+  }
+ },
+ "G10-010": {
+  "calibrated_confidence": 0.6221,
+  "p_answer_ok": 0.9581,
+  "features": {
+   "ce_cited": 0.6156,
+   "hedge": 0,
+   "log_len": 3.9318
+  }
+ },
+ "G11-005": {
+  "calibrated_confidence": null,
+  "p_answer_ok": null
+ },
+ "G11-006": {
+  "calibrated_confidence": 0.6367,
+  "p_answer_ok": 0.8206,
+  "features": {
+   "ce_cited": 0.8179,
+   "hedge": 0,
+   "log_len": 5.7526
+  }
+ },
+ "G11-008": {
+  "calibrated_confidence": 0.7625,
+  "p_answer_ok": 0.8987,
+  "features": {
+   "ce_cited": 0.9711,
+   "hedge": 0,
+   "log_len": 5.2627
+  }
+ },
+ "G11-010": {
+  "calibrated_confidence": 0.7613,
+  "p_answer_ok": 0.8745,
+  "features": {
+   "ce_cited": 0.9955,
+   "hedge": 0,
+   "log_len": 5.5294
+  }
+ },
+ "G12-005": {
+  "calibrated_confidence": null,
+  "p_answer_ok": null
+ },
+ "G12-006": {
+  "calibrated_confidence": null,
+  "p_answer_ok": null
+ },
+ "G12-008": {
+  "calibrated_confidence": 0.6969,
+  "p_answer_ok": 0.7157,
+  "features": {
+   "ce_cited": 0.9861,
+   "hedge": 0,
+   "log_len": 6.5309
+  }
+ },
+ "G12-009": {
+  "calibrated_confidence": 0.1018,
+  "p_answer_ok": 0.3719,
+  "features": {
+   "ce_cited": 0.0192,
+   "hedge": 0,
+   "log_len": 6.9068
+  }
+ },
+ "G12-010": {
+  "calibrated_confidence": null,
+  "p_answer_ok": null
+ }
+}

@@ -1,0 +1,205 @@
+{
+  "qid": "G04-002",
+  "query": "How much did the knitted formwork of the KnitCandela shell in Mexico City weigh, and how much concrete did it carry?",
+  "profile": {
+    "lang": "en",
+    "query_type": "multihop",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "knitcandela",
+      "knitted formwork",
+      "mexico city",
+      "concrete"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1124,
+      "lang": "en",
+      "query_type": "multihop",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "knitcandela",
+        "knitted formwork",
+        "mexico city",
+        "concrete"
+      ],
+      "initial_mode": "graphrag"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 11869,
+      "mode": "graphrag",
+      "query": "How much did the knitted formwork of the KnitCandela shell in Mexico City weigh, and how much concrete did it carry?",
+      "n_chunks": 8,
+      "top_ids": [
+        "bcd570f4e636694930ec376311b9c2cd929b79cd_fixed_0",
+        "a5aea81c433845cafb83cd721a5fb4fa264baf0e_fixed_0",
+        "da432afa3013f765e33f21b2fa5b064dbc43d32b_fixed_0",
+        "b660ceebfc81a1b954ed74e4840e50853af16bf1_fixed_0",
+        "7a854813b053e5559fb9d3b36c06adf57e829a62_fixed_2"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 11888,
+      "signals": {
+        "sufficiency": 0.5106,
+        "chunk_agreement": 0.6535,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 11889,
+      "action": "generate",
+      "reason": "sufficiency 0.51 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 14334,
+      "draft_answer": "The provided chunks do not contain information about the KnitCandela shell in Mexico City, its knitted formwork weight, or the amount of concrete it carried.",
+      "citations": [],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 14334,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 15051,
+      "rewritten_query": "knitted formwork KnitCandela shell Mexico City weight concrete load capacity structure",
+      "old_mode": "graphrag",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 26575,
+      "mode": "voting",
+      "query": "knitted formwork KnitCandela shell Mexico City weight concrete load capacity structure",
+      "n_chunks": 8,
+      "top_ids": [
+        "c2215c8e4432327810f2221009daa41a4e997d90_fixed_0",
+        "c2215c8e4432327810f2221009daa41a4e997d90_fixed_1",
+        "fd3d2995707d8c4951e4097ae9c222d14f42638c_fixed_1",
+        "126a5467948a2a9ac7e09cbd8b9c3395f4086f0d_fixed_2",
+        "f7279735faa74355ab03bf3b6f93cfcfda129758_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 26594,
+      "signals": {
+        "sufficiency": 0.7833,
+        "chunk_agreement": 0.684,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 26594,
+      "action": "generate",
+      "reason": "sufficiency 0.78 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 37476,
+      "draft_answer": "KnitCandela is a concrete shell structure created by ETH Zurich researchers for an exhibition in Mexico City. The knitted formwork itself weighed only about 55 kilograms total (the knitted textile about 25 kg plus the cable net about 30 kg), yet, tensioned between a temporary boundary frame, it supported over 5 tonnes of concrete. An industrial knitting machine produced the double-layered 3D textile formwork in 36 hours following a digitally generated pattern; the upper layer included sleeves for cables and pockets for balloons that became hollow spaces to save material and weight. The formwork was sprayed with a specially formulated cement mixture to form a rigid mould, then coated with conventional fibre-reinforced concrete. The chunks describe the formwork's load capacity (over 5 tonnes of concrete) but do not state the finished shell's structural load capacity beyond its own self-weight.",
+      "citations": [
+        "c2215c8e4432327810f2221009daa41a4e997d90_fixed_0",
+        "c2215c8e4432327810f2221009daa41a4e997d90_fixed_1",
+        "126a5467948a2a9ac7e09cbd8b9c3395f4086f0d_fixed_2"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 37476,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 1
+    },
+    {
+      "step": "verify",
+      "t_ms": 41777,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "All claims in the draft (55 kg total formwork, 25 kg knit + 30 kg cable net, over 5 tonnes of concrete, 36-hour knitting, double-layered textile, sleeves/pockets for balloons, cement spray then fibre-reinforced concrete, Mexico City exhibition) are directly supported by the evidence chunks. The caveat about finished shell load capacity is accurate.",
+      "signals": {
+        "sufficiency": 0.7833,
+        "chunk_agreement": 0.684,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.9133
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 41777,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 1
+    },
+    {
+      "step": "final",
+      "t_ms": 41777,
+      "action": "answer",
+      "answer": "KnitCandela is a concrete shell structure created by ETH Zurich researchers for an exhibition in Mexico City. The knitted formwork itself weighed only about 55 kilograms total (the knitted textile about 25 kg plus the cable net about 30 kg), yet, tensioned between a temporary boundary frame, it supported over 5 tonnes of concrete. An industrial knitting machine produced the double-layered 3D textile formwork in 36 hours following a digitally generated pattern; the upper layer included sleeves for cables and pockets for balloons that became hollow spaces to save material and weight. The formwork was sprayed with a specially formulated cement mixture to form a rigid mould, then coated with conventional fibre-reinforced concrete. The chunks describe the formwork's load capacity (over 5 tonnes of concrete) but do not state the finished shell's structural load capacity beyond its own self-weight.",
+      "citations": [
+        "c2215c8e4432327810f2221009daa41a4e997d90_fixed_0",
+        "c2215c8e4432327810f2221009daa41a4e997d90_fixed_1",
+        "126a5467948a2a9ac7e09cbd8b9c3395f4086f0d_fixed_2"
+      ],
+      "confidence": 0.9133,
+      "conflict_flag": false,
+      "mode_used": "voting",
+      "signals": {
+        "sufficiency": 0.7833,
+        "chunk_agreement": 0.684,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.9133
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "KnitCandela is a concrete shell structure created by ETH Zurich researchers for an exhibition in Mexico City. The knitted formwork itself weighed only about 55 kilograms total (the knitted textile about 25 kg plus the cable net about 30 kg), yet, tensioned between a temporary boundary frame, it supported over 5 tonnes of concrete. An industrial knitting machine produced the double-layered 3D textile formwork in 36 hours following a digitally generated pattern; the upper layer included sleeves for cables and pockets for balloons that became hollow spaces to save material and weight. The formwork was sprayed with a specially formulated cement mixture to form a rigid mould, then coated with conventional fibre-reinforced concrete. The chunks describe the formwork's load capacity (over 5 tonnes of concrete) but do not state the finished shell's structural load capacity beyond its own self-weight.",
+    "citations": [
+      "c2215c8e4432327810f2221009daa41a4e997d90_fixed_0",
+      "c2215c8e4432327810f2221009daa41a4e997d90_fixed_1",
+      "126a5467948a2a9ac7e09cbd8b9c3395f4086f0d_fixed_2"
+    ],
+    "confidence": 0.9133,
+    "conflict_flag": false,
+    "mode_used": "voting",
+    "signals": {
+      "sufficiency": 0.7833,
+      "chunk_agreement": 0.684,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.9133
+    }
+  }
+}

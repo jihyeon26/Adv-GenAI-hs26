@@ -1,0 +1,224 @@
+{
+  "qid": "G10-010",
+  "query": "What was the theme of Scientifica in 2013?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "scientifica",
+      "2013"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 833,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "scientifica",
+        "2013"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 1095,
+      "mode": "bm25",
+      "query": "What was the theme of Scientifica in 2013?",
+      "n_chunks": 8,
+      "top_ids": [
+        "024f152e8199259d7f7829a55fc8f7cb47a1f332_fixed_0",
+        "69da8a483393b91413267f3edbe208d8666a5adf_fixed_0",
+        "7a3da600e21595bbe2fd174722329db43f5a33cf_fixed_0",
+        "5e46a0288364ae85d7814cd834d84c3a12afa769_fixed_1",
+        "074a3270f0151523b9359556e76e305dd177c8c3_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 1133,
+      "signals": {
+        "sufficiency": 0.4066,
+        "chunk_agreement": 0.5685,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 1133,
+      "action": "generate",
+      "reason": "sufficiency 0.41 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 2676,
+      "draft_answer": "The provided chunks do not mention Scientifica 2013 or its theme.",
+      "citations": [],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 2676,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 3245,
+      "rewritten_query": "Scientifica 2013 theme subject",
+      "old_mode": "bm25",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 4231,
+      "mode": "voting",
+      "query": "Scientifica 2013 theme subject",
+      "n_chunks": 8,
+      "top_ids": [
+        "6922f1880937d9975e3cd3f635d5875f11a7e14b_fixed_1",
+        "9f1ecc149aecc24e4f94260a24081870cd89d043_fixed_0",
+        "c1b5ec9f31842385552668d1b84125e4517a3dcc_fixed_0",
+        "e5bec502a047cef7026188464803a6b69e284597_fixed_0",
+        "d638caa81487294ccc3d050bb677004f81791b4e_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 4244,
+      "signals": {
+        "sufficiency": 0.6759,
+        "chunk_agreement": 0.7804,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 4244,
+      "action": "generate",
+      "reason": "sufficiency 0.68 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 6978,
+      "draft_answer": "The provided chunks do not mention the theme of Scientifica 2013. They reference Scientifica 2015 (theme: light) and another edition with the theme 'Science Fiction – Science Facts', but no information about 2013 is given.",
+      "citations": [
+        "6922f1880937d9975e3cd3f635d5875f11a7e14b_fixed_1",
+        "e5bec502a047cef7026188464803a6b69e284597_fixed_0"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 6978,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 1
+    },
+    {
+      "step": "recover",
+      "t_ms": 7561,
+      "rewritten_query": "Scientifica 2013 theme main topic subject",
+      "old_mode": "voting",
+      "new_mode": "graphrag",
+      "retries_left": 0
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 7638,
+      "mode": "graphrag",
+      "query": "Scientifica 2013 theme main topic subject",
+      "n_chunks": 8,
+      "top_ids": [
+        "e5bec502a047cef7026188464803a6b69e284597_fixed_0",
+        "9f1ecc149aecc24e4f94260a24081870cd89d043_fixed_0",
+        "d638caa81487294ccc3d050bb677004f81791b4e_fixed_0",
+        "c29b5b128a9b64258606c84aaae5acbeaeb1286f_fixed_0",
+        "c1b5ec9f31842385552668d1b84125e4517a3dcc_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 7668,
+      "signals": {
+        "sufficiency": 0.6735,
+        "chunk_agreement": 0.802,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 7668,
+      "action": "generate",
+      "reason": "sufficiency 0.67 ≥ 0.40 → generate",
+      "retries_left": 0
+    },
+    {
+      "step": "generate",
+      "t_ms": 10838,
+      "draft_answer": "The provided chunks do not mention the theme of Scientifica 2013. They reference themes/information for other years (e.g., \"Science Fiction – Science Facts\" and Scientifica 2015 \"Was die Welt erhellt\"), but nothing specific to 2013.",
+      "citations": [
+        "e5bec502a047cef7026188464803a6b69e284597_fixed_0",
+        "d638caa81487294ccc3d050bb677004f81791b4e_fixed_0"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 10838,
+      "action": "abstain",
+      "reason": "generator found no supporting evidence → abstain",
+      "retries_left": 0
+    },
+    {
+      "step": "final",
+      "t_ms": 10838,
+      "action": "abstain",
+      "answer": null,
+      "abstain_reason": "generator found no supporting evidence → abstain",
+      "confidence": 0.0,
+      "mode_used": "graphrag",
+      "signals": {
+        "sufficiency": 0.6735,
+        "chunk_agreement": 0.802,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    }
+  ],
+  "final": {
+    "action": "abstain",
+    "answer": null,
+    "abstain_reason": "generator found no supporting evidence → abstain",
+    "confidence": 0.0,
+    "mode_used": "graphrag",
+    "signals": {
+      "sufficiency": 0.6735,
+      "chunk_agreement": 0.802,
+      "grounding": 0.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.0
+    }
+  }
+}

@@ -1,0 +1,226 @@
+{
+  "qid": "G04-010",
+  "query": "How many people visited the \"ETH with Ukraine\" exhibition in the ETH main building?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "eth with ukraine exhibition",
+      "eth main building",
+      "visitor count"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 919,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "eth with ukraine exhibition",
+        "eth main building",
+        "visitor count"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 11593,
+      "mode": "bm25",
+      "query": "How many people visited the \"ETH with Ukraine\" exhibition in the ETH main building?",
+      "n_chunks": 8,
+      "top_ids": [
+        "1a2e64b64abddf3b5ed113296b40cc57742b7968_fixed_0",
+        "1a2e64b64abddf3b5ed113296b40cc57742b7968_fixed_1",
+        "1185817f05394cf6410eb8d7ecad53ab8c64d750_fixed_6",
+        "1185817f05394cf6410eb8d7ecad53ab8c64d750_fixed_0",
+        "1185817f05394cf6410eb8d7ecad53ab8c64d750_fixed_2"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 11612,
+      "signals": {
+        "sufficiency": 0.589,
+        "chunk_agreement": 0.7424,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 11612,
+      "action": "generate",
+      "reason": "sufficiency 0.59 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 13516,
+      "draft_answer": "The provided chunks do not state the number of visitors to the \"ETH with Ukraine\" exhibition.",
+      "citations": [],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 13516,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 14128,
+      "rewritten_query": "ETH Ukraine exhibition main building visitor numbers attendance",
+      "old_mode": "bm25",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 24341,
+      "mode": "voting",
+      "query": "ETH Ukraine exhibition main building visitor numbers attendance",
+      "n_chunks": 8,
+      "top_ids": [
+        "4058a5891b9d106bbce8ff1845394abb48163b74_fixed_0",
+        "1a2e64b64abddf3b5ed113296b40cc57742b7968_fixed_0",
+        "1a2e64b64abddf3b5ed113296b40cc57742b7968_fixed_1",
+        "1a2e64b64abddf3b5ed113296b40cc57742b7968_fixed_3",
+        "1185817f05394cf6410eb8d7ecad53ab8c64d750_fixed_6"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 24360,
+      "signals": {
+        "sufficiency": 0.5715,
+        "chunk_agreement": 0.6683,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 24360,
+      "action": "generate",
+      "reason": "sufficiency 0.57 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 28568,
+      "draft_answer": "The provided chunks do not state visitor numbers or attendance figures for the \"ETH with Ukraine\" exhibition. They describe the exhibition's location (ETH main building), its run until 5 February 2024, and opening hours (Mon–Sun, 9:00–20:00), but no attendance data.",
+      "citations": [
+        "1a2e64b64abddf3b5ed113296b40cc57742b7968_fixed_0",
+        "1185817f05394cf6410eb8d7ecad53ab8c64d750_fixed_6"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 28568,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 1
+    },
+    {
+      "step": "recover",
+      "t_ms": 29152,
+      "rewritten_query": "\"ETH with Ukraine\" exhibition visitors attendance numbers main building",
+      "old_mode": "voting",
+      "new_mode": "graphrag",
+      "retries_left": 0
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 38344,
+      "mode": "graphrag",
+      "query": "\"ETH with Ukraine\" exhibition visitors attendance numbers main building",
+      "n_chunks": 8,
+      "top_ids": [
+        "1a2e64b64abddf3b5ed113296b40cc57742b7968_fixed_0",
+        "1a2e64b64abddf3b5ed113296b40cc57742b7968_fixed_1",
+        "1a2e64b64abddf3b5ed113296b40cc57742b7968_fixed_4",
+        "1a2e64b64abddf3b5ed113296b40cc57742b7968_fixed_3",
+        "1a2e64b64abddf3b5ed113296b40cc57742b7968_fixed_2"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 38364,
+      "signals": {
+        "sufficiency": 0.64,
+        "chunk_agreement": 0.8392,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 38364,
+      "action": "generate",
+      "reason": "sufficiency 0.64 ≥ 0.40 → generate",
+      "retries_left": 0
+    },
+    {
+      "step": "generate",
+      "t_ms": 41574,
+      "draft_answer": "The provided chunks do not state any visitor attendance numbers for the \"ETH with Ukraine\" exhibition. They only describe the exhibition's location (ETH main building), its duration (until 5 February 2024), and opening hours (Mon–Sun, 9:00 a.m.–8:00 p.m.), but no attendance figures.",
+      "citations": [
+        "1a2e64b64abddf3b5ed113296b40cc57742b7968_fixed_4",
+        "1a2e64b64abddf3b5ed113296b40cc57742b7968_fixed_0"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 41574,
+      "action": "abstain",
+      "reason": "generator found no supporting evidence → abstain",
+      "retries_left": 0
+    },
+    {
+      "step": "final",
+      "t_ms": 41574,
+      "action": "abstain",
+      "answer": null,
+      "abstain_reason": "generator found no supporting evidence → abstain",
+      "confidence": 0.0,
+      "mode_used": "graphrag",
+      "signals": {
+        "sufficiency": 0.64,
+        "chunk_agreement": 0.8392,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    }
+  ],
+  "final": {
+    "action": "abstain",
+    "answer": null,
+    "abstain_reason": "generator found no supporting evidence → abstain",
+    "confidence": 0.0,
+    "mode_used": "graphrag",
+    "signals": {
+      "sufficiency": 0.64,
+      "chunk_agreement": 0.8392,
+      "grounding": 0.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.0
+    }
+  }
+}

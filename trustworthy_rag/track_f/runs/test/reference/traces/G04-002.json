@@ -1,0 +1,205 @@
+{
+  "qid": "G04-002",
+  "query": "How much did the knitted formwork of the KnitCandela shell in Mexico City weigh, and how much concrete did it carry?",
+  "profile": {
+    "lang": "en",
+    "query_type": "multihop",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "knitcandela",
+      "knitted formwork",
+      "mexico city",
+      "concrete"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 918,
+      "lang": "en",
+      "query_type": "multihop",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "knitcandela",
+        "knitted formwork",
+        "mexico city",
+        "concrete"
+      ],
+      "initial_mode": "graphrag"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 1197,
+      "mode": "graphrag",
+      "query": "How much did the knitted formwork of the KnitCandela shell in Mexico City weigh, and how much concrete did it carry?",
+      "n_chunks": 8,
+      "top_ids": [
+        "7b9120fc0b2972732e06d343e1528527ac2ffb56_fixed_2",
+        "780baac64c6adee2c9fbd6e1418eb86fef0b3ad0_fixed_4",
+        "7b9120fc0b2972732e06d343e1528527ac2ffb56_fixed_0",
+        "7b9120fc0b2972732e06d343e1528527ac2ffb56_fixed_1",
+        "da432afa3013f765e33f21b2fa5b064dbc43d32b_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 1210,
+      "signals": {
+        "sufficiency": 0.544,
+        "chunk_agreement": 0.7235,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 1210,
+      "action": "generate",
+      "reason": "sufficiency 0.54 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 3273,
+      "draft_answer": "The provided evidence chunks do not contain any information about the KnitCandela shell in Mexico City, its knitted formwork weight, or the amount of concrete it carried.",
+      "citations": [],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 3273,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 5115,
+      "rewritten_query": "knitted formwork KnitCandela shell Mexico City weight concrete load capacity structural performance",
+      "old_mode": "graphrag",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 6081,
+      "mode": "voting",
+      "query": "knitted formwork KnitCandela shell Mexico City weight concrete load capacity structural performance",
+      "n_chunks": 8,
+      "top_ids": [
+        "c2215c8e4432327810f2221009daa41a4e997d90_fixed_0",
+        "fd3d2995707d8c4951e4097ae9c222d14f42638c_fixed_1",
+        "c2215c8e4432327810f2221009daa41a4e997d90_fixed_1",
+        "6f21c854caac4601aef9f399a7f3b09798788f75_fixed_0",
+        "8b0935919541ebfd1f76e4171e0de1e271ec173c_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 6096,
+      "signals": {
+        "sufficiency": 0.6383,
+        "chunk_agreement": 0.7147,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 6096,
+      "action": "generate",
+      "reason": "sufficiency 0.64 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 13103,
+      "draft_answer": "KnitCandela is a thin-shell concrete structure whose formwork was made using a knitted textile technology developed at ETH Zurich. An industrial knitting machine, following a digitally generated pattern, produced a fully shaped, double-layered 3D textile in 36 hours, consisting of four long strips. The lower layer forms the visible, patterned ceiling, while the upper layer contains sleeves for formwork cables and pockets for balloons that create hollow spaces to save material and weight. The knitted formwork weighed only 55 kilograms yet supported 5 tonnes of concrete. The approach built on the earlier HiLo roof shell (2017) but, unlike HiLo (which used steel cables and a sewn textile), KnitCandela's shell was knitted in one piece, enabling flexible formwork for complex shell geometries. The chunks do not provide specific structural load-capacity figures or detailed structural performance metrics beyond the 55 kg formwork carrying 5 tonnes of concrete.",
+      "citations": [
+        "c2215c8e4432327810f2221009daa41a4e997d90_fixed_0",
+        "c2215c8e4432327810f2221009daa41a4e997d90_fixed_1",
+        "6f21c854caac4601aef9f399a7f3b09798788f75_fixed_0"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 13103,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 1
+    },
+    {
+      "step": "verify",
+      "t_ms": 17404,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "All claims in the draft (knitted formwork process, 36 hours, four strips, double-layered textile with sleeves and balloon pockets, 55 kg formwork supporting 5 tonnes of concrete, comparison with HiLo's steel cables and sewn textile from 2017, knitted in one piece) are directly supported by the evidence chunks. The draft also appropriately notes the absence of further structural performance details.",
+      "signals": {
+        "sufficiency": 0.6383,
+        "chunk_agreement": 0.7147,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8553
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 17404,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 1
+    },
+    {
+      "step": "final",
+      "t_ms": 17404,
+      "action": "answer",
+      "answer": "KnitCandela is a thin-shell concrete structure whose formwork was made using a knitted textile technology developed at ETH Zurich. An industrial knitting machine, following a digitally generated pattern, produced a fully shaped, double-layered 3D textile in 36 hours, consisting of four long strips. The lower layer forms the visible, patterned ceiling, while the upper layer contains sleeves for formwork cables and pockets for balloons that create hollow spaces to save material and weight. The knitted formwork weighed only 55 kilograms yet supported 5 tonnes of concrete. The approach built on the earlier HiLo roof shell (2017) but, unlike HiLo (which used steel cables and a sewn textile), KnitCandela's shell was knitted in one piece, enabling flexible formwork for complex shell geometries. The chunks do not provide specific structural load-capacity figures or detailed structural performance metrics beyond the 55 kg formwork carrying 5 tonnes of concrete.",
+      "citations": [
+        "c2215c8e4432327810f2221009daa41a4e997d90_fixed_0",
+        "c2215c8e4432327810f2221009daa41a4e997d90_fixed_1",
+        "6f21c854caac4601aef9f399a7f3b09798788f75_fixed_0"
+      ],
+      "confidence": 0.8553,
+      "conflict_flag": false,
+      "mode_used": "voting",
+      "signals": {
+        "sufficiency": 0.6383,
+        "chunk_agreement": 0.7147,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8553
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "KnitCandela is a thin-shell concrete structure whose formwork was made using a knitted textile technology developed at ETH Zurich. An industrial knitting machine, following a digitally generated pattern, produced a fully shaped, double-layered 3D textile in 36 hours, consisting of four long strips. The lower layer forms the visible, patterned ceiling, while the upper layer contains sleeves for formwork cables and pockets for balloons that create hollow spaces to save material and weight. The knitted formwork weighed only 55 kilograms yet supported 5 tonnes of concrete. The approach built on the earlier HiLo roof shell (2017) but, unlike HiLo (which used steel cables and a sewn textile), KnitCandela's shell was knitted in one piece, enabling flexible formwork for complex shell geometries. The chunks do not provide specific structural load-capacity figures or detailed structural performance metrics beyond the 55 kg formwork carrying 5 tonnes of concrete.",
+    "citations": [
+      "c2215c8e4432327810f2221009daa41a4e997d90_fixed_0",
+      "c2215c8e4432327810f2221009daa41a4e997d90_fixed_1",
+      "6f21c854caac4601aef9f399a7f3b09798788f75_fixed_0"
+    ],
+    "confidence": 0.8553,
+    "conflict_flag": false,
+    "mode_used": "voting",
+    "signals": {
+      "sufficiency": 0.6383,
+      "chunk_agreement": 0.7147,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.8553
+    }
+  }
+}

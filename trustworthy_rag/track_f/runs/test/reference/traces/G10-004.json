@@ -1,0 +1,199 @@
+{
+  "qid": "G10-004",
+  "query": "Which Nobel Prize-winning physicist joined ETH Zurich as a professor in 2021?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "nobel prize",
+      "physicist",
+      "eth zurich",
+      "2021"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 995,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "nobel prize",
+        "physicist",
+        "eth zurich",
+        "2021"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 1421,
+      "mode": "bm25",
+      "query": "Which Nobel Prize-winning physicist joined ETH Zurich as a professor in 2021?",
+      "n_chunks": 8,
+      "top_ids": [
+        "92c21d1117d84f8a92392e382d54c03ad49cddf1_fixed_0",
+        "2a4078003823dfdc04ce008248994daa15490c4b_fixed_0",
+        "a99fd7fc6a142200bb540c0ffcb14e85ae4e952f_fixed_0",
+        "459980eff9a2088f6ccf7c918ffa8d91e04783c4_fixed_0",
+        "24e0520ef0fd609aa6599ba3e5ad9d4b115c9a95_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 1460,
+      "signals": {
+        "sufficiency": 0.6776,
+        "chunk_agreement": 0.5874,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 1460,
+      "action": "generate",
+      "reason": "sufficiency 0.68 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 2967,
+      "draft_answer": "The provided chunks do not identify any Nobel Prize-winning physicist who joined ETH Zurich as a professor in 2021.",
+      "citations": [],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 2967,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 3582,
+      "rewritten_query": "Nobel Prize physicist professor ETH Zurich 2021 appointment faculty",
+      "old_mode": "bm25",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 4027,
+      "mode": "voting",
+      "query": "Nobel Prize physicist professor ETH Zurich 2021 appointment faculty",
+      "n_chunks": 8,
+      "top_ids": [
+        "8a46d4438c5cf6f50d06b031ffc1dfc6da72ce8f_fixed_3",
+        "92c21d1117d84f8a92392e382d54c03ad49cddf1_fixed_0",
+        "145c2b58f73f22de50cfc1a138371683c2ba8fad_fixed_2",
+        "0a276447fe04147c612eb7f7349406207d04a6d0_fixed_0",
+        "ede695ab03381bf8b9aa35f708143fc2376aa78d_fixed_4"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 4055,
+      "signals": {
+        "sufficiency": 0.8276,
+        "chunk_agreement": 0.7246,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 4055,
+      "action": "generate",
+      "reason": "sufficiency 0.83 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 7266,
+      "draft_answer": "The evidence indicates that in 2021, ETH Zurich appointed Didier Queloz as a professor. He received the Nobel Prize in Physics in 2019 for his discovery and characterisation of exoplanets, and his appointment was intended to help drive forward the establishment of the ETH Center for the Origin and Prevalence of Life. The evidence does not specify the exact faculty/department of his appointment.",
+      "citations": [
+        "145c2b58f73f22de50cfc1a138371683c2ba8fad_fixed_2"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 7266,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 1
+    },
+    {
+      "step": "verify",
+      "t_ms": 11549,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The draft's claims about Didier Queloz being appointed as professor, receiving the 2019 Nobel Prize in Physics for exoplanet discovery, and his role in the ETH Center for the Origin and Prevalence of Life are all supported by chunk 145c2b58. The draft also correctly notes the evidence doesn't specify the faculty/department.",
+      "signals": {
+        "sufficiency": 0.8276,
+        "chunk_agreement": 0.7246,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.931
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 11549,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 1
+    },
+    {
+      "step": "final",
+      "t_ms": 11549,
+      "action": "answer",
+      "answer": "The evidence indicates that in 2021, ETH Zurich appointed Didier Queloz as a professor. He received the Nobel Prize in Physics in 2019 for his discovery and characterisation of exoplanets, and his appointment was intended to help drive forward the establishment of the ETH Center for the Origin and Prevalence of Life. The evidence does not specify the exact faculty/department of his appointment.",
+      "citations": [
+        "145c2b58f73f22de50cfc1a138371683c2ba8fad_fixed_2"
+      ],
+      "confidence": 0.931,
+      "conflict_flag": false,
+      "mode_used": "voting",
+      "signals": {
+        "sufficiency": 0.8276,
+        "chunk_agreement": 0.7246,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.931
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "The evidence indicates that in 2021, ETH Zurich appointed Didier Queloz as a professor. He received the Nobel Prize in Physics in 2019 for his discovery and characterisation of exoplanets, and his appointment was intended to help drive forward the establishment of the ETH Center for the Origin and Prevalence of Life. The evidence does not specify the exact faculty/department of his appointment.",
+    "citations": [
+      "145c2b58f73f22de50cfc1a138371683c2ba8fad_fixed_2"
+    ],
+    "confidence": 0.931,
+    "conflict_flag": false,
+    "mode_used": "voting",
+    "signals": {
+      "sufficiency": 0.8276,
+      "chunk_agreement": 0.7246,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.931
+    }
+  }
+}

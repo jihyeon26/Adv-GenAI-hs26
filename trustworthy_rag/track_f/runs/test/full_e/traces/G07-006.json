@@ -1,0 +1,146 @@
+{
+  "qid": "G07-006",
+  "query": "How many spin-offs does ETH Zurich produce per year?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "ETH Zurich",
+      "spin-offs"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 956,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "ETH Zurich",
+        "spin-offs"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 11295,
+      "mode": "bm25",
+      "query": "How many spin-offs does ETH Zurich produce per year?",
+      "n_chunks": 8,
+      "top_ids": [
+        "4fb6aa7e2fe3f2d7ac830faf0e00bf1597186046_fixed_2",
+        "288879e5ad994227d9f59560e9b41464a102535d_fixed_0",
+        "a8ba827c47dc7f38700c0c1b787bd1d1b0281096_fixed_1",
+        "8a71b2cf6c4aa6886484c87824267a78b771db40_fixed_4",
+        "b55d59056089a62d4a2c397c94417e375ff8e7a3_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 11315,
+      "signals": {
+        "sufficiency": 0.7886,
+        "chunk_agreement": 0.6843,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 11315,
+      "action": "generate",
+      "reason": "sufficiency 0.79 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 21688,
+      "draft_answer": "According to the chunks, ETH Zurich consistently produces more than 20 spin-offs per year. Specific figures given include 25 new spin-off companies in 2015, and a 2018 statement referring to \"a good two dozen\" ETH spin-offs annually.",
+      "citations": [
+        "4fb6aa7e2fe3f2d7ac830faf0e00bf1597186046_fixed_2",
+        "288879e5ad994227d9f59560e9b41464a102535d_fixed_0",
+        "8a71b2cf6c4aa6886484c87824267a78b771db40_fixed_4"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 21688,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 25664,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.1,
+      "unsupported_claims": [],
+      "reason": "All claims in the draft are directly supported by the evidence: chunk 1 states 'more than 20 spin-offs a year', chunk 2 confirms '25 new spin-off companies' in 2015, and chunk 4 refers to 'gut zwei dutzend eth-spin-offs' annually in 2018.",
+      "signals": {
+        "sufficiency": 0.7886,
+        "chunk_agreement": 0.6843,
+        "grounding": 1.0,
+        "contradiction": 0.1,
+        "ambiguity": 0,
+        "confidence": 0.8954
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 25664,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 25664,
+      "action": "answer",
+      "answer": "According to the chunks, ETH Zurich consistently produces more than 20 spin-offs per year. Specific figures given include 25 new spin-off companies in 2015, and a 2018 statement referring to \"a good two dozen\" ETH spin-offs annually.",
+      "citations": [
+        "4fb6aa7e2fe3f2d7ac830faf0e00bf1597186046_fixed_2",
+        "288879e5ad994227d9f59560e9b41464a102535d_fixed_0",
+        "8a71b2cf6c4aa6886484c87824267a78b771db40_fixed_4"
+      ],
+      "confidence": 0.8954,
+      "conflict_flag": false,
+      "mode_used": "bm25",
+      "signals": {
+        "sufficiency": 0.7886,
+        "chunk_agreement": 0.6843,
+        "grounding": 1.0,
+        "contradiction": 0.1,
+        "ambiguity": 0,
+        "confidence": 0.8954
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "According to the chunks, ETH Zurich consistently produces more than 20 spin-offs per year. Specific figures given include 25 new spin-off companies in 2015, and a 2018 statement referring to \"a good two dozen\" ETH spin-offs annually.",
+    "citations": [
+      "4fb6aa7e2fe3f2d7ac830faf0e00bf1597186046_fixed_2",
+      "288879e5ad994227d9f59560e9b41464a102535d_fixed_0",
+      "8a71b2cf6c4aa6886484c87824267a78b771db40_fixed_4"
+    ],
+    "confidence": 0.8954,
+    "conflict_flag": false,
+    "mode_used": "bm25",
+    "signals": {
+      "sufficiency": 0.7886,
+      "chunk_agreement": 0.6843,
+      "grounding": 1.0,
+      "contradiction": 0.1,
+      "ambiguity": 0,
+      "confidence": 0.8954
+    }
+  }
+}

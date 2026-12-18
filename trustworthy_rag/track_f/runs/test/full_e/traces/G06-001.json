@@ -1,0 +1,143 @@
+{
+  "qid": "G06-001",
+  "query": "When was the ETH retired members’ association PV ETH founded?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "eth retired members' association",
+      "pv eth"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1023,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "eth retired members' association",
+        "pv eth"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 11791,
+      "mode": "bm25",
+      "query": "When was the ETH retired members’ association PV ETH founded?",
+      "n_chunks": 8,
+      "top_ids": [
+        "a6f1d62fbd8f1685856f6dc39cbe60b6eee3847b_fixed_0",
+        "5490fe132e606aeccc0fbd3b4822353c3bfdd704_fixed_0",
+        "c789e88284babc5b58b1378b8deceb73c634d43f_fixed_0",
+        "817c61a2f595ab8575cc4e69891891a8f94b1349_fixed_0",
+        "f33fc5bae9a02e94cf9a72e8caf1a3c79af6ab26_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 11811,
+      "signals": {
+        "sufficiency": 0.6341,
+        "chunk_agreement": 0.667,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 11811,
+      "action": "generate",
+      "reason": "sufficiency 0.63 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 16974,
+      "draft_answer": "The PV ETH (retired members' association) was founded on 25 March 1976 by retired employees of ETH Zurich.",
+      "citations": [
+        "a6f1d62fbd8f1685856f6dc39cbe60b6eee3847b_fixed_0",
+        "5490fe132e606aeccc0fbd3b4822353c3bfdd704_fixed_0"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 16975,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 19147,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The draft's claims about the PV ETH being founded on 25 March 1976 by retired employees of ETH Zurich are directly supported by the first two evidence chunks.",
+      "signals": {
+        "sufficiency": 0.6341,
+        "chunk_agreement": 0.667,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8536
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 19147,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 19147,
+      "action": "answer",
+      "answer": "The PV ETH (retired members' association) was founded on 25 March 1976 by retired employees of ETH Zurich.",
+      "citations": [
+        "a6f1d62fbd8f1685856f6dc39cbe60b6eee3847b_fixed_0",
+        "5490fe132e606aeccc0fbd3b4822353c3bfdd704_fixed_0"
+      ],
+      "confidence": 0.8536,
+      "conflict_flag": false,
+      "mode_used": "bm25",
+      "signals": {
+        "sufficiency": 0.6341,
+        "chunk_agreement": 0.667,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8536
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "The PV ETH (retired members' association) was founded on 25 March 1976 by retired employees of ETH Zurich.",
+    "citations": [
+      "a6f1d62fbd8f1685856f6dc39cbe60b6eee3847b_fixed_0",
+      "5490fe132e606aeccc0fbd3b4822353c3bfdd704_fixed_0"
+    ],
+    "confidence": 0.8536,
+    "conflict_flag": false,
+    "mode_used": "bm25",
+    "signals": {
+      "sufficiency": 0.6341,
+      "chunk_agreement": 0.667,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.8536
+    }
+  }
+}

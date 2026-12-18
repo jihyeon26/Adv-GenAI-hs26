@@ -1,0 +1,235 @@
+{
+  "qid": "G12-010",
+  "query": "What was the exact fuel production rate in litres per hour achieved by ETH's 2023 solar reactor experiment using hierarchically structured ceramic materials?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "eth",
+      "solar reactor",
+      "ceramic materials",
+      "fuel production",
+      "2023"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1023,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "eth",
+        "solar reactor",
+        "ceramic materials",
+        "fuel production",
+        "2023"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 12568,
+      "mode": "bm25",
+      "query": "What was the exact fuel production rate in litres per hour achieved by ETH's 2023 solar reactor experiment using hierarchically structured ceramic materials?",
+      "n_chunks": 8,
+      "top_ids": [
+        "cfde367a053dd9c58014f68a60d78ad7649f6d22_fixed_0",
+        "cfde367a053dd9c58014f68a60d78ad7649f6d22_fixed_1",
+        "6f140982d912e2d3ca807eed310f283bc82f67f1_fixed_1",
+        "a54e3c793854faafd91670b8105b1db5f0a1bfee_fixed_3",
+        "214b867a4d3648219c870cf0e4a8e91b87df6442_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 12587,
+      "signals": {
+        "sufficiency": 0.6811,
+        "chunk_agreement": 0.7139,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 12587,
+      "action": "generate",
+      "reason": "sufficiency 0.68 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 19221,
+      "draft_answer": "The provided chunks do not state a fuel production rate in litres per hour for the 2023 experiment. They only report that the new hierarchically structured ceramic design produced twice as much fuel as uniform structures under concentrated solar radiation of about 1000 suns, without giving an absolute L/h figure.",
+      "citations": [
+        "cfde367a053dd9c58014f68a60d78ad7649f6d22_fixed_1",
+        "cfde367a053dd9c58014f68a60d78ad7649f6d22_fixed_0"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 19221,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 19865,
+      "rewritten_query": "solar reactor ceramic materials fuel production rate litres per hour 2023 ETH hierarchical structure",
+      "old_mode": "bm25",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 31007,
+      "mode": "voting",
+      "query": "solar reactor ceramic materials fuel production rate litres per hour 2023 ETH hierarchical structure",
+      "n_chunks": 8,
+      "top_ids": [
+        "cfde367a053dd9c58014f68a60d78ad7649f6d22_fixed_0",
+        "6f140982d912e2d3ca807eed310f283bc82f67f1_fixed_2",
+        "cfde367a053dd9c58014f68a60d78ad7649f6d22_fixed_1",
+        "6f140982d912e2d3ca807eed310f283bc82f67f1_fixed_1",
+        "6f140982d912e2d3ca807eed310f283bc82f67f1_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 31026,
+      "signals": {
+        "sufficiency": 0.6752,
+        "chunk_agreement": 0.7714,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 31026,
+      "action": "generate",
+      "reason": "sufficiency 0.68 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 36555,
+      "draft_answer": "The chunks do not state a fuel production rate in litres per hour. They only report that the new 3D-printed hierarchically ordered ceria structures produce twice as much solar fuel as previous uniform/isotropic structures under the same concentrated solar radiation (equivalent to 1000 suns), with the reactor reaching 1500°C.",
+      "citations": [
+        "cfde367a053dd9c58014f68a60d78ad7649f6d22_fixed_0",
+        "cfde367a053dd9c58014f68a60d78ad7649f6d22_fixed_1",
+        "6f140982d912e2d3ca807eed310f283bc82f67f1_fixed_2"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 36555,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 1
+    },
+    {
+      "step": "recover",
+      "t_ms": 37373,
+      "rewritten_query": "solar reactor ceramic hierarchical structure fuel production rate litres per hour 2023 ETH experiment syngas hydrogen",
+      "old_mode": "voting",
+      "new_mode": "graphrag",
+      "retries_left": 0
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 48052,
+      "mode": "graphrag",
+      "query": "solar reactor ceramic hierarchical structure fuel production rate litres per hour 2023 ETH experiment syngas hydrogen",
+      "n_chunks": 8,
+      "top_ids": [
+        "cfde367a053dd9c58014f68a60d78ad7649f6d22_fixed_0",
+        "cfde367a053dd9c58014f68a60d78ad7649f6d22_fixed_1",
+        "6f140982d912e2d3ca807eed310f283bc82f67f1_fixed_0",
+        "214b867a4d3648219c870cf0e4a8e91b87df6442_fixed_0",
+        "a54e3c793854faafd91670b8105b1db5f0a1bfee_fixed_3"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 48072,
+      "signals": {
+        "sufficiency": 0.6763,
+        "chunk_agreement": 0.7311,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 48072,
+      "action": "generate",
+      "reason": "sufficiency 0.68 ≥ 0.40 → generate",
+      "retries_left": 0
+    },
+    {
+      "step": "generate",
+      "t_ms": 56004,
+      "draft_answer": "The chunks do not state a fuel production rate in litres per hour for the 2023 ETH experiment. They report that the new 3D-printed hierarchically channelled ceria structures produce twice as much solar fuel as uniform structures under concentrated solar radiation equivalent to 1000 suns, but no absolute rate in L/h is given. (A separate, earlier experiment is mentioned as having yielded 750 litres of syngas over 240 cycles, but again without an hourly rate.)",
+      "citations": [
+        "cfde367a053dd9c58014f68a60d78ad7649f6d22_fixed_1",
+        "cfde367a053dd9c58014f68a60d78ad7649f6d22_fixed_0",
+        "214b867a4d3648219c870cf0e4a8e91b87df6442_fixed_0"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 56004,
+      "action": "abstain",
+      "reason": "generator found no supporting evidence → abstain",
+      "retries_left": 0
+    },
+    {
+      "step": "final",
+      "t_ms": 56004,
+      "action": "abstain",
+      "answer": null,
+      "abstain_reason": "generator found no supporting evidence → abstain",
+      "confidence": 0.0,
+      "mode_used": "graphrag",
+      "signals": {
+        "sufficiency": 0.6763,
+        "chunk_agreement": 0.7311,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    }
+  ],
+  "final": {
+    "action": "abstain",
+    "answer": null,
+    "abstain_reason": "generator found no supporting evidence → abstain",
+    "confidence": 0.0,
+    "mode_used": "graphrag",
+    "signals": {
+      "sufficiency": 0.6763,
+      "chunk_agreement": 0.7311,
+      "grounding": 0.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.0
+    }
+  }
+}

@@ -1,0 +1,229 @@
+{
+  "qid": "G03-008",
+  "query": "Who succeeded Joël Mesot as Director of the Paul Scherrer Institute?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "joël mesot",
+      "paul scherrer institute",
+      "director"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1020,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "joël mesot",
+        "paul scherrer institute",
+        "director"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 11543,
+      "mode": "bm25",
+      "query": "Who succeeded Joël Mesot as Director of the Paul Scherrer Institute?",
+      "n_chunks": 8,
+      "top_ids": [
+        "be7a68bb6b23992ff2ae8b4ee7c941d8cc19ba9b_fixed_0",
+        "b129697af2fe4b532cd5ca8d8b94a89e33578d25_fixed_1",
+        "be7a68bb6b23992ff2ae8b4ee7c941d8cc19ba9b_fixed_1",
+        "a54e3c793854faafd91670b8105b1db5f0a1bfee_fixed_0",
+        "db4243fca79af881c2862b04d1f3044fd408f182_fixed_3"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 11563,
+      "signals": {
+        "sufficiency": 0.8154,
+        "chunk_agreement": 0.7542,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 11563,
+      "action": "generate",
+      "reason": "sufficiency 0.82 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 17199,
+      "draft_answer": "The provided chunks do not state who succeeded Joël Mesot as Director of the Paul Scherrer Institute. They confirm that Mesot left PSI to become President of ETH Zurich in 2019, but do not name his successor at PSI.",
+      "citations": [
+        "be7a68bb6b23992ff2ae8b4ee7c941d8cc19ba9b_fixed_0",
+        "a54e3c793854faafd91670b8105b1db5f0a1bfee_fixed_0"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 17199,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 17916,
+      "rewritten_query": "Who succeeded Joël Mesot as Director of PSI Paul Scherrer Institute PSI Villigen",
+      "old_mode": "bm25",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 35964,
+      "mode": "voting",
+      "query": "Who succeeded Joël Mesot as Director of PSI Paul Scherrer Institute PSI Villigen",
+      "n_chunks": 8,
+      "top_ids": [
+        "be7a68bb6b23992ff2ae8b4ee7c941d8cc19ba9b_fixed_0",
+        "a54e3c793854faafd91670b8105b1db5f0a1bfee_fixed_0",
+        "b129697af2fe4b532cd5ca8d8b94a89e33578d25_fixed_1",
+        "be7a68bb6b23992ff2ae8b4ee7c941d8cc19ba9b_fixed_1",
+        "145c2b58f73f22de50cfc1a138371683c2ba8fad_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 35984,
+      "signals": {
+        "sufficiency": 0.798,
+        "chunk_agreement": 0.7479,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 35984,
+      "action": "generate",
+      "reason": "sufficiency 0.80 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 43515,
+      "draft_answer": "The provided chunks do not name Joël Mesot's successor as Director of the Paul Scherrer Institute. They only state that Mesot left PSI to become President of ETH Zurich in 2019, but do not identify who took over at PSI.",
+      "citations": [
+        "be7a68bb6b23992ff2ae8b4ee7c941d8cc19ba9b_fixed_0",
+        "a54e3c793854faafd91670b8105b1db5f0a1bfee_fixed_0"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 43515,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 1
+    },
+    {
+      "step": "recover",
+      "t_ms": 44198,
+      "rewritten_query": "Who succeeded Joël Mesot as Director of PSI Paul Scherrer Institute Director successor",
+      "old_mode": "voting",
+      "new_mode": "graphrag",
+      "retries_left": 0
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 56968,
+      "mode": "graphrag",
+      "query": "Who succeeded Joël Mesot as Director of PSI Paul Scherrer Institute Director successor",
+      "n_chunks": 8,
+      "top_ids": [
+        "be7a68bb6b23992ff2ae8b4ee7c941d8cc19ba9b_fixed_0",
+        "a54e3c793854faafd91670b8105b1db5f0a1bfee_fixed_0",
+        "b129697af2fe4b532cd5ca8d8b94a89e33578d25_fixed_1",
+        "be7a68bb6b23992ff2ae8b4ee7c941d8cc19ba9b_fixed_1",
+        "a34e7cbaea62b2ac3ca14195ae91da5dea2e2831_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 56988,
+      "signals": {
+        "sufficiency": 0.8236,
+        "chunk_agreement": 0.7536,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 56988,
+      "action": "generate",
+      "reason": "sufficiency 0.82 ≥ 0.40 → generate",
+      "retries_left": 0
+    },
+    {
+      "step": "generate",
+      "t_ms": 60206,
+      "draft_answer": "The provided chunks do not name Joël Mesot's successor as Director of the Paul Scherrer Institute. They only state that Mesot was PSI director (from 2008, for ten years) before becoming ETH Zurich President on 1 January 2019, but they do not identify who took over PSI after him.",
+      "citations": [
+        "be7a68bb6b23992ff2ae8b4ee7c941d8cc19ba9b_fixed_0",
+        "a34e7cbaea62b2ac3ca14195ae91da5dea2e2831_fixed_0"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 60206,
+      "action": "abstain",
+      "reason": "generator found no supporting evidence → abstain",
+      "retries_left": 0
+    },
+    {
+      "step": "final",
+      "t_ms": 60207,
+      "action": "abstain",
+      "answer": null,
+      "abstain_reason": "generator found no supporting evidence → abstain",
+      "confidence": 0.0,
+      "mode_used": "graphrag",
+      "signals": {
+        "sufficiency": 0.8236,
+        "chunk_agreement": 0.7536,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    }
+  ],
+  "final": {
+    "action": "abstain",
+    "answer": null,
+    "abstain_reason": "generator found no supporting evidence → abstain",
+    "confidence": 0.0,
+    "mode_used": "graphrag",
+    "signals": {
+      "sufficiency": 0.8236,
+      "chunk_agreement": 0.7536,
+      "grounding": 0.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.0
+    }
+  }
+}

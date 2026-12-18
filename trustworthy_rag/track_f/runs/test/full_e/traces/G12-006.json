@@ -1,0 +1,180 @@
+{
+  "qid": "G12-006",
+  "query": "I'm preparing a comparison table based on ETH's September 2017 discussion of concentrating solar power and photovoltaics. I can label only one technology as the better performer. Which should I choose?",
+  "profile": {
+    "lang": "en",
+    "query_type": "opinion",
+    "ambiguity_flag": true,
+    "ambiguity_reason": "The query asks for a subjective judgment ('better performer') without defining the evaluation criterion (efficiency, cost, scalability, environmental impact, etc.), making multiple valid answers possible.",
+    "entities": [
+      "eth",
+      "concentrated solar power",
+      "photovoltaics",
+      "2017"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1690,
+      "lang": "en",
+      "query_type": "opinion",
+      "ambiguity_flag": true,
+      "ambiguity_reason": "The query asks for a subjective judgment ('better performer') without defining the evaluation criterion (efficiency, cost, scalability, environmental impact, etc.), making multiple valid answers possible.",
+      "entities": [
+        "eth",
+        "concentrated solar power",
+        "photovoltaics",
+        "2017"
+      ],
+      "initial_mode": "confidence"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 13129,
+      "mode": "confidence",
+      "query": "I'm preparing a comparison table based on ETH's September 2017 discussion of concentrating solar power and photovoltaics. I can label only one technology as the better performer. Which should I choose?",
+      "n_chunks": 8,
+      "top_ids": [
+        "001e620b6f3d8f9f27c6d5052fb19cd90065a266_fixed_0",
+        "6bb5e9d75a4377fc9bb5e2b87687c4cab1b6a322_fixed_0",
+        "861d16182c0249397b2fb6d4fccbbdb85a70a0c4_fixed_0",
+        "baced84b40b882b56aa54c8a73f15c2e3755eb66_fixed_3",
+        "6bb5e9d75a4377fc9bb5e2b87687c4cab1b6a322_fixed_2"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 13148,
+      "signals": {
+        "sufficiency": 0.6967,
+        "chunk_agreement": 0.6809,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 1,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 13148,
+      "action": "generate",
+      "reason": "sufficiency 0.70 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 22114,
+      "draft_answer": "The question is ambiguous because \"better performer\" could mean different things, and the September 2017 ETH article compares CSP and PV on multiple dimensions with different winners:\n\n- Cost / market triumph so far: PV is described as having had a \"remarkable triumph\" and is shaping up to be the least-cost source of electricity.\n- Recent learning rate (cost decrease per doubling of capacity): CSP, which exceeded 20% in the last 5 years and even outcompeted PV on this metric.\n- Controllability / ability to deliver power during low-sun, low-wind periods and at night: CSP, because it can be coupled with thermal energy storage, whereas PV fluctuates with the weather and does not work at night.\n\nThe chunks do not declare a single overall \"better\" technology, so you cannot label just one as the better performer without specifying the criterion.",
+      "citations": [
+        "6bb5e9d75a4377fc9bb5e2b87687c4cab1b6a322_fixed_0",
+        "861d16182c0249397b2fb6d4fccbbdb85a70a0c4_fixed_0"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 22114,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 26313,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.2,
+      "unsupported_claims": [],
+      "reason": "All claims in the draft are directly supported by the evidence chunks: PV's 'remarkable triumph' and being least-cost electricity source, CSP's learning rate exceeding 20% and outcompeting PV, and CSP's controllability via thermal storage versus PV not working at night.",
+      "signals": {
+        "sufficiency": 0.6967,
+        "chunk_agreement": 0.6809,
+        "grounding": 1.0,
+        "contradiction": 0.2,
+        "ambiguity": 1,
+        "confidence": 0.8387
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 26313,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 26313,
+      "action": "answer",
+      "answer": "The question is ambiguous because \"better performer\" could mean different things, and the September 2017 ETH article compares CSP and PV on multiple dimensions with different winners:\n\n- Cost / market triumph so far: PV is described as having had a \"remarkable triumph\" and is shaping up to be the least-cost source of electricity.\n- Recent learning rate (cost decrease per doubling of capacity): CSP, which exceeded 20% in the last 5 years and even outcompeted PV on this metric.\n- Controllability / ability to deliver power during low-sun, low-wind periods and at night: CSP, because it can be coupled with thermal energy storage, whereas PV fluctuates with the weather and does not work at night.\n\nThe chunks do not declare a single overall \"better\" technology, so you cannot label just one as the better performer without specifying the criterion.",
+      "citations": [
+        "6bb5e9d75a4377fc9bb5e2b87687c4cab1b6a322_fixed_0",
+        "861d16182c0249397b2fb6d4fccbbdb85a70a0c4_fixed_0"
+      ],
+      "confidence": 0.8387,
+      "conflict_flag": false,
+      "mode_used": "confidence",
+      "signals": {
+        "sufficiency": 0.6967,
+        "chunk_agreement": 0.6809,
+        "grounding": 1.0,
+        "contradiction": 0.2,
+        "ambiguity": 1,
+        "confidence": 0.8387
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 27336,
+      "action": "clarify",
+      "reason": "answer lists alternative readings → clarify instead"
+    },
+    {
+      "step": "final",
+      "t_ms": 27336,
+      "action": "clarify",
+      "answer": null,
+      "citations": [
+        "6bb5e9d75a4377fc9bb5e2b87687c4cab1b6a322_fixed_0",
+        "861d16182c0249397b2fb6d4fccbbdb85a70a0c4_fixed_0"
+      ],
+      "confidence": 0.8387,
+      "conflict_flag": false,
+      "mode_used": "confidence",
+      "signals": {
+        "sufficiency": 0.6967,
+        "chunk_agreement": 0.6809,
+        "grounding": 1.0,
+        "contradiction": 0.2,
+        "ambiguity": 1,
+        "confidence": 0.8387
+      },
+      "clarifying_question": "Do you want to compare CSP and PV based on **current cost-effectiveness**, **recent rate of cost improvement**, or **ability to provide dispatchable power storage**?",
+      "draft_answer": "The question is ambiguous because \"better performer\" could mean different things, and the September 2017 ETH article compares CSP and PV on multiple dimensions with different winners:\n\n- Cost / market triumph so far: PV is described as having had a \"remarkable triumph\" and is shaping up to be the least-cost source of electricity.\n- Recent learning rate (cost decrease per doubling of capacity): CSP, which exceeded 20% in the last 5 years and even outcompeted PV on this metric.\n- Controllability / ability to deliver power during low-sun, low-wind periods and at night: CSP, because it can be coupled with thermal energy storage, whereas PV fluctuates with the weather and does not work at night.\n\nThe chunks do not declare a single overall \"better\" technology, so you cannot label just one as the better performer without specifying the criterion.",
+      "clarification_guard": true
+    }
+  ],
+  "final": {
+    "action": "clarify",
+    "answer": null,
+    "citations": [
+      "6bb5e9d75a4377fc9bb5e2b87687c4cab1b6a322_fixed_0",
+      "861d16182c0249397b2fb6d4fccbbdb85a70a0c4_fixed_0"
+    ],
+    "confidence": 0.8387,
+    "conflict_flag": false,
+    "mode_used": "confidence",
+    "signals": {
+      "sufficiency": 0.6967,
+      "chunk_agreement": 0.6809,
+      "grounding": 1.0,
+      "contradiction": 0.2,
+      "ambiguity": 1,
+      "confidence": 0.8387
+    },
+    "clarifying_question": "Do you want to compare CSP and PV based on **current cost-effectiveness**, **recent rate of cost improvement**, or **ability to provide dispatchable power storage**?",
+    "draft_answer": "The question is ambiguous because \"better performer\" could mean different things, and the September 2017 ETH article compares CSP and PV on multiple dimensions with different winners:\n\n- Cost / market triumph so far: PV is described as having had a \"remarkable triumph\" and is shaping up to be the least-cost source of electricity.\n- Recent learning rate (cost decrease per doubling of capacity): CSP, which exceeded 20% in the last 5 years and even outcompeted PV on this metric.\n- Controllability / ability to deliver power during low-sun, low-wind periods and at night: CSP, because it can be coupled with thermal energy storage, whereas PV fluctuates with the weather and does not work at night.\n\nThe chunks do not declare a single overall \"better\" technology, so you cannot label just one as the better performer without specifying the criterion.",
+    "clarification_guard": true
+  }
+}

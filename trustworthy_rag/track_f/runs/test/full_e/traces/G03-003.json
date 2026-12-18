@@ -1,0 +1,147 @@
+{
+  "qid": "G03-003",
+  "query": "How many companies were spun out of ETH Zurich while Detlef Günther was responsible for knowledge transfer?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "eth zurich",
+      "detlef günther",
+      "spin-out companies",
+      "knowledge transfer"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1087,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "eth zurich",
+        "detlef günther",
+        "spin-out companies",
+        "knowledge transfer"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 12237,
+      "mode": "bm25",
+      "query": "How many companies were spun out of ETH Zurich while Detlef Günther was responsible for knowledge transfer?",
+      "n_chunks": 8,
+      "top_ids": [
+        "5ea98d151f579d366f4792478dce959af1bf84a4_fixed_4",
+        "b129697af2fe4b532cd5ca8d8b94a89e33578d25_fixed_0",
+        "5ea98d151f579d366f4792478dce959af1bf84a4_fixed_1",
+        "980e651c034073054b4ce14a297d842808a6c3aa_fixed_1",
+        "5ea98d151f579d366f4792478dce959af1bf84a4_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 12256,
+      "signals": {
+        "sufficiency": 0.6907,
+        "chunk_agreement": 0.6712,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 12256,
+      "action": "generate",
+      "reason": "sufficiency 0.69 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 16485,
+      "draft_answer": "From 2015 to 2020, during Detlef Günther's time as vice president responsible for research, corporate relations and knowledge transfer, 166 ETH spin-offs were founded.",
+      "citations": [
+        "5ea98d151f579d366f4792478dce959af1bf84a4_fixed_4",
+        "b129697af2fe4b532cd5ca8d8b94a89e33578d25_fixed_0"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 16485,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 19351,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The draft's claims that 166 ETH spin-offs were founded from 2015 to 2020 under Günther's aegis, and that he was vice president responsible for research, corporate relations and knowledge transfer during that period, are directly supported by the evidence chunks.",
+      "signals": {
+        "sufficiency": 0.6907,
+        "chunk_agreement": 0.6712,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8763
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 19351,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 19351,
+      "action": "answer",
+      "answer": "From 2015 to 2020, during Detlef Günther's time as vice president responsible for research, corporate relations and knowledge transfer, 166 ETH spin-offs were founded.",
+      "citations": [
+        "5ea98d151f579d366f4792478dce959af1bf84a4_fixed_4",
+        "b129697af2fe4b532cd5ca8d8b94a89e33578d25_fixed_0"
+      ],
+      "confidence": 0.8763,
+      "conflict_flag": false,
+      "mode_used": "bm25",
+      "signals": {
+        "sufficiency": 0.6907,
+        "chunk_agreement": 0.6712,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8763
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "From 2015 to 2020, during Detlef Günther's time as vice president responsible for research, corporate relations and knowledge transfer, 166 ETH spin-offs were founded.",
+    "citations": [
+      "5ea98d151f579d366f4792478dce959af1bf84a4_fixed_4",
+      "b129697af2fe4b532cd5ca8d8b94a89e33578d25_fixed_0"
+    ],
+    "confidence": 0.8763,
+    "conflict_flag": false,
+    "mode_used": "bm25",
+    "signals": {
+      "sufficiency": 0.6907,
+      "chunk_agreement": 0.6712,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.8763
+    }
+  }
+}

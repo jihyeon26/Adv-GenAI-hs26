@@ -1,0 +1,389 @@
+{
+  "G01-001": {
+    "question": "Which discovery earned Didier Queloz the 2019 Nobel Prize in Physics, and who made it with him?",
+    "action": "answer",
+    "answer": "Didier Queloz earned the 2019 Nobel Prize in Physics for the 1995 discovery of the first exoplanet orbiting a sun-like (solar-type) star outside our solar system. His collaborator was his doctoral advisor, Michel Mayor, at the University of Geneva. The chunks do not give the specific name of the exoplanet itself.",
+    "clarifying_question": null,
+    "confidence": 0.9194,
+    "mode_used": "voting",
+    "latency_s": 56.33
+  },
+  "G01-004": {
+    "question": "What does Professor Müller at ETH research?",
+    "action": "clarify",
+    "answer": null,
+    "clarifying_question": "Which Professor Müller are you asking about — Daniel (biophysics/molecular systems), Ralph (ageing research), Cristina (cancer radiodiagnostics), or Peter (computer science)?",
+    "confidence": 0.8414,
+    "mode_used": "bm25",
+    "latency_s": 26.33
+  },
+  "G01-009": {
+    "question": "How much does the walking robot ANYmal cost?",
+    "action": "abstain",
+    "answer": null,
+    "clarifying_question": null,
+    "confidence": 0.0,
+    "mode_used": "graphrag",
+    "latency_s": 49.71
+  },
+  "G01-010": {
+    "question": "How many students study at ETH Zurich?",
+    "action": "answer",
+    "answer": "Student numbers at ETH Zurich vary by source and date in the chunks: around 18,000 students (including 3,800 doctoral students) at the time of one report, over 19,000 students according to the 2015 annual report, and 20,000 students beginning the autumn semester in September 2017.",
+    "clarifying_question": null,
+    "confidence": 0.8608,
+    "mode_used": "bm25",
+    "latency_s": 23.21
+  },
+  "G02-003": {
+    "question": "Which gene variant linked to tendon stiffness is common in people of West African ancestry, and what disease does it protect against?",
+    "action": "answer",
+    "answer": "The question's premise is not fully supported by the chunks. The gene variant described is E756DEL in the PIEZO1 ion channel protein, which is clustered in individuals of West African ancestry (carried by about one-third of people of African descent). According to the chunks, this variant protects carriers from severe cases of malaria — not sickle cell disease — and is also associated with stiffer tendons and better jumping performance. The chunks do not mention fibrinogen (FGA), collagen cross-linking, or sickle cell disease in connection with this variant.",
+    "clarifying_question": null,
+    "confidence": 0.8746,
+    "mode_used": "voting",
+    "latency_s": 38.3
+  },
+  "G02-004": {
+    "question": "When had ETH Zurich last adjusted its tuition fees before the ETH Board decided on an increase in 2017?",
+    "action": "answer",
+    "answer": "ETH Zurich last adjusted its tuition fees in 2004, 13 years before the 2017 increase decision.",
+    "clarifying_question": null,
+    "confidence": 0.9282,
+    "mode_used": "bm25",
+    "latency_s": 17.3
+  },
+  "G02-010": {
+    "question": "Who won the Rossler Prize in 2013, and for what research?",
+    "action": "answer",
+    "answer": "Olivier Voinnet won the Rössler Prize in 2013. He was awarded the CHF 200,000 prize for his research on RNA interference (RNAi), including his discovery as a PhD student of how plants use RNAi to defend themselves against viral infection, his 1997 demonstration that RNAi can spread throughout the whole plant to confer immunity against viruses, and his ongoing work on the antiviral roles of RNAi in mammalian cells.",
+    "clarifying_question": null,
+    "confidence": 0.8534,
+    "mode_used": "graphrag",
+    "latency_s": 25.49
+  },
+  "G03-001": {
+    "question": "Which prize of the Swiss Physical Society was Joël Mesot awarded in 1995?",
+    "action": "answer",
+    "answer": "The IBM Prize of the Swiss Physical Society.",
+    "clarifying_question": null,
+    "confidence": 0.9011,
+    "mode_used": "bm25",
+    "latency_s": 17.3
+  },
+  "G03-003": {
+    "question": "How many companies were spun out of ETH Zurich while Detlef Günther was responsible for knowledge transfer?",
+    "action": "answer",
+    "answer": "From 2015 to 2020, during Detlef Günther's time as vice president responsible for research, corporate relations and knowledge transfer, 166 ETH spin-offs were founded.",
+    "clarifying_question": null,
+    "confidence": 0.8763,
+    "mode_used": "bm25",
+    "latency_s": 19.35
+  },
+  "G03-008": {
+    "question": "Who succeeded Joël Mesot as Director of the Paul Scherrer Institute?",
+    "action": "abstain",
+    "answer": null,
+    "clarifying_question": null,
+    "confidence": 0.0,
+    "mode_used": "graphrag",
+    "latency_s": 60.21
+  },
+  "G04-002": {
+    "question": "How much did the knitted formwork of the KnitCandela shell in Mexico City weigh, and how much concrete did it carry?",
+    "action": "answer",
+    "answer": "KnitCandela is a concrete shell structure created by ETH Zurich researchers for an exhibition in Mexico City. The knitted formwork itself weighed only about 55 kilograms total (the knitted textile about 25 kg plus the cable net about 30 kg), yet, tensioned between a temporary boundary frame, it supported over 5 tonnes of concrete. An industrial knitting machine produced the double-layered 3D textile formwork in 36 hours following a digitally generated pattern; the upper layer included sleeves for cables and pockets for balloons that became hollow spaces to save material and weight. The formwork was sprayed with a specially formulated cement mixture to form a rigid mould, then coated with conventional fibre-reinforced concrete. The chunks describe the formwork's load capacity (over 5 tonnes of concrete) but do not state the finished shell's structural load capacity beyond its own self-weight.",
+    "clarifying_question": null,
+    "confidence": 0.9133,
+    "mode_used": "voting",
+    "latency_s": 41.78
+  },
+  "G04-003": {
+    "question": "Which invention won ETH Zurich's Spark Award in 2018, and who developed it?",
+    "action": "answer",
+    "answer": "The 2018 Spark Award was won by a bacterial mix for a healthy intestine: a method of identifying a minimal, individually tailored mix of bacteria to re-stabilise the intestine's ecosystem, which could help people with infections or chronic intestinal diseases. It was developed by Tomas de Wouters (microbiologist and CEO of the ETH spin-off PharmaBiome) together with researchers from University Hospital Zurich and the University of Zurich.",
+    "clarifying_question": null,
+    "confidence": 0.9508,
+    "mode_used": "graphrag",
+    "latency_s": 23.24
+  },
+  "G04-008": {
+    "question": "How many researchers work at the Singapore-ETH Centre?",
+    "action": "answer",
+    "answer": "According to the chunks, the Singapore-ETH Centre brings together around 350 researchers (earlier sources state around 300 researchers).",
+    "clarifying_question": null,
+    "confidence": 0.7788,
+    "mode_used": "bm25",
+    "latency_s": 20.99
+  },
+  "G04-010": {
+    "question": "How many people visited the \"ETH with Ukraine\" exhibition in the ETH main building?",
+    "action": "abstain",
+    "answer": null,
+    "clarifying_question": null,
+    "confidence": 0.0,
+    "mode_used": "graphrag",
+    "latency_s": 41.57
+  },
+  "G05-005": {
+    "question": "Wie viel Prozent der Schweizer Autobesitzer besitzen den Parkplatz, auf dem ihr Auto steht?",
+    "action": "answer",
+    "answer": "Laut den Chunks besitzen in der Schweiz nur rund 25 Prozent der Autobesitzer den Parkplatz, auf dem ihr Auto steht.",
+    "clarifying_question": null,
+    "confidence": 0.7763,
+    "mode_used": "bm25",
+    "latency_s": 18.53
+  },
+  "G05-007": {
+    "question": "wich protien familly controls membraneles organels in cells acording to eth biochemists?",
+    "action": "answer",
+    "answer": "According to ETH biochemists, the protein family that controls membraneless organelles in cells is the DEAD-box ATPases.",
+    "clarifying_question": null,
+    "confidence": 0.8426,
+    "mode_used": "bm25",
+    "latency_s": 19.97
+  },
+  "G05-014": {
+    "question": "Which measure of GPS signal quality was affected by heavy rainfall and thunderstorms in the ETH study on detecting storms?",
+    "action": "answer",
+    "answer": "The signal-to-noise ratio (SNR) of the GPS signals was affected — it dropped considerably during the heavy rainfall and thunderstorms and returned to normal once the storm had passed.",
+    "clarifying_question": null,
+    "confidence": 0.9137,
+    "mode_used": "bm25",
+    "latency_s": 18.53
+  },
+  "G05-024": {
+    "question": "By exactly how many points did geophysicist Stefano Maffei miss out on a Marie Skłodowska-Curie postdoctoral fellowship?",
+    "action": "answer",
+    "answer": "The chunks state that Stefano Maffei, a 34-year-old geophysicist at ETH Zurich, applied for a Marie Skłodowska-Curie postdoctoral fellowship last year and \"fell a few points short of succeeding.\" The EU Commission recommended he modify parts of his application and resubmit. However, the chunks do not give the specific point score, exact margin, or ranking position of his evaluation.",
+    "clarifying_question": null,
+    "confidence": 0.9049,
+    "mode_used": "graphrag",
+    "latency_s": 54.68
+  },
+  "G06-001": {
+    "question": "When was the ETH retired members’ association PV ETH founded?",
+    "action": "answer",
+    "answer": "The PV ETH (retired members' association) was founded on 25 March 1976 by retired employees of ETH Zurich.",
+    "clarifying_question": null,
+    "confidence": 0.8536,
+    "mode_used": "bm25",
+    "latency_s": 19.15
+  },
+  "G06-006": {
+    "question": "When did Walter Karlen become professor of mobile health systems at ETH Zurich?",
+    "action": "answer",
+    "answer": "Walter Karlen has been professor of mobile health systems at the Department of Health Sciences and Technology (D-HEST) at ETH Zurich since October 2014.",
+    "clarifying_question": null,
+    "confidence": 0.9102,
+    "mode_used": "bm25",
+    "latency_s": 17.81
+  },
+  "G06-011": {
+    "question": "How many members does the new commission for good scientific practice at ETH Zurich have, and how are they selected?",
+    "action": "answer",
+    "answer": "The commission for good scientific practice at ETH Zurich has 16 members, one from each department. Each department is represented by a professor, and the executive board elects the members on the proposal of the departments and at the request of the vice-president, for a term of four years.",
+    "clarifying_question": null,
+    "confidence": 0.9369,
+    "mode_used": "graphrag",
+    "latency_s": 20.37
+  },
+  "G06-013": {
+    "question": "What is the specific location where the LIFE mission satellites will be positioned, and what other space observatory is already stationed at that location?",
+    "action": "answer",
+    "answer": "The LIFE mission plans to position five smaller satellites at the Lagrange point L2, which is also where the James Webb Space Telescope is stationed.",
+    "clarifying_question": null,
+    "confidence": 0.8632,
+    "mode_used": "graphrag",
+    "latency_s": 20.59
+  },
+  "G07-004": {
+    "question": "Wie hiess die Rakete, mit der ein ETH-Studierendenteam 2019 am Spaceport America Cup den zweiten Platz in seiner Kategorie erreichte?",
+    "action": "answer",
+    "answer": "Die Rakete hiess Heidi.",
+    "clarifying_question": null,
+    "confidence": 0.864,
+    "mode_used": "bm25",
+    "latency_s": 21.69
+  },
+  "G07-006": {
+    "question": "How many spin-offs does ETH Zurich produce per year?",
+    "action": "answer",
+    "answer": "According to the chunks, ETH Zurich consistently produces more than 20 spin-offs per year. Specific figures given include 25 new spin-off companies in 2015, and a 2018 statement referring to \"a good two dozen\" ETH spin-offs annually.",
+    "clarifying_question": null,
+    "confidence": 0.8954,
+    "mode_used": "bm25",
+    "latency_s": 25.66
+  },
+  "G07-009": {
+    "question": "In which year was the company founded that commercialises ETH's four-legged walking robot?",
+    "action": "answer",
+    "answer": "Anybotics, the ETH spin-off that commercializes the ANYmal robot, was founded in 2016 (one year after the first ANYmal prototype was completed in 2015).",
+    "clarifying_question": null,
+    "confidence": 0.8346,
+    "mode_used": "voting",
+    "latency_s": 37.72
+  },
+  "G07-010": {
+    "question": "Which Nobel laureate moved to ETH Zurich in 2021, and what does he study there?",
+    "action": "answer",
+    "answer": "Didier Queloz, who won the 2019 Nobel Prize in Physics, moved to ETH Zurich in 2021 as professor of physics. He studies exoplanets—particularly the search for potentially habitable planets—and the origin of life on Earth and possibly elsewhere, and serves as designated director of the new ETH Center for the Origin and Prevalence of Life.",
+    "clarifying_question": null,
+    "confidence": 0.8942,
+    "mode_used": "graphrag",
+    "latency_s": 19.24
+  },
+  "G08-001": {
+    "question": "By how much will ETH Zurich's tuition fees rise from autumn 2019, and what will they amount to per year from the autumn semester 2020/21?",
+    "action": "answer",
+    "answer": "Starting in autumn 2019, ETH Zurich's tuition fees will rise gradually over two years by a total of CHF 500 per year. From the autumn semester 2020/21 onwards, they will amount to CHF 1,660 per year.",
+    "clarifying_question": null,
+    "confidence": 0.9227,
+    "mode_used": "bm25",
+    "latency_s": 20.48
+  },
+  "G08-005": {
+    "question": "What is Professor Günther responsible for at ETH Zurich?",
+    "action": "clarify",
+    "answer": null,
+    "clarifying_question": "Are you asking about **Detlef Günther** (Vice President for Research) or **Günther Dissertori** (Rector)?",
+    "confidence": 0.8684,
+    "mode_used": "bm25",
+    "latency_s": 25.49
+  },
+  "G08-006": {
+    "question": "How much tuition do international students pay at ETH Zurich from autumn 2025?",
+    "action": "abstain",
+    "answer": null,
+    "clarifying_question": null,
+    "confidence": 0.0,
+    "mode_used": "graphrag",
+    "latency_s": 55.6
+  },
+  "G08-010": {
+    "question": "Who took over as ETH's conflict mediators for staff and students in April 2018?",
+    "action": "answer",
+    "answer": "On 1 April 2018, Gerhard Tröster and Hugo Bretscher took over as ETH's ombudspersons (conflict mediators), succeeding Wilfred van Gunsteren whose term ended on 31 March 2018. They were elected for a four-year term (1 April 2018 – 31 March 2022). Maryvonne Landolt continued serving as an ombudsperson until the end of July 2018.",
+    "clarifying_question": null,
+    "confidence": 0.887,
+    "mode_used": "bm25",
+    "latency_s": 22.28
+  },
+  "G10-001": {
+    "question": "Which company sells the ANYmal robot developed at ETH Zurich?",
+    "action": "answer",
+    "answer": "ANYbotics, an ETH spin-off, commercializes the ANYmal robot.",
+    "clarifying_question": null,
+    "confidence": 0.9191,
+    "mode_used": "bm25",
+    "latency_s": 17.6
+  },
+  "G10-002": {
+    "question": "Which ETH professor was responsible for the Swiss contribution to NASA's InSight Mars mission?",
+    "action": "answer",
+    "answer": "Professor Domenico Giardini, head of the Mars team at ETH Zurich and professor of seismology and geodynamics, led the Swiss contribution to NASA's InSight Mars mission.",
+    "clarifying_question": null,
+    "confidence": 0.9328,
+    "mode_used": "bm25",
+    "latency_s": 22.06
+  },
+  "G10-004": {
+    "question": "Which Nobel Prize-winning physicist joined ETH Zurich as a professor in 2021?",
+    "action": "answer",
+    "answer": "Didier Queloz, a renowned planetary scientist and Nobel laureate (Nobel Prize in Physics 2019), joined ETH Zurich in 2021 to study the origins of life.",
+    "clarifying_question": null,
+    "confidence": 0.9302,
+    "mode_used": "bm25",
+    "latency_s": 26.31
+  },
+  "G10-010": {
+    "question": "What was the theme of Scientifica in 2013?",
+    "action": "answer",
+    "answer": "The theme of Scientifica 2013 was \"risk\" (risiko).",
+    "clarifying_question": null,
+    "confidence": 0.9233,
+    "mode_used": "bm25",
+    "latency_s": 14.44
+  },
+  "G11-005": {
+    "question": "How many guests attended the ETH Polyball in 2019?",
+    "action": "abstain",
+    "answer": null,
+    "clarifying_question": null,
+    "confidence": 0.0,
+    "mode_used": "graphrag",
+    "latency_s": 40.79
+  },
+  "G11-006": {
+    "question": "Why was Didier Queloz awarded the 2019 Nobel Prize in Chemistry?",
+    "action": "answer",
+    "answer": "The premise of the question is not supported by the chunks. According to the evidence, Didier Queloz was awarded the 2019 Nobel Prize in Physics (not Chemistry), together with his doctoral advisor Michel Mayor, for their 1995 discovery at the University of Geneva of the first exoplanet orbiting a solar-type star.",
+    "clarifying_question": null,
+    "confidence": 0.8885,
+    "mode_used": "bm25",
+    "latency_s": 22.18
+  },
+  "G11-008": {
+    "question": "According to the tuition fee increase announced in 2017, how much were ETH Zurich's annual tuition fees to amount to from the autumn semester 2020/21, and when had the fees last been adjusted before that?",
+    "action": "answer",
+    "answer": "According to the 2017 announcement, from the autumn semester 2020/21 ETH Zurich's tuition fees were to amount to CHF 1,660 per year. This was the first adjustment in 13 years, i.e. since 2004.",
+    "clarifying_question": null,
+    "confidence": 0.9383,
+    "mode_used": "graphrag",
+    "latency_s": 16.89
+  },
+  "G11-010": {
+    "question": "Welches neue Center soll Didier Queloz an der ETH als designated director aufbauen, und how many departments sind beteiligt?",
+    "action": "answer",
+    "answer": "Didier Queloz is the designated director of the new ETH Center for the Origin and Prevalence of Life, being established at ETH Zurich with the involvement of professors from five departments. The chunks do not name which five departments are involved.",
+    "clarifying_question": null,
+    "confidence": 0.9088,
+    "mode_used": "voting",
+    "latency_s": 33.99
+  },
+  "G12-005": {
+    "question": "I need to conduct a field operation in an environment that is difficult for humans to access. Should I use ETH Zurich's Tethys robot or its environmental DNA sampling drone?",
+    "action": "clarify",
+    "answer": null,
+    "clarifying_question": "Is your field operation focused on **underwater search and rescue**, or on **aerial biodiversity monitoring in hard-to-reach locations like tree canopies**?",
+    "confidence": 0.8854,
+    "mode_used": "confidence",
+    "latency_s": 31.54
+  },
+  "G12-006": {
+    "question": "I'm preparing a comparison table based on ETH's September 2017 discussion of concentrating solar power and photovoltaics. I can label only one technology as the better performer. Which should I choose?",
+    "action": "clarify",
+    "answer": null,
+    "clarifying_question": "Do you want to compare CSP and PV based on **current cost-effectiveness**, **recent rate of cost improvement**, or **ability to provide dispatchable power storage**?",
+    "confidence": 0.8387,
+    "mode_used": "confidence",
+    "latency_s": 27.34
+  },
+  "G12-008": {
+    "question": "Why did ETH researchers conclude in 2023 that maximising the salt concentration in water-based zinc batteries was the optimal solution?",
+    "action": "answer",
+    "answer": "The premise of the question is not supported by the chunks. ETH researchers did not conclude that maximising salt concentration was optimal — they concluded the opposite. Using experiments and computer simulations, they found that the ideal salt concentration is not the highest possible (as was previously assumed) but a relatively low one: about five to ten water molecules per positive salt ion. With this lower concentration of environmentally friendly acetate salts, they could minimise electrolyte depletion and prevent zinc dendrite formation just as well as previous approaches using high concentrations of toxic salts, while also enabling much faster charging and discharging.",
+    "clarifying_question": null,
+    "confidence": 0.9294,
+    "mode_used": "graphrag",
+    "latency_s": 23.14
+  },
+  "G12-009": {
+    "question": "How did a Swiss research group exploit a material that gets wider under tension to assess when a jogger should rest?",
+    "action": "answer",
+    "answer": "ETH Zurich researchers led by Professor Carlo Menon (head of the Biomedical and Mobile Health Technology Lab) developed a textile sensor made from a special yarn that, unusually, gets thicker when stretched. The yarn has an inner conductive elastic rubber fibre wrapped by a rigid plastic-clad wire; these act as electrodes forming a capacitor. Stitched into the thigh of running leggings, the yarn stretches and slackens with each stride, altering the gap between fibres and thus the capacitor's charge. Because the material widens under tension, even small movements produce clearly measurable signal changes, allowing subtle changes in running form to be detected. The signals are sent wirelessly via a sewn-on loop antenna to a smartphone app. Using data from earlier tests where runners' electrical signals were recorded as they tired, the team built a model that predicts exhaustion in real time, letting a jogger see on their phone when they are reaching their limit and should take a break.",
+    "clarifying_question": null,
+    "confidence": 0.7928,
+    "mode_used": "graphrag",
+    "latency_s": 25.7
+  },
+  "G12-010": {
+    "question": "What was the exact fuel production rate in litres per hour achieved by ETH's 2023 solar reactor experiment using hierarchically structured ceramic materials?",
+    "action": "abstain",
+    "answer": null,
+    "clarifying_question": null,
+    "confidence": 0.0,
+    "mode_used": "graphrag",
+    "latency_s": 56.0
+  }
+}

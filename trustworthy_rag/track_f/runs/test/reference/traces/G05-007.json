@@ -1,0 +1,186 @@
+{
+  "qid": "G05-007",
+  "query": "wich protien familly controls membraneles organels in cells acording to eth biochemists?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "protein family",
+      "membraneless organelles",
+      "eth biochemists"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 856,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "protein family",
+        "membraneless organelles",
+        "eth biochemists"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 1358,
+      "mode": "bm25",
+      "query": "wich protien familly controls membraneles organels in cells acording to eth biochemists?",
+      "n_chunks": 8,
+      "top_ids": [
+        "fe974c8e3962883630d1ef68fdf19f3c83bae1b4_fixed_0",
+        "ab8e0ae9d585b01356892bd51a171dae17c1d5d0_fixed_1",
+        "e020869e213502cef055029d9b1839c6b5710f77_fixed_0",
+        "bb3916f955752f109a5c9dbe321e6c604c5df15c_fixed_4",
+        "b6c32117655cc6293aeb4cf4591e2e5134b08dc7_fixed_2"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 1397,
+      "signals": {
+        "sufficiency": 0.389,
+        "chunk_agreement": 0.6104,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 1397,
+      "action": "switch_mode_and_retrieve",
+      "reason": "sufficiency 0.39 < 0.40; mode 'bm25' tried; recovering with a new mode + rewrite",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 2187,
+      "rewritten_query": "protein family controls membrane-less organelles membraneless compartments cells biochemistry ETH",
+      "old_mode": "bm25",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 3120,
+      "mode": "voting",
+      "query": "protein family controls membrane-less organelles membraneless compartments cells biochemistry ETH",
+      "n_chunks": 8,
+      "top_ids": [
+        "dd1dffaf508021096e3c9346432c3fe838313641_fixed_1",
+        "dd1dffaf508021096e3c9346432c3fe838313641_fixed_0",
+        "cd15685311c2a7f14e1b9d16387a86ee5173c84c_fixed_1",
+        "37a7c02b6bf46a0df34a15d9ce3db8b9884f12da_fixed_0",
+        "fa376043edcaa4ef7534f4beead7b304148bf4ae_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 3134,
+      "signals": {
+        "sufficiency": 0.6908,
+        "chunk_agreement": 0.6987,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 3134,
+      "action": "generate",
+      "reason": "sufficiency 0.69 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 7000,
+      "draft_answer": "The DEAD-box ATPases, a family of proteins studied by ETH biochemists (Weis's group), help control membrane-less organelles. These proteins act as molecular switches that bind ATP and RNA, and they help keep membraneless organelles in a fluid state, preventing them from forming harmful aggregates linked to neurodegenerative diseases.",
+      "citations": [
+        "dd1dffaf508021096e3c9346432c3fe838313641_fixed_0",
+        "dd1dffaf508021096e3c9346432c3fe838313641_fixed_1"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 7000,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 1
+    },
+    {
+      "step": "verify",
+      "t_ms": 10174,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "All claims in the draft—DEAD-box ATPases studied by Weis's ETH biochemist group, acting as molecular switches binding ATP and RNA, keeping membraneless organelles fluid, and preventing aggregates linked to neurodegenerative diseases—are directly supported by chunks 0 and 1.",
+      "signals": {
+        "sufficiency": 0.6908,
+        "chunk_agreement": 0.6987,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8763
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 10174,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 1
+    },
+    {
+      "step": "final",
+      "t_ms": 10174,
+      "action": "answer",
+      "answer": "The DEAD-box ATPases, a family of proteins studied by ETH biochemists (Weis's group), help control membrane-less organelles. These proteins act as molecular switches that bind ATP and RNA, and they help keep membraneless organelles in a fluid state, preventing them from forming harmful aggregates linked to neurodegenerative diseases.",
+      "citations": [
+        "dd1dffaf508021096e3c9346432c3fe838313641_fixed_0",
+        "dd1dffaf508021096e3c9346432c3fe838313641_fixed_1"
+      ],
+      "confidence": 0.8763,
+      "conflict_flag": false,
+      "mode_used": "voting",
+      "signals": {
+        "sufficiency": 0.6908,
+        "chunk_agreement": 0.6987,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8763
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "The DEAD-box ATPases, a family of proteins studied by ETH biochemists (Weis's group), help control membrane-less organelles. These proteins act as molecular switches that bind ATP and RNA, and they help keep membraneless organelles in a fluid state, preventing them from forming harmful aggregates linked to neurodegenerative diseases.",
+    "citations": [
+      "dd1dffaf508021096e3c9346432c3fe838313641_fixed_0",
+      "dd1dffaf508021096e3c9346432c3fe838313641_fixed_1"
+    ],
+    "confidence": 0.8763,
+    "conflict_flag": false,
+    "mode_used": "voting",
+    "signals": {
+      "sufficiency": 0.6908,
+      "chunk_agreement": 0.6987,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.8763
+    }
+  }
+}

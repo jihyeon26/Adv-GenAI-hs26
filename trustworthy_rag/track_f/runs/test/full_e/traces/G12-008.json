@@ -1,0 +1,150 @@
+{
+  "qid": "G12-008",
+  "query": "Why did ETH researchers conclude in 2023 that maximising the salt concentration in water-based zinc batteries was the optimal solution?",
+  "profile": {
+    "lang": "en",
+    "query_type": "multihop",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "eth",
+      "zinc batteries",
+      "salt concentration",
+      "2023"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 919,
+      "lang": "en",
+      "query_type": "multihop",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "eth",
+        "zinc batteries",
+        "salt concentration",
+        "2023"
+      ],
+      "initial_mode": "graphrag"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 11227,
+      "mode": "graphrag",
+      "query": "Why did ETH researchers conclude in 2023 that maximising the salt concentration in water-based zinc batteries was the optimal solution?",
+      "n_chunks": 8,
+      "top_ids": [
+        "dbc333218adc094c737ba4e886cd9c5a3f5cbe6a_fixed_1",
+        "71799fa5c7efa23bec80b0c0367b38dedae7f52e_fixed_2",
+        "dbc333218adc094c737ba4e886cd9c5a3f5cbe6a_fixed_0",
+        "71799fa5c7efa23bec80b0c0367b38dedae7f52e_fixed_3",
+        "71799fa5c7efa23bec80b0c0367b38dedae7f52e_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 11246,
+      "signals": {
+        "sufficiency": 0.8234,
+        "chunk_agreement": 0.7444,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 11246,
+      "action": "generate",
+      "reason": "sufficiency 0.82 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 20665,
+      "draft_answer": "The premise of the question is not supported by the chunks. ETH researchers did not conclude that maximising salt concentration was optimal — they concluded the opposite. Using experiments and computer simulations, they found that the ideal salt concentration is not the highest possible (as was previously assumed) but a relatively low one: about five to ten water molecules per positive salt ion. With this lower concentration of environmentally friendly acetate salts, they could minimise electrolyte depletion and prevent zinc dendrite formation just as well as previous approaches using high concentrations of toxic salts, while also enabling much faster charging and discharging.",
+      "citations": [
+        "dbc333218adc094c737ba4e886cd9c5a3f5cbe6a_fixed_1",
+        "dbc333218adc094c737ba4e886cd9c5a3f5cbe6a_fixed_0",
+        "71799fa5c7efa23bec80b0c0367b38dedae7f52e_fixed_2"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 20665,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 23140,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The draft correctly refutes the question's false premise and all claims (low salt concentration being optimal, 5-10 water molecules per ion, use of acetates, minimising depletion/dendrites, faster charging) are directly supported by the evidence.",
+      "signals": {
+        "sufficiency": 0.8234,
+        "chunk_agreement": 0.7444,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.9294
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 23140,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 23140,
+      "action": "answer",
+      "answer": "The premise of the question is not supported by the chunks. ETH researchers did not conclude that maximising salt concentration was optimal — they concluded the opposite. Using experiments and computer simulations, they found that the ideal salt concentration is not the highest possible (as was previously assumed) but a relatively low one: about five to ten water molecules per positive salt ion. With this lower concentration of environmentally friendly acetate salts, they could minimise electrolyte depletion and prevent zinc dendrite formation just as well as previous approaches using high concentrations of toxic salts, while also enabling much faster charging and discharging.",
+      "citations": [
+        "dbc333218adc094c737ba4e886cd9c5a3f5cbe6a_fixed_1",
+        "dbc333218adc094c737ba4e886cd9c5a3f5cbe6a_fixed_0",
+        "71799fa5c7efa23bec80b0c0367b38dedae7f52e_fixed_2"
+      ],
+      "confidence": 0.9294,
+      "conflict_flag": false,
+      "mode_used": "graphrag",
+      "signals": {
+        "sufficiency": 0.8234,
+        "chunk_agreement": 0.7444,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.9294
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "The premise of the question is not supported by the chunks. ETH researchers did not conclude that maximising salt concentration was optimal — they concluded the opposite. Using experiments and computer simulations, they found that the ideal salt concentration is not the highest possible (as was previously assumed) but a relatively low one: about five to ten water molecules per positive salt ion. With this lower concentration of environmentally friendly acetate salts, they could minimise electrolyte depletion and prevent zinc dendrite formation just as well as previous approaches using high concentrations of toxic salts, while also enabling much faster charging and discharging.",
+    "citations": [
+      "dbc333218adc094c737ba4e886cd9c5a3f5cbe6a_fixed_1",
+      "dbc333218adc094c737ba4e886cd9c5a3f5cbe6a_fixed_0",
+      "71799fa5c7efa23bec80b0c0367b38dedae7f52e_fixed_2"
+    ],
+    "confidence": 0.9294,
+    "conflict_flag": false,
+    "mode_used": "graphrag",
+    "signals": {
+      "sufficiency": 0.8234,
+      "chunk_agreement": 0.7444,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.9294
+    }
+  }
+}

@@ -1,0 +1,181 @@
+{
+  "qid": "G07-006",
+  "query": "How many spin-offs does ETH Zurich produce per year?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "eth zurich",
+      "spin-offs"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1021,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "eth zurich",
+        "spin-offs"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 1385,
+      "mode": "bm25",
+      "query": "How many spin-offs does ETH Zurich produce per year?",
+      "n_chunks": 8,
+      "top_ids": [
+        "6e83ef5f648cfa19e291fc43ca453efac8496801_fixed_0",
+        "be31ed3681fd4ca120c0b76e6fe182b95fcea7ff_fixed_0",
+        "d18d4eaafa05879d8800cab0cbec3ba4b5e215f2_fixed_0",
+        "71799fa5c7efa23bec80b0c0367b38dedae7f52e_fixed_2",
+        "3249045281f3eefbc4070891875c4d864c8349b2_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 1425,
+      "signals": {
+        "sufficiency": 0.385,
+        "chunk_agreement": 0.5389,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 1425,
+      "action": "switch_mode_and_retrieve",
+      "reason": "sufficiency 0.39 < 0.40; mode 'bm25' tried; recovering with a new mode + rewrite",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 2147,
+      "rewritten_query": "How many spin-off companies start-up ventures does ETH Zurich create produce generate annually per year",
+      "old_mode": "bm25",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 2855,
+      "mode": "voting",
+      "query": "How many spin-off companies start-up ventures does ETH Zurich create produce generate annually per year",
+      "n_chunks": 8,
+      "top_ids": [
+        "e60a80e1e9d52567c185028e26c1f6f41f99a7ae_fixed_0",
+        "a8ba827c47dc7f38700c0c1b787bd1d1b0281096_fixed_1",
+        "a8ba827c47dc7f38700c0c1b787bd1d1b0281096_fixed_0",
+        "f7344911a425c45fde15e61b5baece68e996085b_fixed_0",
+        "5a806b668caec4cf851a5ab15a0459c429e3fe1b_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 2879,
+      "signals": {
+        "sufficiency": 0.8267,
+        "chunk_agreement": 0.7457,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 2879,
+      "action": "generate",
+      "reason": "sufficiency 0.83 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 5218,
+      "draft_answer": "The evidence does not give an explicit annual average figure for ETH Zurich spin-offs. It mentions that 22 new spin-offs were founded in 2012, but does not state a general per-year rate.",
+      "citations": [
+        "a8ba827c47dc7f38700c0c1b787bd1d1b0281096_fixed_0"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 5218,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 1
+    },
+    {
+      "step": "verify",
+      "t_ms": 8987,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The draft correctly states that evidence mentions 22 spin-offs founded in 2012 and acknowledges no general annual rate is provided, which aligns with the chunks.",
+      "signals": {
+        "sufficiency": 0.8267,
+        "chunk_agreement": 0.7457,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.9307
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 8987,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 1
+    },
+    {
+      "step": "final",
+      "t_ms": 8987,
+      "action": "answer",
+      "answer": "The evidence does not give an explicit annual average figure for ETH Zurich spin-offs. It mentions that 22 new spin-offs were founded in 2012, but does not state a general per-year rate.",
+      "citations": [
+        "a8ba827c47dc7f38700c0c1b787bd1d1b0281096_fixed_0"
+      ],
+      "confidence": 0.9307,
+      "conflict_flag": false,
+      "mode_used": "voting",
+      "signals": {
+        "sufficiency": 0.8267,
+        "chunk_agreement": 0.7457,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.9307
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "The evidence does not give an explicit annual average figure for ETH Zurich spin-offs. It mentions that 22 new spin-offs were founded in 2012, but does not state a general per-year rate.",
+    "citations": [
+      "a8ba827c47dc7f38700c0c1b787bd1d1b0281096_fixed_0"
+    ],
+    "confidence": 0.9307,
+    "conflict_flag": false,
+    "mode_used": "voting",
+    "signals": {
+      "sufficiency": 0.8267,
+      "chunk_agreement": 0.7457,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.9307
+    }
+  }
+}

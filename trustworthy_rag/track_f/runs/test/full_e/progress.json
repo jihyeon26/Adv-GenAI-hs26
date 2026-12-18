@@ -1,0 +1,346 @@
+{
+ "G01-001": {
+  "latency_s": 56.33,
+  "cost_usd": 0.0754,
+  "calls": 5,
+  "input_tokens": 13400,
+  "output_tokens": 566,
+  "retried": false
+ },
+ "G01-004": {
+  "latency_s": 26.33,
+  "cost_usd": 0.0576,
+  "calls": 4,
+  "input_tokens": 9031,
+  "output_tokens": 771,
+  "retried": false
+ },
+ "G01-009": {
+  "latency_s": 49.71,
+  "cost_usd": 0.0758,
+  "calls": 6,
+  "input_tokens": 13218,
+  "output_tokens": 614,
+  "retried": false
+ },
+ "G01-010": {
+  "latency_s": 23.21,
+  "cost_usd": 0.0502,
+  "calls": 3,
+  "input_tokens": 8633,
+  "output_tokens": 444,
+  "retried": false
+ },
+ "G02-003": {
+  "latency_s": 38.3,
+  "cost_usd": 0.0792,
+  "calls": 5,
+  "input_tokens": 13837,
+  "output_tokens": 617,
+  "retried": false
+ },
+ "G02-004": {
+  "latency_s": 17.3,
+  "cost_usd": 0.0496,
+  "calls": 3,
+  "input_tokens": 9583,
+  "output_tokens": 242,
+  "retried": false
+ },
+ "G02-010": {
+  "latency_s": 25.49,
+  "cost_usd": 0.0554,
+  "calls": 3,
+  "input_tokens": 9739,
+  "output_tokens": 428,
+  "retried": false
+ },
+ "G03-001": {
+  "latency_s": 17.3,
+  "cost_usd": 0.0504,
+  "calls": 3,
+  "input_tokens": 9777,
+  "output_tokens": 234,
+  "retried": false
+ },
+ "G03-003": {
+  "latency_s": 19.35,
+  "cost_usd": 0.0492,
+  "calls": 3,
+  "input_tokens": 8994,
+  "output_tokens": 345,
+  "retried": false
+ },
+ "G03-008": {
+  "latency_s": 60.21,
+  "cost_usd": 0.0789,
+  "calls": 6,
+  "input_tokens": 13810,
+  "output_tokens": 643,
+  "retried": false
+ },
+ "G04-002": {
+  "latency_s": 41.78,
+  "cost_usd": 0.0866,
+  "calls": 5,
+  "input_tokens": 14559,
+  "output_tokens": 766,
+  "retried": false
+ },
+ "G04-003": {
+  "latency_s": 23.24,
+  "cost_usd": 0.0588,
+  "calls": 3,
+  "input_tokens": 10574,
+  "output_tokens": 410,
+  "retried": false
+ },
+ "G04-008": {
+  "latency_s": 20.99,
+  "cost_usd": 0.0542,
+  "calls": 3,
+  "input_tokens": 10024,
+  "output_tokens": 327,
+  "retried": false
+ },
+ "G04-010": {
+  "latency_s": 41.57,
+  "cost_usd": 0.0821,
+  "calls": 6,
+  "input_tokens": 14925,
+  "output_tokens": 532,
+  "retried": false
+ },
+ "G05-005": {
+  "latency_s": 18.53,
+  "cost_usd": 0.052,
+  "calls": 3,
+  "input_tokens": 9947,
+  "output_tokens": 265,
+  "retried": false
+ },
+ "G05-007": {
+  "latency_s": 19.97,
+  "cost_usd": 0.0522,
+  "calls": 3,
+  "input_tokens": 9903,
+  "output_tokens": 272,
+  "retried": false
+ },
+ "G05-014": {
+  "latency_s": 18.53,
+  "cost_usd": 0.0499,
+  "calls": 3,
+  "input_tokens": 9338,
+  "output_tokens": 302,
+  "retried": false
+ },
+ "G05-024": {
+  "latency_s": 54.68,
+  "cost_usd": 0.1067,
+  "calls": 7,
+  "input_tokens": 18910,
+  "output_tokens": 756,
+  "retried": false
+ },
+ "G06-001": {
+  "latency_s": 19.15,
+  "cost_usd": 0.038,
+  "calls": 3,
+  "input_tokens": 6970,
+  "output_tokens": 291,
+  "retried": false
+ },
+ "G06-006": {
+  "latency_s": 17.81,
+  "cost_usd": 0.0431,
+  "calls": 3,
+  "input_tokens": 8037,
+  "output_tokens": 292,
+  "retried": false
+ },
+ "G06-011": {
+  "latency_s": 20.37,
+  "cost_usd": 0.0535,
+  "calls": 3,
+  "input_tokens": 9839,
+  "output_tokens": 346,
+  "retried": false
+ },
+ "G06-013": {
+  "latency_s": 20.59,
+  "cost_usd": 0.0549,
+  "calls": 3,
+  "input_tokens": 10330,
+  "output_tokens": 302,
+  "retried": false
+ },
+ "G07-004": {
+  "latency_s": 21.69,
+  "cost_usd": 0.0508,
+  "calls": 3,
+  "input_tokens": 9629,
+  "output_tokens": 281,
+  "retried": false
+ },
+ "G07-006": {
+  "latency_s": 25.66,
+  "cost_usd": 0.0443,
+  "calls": 3,
+  "input_tokens": 7631,
+  "output_tokens": 413,
+  "retried": false
+ },
+ "G07-009": {
+  "latency_s": 37.72,
+  "cost_usd": 0.0808,
+  "calls": 5,
+  "input_tokens": 15037,
+  "output_tokens": 443,
+  "retried": false
+ },
+ "G07-010": {
+  "latency_s": 19.24,
+  "cost_usd": 0.0567,
+  "calls": 3,
+  "input_tokens": 10080,
+  "output_tokens": 427,
+  "retried": false
+ },
+ "G08-001": {
+  "latency_s": 20.48,
+  "cost_usd": 0.0475,
+  "calls": 3,
+  "input_tokens": 8617,
+  "output_tokens": 346,
+  "retried": false
+ },
+ "G08-005": {
+  "latency_s": 25.49,
+  "cost_usd": 0.0584,
+  "calls": 4,
+  "input_tokens": 9179,
+  "output_tokens": 768,
+  "retried": false
+ },
+ "G08-006": {
+  "latency_s": 55.6,
+  "cost_usd": 0.08,
+  "calls": 6,
+  "input_tokens": 13208,
+  "output_tokens": 818,
+  "retried": false
+ },
+ "G08-010": {
+  "latency_s": 22.28,
+  "cost_usd": 0.0465,
+  "calls": 3,
+  "input_tokens": 8013,
+  "output_tokens": 432,
+  "retried": false
+ },
+ "G10-001": {
+  "latency_s": 17.6,
+  "cost_usd": 0.054,
+  "calls": 3,
+  "input_tokens": 10407,
+  "output_tokens": 248,
+  "retried": false
+ },
+ "G10-002": {
+  "latency_s": 22.06,
+  "cost_usd": 0.0557,
+  "calls": 3,
+  "input_tokens": 10091,
+  "output_tokens": 379,
+  "retried": false
+ },
+ "G10-004": {
+  "latency_s": 26.31,
+  "cost_usd": 0.0517,
+  "calls": 3,
+  "input_tokens": 9482,
+  "output_tokens": 344,
+  "retried": false
+ },
+ "G10-010": {
+  "latency_s": 14.44,
+  "cost_usd": 0.0424,
+  "calls": 3,
+  "input_tokens": 8108,
+  "output_tokens": 239,
+  "retried": false
+ },
+ "G11-005": {
+  "latency_s": 40.79,
+  "cost_usd": 0.0726,
+  "calls": 6,
+  "input_tokens": 14453,
+  "output_tokens": 250,
+  "retried": false
+ },
+ "G11-006": {
+  "latency_s": 22.18,
+  "cost_usd": 0.0528,
+  "calls": 3,
+  "input_tokens": 9063,
+  "output_tokens": 470,
+  "retried": false
+ },
+ "G11-008": {
+  "latency_s": 16.89,
+  "cost_usd": 0.0516,
+  "calls": 3,
+  "input_tokens": 9648,
+  "output_tokens": 316,
+  "retried": false
+ },
+ "G11-010": {
+  "latency_s": 33.99,
+  "cost_usd": 0.0746,
+  "calls": 5,
+  "input_tokens": 13951,
+  "output_tokens": 401,
+  "retried": false
+ },
+ "G12-005": {
+  "latency_s": 31.54,
+  "cost_usd": 0.0579,
+  "calls": 4,
+  "input_tokens": 8924,
+  "output_tokens": 820,
+  "retried": false
+ },
+ "G12-006": {
+  "latency_s": 27.34,
+  "cost_usd": 0.0579,
+  "calls": 4,
+  "input_tokens": 9721,
+  "output_tokens": 662,
+  "retried": false
+ },
+ "G12-008": {
+  "latency_s": 23.14,
+  "cost_usd": 0.0583,
+  "calls": 3,
+  "input_tokens": 9963,
+  "output_tokens": 506,
+  "retried": false
+ },
+ "G12-009": {
+  "latency_s": 25.7,
+  "cost_usd": 0.0582,
+  "calls": 3,
+  "input_tokens": 9237,
+  "output_tokens": 655,
+  "retried": false
+ },
+ "G12-010": {
+  "latency_s": 56.0,
+  "cost_usd": 0.089,
+  "calls": 6,
+  "input_tokens": 15056,
+  "output_tokens": 808,
+  "retried": false
+ }
+}

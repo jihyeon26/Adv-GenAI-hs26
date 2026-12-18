@@ -1,0 +1,197 @@
+{
+  "qid": "G01-004",
+  "query": "What does Professor Müller at ETH research?",
+  "profile": {
+    "lang": "de",
+    "query_type": "entity",
+    "ambiguity_flag": true,
+    "ambiguity_reason": "Multiple professors with the surname Müller work at ETH Zurich; without a first name or department, the query is ambiguous.",
+    "entities": [
+      "professor müller",
+      "eth zurich",
+      "research"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1532,
+      "lang": "de",
+      "query_type": "entity",
+      "ambiguity_flag": true,
+      "ambiguity_reason": "Multiple professors with the surname Müller work at ETH Zurich; without a first name or department, the query is ambiguous.",
+      "entities": [
+        "professor müller",
+        "eth zurich",
+        "research"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 1862,
+      "mode": "bm25",
+      "query": "What does Professor Müller at ETH research?",
+      "n_chunks": 8,
+      "top_ids": [
+        "fbd5b0304c2caa6b57d22c5a27cac8d5be8b8e2b_fixed_3",
+        "6d3d151e1c4de30db8f6d37c4a136e9799c770fa_fixed_3",
+        "b75d56cf9fddf38b3b9da3c50449578c84f8fc37_fixed_3",
+        "56714808b250b8c8dd999f2068d8d0f168672945_fixed_0",
+        "437cba79144cc72595780cde5087f93e6b093194_fixed_4"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 1901,
+      "signals": {
+        "sufficiency": 0.6518,
+        "chunk_agreement": 0.612,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 1,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 1901,
+      "action": "generate",
+      "reason": "sufficiency 0.65 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 3304,
+      "draft_answer": "The provided chunks do not contain any information about a Professor Müller at ETH Zurich or their research.",
+      "citations": [],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 3304,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 3989,
+      "rewritten_query": "Professor Müller ETH Zurich research interests laboratory group",
+      "old_mode": "bm25",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 26269,
+      "mode": "voting",
+      "query": "Professor Müller ETH Zurich research interests laboratory group",
+      "n_chunks": 8,
+      "top_ids": [
+        "a82fc5a86c2948bfb4f7906a18bfd2fe1392fc5c_fixed_0",
+        "ede695ab03381bf8b9aa35f708143fc2376aa78d_fixed_5",
+        "ede695ab03381bf8b9aa35f708143fc2376aa78d_fixed_4",
+        "ede695ab03381bf8b9aa35f708143fc2376aa78d_fixed_3",
+        "212c7e570c295cdc83e98c6af76684e48d979746_fixed_3"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 26335,
+      "signals": {
+        "sufficiency": 0.711,
+        "chunk_agreement": 0.6998,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 1,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 26335,
+      "action": "generate",
+      "reason": "sufficiency 0.71 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 30205,
+      "draft_answer": "The evidence mentions Dr Cristina Müller (*1975), who was a private lecturer in the Department of Chemistry and Applied Biosciences at ETH Zurich and a group leader at the Paul Scherrer Institut (PSI), appointed as adjunct professor at ETH Zurich. Her research is in the field of radiodiagnostics (the chunk is cut off before further details). The chunks do not provide more information about her laboratory group or a fuller description of her research interests, and no other Professor Müller is mentioned.",
+      "citations": [
+        "212c7e570c295cdc83e98c6af76684e48d979746_fixed_3"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 30205,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 1
+    },
+    {
+      "step": "verify",
+      "t_ms": 33481,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The draft accurately reflects the evidence about Dr Cristina Müller's position and research field, and correctly notes the chunk is cut off and no other Professor Müller appears in the evidence.",
+      "signals": {
+        "sufficiency": 0.711,
+        "chunk_agreement": 0.6998,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 1,
+        "confidence": 0.8844
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 33481,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 1
+    },
+    {
+      "step": "final",
+      "t_ms": 33481,
+      "action": "answer",
+      "answer": "The evidence mentions Dr Cristina Müller (*1975), who was a private lecturer in the Department of Chemistry and Applied Biosciences at ETH Zurich and a group leader at the Paul Scherrer Institut (PSI), appointed as adjunct professor at ETH Zurich. Her research is in the field of radiodiagnostics (the chunk is cut off before further details). The chunks do not provide more information about her laboratory group or a fuller description of her research interests, and no other Professor Müller is mentioned.",
+      "citations": [
+        "212c7e570c295cdc83e98c6af76684e48d979746_fixed_3"
+      ],
+      "confidence": 0.8844,
+      "conflict_flag": false,
+      "mode_used": "voting",
+      "signals": {
+        "sufficiency": 0.711,
+        "chunk_agreement": 0.6998,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 1,
+        "confidence": 0.8844
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "The evidence mentions Dr Cristina Müller (*1975), who was a private lecturer in the Department of Chemistry and Applied Biosciences at ETH Zurich and a group leader at the Paul Scherrer Institut (PSI), appointed as adjunct professor at ETH Zurich. Her research is in the field of radiodiagnostics (the chunk is cut off before further details). The chunks do not provide more information about her laboratory group or a fuller description of her research interests, and no other Professor Müller is mentioned.",
+    "citations": [
+      "212c7e570c295cdc83e98c6af76684e48d979746_fixed_3"
+    ],
+    "confidence": 0.8844,
+    "conflict_flag": false,
+    "mode_used": "voting",
+    "signals": {
+      "sufficiency": 0.711,
+      "chunk_agreement": 0.6998,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 1,
+      "confidence": 0.8844
+    }
+  }
+}

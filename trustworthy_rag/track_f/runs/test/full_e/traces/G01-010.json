@@ -1,0 +1,146 @@
+{
+  "qid": "G01-010",
+  "query": "How many students study at ETH Zurich?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "eth zurich",
+      "students"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1093,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "eth zurich",
+        "students"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 11657,
+      "mode": "bm25",
+      "query": "How many students study at ETH Zurich?",
+      "n_chunks": 8,
+      "top_ids": [
+        "f7f24fc4b9c131b32ea73051b0a7b1e8cdd9be36_fixed_2",
+        "b55d59056089a62d4a2c397c94417e375ff8e7a3_fixed_0",
+        "a775e32ee78c089f62a1c2948223e553c7651ca5_fixed_1",
+        "eda4721174a1ff5dc324b87b20686cd916e7997b_fixed_0",
+        "6df21a1874bb1595e8a7fd89e814e68611c05125_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 11677,
+      "signals": {
+        "sufficiency": 0.8021,
+        "chunk_agreement": 0.6508,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 11677,
+      "action": "generate",
+      "reason": "sufficiency 0.80 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 19015,
+      "draft_answer": "Student numbers at ETH Zurich vary by source and date in the chunks: around 18,000 students (including 3,800 doctoral students) at the time of one report, over 19,000 students according to the 2015 annual report, and 20,000 students beginning the autumn semester in September 2017.",
+      "citations": [
+        "f7f24fc4b9c131b32ea73051b0a7b1e8cdd9be36_fixed_2",
+        "b55d59056089a62d4a2c397c94417e375ff8e7a3_fixed_0",
+        "a775e32ee78c089f62a1c2948223e553c7651ca5_fixed_1"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 19015,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 23212,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.3,
+      "unsupported_claims": [],
+      "reason": "Each figure in the draft is directly supported by a chunk: 18,000 students with 3,800 doctoral students (chunk f7f24fc4), over 19,000 students in the 2015 annual report (chunk b55d5905), and 20,000 students starting autumn semester September 2017 (chunk a775e32e). The numbers differ because they refer to different years, not a direct contradiction.",
+      "signals": {
+        "sufficiency": 0.8021,
+        "chunk_agreement": 0.6508,
+        "grounding": 1.0,
+        "contradiction": 0.3,
+        "ambiguity": 0,
+        "confidence": 0.8608
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 23212,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 23212,
+      "action": "answer",
+      "answer": "Student numbers at ETH Zurich vary by source and date in the chunks: around 18,000 students (including 3,800 doctoral students) at the time of one report, over 19,000 students according to the 2015 annual report, and 20,000 students beginning the autumn semester in September 2017.",
+      "citations": [
+        "f7f24fc4b9c131b32ea73051b0a7b1e8cdd9be36_fixed_2",
+        "b55d59056089a62d4a2c397c94417e375ff8e7a3_fixed_0",
+        "a775e32ee78c089f62a1c2948223e553c7651ca5_fixed_1"
+      ],
+      "confidence": 0.8608,
+      "conflict_flag": false,
+      "mode_used": "bm25",
+      "signals": {
+        "sufficiency": 0.8021,
+        "chunk_agreement": 0.6508,
+        "grounding": 1.0,
+        "contradiction": 0.3,
+        "ambiguity": 0,
+        "confidence": 0.8608
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "Student numbers at ETH Zurich vary by source and date in the chunks: around 18,000 students (including 3,800 doctoral students) at the time of one report, over 19,000 students according to the 2015 annual report, and 20,000 students beginning the autumn semester in September 2017.",
+    "citations": [
+      "f7f24fc4b9c131b32ea73051b0a7b1e8cdd9be36_fixed_2",
+      "b55d59056089a62d4a2c397c94417e375ff8e7a3_fixed_0",
+      "a775e32ee78c089f62a1c2948223e553c7651ca5_fixed_1"
+    ],
+    "confidence": 0.8608,
+    "conflict_flag": false,
+    "mode_used": "bm25",
+    "signals": {
+      "sufficiency": 0.8021,
+      "chunk_agreement": 0.6508,
+      "grounding": 1.0,
+      "contradiction": 0.3,
+      "ambiguity": 0,
+      "confidence": 0.8608
+    }
+  }
+}

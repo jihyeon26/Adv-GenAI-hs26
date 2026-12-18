@@ -1,0 +1,149 @@
+{
+  "qid": "G08-010",
+  "query": "Who took over as ETH's conflict mediators for staff and students in April 2018?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "eth",
+      "conflict mediators",
+      "april 2018",
+      "staff",
+      "students"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1021,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "eth",
+        "conflict mediators",
+        "april 2018",
+        "staff",
+        "students"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 11936,
+      "mode": "bm25",
+      "query": "Who took over as ETH's conflict mediators for staff and students in April 2018?",
+      "n_chunks": 8,
+      "top_ids": [
+        "845b52058bb69573c93bea5c339d18428fe94b32_fixed_0",
+        "2624ad5ddef4ceb5d800061b96ff04843c190bdc_fixed_0",
+        "c4668ab3d2692c80d7cf0a761e3697da26745aca_fixed_0",
+        "c789e88284babc5b58b1378b8deceb73c634d43f_fixed_0",
+        "afdc13575972b93840ae5ad9cb374de679c46fa4_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 11955,
+      "signals": {
+        "sufficiency": 0.7174,
+        "chunk_agreement": 0.7415,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 11955,
+      "action": "generate",
+      "reason": "sufficiency 0.72 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 18838,
+      "draft_answer": "On 1 April 2018, Gerhard Tröster and Hugo Bretscher took over as ETH's ombudspersons (conflict mediators), succeeding Wilfred van Gunsteren whose term ended on 31 March 2018. They were elected for a four-year term (1 April 2018 – 31 March 2022). Maryvonne Landolt continued serving as an ombudsperson until the end of July 2018.",
+      "citations": [
+        "845b52058bb69573c93bea5c339d18428fe94b32_fixed_0",
+        "2624ad5ddef4ceb5d800061b96ff04843c190bdc_fixed_0"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 18838,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 22280,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "All claims in the draft (Tröster and Bretscher taking over on 1 April 2018, succeeding van Gunsteren whose term ended 31 March 2018, four-year term until 31 March 2022, and Landolt serving until end of July 2018) are directly supported by the evidence chunks.",
+      "signals": {
+        "sufficiency": 0.7174,
+        "chunk_agreement": 0.7415,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.887
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 22280,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 22280,
+      "action": "answer",
+      "answer": "On 1 April 2018, Gerhard Tröster and Hugo Bretscher took over as ETH's ombudspersons (conflict mediators), succeeding Wilfred van Gunsteren whose term ended on 31 March 2018. They were elected for a four-year term (1 April 2018 – 31 March 2022). Maryvonne Landolt continued serving as an ombudsperson until the end of July 2018.",
+      "citations": [
+        "845b52058bb69573c93bea5c339d18428fe94b32_fixed_0",
+        "2624ad5ddef4ceb5d800061b96ff04843c190bdc_fixed_0"
+      ],
+      "confidence": 0.887,
+      "conflict_flag": false,
+      "mode_used": "bm25",
+      "signals": {
+        "sufficiency": 0.7174,
+        "chunk_agreement": 0.7415,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.887
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "On 1 April 2018, Gerhard Tröster and Hugo Bretscher took over as ETH's ombudspersons (conflict mediators), succeeding Wilfred van Gunsteren whose term ended on 31 March 2018. They were elected for a four-year term (1 April 2018 – 31 March 2022). Maryvonne Landolt continued serving as an ombudsperson until the end of July 2018.",
+    "citations": [
+      "845b52058bb69573c93bea5c339d18428fe94b32_fixed_0",
+      "2624ad5ddef4ceb5d800061b96ff04843c190bdc_fixed_0"
+    ],
+    "confidence": 0.887,
+    "conflict_flag": false,
+    "mode_used": "bm25",
+    "signals": {
+      "sufficiency": 0.7174,
+      "chunk_agreement": 0.7415,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.887
+    }
+  }
+}

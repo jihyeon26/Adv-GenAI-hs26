@@ -1,0 +1,145 @@
+{
+  "qid": "G07-010",
+  "query": "Which Nobel laureate moved to ETH Zurich in 2021, and what does he study there?",
+  "profile": {
+    "lang": "en",
+    "query_type": "multihop",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "nobel laureate",
+      "eth zurich",
+      "2021"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1013,
+      "lang": "en",
+      "query_type": "multihop",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "nobel laureate",
+        "eth zurich",
+        "2021"
+      ],
+      "initial_mode": "graphrag"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 10270,
+      "mode": "graphrag",
+      "query": "Which Nobel laureate moved to ETH Zurich in 2021, and what does he study there?",
+      "n_chunks": 8,
+      "top_ids": [
+        "8a46d4438c5cf6f50d06b031ffc1dfc6da72ce8f_fixed_3",
+        "145c2b58f73f22de50cfc1a138371683c2ba8fad_fixed_2",
+        "b87f045fcc8f3bd544e4ec9996396d338bb3dc44_fixed_0",
+        "add82cd39c8a8ca675ce03297b1d5b88035062a0_fixed_4",
+        "0a276447fe04147c612eb7f7349406207d04a6d0_fixed_2"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 10290,
+      "signals": {
+        "sufficiency": 0.7356,
+        "chunk_agreement": 0.7536,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 10290,
+      "action": "generate",
+      "reason": "sufficiency 0.74 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 16067,
+      "draft_answer": "Didier Queloz, who won the 2019 Nobel Prize in Physics, moved to ETH Zurich in 2021 as professor of physics. He studies exoplanets—particularly the search for potentially habitable planets—and the origin of life on Earth and possibly elsewhere, and serves as designated director of the new ETH Center for the Origin and Prevalence of Life.",
+      "citations": [
+        "145c2b58f73f22de50cfc1a138371683c2ba8fad_fixed_2",
+        "b87f045fcc8f3bd544e4ec9996396d338bb3dc44_fixed_0"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 16067,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 19241,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The draft's claims—Didier Queloz, 2019 Nobel Prize in Physics, move to ETH Zurich as professor of physics, research on exoplanets and habitability, origin of life, and role as designated director of the ETH Center for the Origin and Prevalence of Life—are all supported by the evidence chunks.",
+      "signals": {
+        "sufficiency": 0.7356,
+        "chunk_agreement": 0.7536,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8942
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 19241,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 19241,
+      "action": "answer",
+      "answer": "Didier Queloz, who won the 2019 Nobel Prize in Physics, moved to ETH Zurich in 2021 as professor of physics. He studies exoplanets—particularly the search for potentially habitable planets—and the origin of life on Earth and possibly elsewhere, and serves as designated director of the new ETH Center for the Origin and Prevalence of Life.",
+      "citations": [
+        "145c2b58f73f22de50cfc1a138371683c2ba8fad_fixed_2",
+        "b87f045fcc8f3bd544e4ec9996396d338bb3dc44_fixed_0"
+      ],
+      "confidence": 0.8942,
+      "conflict_flag": false,
+      "mode_used": "graphrag",
+      "signals": {
+        "sufficiency": 0.7356,
+        "chunk_agreement": 0.7536,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.8942
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "Didier Queloz, who won the 2019 Nobel Prize in Physics, moved to ETH Zurich in 2021 as professor of physics. He studies exoplanets—particularly the search for potentially habitable planets—and the origin of life on Earth and possibly elsewhere, and serves as designated director of the new ETH Center for the Origin and Prevalence of Life.",
+    "citations": [
+      "145c2b58f73f22de50cfc1a138371683c2ba8fad_fixed_2",
+      "b87f045fcc8f3bd544e4ec9996396d338bb3dc44_fixed_0"
+    ],
+    "confidence": 0.8942,
+    "conflict_flag": false,
+    "mode_used": "graphrag",
+    "signals": {
+      "sufficiency": 0.7356,
+      "chunk_agreement": 0.7536,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.8942
+    }
+  }
+}

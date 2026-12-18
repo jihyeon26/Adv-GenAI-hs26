@@ -1,0 +1,227 @@
+{
+  "qid": "G06-013",
+  "query": "What is the specific location where the LIFE mission satellites will be positioned, and what other space observatory is already stationed at that location?",
+  "profile": {
+    "lang": "en",
+    "query_type": "multihop",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "life mission",
+      "satellites",
+      "space observatory"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 835,
+      "lang": "en",
+      "query_type": "multihop",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "life mission",
+        "satellites",
+        "space observatory"
+      ],
+      "initial_mode": "graphrag"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 910,
+      "mode": "graphrag",
+      "query": "What is the specific location where the LIFE mission satellites will be positioned, and what other space observatory is already stationed at that location?",
+      "n_chunks": 8,
+      "top_ids": [
+        "22821b00ac5b2977b8734bd0e9336d558f01a49f_fixed_0",
+        "88a4d4a2c8a37e8bc0b87b3a191cda6b885dedf0_fixed_1",
+        "c23106a12ae2ba9beffea2f5c99cd056116a8326_fixed_0",
+        "193ee0e436653487df78e95bd043406b2846273e_fixed_1",
+        "3479f7ac9987eff65922abbfd19276fffa460b23_fixed_3"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 952,
+      "signals": {
+        "sufficiency": 0.4698,
+        "chunk_agreement": 0.6529,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 952,
+      "action": "generate",
+      "reason": "sufficiency 0.47 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 3106,
+      "draft_answer": "The evidence chunks do not mention the LIFE mission or its satellite positioning location. Therefore, I cannot answer where LIFE satellites will be positioned or what other observatory is stationed there.",
+      "citations": [],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 3106,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 2
+    },
+    {
+      "step": "recover",
+      "t_ms": 4020,
+      "rewritten_query": "What is the specific location where the LIFE mission satellites will be positioned, and what other space observatory is already stationed at that location? Lagrange point L2 L2 position habitable exoplanet imaging infrared space telescope observatory",
+      "old_mode": "graphrag",
+      "new_mode": "voting",
+      "retries_left": 1
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 5577,
+      "mode": "voting",
+      "query": "What is the specific location where the LIFE mission satellites will be positioned, and what other space observatory is already stationed at that location? Lagrange point L2 L2 position habitable exoplanet imaging infrared space telescope observatory",
+      "n_chunks": 8,
+      "top_ids": [
+        "c992cdc421d3ad62bafef4c9da2caa44921c43d1_fixed_0",
+        "ef463f958a710c5feef5b0f5dd607d5ed7fad758_fixed_0",
+        "c992cdc421d3ad62bafef4c9da2caa44921c43d1_fixed_1",
+        "fe974c8e3962883630d1ef68fdf19f3c83bae1b4_fixed_0",
+        "22821b00ac5b2977b8734bd0e9336d558f01a49f_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 5602,
+      "signals": {
+        "sufficiency": 0.4785,
+        "chunk_agreement": 0.7119,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 5602,
+      "action": "generate",
+      "reason": "sufficiency 0.48 ≥ 0.40 → generate",
+      "retries_left": 1
+    },
+    {
+      "step": "generate",
+      "t_ms": 10154,
+      "draft_answer": "The provided chunks do not specify the location where the LIFE mission satellites will be positioned (e.g., Lagrange point L2) nor identify another space observatory already stationed at that location. The chunks describe LIFE's goals (detecting traces of life on exoplanets, measuring atmospheric gases) and technical challenges, but contain no information about its orbital placement.",
+      "citations": [
+        "c992cdc421d3ad62bafef4c9da2caa44921c43d1_fixed_0",
+        "c992cdc421d3ad62bafef4c9da2caa44921c43d1_fixed_1",
+        "ef463f958a710c5feef5b0f5dd607d5ed7fad758_fixed_0"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 10154,
+      "action": "switch_mode_and_retrieve",
+      "reason": "generator reports evidence does not contain the answer; recovering",
+      "retries_left": 1
+    },
+    {
+      "step": "recover",
+      "t_ms": 10983,
+      "rewritten_query": "What is the specific orbital location where LIFE mission satellites will be positioned, and what other space observatories or telescopes are already stationed at that Lagrange point?",
+      "old_mode": "voting",
+      "new_mode": "confidence",
+      "retries_left": 0
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 12255,
+      "mode": "confidence",
+      "query": "What is the specific orbital location where LIFE mission satellites will be positioned, and what other space observatories or telescopes are already stationed at that Lagrange point?",
+      "n_chunks": 8,
+      "top_ids": [
+        "c992cdc421d3ad62bafef4c9da2caa44921c43d1_fixed_0",
+        "ef463f958a710c5feef5b0f5dd607d5ed7fad758_fixed_0",
+        "afc38527715aff1eaca43b90f960ade1e6e97af7_fixed_1",
+        "fe974c8e3962883630d1ef68fdf19f3c83bae1b4_fixed_0",
+        "22821b00ac5b2977b8734bd0e9336d558f01a49f_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 12279,
+      "signals": {
+        "sufficiency": 0.5565,
+        "chunk_agreement": 0.6687,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 12279,
+      "action": "generate",
+      "reason": "sufficiency 0.56 ≥ 0.40 → generate",
+      "retries_left": 0
+    },
+    {
+      "step": "generate",
+      "t_ms": 16718,
+      "draft_answer": "The provided chunks do not specify the orbital location (Lagrange point) where the LIFE mission satellites will be positioned, nor do they mention other space observatories stationed at that location. The chunks describe LIFE as an initiative led by ETH Zurich to detect traces of life on exoplanets, but details about its orbital placement are not included.",
+      "citations": [
+        "c992cdc421d3ad62bafef4c9da2caa44921c43d1_fixed_0",
+        "ef463f958a710c5feef5b0f5dd607d5ed7fad758_fixed_0"
+      ],
+      "evidence_found": false
+    },
+    {
+      "step": "decide",
+      "t_ms": 16718,
+      "action": "abstain",
+      "reason": "generator found no supporting evidence → abstain",
+      "retries_left": 0
+    },
+    {
+      "step": "final",
+      "t_ms": 16718,
+      "action": "abstain",
+      "answer": null,
+      "abstain_reason": "generator found no supporting evidence → abstain",
+      "confidence": 0.0,
+      "mode_used": "confidence",
+      "signals": {
+        "sufficiency": 0.5565,
+        "chunk_agreement": 0.6687,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    }
+  ],
+  "final": {
+    "action": "abstain",
+    "answer": null,
+    "abstain_reason": "generator found no supporting evidence → abstain",
+    "confidence": 0.0,
+    "mode_used": "confidence",
+    "signals": {
+      "sufficiency": 0.5565,
+      "chunk_agreement": 0.6687,
+      "grounding": 0.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.0
+    }
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "qid": "G04-008",
+  "query": "How many researchers work at the Singapore-ETH Centre?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "singapore-eth centre",
+      "researchers"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1123,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "singapore-eth centre",
+        "researchers"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 11764,
+      "mode": "bm25",
+      "query": "How many researchers work at the Singapore-ETH Centre?",
+      "n_chunks": 8,
+      "top_ids": [
+        "050c5e55e2b9852bf0aacaf31f1d2c5388330cce_fixed_0",
+        "3ea87b4ba49860bfd122a78dc1a176fdd88b931e_fixed_0",
+        "cd96de51db47f74f8dc0230a4efb24d1f8b214cb_fixed_0",
+        "cc854dfe561af3c91a51ea3ddeb8e3765b474cf5_fixed_0",
+        "740c8fe657b79fd89a83badc5c2385b15a0c0dcf_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 11783,
+      "signals": {
+        "sufficiency": 0.847,
+        "chunk_agreement": 0.8083,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 11783,
+      "action": "generate",
+      "reason": "sufficiency 0.85 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 18528,
+      "draft_answer": "According to the chunks, the Singapore-ETH Centre brings together around 350 researchers (earlier sources state around 300 researchers).",
+      "citations": [
+        "050c5e55e2b9852bf0aacaf31f1d2c5388330cce_fixed_0",
+        "3ea87b4ba49860bfd122a78dc1a176fdd88b931e_fixed_0",
+        "cc854dfe561af3c91a51ea3ddeb8e3765b474cf5_fixed_0"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 18528,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 20988,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.8,
+      "unsupported_claims": [],
+      "reason": "The draft accurately reflects the evidence: some chunks state ~350 researchers and others state ~300 researchers. The chunks do contradict each other on the specific number.",
+      "signals": {
+        "sufficiency": 0.847,
+        "chunk_agreement": 0.8083,
+        "grounding": 1.0,
+        "contradiction": 0.8,
+        "ambiguity": 0,
+        "confidence": 0.7788
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 20988,
+      "action": "answer",
+      "reason": "grounded (score 1.00) but evidence conflicts (contradiction 0.80) → answer with conflict flag",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 20988,
+      "action": "answer",
+      "answer": "According to the chunks, the Singapore-ETH Centre brings together around 350 researchers (earlier sources state around 300 researchers).",
+      "citations": [
+        "050c5e55e2b9852bf0aacaf31f1d2c5388330cce_fixed_0",
+        "3ea87b4ba49860bfd122a78dc1a176fdd88b931e_fixed_0",
+        "cc854dfe561af3c91a51ea3ddeb8e3765b474cf5_fixed_0"
+      ],
+      "confidence": 0.7788,
+      "conflict_flag": true,
+      "mode_used": "bm25",
+      "signals": {
+        "sufficiency": 0.847,
+        "chunk_agreement": 0.8083,
+        "grounding": 1.0,
+        "contradiction": 0.8,
+        "ambiguity": 0,
+        "confidence": 0.7788
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "According to the chunks, the Singapore-ETH Centre brings together around 350 researchers (earlier sources state around 300 researchers).",
+    "citations": [
+      "050c5e55e2b9852bf0aacaf31f1d2c5388330cce_fixed_0",
+      "3ea87b4ba49860bfd122a78dc1a176fdd88b931e_fixed_0",
+      "cc854dfe561af3c91a51ea3ddeb8e3765b474cf5_fixed_0"
+    ],
+    "confidence": 0.7788,
+    "conflict_flag": true,
+    "mode_used": "bm25",
+    "signals": {
+      "sufficiency": 0.847,
+      "chunk_agreement": 0.8083,
+      "grounding": 1.0,
+      "contradiction": 0.8,
+      "ambiguity": 0,
+      "confidence": 0.7788
+    }
+  }
+}

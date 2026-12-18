@@ -1,0 +1,150 @@
+{
+  "qid": "G10-002",
+  "query": "Which ETH professor was responsible for the Swiss contribution to NASA's InSight Mars mission?",
+  "profile": {
+    "lang": "en",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "eth professor",
+      "swiss",
+      "nasa insight",
+      "mars mission"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 970,
+      "lang": "en",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "eth professor",
+        "swiss",
+        "nasa insight",
+        "mars mission"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 11711,
+      "mode": "bm25",
+      "query": "Which ETH professor was responsible for the Swiss contribution to NASA's InSight Mars mission?",
+      "n_chunks": 8,
+      "top_ids": [
+        "b20694164fd05b873e66907f31bb9e4ce2f49f01_fixed_0",
+        "e492c4a336e2171e03f7a9084bee3e28bb9e7766_fixed_0",
+        "4e9a0577513819cabffcb93fb2620261a6ddd4b4_fixed_1",
+        "6fe4f2e348cd7f954dcc33bf985ef6f8c3250ce6_fixed_0",
+        "126a5467948a2a9ac7e09cbd8b9c3395f4086f0d_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 11730,
+      "signals": {
+        "sufficiency": 0.8321,
+        "chunk_agreement": 0.8134,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 11730,
+      "action": "generate",
+      "reason": "sufficiency 0.83 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 18072,
+      "draft_answer": "Professor Domenico Giardini, head of the Mars team at ETH Zurich and professor of seismology and geodynamics, led the Swiss contribution to NASA's InSight Mars mission.",
+      "citations": [
+        "b20694164fd05b873e66907f31bb9e4ce2f49f01_fixed_0",
+        "e492c4a336e2171e03f7a9084bee3e28bb9e7766_fixed_0",
+        "6fe4f2e348cd7f954dcc33bf985ef6f8c3250ce6_fixed_0"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 18072,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 22064,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The draft's claims that Domenico Giardini is head of the Mars team at ETH Zurich, professor of seismology and geodynamics, and led the Swiss contribution to NASA's InSight mission are all directly supported by the evidence chunks.",
+      "signals": {
+        "sufficiency": 0.8321,
+        "chunk_agreement": 0.8134,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.9328
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 22064,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 22064,
+      "action": "answer",
+      "answer": "Professor Domenico Giardini, head of the Mars team at ETH Zurich and professor of seismology and geodynamics, led the Swiss contribution to NASA's InSight Mars mission.",
+      "citations": [
+        "b20694164fd05b873e66907f31bb9e4ce2f49f01_fixed_0",
+        "e492c4a336e2171e03f7a9084bee3e28bb9e7766_fixed_0",
+        "6fe4f2e348cd7f954dcc33bf985ef6f8c3250ce6_fixed_0"
+      ],
+      "confidence": 0.9328,
+      "conflict_flag": false,
+      "mode_used": "bm25",
+      "signals": {
+        "sufficiency": 0.8321,
+        "chunk_agreement": 0.8134,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.9328
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "Professor Domenico Giardini, head of the Mars team at ETH Zurich and professor of seismology and geodynamics, led the Swiss contribution to NASA's InSight Mars mission.",
+    "citations": [
+      "b20694164fd05b873e66907f31bb9e4ce2f49f01_fixed_0",
+      "e492c4a336e2171e03f7a9084bee3e28bb9e7766_fixed_0",
+      "6fe4f2e348cd7f954dcc33bf985ef6f8c3250ce6_fixed_0"
+    ],
+    "confidence": 0.9328,
+    "conflict_flag": false,
+    "mode_used": "bm25",
+    "signals": {
+      "sufficiency": 0.8321,
+      "chunk_agreement": 0.8134,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.9328
+    }
+  }
+}

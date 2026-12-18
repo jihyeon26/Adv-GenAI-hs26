@@ -1,0 +1,150 @@
+{
+  "qid": "G07-004",
+  "query": "Wie hiess die Rakete, mit der ein ETH-Studierendenteam 2019 am Spaceport America Cup den zweiten Platz in seiner Kategorie erreichte?",
+  "profile": {
+    "lang": "de",
+    "query_type": "entity",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "eth",
+      "raketenteam",
+      "spaceport america cup",
+      "2019"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 941,
+      "lang": "de",
+      "query_type": "entity",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "eth",
+        "raketenteam",
+        "spaceport america cup",
+        "2019"
+      ],
+      "initial_mode": "bm25"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 12526,
+      "mode": "bm25",
+      "query": "Wie hiess die Rakete, mit der ein ETH-Studierendenteam 2019 am Spaceport America Cup den zweiten Platz in seiner Kategorie erreichte?",
+      "n_chunks": 8,
+      "top_ids": [
+        "ffb562a6e8c78d44f923543a8be33b213f232dd9_fixed_1",
+        "a54e3c793854faafd91670b8105b1db5f0a1bfee_fixed_3",
+        "ffb562a6e8c78d44f923543a8be33b213f232dd9_fixed_0",
+        "a54e3c793854faafd91670b8105b1db5f0a1bfee_fixed_2",
+        "afc38527715aff1eaca43b90f960ade1e6e97af7_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 12545,
+      "signals": {
+        "sufficiency": 0.6599,
+        "chunk_agreement": 0.6811,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 12545,
+      "action": "generate",
+      "reason": "sufficiency 0.66 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 19746,
+      "draft_answer": "Die Rakete hiess Heidi.",
+      "citations": [
+        "ffb562a6e8c78d44f923543a8be33b213f232dd9_fixed_1",
+        "a54e3c793854faafd91670b8105b1db5f0a1bfee_fixed_2",
+        "ffb562a6e8c78d44f923543a8be33b213f232dd9_fixed_0"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 19746,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 21691,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The evidence explicitly states the rocket was named Heidi and won 2nd place at the Spaceport America Cup 2019.",
+      "signals": {
+        "sufficiency": 0.6599,
+        "chunk_agreement": 0.6811,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.864
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 21691,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 21691,
+      "action": "answer",
+      "answer": "Die Rakete hiess Heidi.",
+      "citations": [
+        "ffb562a6e8c78d44f923543a8be33b213f232dd9_fixed_1",
+        "a54e3c793854faafd91670b8105b1db5f0a1bfee_fixed_2",
+        "ffb562a6e8c78d44f923543a8be33b213f232dd9_fixed_0"
+      ],
+      "confidence": 0.864,
+      "conflict_flag": false,
+      "mode_used": "bm25",
+      "signals": {
+        "sufficiency": 0.6599,
+        "chunk_agreement": 0.6811,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.864
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "Die Rakete hiess Heidi.",
+    "citations": [
+      "ffb562a6e8c78d44f923543a8be33b213f232dd9_fixed_1",
+      "a54e3c793854faafd91670b8105b1db5f0a1bfee_fixed_2",
+      "ffb562a6e8c78d44f923543a8be33b213f232dd9_fixed_0"
+    ],
+    "confidence": 0.864,
+    "conflict_flag": false,
+    "mode_used": "bm25",
+    "signals": {
+      "sufficiency": 0.6599,
+      "chunk_agreement": 0.6811,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.864
+    }
+  }
+}

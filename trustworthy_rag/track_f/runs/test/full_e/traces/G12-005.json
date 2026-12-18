@@ -1,0 +1,186 @@
+{
+  "qid": "G12-005",
+  "query": "I need to conduct a field operation in an environment that is difficult for humans to access. Should I use ETH Zurich's Tethys robot or its environmental DNA sampling drone?",
+  "profile": {
+    "lang": "en",
+    "query_type": "opinion",
+    "ambiguity_flag": true,
+    "ambiguity_reason": "The query asks for a recommendation ('should I use') between two options without specifying the environment type, mission parameters, or decision criteria, making any single answer subjective.",
+    "entities": [
+      "eth zurich",
+      "tethys robot",
+      "edna sampling drone"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 1429,
+      "lang": "en",
+      "query_type": "opinion",
+      "ambiguity_flag": true,
+      "ambiguity_reason": "The query asks for a recommendation ('should I use') between two options without specifying the environment type, mission parameters, or decision criteria, making any single answer subjective.",
+      "entities": [
+        "eth zurich",
+        "tethys robot",
+        "edna sampling drone"
+      ],
+      "initial_mode": "confidence"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 15604,
+      "mode": "confidence",
+      "query": "I need to conduct a field operation in an environment that is difficult for humans to access. Should I use ETH Zurich's Tethys robot or its environmental DNA sampling drone?",
+      "n_chunks": 8,
+      "top_ids": [
+        "8817fcc77493a2c59d985adcc55fa1a57b875da9_fixed_0",
+        "57a41bd5b70a03afe33bd3cffb602e8d5869c234_fixed_0",
+        "76176ae9430b838643a9a393ea0a33cfd230db33_fixed_0",
+        "e1ddfb890f991a908c29d6485d2e937e945b578e_fixed_0",
+        "e1ddfb890f991a908c29d6485d2e937e945b578e_fixed_1"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 15624,
+      "signals": {
+        "sufficiency": 0.7134,
+        "chunk_agreement": 0.68,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 1,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 15624,
+      "action": "generate",
+      "reason": "sufficiency 0.71 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 26314,
+      "draft_answer": "The question is ambiguous because the right choice depends on what kind of field operation you are conducting, and the two robots are built for very different environments:\n\n- If your operation involves searching for or retrieving objects or people underwater in difficult-to-access environments such as turbid channels or rivers, use the Tethys robot. It is an autonomous underwater vehicle designed for dangerous conditions, equipped with acoustic sensors and cameras, and can carry up to 40 kg back to the surface, sparing divers and rescue teams from risky dives.\n\n- If your operation involves biodiversity monitoring in environments like rainforest tree canopies that are hard for humans to access, use the eDNA sampling drone. It can land on branches using adhesive strips (or be lowered by a winch) to collect environmental DNA — water, air, and surface samples — from places that would otherwise be impossible to reach, enabling detection of species present in the area.\n\nThe chunks do not provide a single criterion for choosing between them beyond these distinct use cases (underwater search and rescue vs. aerial eDNA biodiversity sampling).",
+      "citations": [
+        "8817fcc77493a2c59d985adcc55fa1a57b875da9_fixed_0",
+        "76176ae9430b838643a9a393ea0a33cfd230db33_fixed_0",
+        "e1ddfb890f991a908c29d6485d2e937e945b578e_fixed_0",
+        "e1ddfb890f991a908c29d6485d2e937e945b578e_fixed_1"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 26314,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 30417,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "All claims in the draft are directly supported by the evidence chunks: Tethys details (autonomous underwater vehicle, turbid channels/rivers, acoustic sensors and cameras, 40 kg capacity, sparing divers) and the eDNA drone details (adhesive strips, winch, water/air/surface samples, tree canopy access, biodiversity detection) are all present.",
+      "signals": {
+        "sufficiency": 0.7134,
+        "chunk_agreement": 0.68,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 1,
+        "confidence": 0.8854
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 30417,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 30417,
+      "action": "answer",
+      "answer": "The question is ambiguous because the right choice depends on what kind of field operation you are conducting, and the two robots are built for very different environments:\n\n- If your operation involves searching for or retrieving objects or people underwater in difficult-to-access environments such as turbid channels or rivers, use the Tethys robot. It is an autonomous underwater vehicle designed for dangerous conditions, equipped with acoustic sensors and cameras, and can carry up to 40 kg back to the surface, sparing divers and rescue teams from risky dives.\n\n- If your operation involves biodiversity monitoring in environments like rainforest tree canopies that are hard for humans to access, use the eDNA sampling drone. It can land on branches using adhesive strips (or be lowered by a winch) to collect environmental DNA — water, air, and surface samples — from places that would otherwise be impossible to reach, enabling detection of species present in the area.\n\nThe chunks do not provide a single criterion for choosing between them beyond these distinct use cases (underwater search and rescue vs. aerial eDNA biodiversity sampling).",
+      "citations": [
+        "8817fcc77493a2c59d985adcc55fa1a57b875da9_fixed_0",
+        "76176ae9430b838643a9a393ea0a33cfd230db33_fixed_0",
+        "e1ddfb890f991a908c29d6485d2e937e945b578e_fixed_0",
+        "e1ddfb890f991a908c29d6485d2e937e945b578e_fixed_1"
+      ],
+      "confidence": 0.8854,
+      "conflict_flag": false,
+      "mode_used": "confidence",
+      "signals": {
+        "sufficiency": 0.7134,
+        "chunk_agreement": 0.68,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 1,
+        "confidence": 0.8854
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 31536,
+      "action": "clarify",
+      "reason": "answer lists alternative readings → clarify instead"
+    },
+    {
+      "step": "final",
+      "t_ms": 31536,
+      "action": "clarify",
+      "answer": null,
+      "citations": [
+        "8817fcc77493a2c59d985adcc55fa1a57b875da9_fixed_0",
+        "76176ae9430b838643a9a393ea0a33cfd230db33_fixed_0",
+        "e1ddfb890f991a908c29d6485d2e937e945b578e_fixed_0",
+        "e1ddfb890f991a908c29d6485d2e937e945b578e_fixed_1"
+      ],
+      "confidence": 0.8854,
+      "conflict_flag": false,
+      "mode_used": "confidence",
+      "signals": {
+        "sufficiency": 0.7134,
+        "chunk_agreement": 0.68,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 1,
+        "confidence": 0.8854
+      },
+      "clarifying_question": "Is your field operation focused on **underwater search and rescue**, or on **aerial biodiversity monitoring in hard-to-reach locations like tree canopies**?",
+      "draft_answer": "The question is ambiguous because the right choice depends on what kind of field operation you are conducting, and the two robots are built for very different environments:\n\n- If your operation involves searching for or retrieving objects or people underwater in difficult-to-access environments such as turbid channels or rivers, use the Tethys robot. It is an autonomous underwater vehicle designed for dangerous conditions, equipped with acoustic sensors and cameras, and can carry up to 40 kg back to the surface, sparing divers and rescue teams from risky dives.\n\n- If your operation involves biodiversity monitoring in environments like rainforest tree canopies that are hard for humans to access, use the eDNA sampling drone. It can land on branches using adhesive strips (or be lowered by a winch) to collect environmental DNA — water, air, and surface samples — from places that would otherwise be impossible to reach, enabling detection of species present in the area.\n\nThe chunks do not provide a single criterion for choosing between them beyond these distinct use cases (underwater search and rescue vs. aerial eDNA biodiversity sampling).",
+      "clarification_guard": true
+    }
+  ],
+  "final": {
+    "action": "clarify",
+    "answer": null,
+    "citations": [
+      "8817fcc77493a2c59d985adcc55fa1a57b875da9_fixed_0",
+      "76176ae9430b838643a9a393ea0a33cfd230db33_fixed_0",
+      "e1ddfb890f991a908c29d6485d2e937e945b578e_fixed_0",
+      "e1ddfb890f991a908c29d6485d2e937e945b578e_fixed_1"
+    ],
+    "confidence": 0.8854,
+    "conflict_flag": false,
+    "mode_used": "confidence",
+    "signals": {
+      "sufficiency": 0.7134,
+      "chunk_agreement": 0.68,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 1,
+      "confidence": 0.8854
+    },
+    "clarifying_question": "Is your field operation focused on **underwater search and rescue**, or on **aerial biodiversity monitoring in hard-to-reach locations like tree canopies**?",
+    "draft_answer": "The question is ambiguous because the right choice depends on what kind of field operation you are conducting, and the two robots are built for very different environments:\n\n- If your operation involves searching for or retrieving objects or people underwater in difficult-to-access environments such as turbid channels or rivers, use the Tethys robot. It is an autonomous underwater vehicle designed for dangerous conditions, equipped with acoustic sensors and cameras, and can carry up to 40 kg back to the surface, sparing divers and rescue teams from risky dives.\n\n- If your operation involves biodiversity monitoring in environments like rainforest tree canopies that are hard for humans to access, use the eDNA sampling drone. It can land on branches using adhesive strips (or be lowered by a winch) to collect environmental DNA — water, air, and surface samples — from places that would otherwise be impossible to reach, enabling detection of species present in the area.\n\nThe chunks do not provide a single criterion for choosing between them beyond these distinct use cases (underwater search and rescue vs. aerial eDNA biodiversity sampling).",
+    "clarification_guard": true
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "qid": "G06-011",
+  "query": "How many members does the new commission for good scientific practice at ETH Zurich have, and how are they selected?",
+  "profile": {
+    "lang": "en",
+    "query_type": "multihop",
+    "ambiguity_flag": false,
+    "ambiguity_reason": null,
+    "entities": [
+      "eth zurich",
+      "commission for good scientific practice",
+      "members",
+      "selection"
+    ]
+  },
+  "timeline": [
+    {
+      "step": "profile",
+      "t_ms": 917,
+      "lang": "en",
+      "query_type": "multihop",
+      "ambiguity_flag": false,
+      "ambiguity_reason": null,
+      "entities": [
+        "eth zurich",
+        "commission for good scientific practice",
+        "members",
+        "selection"
+      ],
+      "initial_mode": "graphrag"
+    },
+    {
+      "step": "retrieve",
+      "t_ms": 12723,
+      "mode": "graphrag",
+      "query": "How many members does the new commission for good scientific practice at ETH Zurich have, and how are they selected?",
+      "n_chunks": 8,
+      "top_ids": [
+        "c2a0f54e64dc66d4b7be5556ac81ed893c0952a3_fixed_0",
+        "4317188c2a84878754e495b52e9f9bfd40da958b_fixed_1",
+        "08326a64fa36772062a8c07c7c4e815d5c52bfc6_fixed_0",
+        "03be73c7d06868ebe19d1fd227d8082b717f77af_fixed_1",
+        "d63bd3e607424bbd5a639a1d93e4ac718a7a7841_fixed_0"
+      ]
+    },
+    {
+      "step": "analyze",
+      "t_ms": 12742,
+      "signals": {
+        "sufficiency": 0.8422,
+        "chunk_agreement": 0.7437,
+        "grounding": 0.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.0
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 12743,
+      "action": "generate",
+      "reason": "sufficiency 0.84 ≥ 0.40 → generate",
+      "retries_left": 2
+    },
+    {
+      "step": "generate",
+      "t_ms": 18121,
+      "draft_answer": "The commission for good scientific practice at ETH Zurich has 16 members, one from each department. Each department is represented by a professor, and the executive board elects the members on the proposal of the departments and at the request of the vice-president, for a term of four years.",
+      "citations": [
+        "c2a0f54e64dc66d4b7be5556ac81ed893c0952a3_fixed_0",
+        "4317188c2a84878754e495b52e9f9bfd40da958b_fixed_1"
+      ],
+      "evidence_found": true
+    },
+    {
+      "step": "decide",
+      "t_ms": 18121,
+      "action": "verify",
+      "reason": "draft produced → verify groundedness",
+      "retries_left": 2
+    },
+    {
+      "step": "verify",
+      "t_ms": 20374,
+      "grounded": true,
+      "grounding_score": 1.0,
+      "contradiction_score": 0.0,
+      "unsupported_claims": [],
+      "reason": "The draft's claims are all supported: the commission has 16 members (one per department), each department represented by a professor, and the executive board elects members on the proposal of departments and at the request of the vice-president for a four-year term.",
+      "signals": {
+        "sufficiency": 0.8422,
+        "chunk_agreement": 0.7437,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.9369
+      }
+    },
+    {
+      "step": "decide",
+      "t_ms": 20374,
+      "action": "answer",
+      "reason": "grounded (score 1.00) → answer",
+      "retries_left": 2
+    },
+    {
+      "step": "final",
+      "t_ms": 20374,
+      "action": "answer",
+      "answer": "The commission for good scientific practice at ETH Zurich has 16 members, one from each department. Each department is represented by a professor, and the executive board elects the members on the proposal of the departments and at the request of the vice-president, for a term of four years.",
+      "citations": [
+        "c2a0f54e64dc66d4b7be5556ac81ed893c0952a3_fixed_0",
+        "4317188c2a84878754e495b52e9f9bfd40da958b_fixed_1"
+      ],
+      "confidence": 0.9369,
+      "conflict_flag": false,
+      "mode_used": "graphrag",
+      "signals": {
+        "sufficiency": 0.8422,
+        "chunk_agreement": 0.7437,
+        "grounding": 1.0,
+        "contradiction": 0.0,
+        "ambiguity": 0,
+        "confidence": 0.9369
+      }
+    }
+  ],
+  "final": {
+    "action": "answer",
+    "answer": "The commission for good scientific practice at ETH Zurich has 16 members, one from each department. Each department is represented by a professor, and the executive board elects the members on the proposal of the departments and at the request of the vice-president, for a term of four years.",
+    "citations": [
+      "c2a0f54e64dc66d4b7be5556ac81ed893c0952a3_fixed_0",
+      "4317188c2a84878754e495b52e9f9bfd40da958b_fixed_1"
+    ],
+    "confidence": 0.9369,
+    "conflict_flag": false,
+    "mode_used": "graphrag",
+    "signals": {
+      "sufficiency": 0.8422,
+      "chunk_agreement": 0.7437,
+      "grounding": 1.0,
+      "contradiction": 0.0,
+      "ambiguity": 0,
+      "confidence": 0.9369
+    }
+  }
+}

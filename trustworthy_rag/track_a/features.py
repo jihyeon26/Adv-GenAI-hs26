@@ -57,9 +57,9 @@ def cited_chunks(trace: dict) -> list:
     return steps[-1][:5] if steps else []
 
 
-def add_ce_scores(rows: list, traces: dict) -> None:
+def add_ce_scores(rows: list, traces: dict, cache_path: pathlib.Path = CE_CACHE) -> None:
     """Set ``ce_cited`` on every row (keys ``key``: "<run>|<qid>"), scoring missing pairs offline."""
-    cache = json.loads(CE_CACHE.read_text()) if CE_CACHE.exists() else {}
+    cache = json.loads(cache_path.read_text()) if cache_path.exists() else {}
     todo = [(traces[r["key"]]["query"], c) for r in rows for c in cited_chunks(traces[r["key"]])
             if f"{traces[r['key']]['query']}||{c}" not in cache]
     if todo:
@@ -75,8 +75,8 @@ def add_ce_scores(rows: list, traces: dict) -> None:
         scores = model.model.predict([(q, text.get(c, "")) for q, c in pairs], batch_size=16, show_progress_bar=False)
         for (q, c), s in zip(pairs, scores):
             cache[f"{q}||{c}"] = float(s)
-        CE_CACHE.parent.mkdir(exist_ok=True)
-        CE_CACHE.write_text(json.dumps(cache, indent=0, ensure_ascii=False), encoding="utf-8")
+        cache_path.parent.mkdir(exist_ok=True)
+        cache_path.write_text(json.dumps(cache, indent=0, ensure_ascii=False), encoding="utf-8")
     for r in rows:
         t = traces[r["key"]]
         vals = [cache[f"{t['query']}||{c}"] for c in cited_chunks(t)]

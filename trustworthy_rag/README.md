@@ -41,6 +41,7 @@ trustworthy_rag/
 ├── track_a/                        # Step 3: improvement (Track A)
 │   ├── features.py                 # answer-level features from a trace (+ cross-encoder score of the cited chunk)
 │   ├── calibrate.py                # calibrated confidence (out-of-fold), threshold sweep as abstention rule (no LLM)
+│   ├── apply_calibrator.py         # fitted calibrators applied to a new run as they are (no refit, no LLM)
 │   └── results/                    # calibration.{json,md}, calibrator.json, ce_scores.json
 ├── track_e/                        # Step 3: improvement (Track E)
 │   ├── answer_handling.py          # generator rules (missing fact, false premise, ambiguity) + clarification guard

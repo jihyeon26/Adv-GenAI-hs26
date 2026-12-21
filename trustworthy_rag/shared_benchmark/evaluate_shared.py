@@ -1,6 +1,6 @@
 """Evaluate an agentic run on the shared development benchmark.
 
-    python trustworthy_rag/shared_benchmark/evaluate_shared.py --run DIR --tag NAME [--no-judge]
+    python trustworthy_rag/shared_benchmark/evaluate_shared.py --run DIR --tag NAME [--no-judge] [--benchmark test]
 
 Follows the scoring rules of the benchmark ("START HERE" sheet), with explicit
 denominators:
@@ -23,7 +23,9 @@ denominators:
 
 Judge verdicts are cached in ``_local_outputs/judge_runs_shared_<tag>.json``;
 ``--no-judge`` skips everything that needs them (no API calls).
-Writes ``results/shared_<tag>.{json,md}``.
+Writes ``results/shared_<tag>.{json,md}``. With ``--benchmark test`` the same scoring runs on the
+held-out test benchmark (labels released after the outputs were submitted) and writes
+``../heldout_test/results/test_<tag>.{json,md}``.
 """
 from __future__ import annotations
 
@@ -44,9 +46,12 @@ from baseline import config  # noqa: E402
 from calibration_plot import _SCORE, expected_calibration_error  # noqa: E402
 from evaluate_agentic import (GROUNDING_MIN, behaviour_metrics, groundedness_metrics,  # noqa: E402
                               judge_correctness, load_traces, recovery_metrics, retrieval_metrics)
+import shared_benchmark  # noqa: E402
 from shared_benchmark import VERSION, evidence_qrels, labels  # noqa: E402
 
 OUT = _HERE / "results"
+PREFIX, TITLE = "shared", "Shared development benchmark"
+TEST_LABELS = _HERE.parent / "heldout_test" / "data" / "Test_Benchmark_PRIVATE_v1.0.jsonl"
 VERDICTS = ["correct", "partially_correct", "incorrect"]
 
 
@@ -65,7 +70,12 @@ def main() -> int:
     ap.add_argument("--tag", required=True)
     ap.add_argument("--repeats", type=int, default=3)
     ap.add_argument("--no-judge", action="store_true")
+    ap.add_argument("--benchmark", choices=["shared", "test"], default="shared")
     args = ap.parse_args()
+    global OUT, PREFIX, TITLE
+    if args.benchmark == "test":  # same record format; labels are read only here, for scoring
+        shared_benchmark.PATH = TEST_LABELS
+        OUT, PREFIX, TITLE = _HERE.parent / "heldout_test" / "results", "test", "Held-out test benchmark"
 
     run_dir = pathlib.Path(args.run)
     traces = load_traces(run_dir)
@@ -79,7 +89,7 @@ def main() -> int:
     # ---- judge (optional, cached)
     runs = []
     if not args.no_judge:
-        cache = _HERE / "_local_outputs" / f"judge_runs_shared_{args.tag}.json"
+        cache = _HERE / "_local_outputs" / f"judge_runs_{PREFIX}_{args.tag}.json"
         runs = json.loads(cache.read_text()) if cache.exists() else []
         while len(runs) < args.repeats:
             res = judge_correctness(traces, labs)
@@ -182,11 +192,11 @@ def main() -> int:
         }
 
     OUT.mkdir(exist_ok=True)
-    (OUT / f"shared_{args.tag}.json").write_text(json.dumps(res, indent=2, ensure_ascii=False), encoding="utf-8")
+    (OUT / f"{PREFIX}_{args.tag}.json").write_text(json.dumps(res, indent=2, ensure_ascii=False), encoding="utf-8")
 
     a, rv = res["actions"], res["retrieval_vs_evidence"]
     f = lambda d: "–" if d is None else f"{d['n']}/{d['of']}" + ("" if d["rate"] is None else f" ({d['rate']:.2f})")  # noqa: E731
-    L = [f"# Shared development benchmark v{VERSION}: {args.tag}", "",
+    L = [f"# {TITLE} v{VERSION}: {args.tag}", "",
          f"Run `{run_dir.name}`; {len(labs)} cases ({len(answer_cases)} with primary outcome ANSWER). "
          + (f"Judge {config.AGENT_MODEL_UTILITY}, mean of {len(runs)} gradings (range in brackets)." if runs else
             "No judge (actions, retrieval, groundedness only)."), "",
@@ -237,7 +247,7 @@ def main() -> int:
                 row["correct_mean"] = statistics.mean(sum(r.get(q) == "correct" for q in qs) for r in runs)
             rows[g] = row
         res["by_evidence_position"] = rows
-        (OUT / f"shared_{args.tag}.json").write_text(json.dumps(res, indent=2, ensure_ascii=False), encoding="utf-8")
+        (OUT / f"{PREFIX}_{args.tag}.json").write_text(json.dumps(res, indent=2, ensure_ascii=False), encoding="utf-8")
         L += ["", "## ANSWER cases by evidence position (700-character window of the reference)", "",
               "| Evidence | n | evidence in final top 5 | answered | abstained | correct (mean) |", "|---|---:|---:|---:|---:|---:|"]
         for g, r in rows.items():
@@ -246,7 +256,7 @@ def main() -> int:
     if runs:
         L += ["", "Per case (verdict per grading):", ""]
         L += [f"- {q}: {', '.join(v)}" for q, v in res["correctness"]["per_case_runs"].items()]
-    (OUT / f"shared_{args.tag}.md").write_text("\n".join(L) + "\n", encoding="utf-8")
+    (OUT / f"{PREFIX}_{args.tag}.md").write_text("\n".join(L) + "\n", encoding="utf-8")
     print("\n".join(L))
     return 0
 

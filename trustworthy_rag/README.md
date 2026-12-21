@@ -36,7 +36,7 @@ trustworthy_rag/
 │   ├── shared_benchmark.py         # loader: questions only for the system, labels and evidence IDs for scoring
 │   ├── evidence_cut.py             # evidence IDs vs. index and qrels; evidence position vs. the 700-character window
 │   ├── retrieval_check.py          # retrieval variants x modes vs. evidence chunk IDs (no LLM)
-│   ├── evaluate_shared.py          # actions (primary / policy-aware), correctness (reference judge), evidence Hit@5
+│   ├── evaluate_shared.py          # actions (primary / policy-aware), correctness (reference judge), evidence Hit@5 (also --benchmark test)
 │   └── results/                    # evidence_cut.*, retrieval_check.*, shared_<variant>.*
 ├── track_a/                        # Step 3: improvement (Track A)
 │   ├── features.py                 # answer-level features from a trace (+ cross-encoder score of the cited chunk)
@@ -58,5 +58,6 @@ trustworthy_rag/
     ├── data/Test_Benchmark_PRIVATE_v1.0.jsonl  # reference answers and expected actions, released after the runs
     ├── heldout_test.py             # loader: case id and question only
     ├── export_outputs.py           # baseline and improved outputs (CSV + decision traces) for submission
-    └── submission/                 # G10_{baseline,improved}_answers.csv (traces: ../track_f/runs/test/)
+    ├── submission/                 # G10_{baseline,improved}_answers.csv (traces: ../track_f/runs/test/)
+    └── results/                    # test_<run>.{json,md}: ../shared_benchmark/evaluate_shared.py --benchmark test
 ```

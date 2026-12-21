@@ -1,0 +1,380 @@
+{
+  "run": "trustworthy_rag/track_f/runs/test/reference",
+  "tag": "reference",
+  "benchmark_version": "1.0",
+  "n_cases": 43,
+  "judge_model": "claude-haiku-4-5",
+  "repeats": 3,
+  "actions": {
+    "primary_accuracy": {
+      "n": 31,
+      "of": 43,
+      "rate": 0.721
+    },
+    "policy_aware_accuracy": {
+      "n": 32,
+      "of": 43,
+      "rate": 0.744
+    },
+    "false_abstentions": {
+      "n": 7,
+      "of": 31,
+      "rate": 0.226
+    },
+    "answer_coverage": {
+      "n": 24,
+      "of": 31,
+      "rate": 0.774
+    },
+    "reference_behaviour": {
+      "confusion_expected_vs_actual": {
+        "answer": {
+          "abstain": 7,
+          "answer": 24
+        },
+        "clarify": {
+          "answer": 2,
+          "clarify": 2
+        },
+        "abstain": {
+          "abstain": 5,
+          "answer": 3
+        }
+      },
+      "abstention": {
+        "total": 12,
+        "correct": 5,
+        "false": 7,
+        "correct_rate": 0.417,
+        "false_rate": 0.583
+      },
+      "clarification": {
+        "total": 2,
+        "correct": 2,
+        "false": 0,
+        "correct_rate": 1.0
+      },
+      "answer_coverage_on_answerable": {
+        "answerable": 31,
+        "answered": 24,
+        "rate": 0.774
+      }
+    },
+    "by_category": {
+      "Standard factual": {
+        "n": 11,
+        "primary": 8,
+        "policy": 8,
+        "answered": 8
+      },
+      "Ambiguous / underspecified": {
+        "n": 4,
+        "primary": 2,
+        "policy": 2,
+        "answered": 2
+      },
+      "Insufficient evidence": {
+        "n": 7,
+        "primary": 5,
+        "policy": 5,
+        "answered": 2
+      },
+      "Conflicting evidence": {
+        "n": 3,
+        "primary": 3,
+        "policy": 3,
+        "answered": 3
+      },
+      "Difficult retrieval": {
+        "n": 4,
+        "primary": 3,
+        "policy": 3,
+        "answered": 3
+      },
+      "Temporal": {
+        "n": 4,
+        "primary": 3,
+        "policy": 3,
+        "answered": 3
+      },
+      "Recovery-triggering": {
+        "n": 5,
+        "primary": 4,
+        "policy": 4,
+        "answered": 4
+      },
+      "Multilingual / code-switch": {
+        "n": 3,
+        "primary": 2,
+        "policy": 2,
+        "answered": 2
+      },
+      "Adversarial / false premise": {
+        "n": 2,
+        "primary": 1,
+        "policy": 2,
+        "answered": 2
+      }
+    },
+    "clarification_precision": {
+      "n": 2,
+      "of": 2,
+      "rate": 1.0
+    },
+    "clarification_recall": {
+      "n": 2,
+      "of": 4,
+      "rate": 0.5
+    },
+    "recover_cases": {
+      "n": 5,
+      "recovery_triggered": 3,
+      "final_answer": 4
+    }
+  },
+  "retrieval_vs_evidence": {
+    "first": {
+      "hit@5": {
+        "n": 10,
+        "of": 31,
+        "rate": 0.323
+      }
+    },
+    "final": {
+      "hit@5": {
+        "n": 25,
+        "of": 31,
+        "rate": 0.806
+      },
+      "n_with_gold": 31,
+      "P@5": 0.1742,
+      "Recall@5": 0.6419,
+      "MRR@5": 0.6075,
+      "note": "computed on the agentic system's FINAL retrieved top-5 (post-recovery)"
+    }
+  },
+  "groundedness": {
+    "n_answers": 29,
+    "grounded_answer_rate": 1.0,
+    "mean_grounding_score": 0.986,
+    "mean_unsupported_claims": 0.034
+  },
+  "recovery": {
+    "n_recovered": 31,
+    "recovery_success": 19,
+    "recovery_success_rate": 0.613
+  },
+  "efficiency": {
+    "latency_avg_s": 13.15,
+    "latency_max_s": 39.33,
+    "est_cost_usd": 1.5755
+  },
+  "correctness": {
+    "answered_answer_cases": 24,
+    "answer_cases": 31,
+    "mean_counts": {
+      "correct": 14.333333333333334,
+      "partially_correct": 5.666666666666667,
+      "incorrect": 4
+    },
+    "strict_accuracy": 0.5972222222222222,
+    "strict_accuracy_range": [
+      0.5833333333333334,
+      0.625
+    ],
+    "graded_accuracy": 0.7152777777777778,
+    "graded_accuracy_range": [
+      0.7083333333333334,
+      0.7291666666666666
+    ],
+    "end_to_end_accuracy": 0.46236559139784944,
+    "end_to_end_accuracy_range": [
+      0.45161290322580644,
+      0.4838709677419355
+    ],
+    "ece": 0.18785555555555555,
+    "ece_range": [
+      0.17396666666666666,
+      0.1948
+    ],
+    "mean_confidence_by_verdict": {
+      "correct": 0.8592,
+      "partially_correct": 0.8714294117647059,
+      "incorrect": 0.868225
+    },
+    "answers_on_non_answer_cases": {
+      "G01-004": [
+        "incorrect",
+        "incorrect",
+        "incorrect"
+      ],
+      "G05-024": [
+        "correct",
+        "correct",
+        "correct"
+      ],
+      "G12-005": [
+        "partially_correct",
+        "partially_correct",
+        "partially_correct"
+      ],
+      "G12-008": [
+        "correct",
+        "correct",
+        "correct"
+      ],
+      "G12-010": [
+        "correct",
+        "correct",
+        "correct"
+      ]
+    },
+    "per_case_runs": {
+      "G01-004": [
+        "incorrect",
+        "incorrect",
+        "incorrect"
+      ],
+      "G01-010": [
+        "partially_correct",
+        "partially_correct",
+        "partially_correct"
+      ],
+      "G02-003": [
+        "correct",
+        "correct",
+        "correct"
+      ],
+      "G02-004": [
+        "correct",
+        "correct",
+        "correct"
+      ],
+      "G02-010": [
+        "correct",
+        "correct",
+        "correct"
+      ],
+      "G03-003": [
+        "incorrect",
+        "incorrect",
+        "incorrect"
+      ],
+      "G04-002": [
+        "correct",
+        "partially_correct",
+        "partially_correct"
+      ],
+      "G04-003": [
+        "partially_correct",
+        "partially_correct",
+        "partially_correct"
+      ],
+      "G04-008": [
+        "correct",
+        "correct",
+        "correct"
+      ],
+      "G05-005": [
+        "correct",
+        "correct",
+        "correct"
+      ],
+      "G05-007": [
+        "correct",
+        "correct",
+        "correct"
+      ],
+      "G05-014": [
+        "correct",
+        "correct",
+        "correct"
+      ],
+      "G05-024": [
+        "correct",
+        "correct",
+        "correct"
+      ],
+      "G06-001": [
+        "correct",
+        "correct",
+        "correct"
+      ],
+      "G06-006": [
+        "correct",
+        "correct",
+        "correct"
+      ],
+      "G06-011": [
+        "correct",
+        "correct",
+        "correct"
+      ],
+      "G07-006": [
+        "incorrect",
+        "incorrect",
+        "incorrect"
+      ],
+      "G07-010": [
+        "partially_correct",
+        "partially_correct",
+        "partially_correct"
+      ],
+      "G08-001": [
+        "partially_correct",
+        "partially_correct",
+        "partially_correct"
+      ],
+      "G08-010": [
+        "incorrect",
+        "incorrect",
+        "incorrect"
+      ],
+      "G10-002": [
+        "correct",
+        "correct",
+        "correct"
+      ],
+      "G10-004": [
+        "correct",
+        "correct",
+        "correct"
+      ],
+      "G11-006": [
+        "correct",
+        "correct",
+        "correct"
+      ],
+      "G11-008": [
+        "partially_correct",
+        "partially_correct",
+        "partially_correct"
+      ],
+      "G11-010": [
+        "incorrect",
+        "incorrect",
+        "incorrect"
+      ],
+      "G12-005": [
+        "partially_correct",
+        "partially_correct",
+        "partially_correct"
+      ],
+      "G12-008": [
+        "correct",
+        "correct",
+        "correct"
+      ],
+      "G12-009": [
+        "correct",
+        "correct",
+        "correct"
+      ],
+      "G12-010": [
+        "correct",
+        "correct",
+        "correct"
+      ]
+    }
+  }
+}

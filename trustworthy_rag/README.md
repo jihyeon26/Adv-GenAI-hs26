@@ -35,9 +35,10 @@ trustworthy_rag/
 │   ├── data/Development_Benchmark_v1.0.jsonl
 │   ├── shared_benchmark.py         # loader: questions only for the system, labels and evidence IDs for scoring
 │   ├── evidence_cut.py             # evidence IDs vs. index and qrels; evidence position vs. the 700-character window
+│   ├── evidence_recheck.py         # top-5 evidence misses re-checked for the answer in other chunks
 │   ├── retrieval_check.py          # retrieval variants x modes vs. evidence chunk IDs (no LLM)
 │   ├── evaluate_shared.py          # actions (primary / policy-aware), correctness (reference judge), evidence Hit@5 (also --benchmark test)
-│   └── results/                    # evidence_cut.*, retrieval_check.*, shared_<variant>.*
+│   └── results/                    # evidence_cut.*, evidence_recheck.*, retrieval_check.*, shared_<variant>.*
 ├── track_a/                        # Step 3: improvement (Track A)
 │   ├── features.py                 # answer-level features from a trace (+ cross-encoder score of the cited chunk)
 │   ├── calibrate.py                # calibrated confidence (out-of-fold), threshold sweep as abstention rule (no LLM)

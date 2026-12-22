@@ -1,7 +1,7 @@
 """The held-out test questions for the final evaluation (v1.0, 43 cases).
 
 Source: ``data/Test_Execution_ONLY_v1.0.csv`` as released by the instructor: case id and
-question only, no labels. The system configuration was frozen (git tag ``freeze``) before
+question only, no labels. The system configuration was frozen before
 the questions were run; they are not used for tuning.
 """
 from __future__ import annotations
